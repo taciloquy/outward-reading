@@ -1,6 +1,13 @@
 // ===== 文章数据库（独立静态资源；正文全文见 search-index.js） =====
     const ARTICLES = [
       {
+        title: "The Garbage Man: Bill Gates has earned billions investing in climate-polluting landfills",
+        publishDate: "2026-11-29",
+        fileKey: "2026-11-29_001",
+        readingPath: "/outward-reading/articles/2026/11/2026-11-29_001.reading.html",
+        source: "CNN"
+      },
+      {
         title: "Robots will have a staggering economic impact",
         publishDate: "2026-11-28",
         fileKey: "2026-11-28_001",
