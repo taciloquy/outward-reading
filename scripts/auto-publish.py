@@ -49,6 +49,10 @@ SOURCE_EN = {
     "CNN": "CNN", "QUARTZ": "Quartz", "金融时报": "The Financial Times",
 }
 UI_WORDS = ["朗读", "连播", "译文", "翻译练习", "生词", "导图", "返回日历", "下一篇"]
+COUNTRY = {
+    "CNN": "美国", "纽约时报": "美国", "华盛顿邮报": "美国",
+    "经济学人": "英国", "卫报": "英国", "金融时报": "英国", "彭博社": "美国", "QUARTZ": "美国",
+}
 
 # 不规则动词/名词变形；用于把词卡自动定位到正文里的实际写法。
 IRREGULAR = {
@@ -182,8 +186,12 @@ def decide_type(date, notes_pdf, preview_pdf, forced=False):
         return "SKIP", out
     if code == 13 and forced:
         code = 0  # 演练指定日期时忽略「已发布且 PDF 未更新」
+    # 只有预习 PDF 的日期：notes 闸门会退 14，此时改判 preview 闸门（11-29 案例）。
     if code == 14 and not notes_pdf:
-        return "ERROR", out
+        code_pre, out_pre = gate("preview", date)
+        if code_pre == 0:
+            return "PREVIEW", out + out_pre
+        return "ERROR", out + out_pre
     code_pre, out_pre = gate("preview", date)
     if code_pre == 10 or notes_pdf:
         if code != 0:
@@ -265,16 +273,38 @@ def extract_headline(pdf_path, preview=False):
     doc = pymupdf.open(str(pdf_path))
     lines = [l.strip() for l in doc[0].get_text().splitlines() if l.strip()]
     if preview:
-        body = [l for l in lines if "Morning English" not in l and "早安英" not in l
-                and not re.fullmatch(r"\d{1,2}", l)]
-        if not body:
+        # 标题可能在 PDF 里被拆成同一行的多个 span（11-29 CNN），按 (y, x) 还原。
+        rows = []
+        for b in doc[0].get_text("dict")["blocks"]:
+            if b.get("type") != 0:
+                continue
+            for ln in b["lines"]:
+                t = "".join(sp["text"] for sp in ln["spans"]).strip()
+                if not t or "早安英" in t or "Morning English" in t or re.fullmatch(r"\d{1,2}", t):
+                    continue
+                rows.append((ln["bbox"][1], ln["bbox"][0], t))
+        rows.sort(key=lambda r: (r[0], r[1]))
+        groups = []
+        for y, x, t in rows:
+            if groups and abs(groups[-1][0] - y) < 1:
+                groups[-1][1].append((x, t))
+            else:
+                groups.append((y, [(x, t)]))
+        glines = [" ".join(t for _, t in sorted(g[1])) for g in groups]
+        if not glines:
             raise PublishError(f"无法从预习 PDF 抽取标题：{pdf_path.name}")
-        title_en = join_en([body[0]])
+        # 标题与正文之间的段间距最大（>=45pt），以它切分标题行。
+        gaps = [(groups[i][0] - groups[i - 1][0], i) for i in range(1, len(groups))]
+        # 浮点行距有微小误差（62.39999 vs 62.40002），取第一个超过 40pt 的而非最大者。
+        body_i = next((i for g, i in gaps if g > 40), 1)
+        title_en = join_en(glines[:body_i])
         deck_en = ""
-        if len(body) > 1 and len(body[1].split()) <= 10 and not body[1].endswith(","):
-            deck_en = join_en([body[1]])
+        if body_i + 1 < len(glines) and len(glines[body_i].split()) <= 10 \
+                and not glines[body_i].endswith((".", "!", "?")):
+            deck_en = glines[body_i]
         m = re.search(r"第\s*(\d+)\s*天", doc[0].get_text())
-        return title_en, "", deck_en, "", (int(m.group(1)) if m else None)
+        zh = re.search(r"】(.+?)【来源", pdf_path.name)
+        return title_en, (zh.group(1) if zh else ""), deck_en, "", (int(m.group(1)) if m else None)
     groups = []
     for line in lines:
         if "Morning English" in line or "早安英" in line or re.fullmatch(r"\d{1,2}", line):
@@ -306,8 +336,10 @@ def extract_preview_paragraphs(pdf_path):
         kept = []
         for b in blocks:
             lines = [l.strip() for l in b.splitlines() if l.strip()]
-            lines = [l for l in lines if not re.search(r"早安英|Morning English", l)
-                     and not re.fullmatch(r"\d{1,2}", l)]
+            # 独立数字行只在块尾（页码）才丢；正文里单独成行的数字（如 11-29 的 “3 million”）必须保留。
+            lines = [l for i, l in enumerate(lines)
+                     if not re.search(r"早安英|Morning English", l)
+                     and not (re.fullmatch(r"\d{1,2}", l) and i == len(lines) - 1)]
             if not lines:
                 continue
             text = join_en(lines)
@@ -333,14 +365,16 @@ def extract_preview_paragraphs(pdf_path):
                     continue
                 for line in block["lines"]:
                     t = "".join(sp["text"] for sp in line["spans"]).strip()
-                    if not t or re.search(r"早安英|Morning English", t) or re.fullmatch(r"\d{1,2}", t):
+                    if not t or re.search(r"早安英|Morning English", t):
                         continue
-                    rows.append((line["bbox"][1], t))
-            rows.sort()
+                    if re.fullmatch(r"\d{1,2}", t) and line["bbox"][1] > page.rect.height * 0.85:
+                        continue
+                    rows.append((line["bbox"][1], line["bbox"][0], t))
+            rows.sort(key=lambda r: (r[0], r[1]))  # 同一 y 的单词按 x 还原，否则 ¶7 被打乱
             if not rows:
                 continue
-            cur, prev_y = [rows[0][1]], rows[0][0]
-            for y, t in rows[1:]:
+            cur, prev_y = [rows[0][2]], rows[0][0]
+            for y, x, t in rows[1:]:
                 if y - prev_y > 45:
                     groups.append((pi, cur))
                     cur = []
@@ -437,10 +471,11 @@ def verify_verbatim(content, pdf_path):
 
 def make_common(date, source_label, title_en, title_zh, day):
     source_en = SOURCE_EN.get(source_label, source_label)
-    category = f"英国《{source_label}》外刊讲解 第{day}天"
+    country = COUNTRY.get(source_label, "英国")
+    category = f"{country}《{source_label}》外刊讲解 第{day}天"
     return {
         "date": date,
-        "title_tag": f"{title_en} —— 英国《{source_label}》外刊讲解第{day}天",
+        "title_tag": f"{title_en} —— {country}《{source_label}》外刊讲解第{day}天",
         "h1": title_en,
         "source_label": source_label,
         "source_en": source_en,
@@ -534,6 +569,8 @@ def stage_preview(date, pdf, stage):
     source_label = m.group(1) if m else "经济学人"
     day = day or next_day(date)
     common = make_common(date, source_label, title_en, title_zh, day)
+    if len(paras) >= 11:
+        common["read_minutes"] = 9
     c = {
         "date": date, "title_tag": common["title_tag"], "h1": common["h1"],
         "source_label": source_label, "category": common["category"],
