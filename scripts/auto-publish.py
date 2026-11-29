@@ -305,8 +305,11 @@ def extract_headline(pdf_path, preview=False):
         body_i = next((i for g, i in gaps if g > 40), 1)
         title_en = join_en(glines[:body_i])
         deck_en = ""
+        # deck 必须独立成块：与下一行间距 >40pt。WSJ 正文首行折行后不足 10 词且无句号，
+        # 单靠长度会被误判为 deck，导致正文首行被当成标题跳过、逐字核验失败。
+        deck_gap = (groups[body_i + 1][0] - groups[body_i][0]) if body_i + 1 < len(groups) else 99
         if body_i + 1 < len(glines) and len(glines[body_i].split()) <= 10 \
-                and not glines[body_i].endswith((".", "!", "?")):
+                and not glines[body_i].endswith((".", "!", "?")) and deck_gap > 40:
             deck_en = glines[body_i]
         m = re.search(r"第\s*(\d+)\s*天", doc[0].get_text())
         zh = re.search(r"】(.+?)【来源", pdf_path.name)
@@ -338,14 +341,24 @@ def extract_preview_paragraphs(pdf_path):
     pages_blocks = []
     for page in doc:
         raw = page.get_text()
+        # 页码的权威判据是 bbox 落在页面底部 15%（与 verify-transcript.py 同口径）；
+        # WSJ 版式页码在文本块首，按“块尾数字”判断会漏掉并拼进正文。
+        footer_nums = set()
+        for blk in page.get_text("dict")["blocks"]:
+            if blk.get("type") != 0:
+                continue
+            for ln in blk["lines"]:
+                t = "".join(sp["text"] for sp in ln["spans"]).strip()
+                if re.fullmatch(r"\d{1,2}", t) and ln["bbox"][1] > page.rect.height * 0.85:
+                    footer_nums.add(t)
         blocks = [b.strip() for b in re.split(r"\n\s*\n", raw) if b.strip()]
         kept = []
         for b in blocks:
             lines = [l.strip() for l in b.splitlines() if l.strip()]
-            # 独立数字行只在块尾（页码）才丢；正文里单独成行的数字（如 11-29 的 “3 million”）必须保留。
-            lines = [l for i, l in enumerate(lines)
+            # 正文里单独成行的数字（如 “3 million” 的 3）不在页脚区域，必须保留。
+            lines = [l for l in lines
                      if not re.search(r"早安英|Morning English", l)
-                     and not (re.fullmatch(r"\d{1,2}", l) and i == len(lines) - 1)]
+                     and not (re.fullmatch(r"\d{1,2}", l) and l in footer_nums)]
             if not lines:
                 continue
             text = join_en(lines)
@@ -635,8 +648,11 @@ def stage_notes(date, pdf, stage):
 
 def stage_preview(date, pdf, stage):
     log(f"A 流程：{date} {pdf.name}")
-    paras = extract_preview_paragraphs(pdf)
     title_en, title_zh, deck_en, deck_zh, day = extract_headline(pdf, preview=True)
+    paras = extract_preview_paragraphs(pdf)
+    # 标题独立成文本块时会被当成正文段；按归一化字面剔除，deck 同理
+    skip_norm = {re.sub(r"\s+", "", s) for s in (title_en, deck_en) if s}
+    paras = [p for p in paras if re.sub(r"\s+", "", p) not in skip_norm]
     m = re.search(r"【来源：([^】]+)】", pdf.name)
     source_label = m.group(1) if m else "经济学人"
     day = day or next_day(date)
