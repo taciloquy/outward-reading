@@ -4,79 +4,727 @@
  "h1": "The Garbage Man: Bill Gates has earned billions investing in climate-polluting landfills",
  "source_label": "CNN",
  "category": "美国《CNN》外刊讲解 第1243天",
- "read_minutes": 9,
- "nav_hint": "垃圾进来，钞票出去。比尔盖茨的垃圾生意",
- "audio": false,
+ "read_minutes": 12,
+ "nav_hint": "垃圾⼤亨：⽐尔·盖茨投资污染⽓候的垃圾填埋场，赚取数⼗亿美元⽐尔·盖茨⼀边拯救地",
  "headline": {
-  "en_html": "",
-  "zh": "",
-  "notes": []
+  "en_html": "The <mark class=\"voc\">Garbage</mark> Man: Bill Gates has earned billions investing in climate-polluting <mark class=\"voc\">landfills</mark>",
+  "zh": "垃圾⼤亨：⽐尔·盖茨投资污染⽓候的垃圾填埋场，赚取数⼗亿美元⽐尔·盖茨⼀边拯救地球，⼀边靠垃圾赚了数⼗亿美元？——美国《CNN》外刊讲解第1243天",
+  "notes": [
+   {
+    "w": "garbage",
+    "ipa": "/ˈɡɑːrbɪdʒ/",
+    "pos": "n.",
+    "en": "waste material, especially things that people throw away from their homes",
+    "zh": "垃圾；废物",
+    "ctx": "指垃圾处理行业，标题中的“Garbage Man”暗指盖茨通过垃圾生意积累巨额财富",
+    "ex1": "The city collects household garbage every morning.（这座城市每天早晨收集生活垃圾。）",
+    "ex2": "Too much garbage ends up in landfills instead of being recycled.（太多垃圾最终被送往填埋场，而没有得到回收利用。）"
+   },
+   {
+    "w": "landfill",
+    "ipa": "/ˈlændfɪl/",
+    "pos": "n.",
+    "en": "a place where waste is buried under the ground",
+    "zh": "垃圾填埋场",
+    "ctx": "指盖茨投资的垃圾填埋场，也是文章揭示环境污染问题的核心",
+    "ex1": "The old landfill was closed because it was causing serious environmental problems.（这座旧垃圾填埋场因造成严重环境问题而被关闭。）",
+    "ex2": "Many landfills release methane as organic waste breaks down underground. （许多垃圾填埋场会在有机废弃物于地下分解时释放甲烷。）"
+   }
+  ]
  },
  "paragraphs": [
   {
-   "en_html": "In November 2015, world leaders descended on Paris to negotiate a historic agreement to limit global warming. But on the summit’s opening day, attention turned to a private citizen slouched awkwardly in a chair on stage: Bill Gates. Gates, with his characteristic flop of sandy hair, grinned impishly as President Barack Obama called him a “visionary” and a “driving force” behind a pair of pledges that both saw as key to the larger agreement. The Microsoft cofounder had already enlisted two dozen other billionaires to join the effort.",
-   "zh": "",
-   "notes": []
+   "en_html": "In November 2015, world leaders <mark class=\"voc\">descended on</mark> Paris to negotiate a historic agreement to limit global warming. But on the summit’s opening day, attention turned to a private citizen <mark class=\"voc\">slouched</mark> <mark class=\"voc\">awkwardly</mark> in a chair on stage: Bill Gates. Gates, with his characteristic <mark class=\"voc\">flop</mark> of sandy hair, <mark class=\"voc\">grinned</mark> <mark class=\"voc\">impishly</mark> as President Barack Obama called him a “<mark class=\"voc\">visionary</mark>” and a “driving force” behind a pair of <mark class=\"voc\">pledges</mark> that both saw as key to the larger agreement. The Microsoft cofounder had already <mark class=\"voc\">enlisted</mark> two dozen other billionaires to join the effort.",
+   "zh": "2015年11月，世界各国领导人齐聚巴黎，商讨一项旨在限制全球变暖的历史性协议。然而，就在峰会开幕当天，人们的注意力却转向了舞台上一位姿势有些别扭、懒散地坐在椅子上的普通公民——比尔·盖茨。盖茨顶着他那标志性的、自然垂落的浅棕色头发，露出一丝顽皮的笑容。与此同时，美国总统巴拉克·奥巴马称赞他是一位“富有远见的人”，也是推动两项重要承诺达成的“核心推动者”，而这两项承诺在他们看来都是整个气候协议成功的关键。这位微软联合创始人此前已经召集了另外二十多位亿万富翁，共同参与这项行动。",
+   "notes": [
+    {
+     "w": "descend on phr.",
+     "ipa": "/dɪˈsend ɒn/",
+     "pos": "v.",
+     "en": "to arrive somewhere in large numbers, often suddenly",
+     "zh": "大批涌入；蜂拥而至",
+     "ctx": "形容世界各国领导人纷纷来到巴黎参加气候峰会",
+     "ex1": "Thousands of tourists descended on the small town during the festival.（节日期间，成千上万的游客涌入了这座小镇。）",
+     "ex2": "Reporters descended on the airport when the famous actor arrived.（这位著名演员抵达时，大批记者涌向机场。）"
+    },
+    {
+     "w": "slouch",
+     "ipa": "/slaʊtʃ/",
+     "pos": "v.",
+     "en": "to sit or stand with your shoulders bent forward in a lazy or relaxed way",
+     "zh": "懒散地坐着；无精打采地站着",
+     "ctx": "以生动的身体姿态描写盖茨在峰会舞台上的坐姿",
+     "ex1": "He slouched in his chair after working for ten hours.（连续工作十个小时后，他懒洋洋地瘫坐在椅子上。）",
+     "ex2": "The teacher reminded the students not to slouch at their desks.（老师提醒学生们不要趴坐在课桌前。）"
+    },
+    {
+     "w": "awkwardly",
+     "ipa": "/ˈɔːkwədli/",
+     "pos": "adv.",
+     "en": "in a way that shows a lack of comfort, confidence, or natural movement",
+     "zh": "笨拙地；不自然地；尴尬地",
+     "ctx": "形容盖茨在舞台上坐姿不太自然的样子",
+     "ex1": "She smiled awkwardly when everyone suddenly looked at her.（当所有人突然看向她时，她尴尬地笑了笑。）",
+     "ex2": "He stood awkwardly in the corner because he didn't know anyone at the party. （他不认识聚会上的任何人，因此不自在地站在角落里。）"
+    },
+    {
+     "w": "flop",
+     "ipa": "/flɒp/",
+     "pos": "n.",
+     "en": "a loose mass of hair that falls forward or to one side",
+     "zh": "垂落的一绺头发",
+     "ctx": "指盖茨标志性的、自然垂落的浅棕色头发",
+     "ex1": "A flop of dark hair fell across his forehead.（一绺深色头发垂落在他的额头上。）",
+     "ex2": "The young man pushed the flop of hair away from his eyes.（年轻男子把垂在眼前的那绺头发拨开。）"
+    },
+    {
+     "w": "grin",
+     "ipa": "/ɡrɪn/",
+     "pos": "v.",
+     "en": "to smile widely, often showing your teeth",
+     "zh": "咧嘴笑；露齿而笑",
+     "ctx": "描写盖茨听到奥巴马称赞时露出的笑容",
+     "ex1": "The little boy grinned when he saw his birthday present.（小男孩看到生日礼物时咧嘴笑了。）",
+     "ex2": "She couldn't stop grinning after hearing that she had won the competition.（得知自己赢得比赛后，她忍不住一直咧嘴笑。）"
+    },
+    {
+     "w": "impishly",
+     "ipa": "/ˈɪmpɪʃli/",
+     "pos": "adv.",
+     "en": "in a playful and slightly mischievous way",
+     "zh": "顽皮地；淘气地；带着恶作剧意味地",
+     "ctx": "突出盖茨面对总统赞扬时略带顽皮的神情",
+     "ex1": "He smiled impishly before revealing his surprise.（在揭晓惊喜之前，他顽皮地笑了笑。）",
+     "ex2": "The child looked at his mother impishly after hiding her keys.（那个孩子藏起妈妈的钥匙后，淘气地看着她。）"
+    },
+    {
+     "w": "visionary",
+     "ipa": "/ˈvɪʒənəri/",
+     "pos": "n.",
+     "en": "a person who has original ideas about what the future could be like",
+     "zh": "有远见的人；富有想象力的思想家",
+     "ctx": "奥巴马对盖茨的赞扬，强调他在气候行动方面的远见",
+     "ex1": "Many people consider her a visionary who transformed modern education.（许多人认为她是一位改变了现代教育的远见卓识者。）",
+     "ex2": "The young visionary believed that technology could solve some of humanity's greatest problems.（这位年轻的远见者相信，科技能够解决人类面临的一些最重大问题。）"
+    },
+    {
+     "w": "pledge",
+     "ipa": "/pledʒ/",
+     "pos": "n.",
+     "en": "a serious or formal promise to do something",
+     "zh": "承诺；保证；誓言",
+     "ctx": "指气候峰会上为推动清洁能源发展而作出的重要承诺",
+     "ex1": "The company made a pledge to reduce its carbon emissions.（这家公司承诺减少碳排放。）",
+     "ex2": "The president made a pledge to improve public education during his speech. （总统在演讲中承诺改善公共教育。）"
+    },
+    {
+     "w": "enlist",
+     "ipa": "/ɪnˈlɪst/",
+     "pos": "v.",
+     "en": "to persuade someone to help or take part in an activity",
+     "zh": "争取……的帮助；招募；动员",
+     "ctx": "指盖茨成功邀请二十多位亿万富翁参与气候行动",
+     "ex1": "The organization enlisted hundreds of volunteers to help protect the forest.（该组织招募了数百名志愿者帮助保护森林。）",
+     "ex2": "The scientist enlisted several universities to support his research project.（这位科学家争取到了几所大学的支持，共同开展他的研究项目。）"
+    }
+   ]
   },
   {
-   "en_html": "For Gates, who’d become increasingly consumed by this unprecedented threat to human well-being, the moment marked his arrival as a leading figure in the fight against climate change. He would invest at least $2 billion of his own money in companies developing geothermal wells, new kinds of nuclear reactors and machines that pull carbon from the air, to name just a few. With much less fanfare, however, Gates has put more than double that amount into a very dirty, old-school industry. At the time of the Paris summit, he was already the dominant shareholder of America ’ s No. 2 landfill operator, Republic Services. He has since increased his stake to 38% of the company, a position worth $29 billion.",
-   "zh": "",
-   "notes": []
+   "en_html": "For Gates, who’d become increasingly <mark class=\"voc\">consumed</mark> by this unprecedented threat to human well-being, the moment marked his arrival as a leading figure in the fight against climate change. He would invest at least $2 billion of his own money in companies developing <mark class=\"voc\">geothermal</mark> wells, new kinds of nuclear reactors and machines that pull carbon from the air, to name just a few. With much less <mark class=\"voc\">fanfare</mark>, however, Gates has put more than double that amount into a very dirty, <mark class=\"voc\">old-school</mark> industry. At the time of the Paris summit, he was already the dominant shareholder of America’s No. 2 landfill operator, Republic Services. He has since increased his <mark class=\"voc\">stake</mark> to 38% of the company, a position worth $29 billion.",
+   "zh": "对于盖茨而言，随着他越来越全身心地投入到应对这一前所未有、威胁人类福祉的重大危机之中，巴黎峰会上的这一时刻标志着他正式跻身全球应对气候变化的领军人物之列。他计划拿出至少20亿美元的个人资金，投资于开发地热井、新型核反应堆以及能够直接从空气中捕获碳的机器等技术的企业。然而，几乎没有引起外界关注的是，盖茨还向一个污染严重、技术传统的行业投入了超过上述金额两倍的资金。在巴黎峰会召开时，他就已经是美国第二大垃圾填埋场运营商RepublicServices（共和服务公司）的占主导地位的股东。此后，他又将持股比例提高至该公司的38%，这部分股权价值高达290亿美元。",
+   "notes": [
+    {
+     "w": "consume",
+     "ipa": "/kənˈsjuːm/",
+     "pos": "v.",
+     "en": "to take up all of someone's attention, time, or energy",
+     "zh": "使全神贯注；使沉迷；消耗",
+     "ctx": "指气候变化问题越来越占据盖茨的注意力和精力，使他全身心投入其中",
+     "ex1": "She became completely consumed by her research into climate change.（她完全沉浸在气候变化研究之中。）",
+     "ex2": "He was so consumed by his work that he forgot to eat dinner.（他全身心投入工作，甚至忘记了吃晚饭。）"
+    },
+    {
+     "w": "geothermal",
+     "ipa": "/ˌdʒiːəʊˈθɜːməl/",
+     "pos": "adj.",
+     "en": "relating to heat produced inside the Earth",
+     "zh": "地热的；地热能的",
+     "ctx": "指盖茨投资的利用地球内部热量产生能源的清洁能源技术",
+     "ex1": "Geothermal energy can provide electricity without burning fossil fuels.（地热能可以在不燃烧化石燃料的情况下提供电力。）",
+     "ex2": "Iceland uses geothermal heat to warm many of its buildings.（冰岛利用地热为许多建筑物供暖。）"
+    },
+    {
+     "w": "fanfare",
+     "ipa": "/ˈfænfeə/",
+     "pos": "n.",
+     "en": "a lot of public attention, excitement, or praise given to something",
+     "zh": "大张旗鼓的宣传；热烈的关注；隆重的庆祝",
+     "ctx": "指盖茨对垃圾处理行业的巨额投资远没有他的清洁能源投资受到那么多公众关注",
+     "ex1": "The billionaire quietly bought the company without much fanfare.（这位亿万富翁悄悄收购了这家公司，并没有引起太多关注。）",
+     "ex2": "The new policy was introduced with great fanfare but produced few results.（这项新政策推出时声势浩大，却几乎没有取得什么成果。）"
+    },
+    {
+     "w": "old-school",
+     "ipa": "/ˌəʊld ˈskuːl/",
+     "pos": "adj.",
+     "en": "following traditional methods or ideas rather than modern ones",
+     "zh": "传统的；老派的；沿用旧方法的",
+     "ctx": "形容垃圾填埋行业技术传统，与盖茨投资的前沿清洁能源技术形成鲜明对比",
+     "ex1": "While others invested in technology, he made his fortune in an old-school industry.（当其他人投资科技行业时，他却在一个传统行业中积累了财富。）",
+     "ex2": "My grandfather prefers old-school methods of communication, such as writing letters.（我祖父更喜欢写信等传统的交流方式。）"
+    },
+    {
+     "w": "stake",
+     "ipa": "/steɪk/",
+     "pos": "n.",
+     "en": "a share or financial interest in a business or company",
+     "zh": "股份；股权；利益关系",
+     "ctx": "指盖茨在Republic Services公司持有的38%股权",
+     "ex1": "The investor increased his stake in the company from 15% to 30%.（这位投资者将其在公司的持股比例从15%提高到了30%。）",
+     "ex2": "The billionaire sold a small stake in his business to raise money for a new project.（这位亿万富翁出售了公司的一小部分股权，为一个新项目筹集资金。）"
+    }
+   ]
   },
   {
-   "en_html": "While fossil fuels get most of the attention, scientists increasingly see landfills as a crucial climate issue. They’re responsible for as much as a fifth of the country’s emissions of methane, a highly potent greenhouse gas, studies show. Republic alone generates as much climate pollution as 3 million gasoline-burning cars each year, according to its own reports. Gates, though, has failed to make Republic live up to his own climate principles, a ProPublica investigation has found. Federal inspectors have repeatedly found methane escaping from Republic landfills at levels above federal limits.",
-   "zh": "",
-   "notes": []
+   "en_html": "While fossil fuels get most of the attention, scientists increasingly see landfills as a crucial climate issue. They’re <mark class=\"voc\">responsible for</mark> as much as a fifth of the country’s emissions of <mark class=\"voc\">methane</mark>, a highly <mark class=\"voc\">potent</mark> greenhouse gas, studies show. Republic alone generates as much climate pollution as 3 million gasoline-burning cars each year, according to its own reports. Gates, though, has failed to make Republic <mark class=\"voc\">live up to</mark> his own climate principles, a ProPublica investigation has found. Federal inspectors have repeatedly found methane escaping from Republic landfills at levels above federal limits.",
+   "zh": "尽管化石燃料吸引了绝大部分关注，但科学家们越来越认为，垃圾填埋场也是一个至关重要的气候问题。研究表明，垃圾填埋场产生的甲烷排放量可能占美国甲烷排放总量的五分之一，而甲烷是一种温室效应极强的气体。根据共和服务公司自己的报告，仅这家公司每年产生的气候污染量，就相当于300万辆燃油汽车造成的污染。然而，ProPublica的一项调查发现，盖茨并没有促使共和服务公司遵守他自己所倡导的气候原则。联邦检查人员曾多次发现，共和服务公司旗下垃圾填埋场泄漏的甲烷超过了联邦政府规定的限值。",
+   "notes": [
+    {
+     "w": "be responsible for",
+     "ipa": "/bi rɪˈspɒnsəbəl fɔː/",
+     "pos": "phr.",
+     "en": "to be the cause of something or to have a duty to deal with it",
+     "zh": "造成；是……的原因；对……负责",
+     "ctx": "指垃圾填埋场是美国相当一部分甲烷排放的来源",
+     "ex1": "Factories are responsible for a significant amount of air pollution in the region. （工厂是该地区大量空气污染的来源。）",
+     "ex2": "Human activities are responsible for much of the increase in greenhouse gases. （人类活动是温室气体大量增加的主要原因。）"
+    },
+    {
+     "w": "methane",
+     "ipa": "/ˈmiːθeɪn/",
+     "pos": "n.",
+     "en": "a colorless gas that is the main part of natural gas and contributes to global warming",
+     "zh": "甲烷",
+     "ctx": "指垃圾填埋场释放的一种强效温室气体，也是文章调查的核心污染物",
+     "ex1": "Methane is released when organic waste breaks down without oxygen.（有机废弃物在缺氧条件下分解时会释放甲烷。）",
+     "ex2": "Reducing methane emissions could help slow the rate of global warming.（减少甲烷排放有助于减缓全球变暖的速度。）"
+    },
+    {
+     "w": "potent",
+     "ipa": "/ˈpəʊtənt/",
+     "pos": "adj.",
+     "en": "having a very strong effect or influence",
+     "zh": "强效的；威力大的；影响强烈的",
+     "ctx": "强调甲烷具有很强的温室效应，能够显著加剧全球变暖",
+     "ex1": "Methane is a potent greenhouse gas that can trap heat in the atmosphere.（甲烷是一种强效温室气体，能够将热量困在大气中。）",
+     "ex2": "The scientist warned that even small amounts of this potent chemical could be dangerous.（科学家警告说，即使少量这种强效化学物质也可能具有危险性。）"
+    },
+    {
+     "w": "live up to phr.",
+     "ipa": "/lɪv ʌp tuː/",
+     "pos": "v.",
+     "en": "to reach the standard that someone expects or that has been promised",
+     "zh": "达到；符合；不辜负",
+     "ctx": "指共和服务公司未能达到盖茨本人所倡导的气候保护标准",
+     "ex1": "The company failed to live up to its promise to reduce pollution.（这家公司未能兑现减少污染的承诺。）",
+     "ex2": "A responsible leader should live up to the values he publicly supports.（一位负责任的领导者应该践行自己公开支持的价值观。）"
+    }
+   ]
   },
   {
-   "en_html": "Gates didn’t respond to repeated requests to discuss his landfill investments, and ProPublica couldn’t find any public comments he’s made about them. But the bet has proven wildly lucrative. Since November 1999, when he emerged as the owner of 5% of Republic’s shares — “It’s ‘Garbage In’ for Gates,” the New York Post headline read — the company ’ s stock price has soared thirtyfold. And Gates has personally received $2.6 billion in dividends, a ProPublica analysis of securities filings shows. To fund his plan to give away virtually his entire fortune, he said he’d given his personal money manager, Michael Larson, a simple remit: Sell Microsoft shares, buy safe, boring assets. America would always produce trash, ensuring a steady stream of revenue.",
-   "zh": "",
-   "notes": []
+   "en_html": "Gates didn’t respond to repeated requests to discuss his landfill investments, and ProPublica couldn’t find any public comments he’s made about them. But the <mark class=\"voc\">bet</mark> has proven <mark class=\"voc\">wildly</mark> <mark class=\"voc\">lucrative</mark>. Since November 1999, when he emerged as the owner of 5% of Republic’s shares — “It’s ‘Garbage In’ for Gates,” the New York Post headline read — the company’s stock price has soared thirtyfold. And Gates has personally received $2.6 billion in <mark class=\"voc\">dividends</mark>, a ProPublica analysis of <mark class=\"voc\">securities filings</mark> shows. To fund his plan to give away <mark class=\"voc\">virtually</mark> his entire fortune, he said he’d given his personal money manager, Michael Larson, a simple <mark class=\"voc\">remit</mark>: Sell Microsoft shares, buy safe, boring assets. America would always produce trash, ensuring a steady stream of revenue.",
+   "zh": "盖茨没有回应记者多次提出的、希望与他讨论其垃圾填埋场投资的采访请求，ProPublica也未能找到他就这些投资发表过的任何公开评论。然而，事实证明，这笔投资带来了极其丰厚的回报。自1999年11月盖茨被发现持有共和服务公司5%的股份以来——当时《纽约邮报》的标题写道：“盖茨迎来了‘垃圾进账’”——该公司的股价已经飙升至原来的30倍。ProPublica对证券申报文件的分析显示，盖茨个人还获得了26亿美元的股息。为了资助自己几乎捐出全部财富的计划，他曾表示，自己给私人资产管理人迈克尔·拉尔森下达了一项简单的任务：卖掉微软股票，购买安全、乏味的资产。美国人永远都会制造垃圾，而这意味着源源不断的稳定收入。",
+   "notes": [
+    {
+     "w": "bet",
+     "ipa": "/bet/",
+     "pos": "n.",
+     "en": "a decision to invest money in something because you believe it will succeed",
+     "zh": "投资押注；有风险的选择",
+     "ctx": "指盖茨对共和服务公司进行的长期投资",
+     "ex1": "His early investment in renewable energy turned out to be a successful bet.（他早期对可再生能源的投资最终被证明是一次成功的押注。）",
+     "ex2": "Buying shares in a small technology company was a risky bet for the investor. （对这位投资者来说，购买一家小型科技公司的股票是一场冒险的押注。）"
+    },
+    {
+     "w": "wildly",
+     "ipa": "/ˈwaɪldli/",
+     "pos": "adv.",
+     "en": "to an extremely great or unusual degree",
+     "zh": "极其；非常；大幅度地",
+     "ctx": "用于强调盖茨从垃圾处理行业获得的投资回报异常丰厚",
+     "ex1": "The company's new product became wildly popular among young consumers. （这家公司的新产品在年轻消费者中变得极其受欢迎。）",
+     "ex2": "The investor's prediction turned out to be wildly inaccurate.（这位投资者的预测最终被证明极不准确。）"
+    },
+    {
+     "w": "lucrative",
+     "ipa": "/ˈluːkrətɪv/",
+     "pos": "adj.",
+     "en": "producing a large amount of money or profit",
+     "zh": "利润丰厚的；赚钱的",
+     "ctx": "形容盖茨对垃圾处理行业的投资带来了巨额经济收益",
+     "ex1": "Waste management has become a surprisingly lucrative business in many cities.（在许多城市，垃圾处理已经成为一门利润出人意料地丰厚的生意。）",
+     "ex2": "She left her office job to pursue a more lucrative career in finance.（她辞去了办公室工作，转而追求金融行业中收入更高的职业。）"
+    },
+    {
+     "w": "dividend",
+     "ipa": "/ˈdɪvɪdend/",
+     "pos": "n.",
+     "en": "a part of a company's profits that is paid to people who own shares in it",
+     "zh": "股息；红利",
+     "ctx": "指盖茨因持有共和服务公司股票而获得的26亿美元利润分配",
+     "ex1": "The company paid its shareholders a generous dividend after a profitable year. （这家公司在盈利丰厚的一年后向股东支付了可观的股息。）",
+     "ex2": "Some investors prefer stocks that provide regular dividends.（一些投资者更喜欢能够定期支付股息的股票。）"
+    },
+    {
+     "w": "securities filing",
+     "ipa": "/sɪˈkjʊərətiz ˈfaɪlɪŋ/",
+     "pos": "n.",
+     "en": "an official financial document submitted by a company or investor to a regulatory authority",
+     "zh": "证券申报文件；证券监管披露文件",
+     "ctx": "指ProPublica用来分析盖茨持股和股息收入的官方证券文件",
+     "ex1": "The journalist examined securities filings to understand the investor's financial interests.（记者查阅了证券申报文件，以了解这位投资者的财务利益。）",
+     "ex2": "Public securities filings revealed that the company had attracted several major investors.（公开的证券申报文件显示，这家公司吸引了几位重要投资者。）"
+    },
+    {
+     "w": "virtually",
+     "ipa": "/ˈvɜːtʃuəli/",
+     "pos": "adv.",
+     "en": "almost completely or nearly",
+     "zh": "几乎；差不多；实际上",
+     "ctx": "强调盖茨计划捐出几乎全部个人财富",
+     "ex1": "The storm destroyed virtually every building in the village.（这场暴风雨几乎摧毁了村里的每一栋建筑。）",
+     "ex2": "After years of hard work, she had spent virtually all her savings on the project. （经过多年的努力，她几乎把所有积蓄都花在了这个项目上。）"
+    },
+    {
+     "w": "remit",
+     "ipa": "/ˈriːmɪt/",
+     "pos": "n.",
+     "en": "an area of responsibility or a task that someone is officially given",
+     "zh": "职责范围；任务；授权事项",
+     "ctx": "指盖茨交给私人资产管理人的明确投资任务",
+     "ex1": "The manager's remit was to reduce costs without affecting product quality.（这位经理的任务是在不影响产品质量的前提下降低成本。）",
+     "ex2": "Her new remit includes managing the company's international investments.（她的新职责包括管理公司的国际投资。）"
+    }
+   ]
   },
   {
-   "en_html": "It was only in 2006, when he asked two climate scientists to educate him, that Gates started to grasp the potentially “catastrophic” effects of greenhouse gases, he later wrote. Around the same time, methane began to emerge as a focus of climate action. The gas can trap 80 times more heat than carbon dioxide in the near term, and it’s responsible for one-third of the global warming we experience today, according to the United Nations Environment Programme. The root of the issue is that landfills store buried trash — and when organic waste decomposes underground, in the absence of oxygen, it generates methane.",
-   "zh": "",
-   "notes": []
+   "en_html": "It was only in 2006, when he asked two climate scientists to educate him, that Gates started to grasp the potentially “<mark class=\"voc\">catastrophic</mark>” effects of greenhouse gases, he later wrote. Around the same time, methane began to emerge as a focus of climate action. The gas can <mark class=\"voc\">trap</mark> 80 times more heat than carbon dioxide in the near term, and it’s responsible for one-third of the global warming we experience today, according to the United Nations Environment Programme. The root of the issue is that landfills store buried trash — and when organic waste <mark class=\"voc\">decomposes</mark> underground, in the absence of <mark class=\"voc\">oxygen</mark>, it generates methane.",
+   "zh": "盖茨后来写道，直到2006年，当他请两位气候科学家为自己讲解相关知识时，他才开始真正理解温室气体可能带来的“灾难性”影响。大约在同一时期，甲烷也开始成为气候行动关注的重点。根据联合国环境规划署的数据，从短期来看，甲烷的蓄热能力可达到二氧化碳的80倍，而我们今天所经历的全球变暖中，有三分之一是由甲烷造成的。问题的根源在于，垃圾填埋场会将垃圾埋藏在地下，而当有机废弃物在缺乏氧气的地下环境中分解时，就会产生甲烷。",
+   "notes": [
+    {
+     "w": "catastrophic",
+     "ipa": "/ˌkætəˈstrɒfɪk/",
+     "pos": "adj.",
+     "en": "causing extremely serious damage or suffering",
+     "zh": "灾难性的；造成严重破坏的",
+     "ctx": "形容温室气体可能引发的极其严重的气候变化后果",
+     "ex1": "Scientists warned that uncontrolled global warming could have catastrophic consequences.（科学家警告说，不受控制的全球变暖可能造成灾难性的后果。）",
+     "ex2": "The earthquake caused catastrophic damage to buildings and roads.（这场地震对建筑物和道路造成了灾难性的破坏。）"
+    },
+    {
+     "w": "trap",
+     "ipa": "/træp/",
+     "pos": "v.",
+     "en": "to prevent something from escaping or moving away",
+     "zh": "困住；留住；使无法逸出",
+     "ctx": "指甲烷能够将热量留在地球大气中，从而加剧全球变暖",
+     "ex1": "Greenhouse gases trap heat in the atmosphere and make the planet warmer. （温室气体将热量困在大气中，使地球变得更加温暖。）",
+     "ex2": "Thick curtains can help trap heat inside a room during winter.（厚窗帘有助于在冬天将热量留在房间里。）"
+    },
+    {
+     "w": "decompose",
+     "ipa": "/ˌdiːkəmˈpəʊz/",
+     "pos": "v.",
+     "en": "to break down naturally into simpler substances, especially through the action of bacteria",
+     "zh": "分解；腐烂；腐败",
+     "ctx": "指有机垃圾在地下被微生物分解，并在缺氧条件下产生甲烷",
+     "ex1": "Food waste begins to decompose when it is left in a warm environment.（食物垃圾被放在温暖环境中时会开始分解。）",
+     "ex2": "Organic materials decompose more slowly under certain environmental conditions.（在某些环境条件下，有机物质分解得更慢。）"
+    },
+    {
+     "w": "oxygen",
+     "ipa": "/ˈɒksɪdʒən/",
+     "pos": "n.",
+     "en": "a gas in the air that people and animals need to breathe",
+     "zh": "氧气",
+     "ctx": "指有机垃圾在地下分解时所缺乏的气体，这种缺氧环境有利于甲烷产生",
+     "ex1": "Humans need oxygen to survive.（人类需要氧气才能生存。）",
+     "ex2": "When organic waste breaks down without oxygen, it can produce methane.（当有机废弃物在没有氧气的情况下分解时，就可能产生甲烷。）"
+    }
+   ]
   },
   {
-   "en_html": "Each day, Americans throw away melon rinds, salmon skins and half-eaten drumsticks, paper towels, cheese that was too funky and eggs a day past their sell-by date. Most of that trash — 240 million tons a year, enough to bury Manhattan under 100 feet of refuse — is hauled to one of the country’s 1,400 active landfills, where hulking vehicles with spiked wheels crush it into thin layers. People who live near landfills, though, describe smelling rotten cabbage, rotten eggs and rotten fish, as well as ammonia and skunk. Some describe burning throats, burning eyes, headaches and nausea.",
-   "zh": "",
-   "notes": []
+   "en_html": "Each day, Americans throw away melon <mark class=\"voc\">rinds</mark>, salmon skins and half-eaten <mark class=\"voc\">drumsticks</mark>, paper towels, cheese that was too <mark class=\"voc\">funky</mark> and eggs a day past their sell-by date. Most of that trash — 240 million tons a year, enough to bury Manhattan under 100 feet of <mark class=\"voc\">refuse</mark> — is hauled to one of the country’s 1,400 active landfills, where <mark class=\"voc\">hulking</mark> vehicles with <mark class=\"voc\">spiked</mark> wheels crush it into thin layers. People who live near landfills, though, describe smelling <mark class=\"voc\">rotten</mark> <mark class=\"voc\">cabbage</mark>, rotten eggs and rotten fish, as well as <mark class=\"voc\">ammonia</mark> and <mark class=\"voc\">skunk</mark>. Some describe burning throats, burning eyes, headaches and <mark class=\"voc\">nausea</mark>.",
+   "zh": "每天，美国人都会扔掉各种垃圾：瓜皮、三文⻥皮、吃了一半的鸡腿、纸巾、气味过于浓烈的奶酪，以及刚过保质期一天的鸡蛋。其中绝大部分垃圾每年总计约2.4亿吨，数量之庞大，足以将整个曼哈顿掩埋在约100英尺（约30米）厚的垃圾之下。这些垃圾被运往美国约1400座仍在运营的垃圾填埋场中的某一座。在那里，体型庞大的车辆利用装有尖刺的车轮，将垃圾碾压成一层层薄薄的垃圾层。然而，居住在垃圾填埋场附近的人们描述说，他们经常闻到腐烂卷心菜、臭鸡蛋、烂⻥、氨气以及臭鼬般的气味。一些居民还表示，他们出现了喉咙灼痛、眼睛刺痛、头痛和恶心等症状。",
+   "notes": [
+    {
+     "w": "rind",
+     "ipa": "/raɪnd/",
+     "pos": "n.",
+     "en": "the thick outer skin of certain fruits, vegetables, or foods",
+     "zh": "厚皮；外皮；瓜皮",
+     "ctx": "指被丢弃的瓜类水果外皮，是日常食物垃圾的一种",
+     "ex1": "He removed the watermelon rind before cutting the fruit into small pieces.（他先去掉西瓜皮，然后把果肉切成小块。）",
+     "ex2": "Orange rinds can be used to make natural cleaning products.（橙子皮可以用来制作天然清洁用品。）"
+    },
+    {
+     "w": "drumstick",
+     "ipa": "/ˈdrʌmstɪk/",
+     "pos": "n.",
+     "en": "the lower part of a chicken's or other bird's leg, especially when cooked as food",
+     "zh": "鸡小腿；禽类小腿",
+     "ctx": "指人们没有吃完便丢弃的鸡腿",
+     "ex1": "The little boy ate two chicken drumsticks for lunch.（这个小男孩午餐吃了两只鸡小腿。）",
+     "ex2": "She put the leftover drumstick in the refrigerator instead of throwing it away. （她把吃剩的鸡腿放进冰箱，而不是直接扔掉。）"
+    },
+    {
+     "w": "funky",
+     "ipa": "/ˈfʌŋki/",
+     "pos": "adj.",
+     "en": "having a strong, unusual, or sometimes unpleasant smell or taste",
+     "zh": "气味浓烈的；味道特殊的；有怪味的",
+     "ctx": "形容奶酪的气味过于浓烈或特殊，以至于被人丢弃，并不一定表示已经变质",
+     "ex1": "This cheese has a funky smell, but many people enjoy its strong flavor.（这种奶酪气味很特别，但许多人喜欢它浓郁的味道。）",
+     "ex2": "He opened the container and noticed a funky smell coming from the food.（他打开容器，发现食物散发出一股怪味。）"
+    },
+    {
+     "w": "refuse",
+     "ipa": "/ˈrefjuːs/",
+     "pos": "n.",
+     "en": "waste material or things that people no longer want",
+     "zh": "垃圾；废弃物",
+     "ctx": "指数量庞大的生活垃圾，尤其用于形容足以覆盖整个曼哈顿的垃圾总量",
+     "ex1": "Large amounts of household refuse are transported to landfills every day.（每天都有大量生活垃圾被运往垃圾填埋场。）",
+     "ex2": "The city introduced a new system for collecting and sorting refuse.（这座城市引入了一套新的垃圾收集和分类系统。）"
+    },
+    {
+     "w": "hulking",
+     "ipa": "/ˈhʌlkɪŋ/",
+     "pos": "adj.",
+     "en": "very large and heavy, often in a way that looks powerful or frightening",
+     "zh": "庞大笨重的；体型巨大的",
+     "ctx": "形容垃圾填埋场内用于碾压垃圾的重型车辆体积庞大",
+     "ex1": "A hulking truck slowly moved through the narrow street.（一辆庞大的卡车缓缓驶过狭窄的街道。）",
+     "ex2": "The workers used a hulking machine to flatten the piles of waste.（工人们使用一台庞大的机器将成堆的垃圾压平。）"
+    },
+    {
+     "w": "spiked",
+     "ipa": "/spaɪkt/",
+     "pos": "adj.",
+     "en": "having sharp pointed parts sticking out from the surface",
+     "zh": "带尖刺的；装有尖状突起物的",
+     "ctx": "形容垃圾压实车辆的车轮表面装有尖刺，以便碾碎并压实垃圾",
+     "ex1": "The heavy vehicle had spiked wheels designed to crush waste.（这辆重型车辆装有带尖刺的车轮，专门用于碾压垃圾。）",
+     "ex2": "Workers wore protective gloves when handling the spiked metal equipment.（工人们在搬运带尖刺的金属设备时戴着防护手套。）"
+    },
+    {
+     "w": "rotten",
+     "ipa": "/ˈrɒtən/",
+     "pos": "adj.",
+     "en": "decayed and no longer fresh, often producing an unpleasant smell",
+     "zh": "腐烂的；变质的；发臭的",
+     "ctx": "形容垃圾填埋场附近居民闻到的类似腐烂卷心菜、臭鸡蛋和烂⻥的气味",
+     "ex1": "The rotten vegetables produced a terrible smell in the kitchen.（腐烂的蔬菜在厨房里散发出难闻的气味。）",
+     "ex2": "Residents complained that the air sometimes smelled like rotten eggs.（居民抱怨空气有时闻起来像臭鸡蛋。）"
+    },
+    {
+     "w": "cabbage",
+     "ipa": "/ˈkæbɪdʒ/",
+     "pos": "n.",
+     "en": "a round vegetable with large green or purple leaves",
+     "zh": "卷心菜；甘蓝",
+     "ctx": "用于描述垃圾填埋场附近居民闻到的一种类似腐烂卷心菜的难闻气味",
+     "ex1": "She bought a fresh cabbage to make vegetable soup.（她买了一颗新鲜的卷心菜来做蔬菜汤。）",
+     "ex2": "The garbage bin smelled like rotten cabbage after several hot days.（经过几个炎热的日子后，垃圾桶散发出腐烂卷心菜般的气味。）"
+    },
+    {
+     "w": "ammonia",
+     "ipa": "/əˈməʊniə/",
+     "pos": "n.",
+     "en": "a colorless gas with a strong, unpleasant smell, used in cleaning products and fertilizers",
+     "zh": "氨；氨气",
+     "ctx": "指居民描述的垃圾填埋场附近一种刺鼻的化学气味",
+     "ex1": "Ammonia has a strong smell that can irritate the eyes and throat.（氨气具有强烈的气味，可能刺激眼睛和喉咙。）",
+     "ex2": "The workers noticed an ammonia-like smell near the waste storage area.（工人们注意到废弃物储存区附近有一股类似氨气的气味。）"
+    },
+    {
+     "w": "skunk",
+     "ipa": "/skʌŋk/",
+     "pos": "n.",
+     "en": "a small black-and-white animal that can produce a very strong, unpleasant smell",
+     "zh": "臭鼬",
+     "ctx": "用于形容居民闻到的类似臭鼬分泌物的强烈难闻气味",
+     "ex1": "A skunk crossed the road and disappeared into the bushes.（一只臭鼬穿过马路，消失在灌木丛中。）",
+     "ex2": "The strange smell outside reminded the residents of a skunk.（外面的怪味让居民们想起了臭鼬的气味。）"
+    },
+    {
+     "w": "nausea",
+     "ipa": "/ˈnɔːziə/",
+     "pos": "n.",
+     "en": "the unpleasant feeling that you are going to vomit",
+     "zh": "恶心；反胃；作呕感",
+     "ctx": "指一些垃圾填埋场附近居民报告的身体不适症状之一",
+     "ex1": "The strong smell from the garbage caused nausea among some residents.（垃圾散发出的强烈气味使一些居民感到恶心。）",
+     "ex2": "She experienced headaches and nausea after breathing the polluted air.（吸入受污染的空气后，她出现了头痛和恶心的症状。）"
+    }
+   ]
   },
   {
-   "en_html": "In September 2024, the Environmental Protection Agency issued an “enforcement alert” saying that landfills across the country were “violating monitoring and maintenance requirements.” While the EPA didn’t name the operators, ProPublica obtained the corresponding spreadsheet through a public records request, and a fifth of the facilities targeted belong to Republic.",
-   "zh": "",
-   "notes": []
+   "en_html": "In September 2024, the Environmental Protection Agency issued an “enforcement alert” saying that landfills across the country were “violating monitoring and maintenance requirements.” While the EPA didn’t name the operators, ProPublica obtained the <mark class=\"voc\">corresponding</mark> <mark class=\"voc\">spreadsheet</mark> through a public records request, and a fifth of the facilities targeted belong to Republic. Since 2020, EPA inspectors have used <mark class=\"voc\">handheld</mark> methane detectors to sweep at least 39 of Republic’s roughly 200 landfills, according to inspection reports obtained by ProPublica. Including the issues at McCarty, they documented more than 1,400 problem spots — ranging from animal <mark class=\"voc\">burrows</mark> to <mark class=\"voc\">choked-off</mark> wells — <mark class=\"voc\">spewing</mark> excessive amounts of methane.",
+   "zh": "2024年9月，美国环境保护署（EPA）发布了一份“执法警示”，指出全美各地的垃圾填埋场正在“违反监测和维护要求”。虽然环保署没有公布相关运营商的名称，但ProPublica通过公共记录申请获得了对应的数据表，发现被列为执法对象的设施中，有五分之一属于共和服务公司。根据ProPublica获得的检查报告，自2020年以来，环保署检查人员使用手持式甲烷检测仪，对共和服务公司约200座垃圾填埋场中的至少39座进行了全面排查。包括⻨卡蒂垃圾填埋场存在的问题在内，检查人员共记录了1400多处问题点，从动物挖出的洞穴到被堵塞的气体收集井，这些地方都在向外释放超量甲烷。",
+   "notes": [
+    {
+     "w": "corresponding",
+     "ipa": "/ˌkɒrəˈspɒndɪŋ/",
+     "pos": "adj.",
+     "en": "matching or directly related to something else",
+     "zh": "相应的；对应的；相关的",
+     "ctx": "指与环保署执法警示内容相对应的详细数据表",
+     "ex1": "Each inspection report was matched with its corresponding set of photographs. （每份检查报告都配有相应的一组照片。）",
+     "ex2": "The researchers compared the survey results with the corresponding official records.（研究人员将调查结果与对应的官方记录进行了比较。）"
+    },
+    {
+     "w": "spreadsheet",
+     "ipa": "/ˈspredʃiːt/",
+     "pos": "n.",
+     "en": "an electronic document that organizes information in rows and columns",
+     "zh": "电子数据表；电子表格",
+     "ctx": "指ProPublica通过公共记录申请获得的环保署相关设施数据表",
+     "ex1": "The journalist used a spreadsheet to organize information about pollution violations.（记者使用电子表格整理有关污染违规的信息。）",
+     "ex2": "The accountant created a spreadsheet to track the company's monthly expenses.（会计制作了一份电子表格，用来追踪公司的每月开支。）"
+    },
+    {
+     "w": "handheld",
+     "ipa": "/ˈhændheld/",
+     "pos": "adj.",
+     "en": "small enough to be held and used in one hand",
+     "zh": "手持式的；便携式的",
+     "ctx": "形容环保署检查人员使用的便携式甲烷检测仪",
+     "ex1": "Inspectors used handheld devices to measure gas concentrations near the landfill.（检查人员使用手持设备测量垃圾填埋场附近的气体浓度。）",
+     "ex2": "The engineer carried a handheld scanner to check the equipment.（工程师携带一台手持扫描仪检查设备。）"
+    },
+    {
+     "w": "burrow",
+     "ipa": "/ˈbʌrəʊ/",
+     "pos": "n.",
+     "en": "a hole or tunnel dug in the ground by an animal",
+     "zh": "动物洞穴；地洞",
+     "ctx": "指动物在垃圾填埋场覆盖层中挖出的洞穴，可能成为甲烷逸出的通道",
+     "ex1": "The rabbit disappeared into its burrow when it heard a loud noise.（兔子听到巨响后钻进了自己的洞穴。）",
+     "ex2": "Inspectors discovered animal burrows in the soil covering the landfill.（检查人员在覆盖垃圾填埋场的土层中发现了动物洞穴。）"
+    },
+    {
+     "w": "choked-off",
+     "ipa": "/ˌtʃəʊkt ˈɒf/",
+     "pos": "adj.",
+     "en": "blocked or restricted so that something cannot flow through normally",
+     "zh": "被堵塞的；流通受阻的",
+     "ctx": "形容垃圾填埋场内气体收集井受到堵塞，影响甲烷的正常收集",
+     "ex1": "The choked-off pipe prevented water from flowing into the building.（被堵塞的管道使水无法流入建筑物。）",
+     "ex2": "Workers repaired a choked-off gas well to restore the collection system.（工人们修复了一口堵塞的气体收集井，以恢复收集系统的正常运行。）"
+    },
+    {
+     "w": "spew",
+     "ipa": "/spjuː/",
+     "pos": "v.",
+     "en": "to send out a large amount of something, especially gas, liquid, or smoke, with force",
+     "zh": "大量喷出；喷涌；排放",
+     "ctx": "形容垃圾填埋场的问题点持续向外释放大量超标甲烷",
+     "ex1": "The damaged pipe continued to spew gas into the surrounding air.（受损的管道持续向周围空气中喷出气体。）",
+     "ex2": "The factory chimney spewed thick black smoke throughout the morning.（整个上午，工厂烟囱都在喷出浓浓的黑烟。）"
+    }
+   ]
   },
   {
-   "en_html": "Since 2020, EPA inspectors have used handheld methane detectors to sweep at least 39 of Republic’s roughly 200 landfills, according to inspection reports obtained by ProPublica. Including the issues at McCarty, they documented more than 1,400 problem spots — ranging from animal burrows to choked-off wells — spewing excessive amounts of methane.",
-   "zh": "",
-   "notes": []
+   "en_html": "There is, though, an even larger issue with Republic’s climate claims. <mark class=\"voc\">In line with</mark> its existing SBTI goal, Republic says it has already cut its landfill emissions by 20% since 2017. But that figure isn’t based on actual measurements of methane escaping from its facilities. A study led by Hannah Nesser, now at Georgetown, found Republic facilities to be the No. 1 and No. 2 emitters among the roughly 70 large U.S. landfills the researchers observed <mark class=\"voc\">over the course of</mark> 2019. The first, the National Serv-All Landfill in Indiana, was found to be releasing an <mark class=\"voc\">astounding</mark> 13 times as much methane as what the company reported to the EPA.",
+   "zh": "然而，共和服务公司关于气候保护的声明还存在一个更大的问题。按照其现有的科学碳目标倡议（SBTi）目标，共和服务公司声称，自2017年以来，它已经将旗下垃圾填埋场的排放量减少了20%。但这一数字并不是根据对其设施实际泄漏甲烷量的测量得出的。现任职于乔治城大学的汉娜·内瑟领导的一项研究发现，在研究人员于2019年期间观测的约70座美国大型垃圾填埋场中，共和服务公司旗下的两座设施分别位列甲烷排放量第一和第二。其中排名第一的是印第安纳州的NationalServ-All垃圾填埋场。研究发现，该填埋场实际释放的甲烷量竟然高达公司向美国环境保护署报告数值的13倍。",
+   "notes": [
+    {
+     "w": "in line with",
+     "ipa": "/ɪn laɪn wɪð/",
+     "pos": "phr.",
+     "en": "in agreement with or following a particular rule, plan, or standard",
+     "zh": "符合；与……一致；按照",
+     "ctx": "指共和服务公司声称其减排行动符合现有的科学碳目标倡议目标",
+     "ex1": "The company changed its policies in line with international environmental standards.（这家公司按照国际环保标准调整了政策。）",
+     "ex2": "The new investment plan is in line with the government's long-term energy strategy.（这项新的投资计划符合政府的长期能源战略。）"
+    },
+    {
+     "w": "over the course of",
+     "ipa": "/ˈəʊvə ðə kɔːs əv/",
+     "pos": "phr.",
+     "en": "during a particular period of time",
+     "zh": "在……期间；在……过程中",
+     "ctx": "指研究人员在2019年这一时间段内开展垃圾填埋场甲烷排放观测",
+     "ex1": "Over the course of the year, the company reduced its energy consumption significantly.（在这一年里，这家公司显著降低了能源消耗。）",
+     "ex2": "The researchers collected thousands of measurements over the course of six months.（研究人员在六个月期间收集了数千项测量数据。）"
+    },
+    {
+     "w": "astounding",
+     "ipa": "/əˈstaʊndɪŋ/",
+     "pos": "adj.",
+     "en": "extremely surprising or impressive",
+     "zh": "令人震惊的；惊人的；出乎意料的",
+     "ctx": "强调研究测得的甲烷排放量竟然达到公司报告数值的13倍，差距令人震惊",
+     "ex1": "The investigation revealed an astounding difference between reported and actual emissions.（调查揭示了报告排放量与实际排放量之间令人震惊的差距。）",
+     "ex2": "The small company achieved astounding growth in just three years.（这家小公司仅用三年就实现了惊人的增长。）"
+    }
+   ]
   },
   {
-   "en_html": "There is, though, an even larger issue with Republic’s climate claims. In line with its existing SBTI goal, Republic says it has already cut its landfill emissions by 20% since 2017. But that figure isn ’ t based on actual measurements of methane escaping from its facilities. A study led by Hannah Nesser, now at Georgetown, found Republic facilities to be the No. 1 and No. 2 emitters among the roughly 70 large U.S. landfills the researchers observed over the course of 2019. The first, the National Serv-All Landfill in Indiana, was found to be releasing an astounding 13 times as much methane as what the company reported to the EPA.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "Gates has tried to lead by example. In 2019, he sold his shares in oil and gas companies because, he later wrote, “I don’t want to profit if their stock prices go up because we don ’ t develop zero-carbon alternatives. ” Republic has actively worked against such policies — and yet Gates, according to securities filings, has never sold a share. It’s unclear if Gates himself ever learned of those reports. But he appears to have an even larger blind spot on the issue.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "This isn ’ t a utopian fantasy. Germany started phasing out the landfilling of biodegradable waste in 1993, and its landfill methane emissions have plunged by more than 90%. “You’ve got a landfill, and it makes money — big money. So why tinker with it?”",
-   "zh": "",
-   "notes": []
+   "en_html": "Gates has tried to lead by example. In 2019, he sold his shares in oil and gas companies because, he later wrote, “I don’t want to profit if their stock prices go up because we don’t develop zero-carbon alternatives.” Republic has actively worked against such policies — and yet Gates, according to securities filings, has never sold a share. It’s unclear if Gates himself ever learned of those reports. But he appears to have an even larger <mark class=\"voc\">blind spot</mark> on the issue. This isn’t a <mark class=\"voc\">utopian</mark> fantasy. Germany started <mark class=\"voc\">phasing out</mark> the landfilling of <mark class=\"voc\">biodegradable</mark> waste in 1993, and its landfill methane emissions have <mark class=\"voc\">plunged</mark> by more than 90%. “You’ve got a landfill, and it makes money — big money. So why <mark class=\"voc\">tinker with</mark> it?”",
+   "zh": "盖茨一直试图以身作则。2019年，他出售了自己持有的石油和天然气公司股票，因为正如他后来所写的那样：“如果我们没有开发出零碳替代方案，而这些公司的股价却因此上涨，我不希望从中获利。”然而，共和服务公司一直在积极反对这类政策。尽管如此，根据证券申报文件，盖茨却从未出售过该公司的任何一股股票。目前尚不清楚盖茨本人是否曾经了解到那些报告的内容。但在这个问题上，他似乎存在一个更大的认知盲区。这并不是什么乌托邦式的幻想。德国早在1993年就开始逐步停止填埋可生物降解废弃物，此后，该国垃圾填埋场的甲烷排放量已经下降了90%以上。“你拥有一座垃圾填埋场，它能赚钱，而且能赚大钱。那么，为什么还要去折腾它呢？”",
+   "notes": [
+    {
+     "w": "blind spot",
+     "ipa": "/ˈblaɪnd spɒt/",
+     "pos": "n.",
+     "en": "an area or subject that someone fails to notice, understand, or recognize",
+     "zh": "盲点；认知盲区；被忽视的问题",
+     "ctx": "指盖茨虽然高度关注气候变化，却似乎忽视了自己所投资的垃圾填埋场企业造成的环境问题",
+     "ex1": "Even experienced leaders can have blind spots when making important decisions.（即使是经验丰富的领导者，在作出重要决定时也可能存在认知盲区。）",
+     "ex2": "The investigation revealed a major blind spot in the company's environmental strategy.（调查揭示了这家公司环保战略中的一个重大盲点。）"
+    },
+    {
+     "w": "utopian",
+     "ipa": "/juːˈtəʊpiən/",
+     "pos": "adj.",
+     "en": "describing an ideal society or situation that may seem impossible to achieve",
+     "zh": "乌托邦式的；理想化的；过于完美而似乎难以实现的",
+     "ctx": "强调大幅减少垃圾填埋场甲烷排放并非不切实际的理想，因为德国已经取得了显著成效",
+     "ex1": "The proposal may sound utopian, but similar ideas have already succeeded in other countries.（这项提议听起来可能有些乌托邦式，但类似的想法已经在其他国家取得成功。）",
+     "ex2": "She imagined a utopian future in which every city used only clean energy.（她设想了一个所有城市都只使用清洁能源的理想未来。）"
+    },
+    {
+     "w": "phase out phr.",
+     "ipa": "/feɪz aʊt/",
+     "pos": "v.",
+     "en": "to gradually stop using, producing, or doing something",
+     "zh": "逐步淘汰；逐渐停止；分阶段取消",
+     "ctx": "指德国从1993年开始逐步停止将可生物降解废弃物直接填埋的做法",
+     "ex1": "The government plans to phase out coal-fired power plants over the next twenty years.（政府计划在未来二十年内逐步淘汰燃煤发电厂。）",
+     "ex2": "The city is phasing out single-use plastic bags to reduce waste.（这座城市正在逐步淘汰一次性塑料袋，以减少垃圾。）"
+    },
+    {
+     "w": "biodegradable",
+     "ipa": "/ˌbaɪəʊdɪˈɡreɪdəbəl/",
+     "pos": "adj.",
+     "en": "able to break down naturally through the action of bacteria or other living organisms",
+     "zh": "可生物降解的；能够自然分解的",
+     "ctx": "指食物残渣等能够被微生物分解、并可能在填埋过程中产生甲烷的废弃物",
+     "ex1": "Food scraps and paper are examples of biodegradable materials.（食物残渣和纸张都是可生物降解材料的例子。）",
+     "ex2": "The company developed biodegradable packaging to reduce plastic pollution. （这家公司开发了可生物降解包装，以减少塑料污染。）"
+    },
+    {
+     "w": "plunge",
+     "ipa": "/plʌndʒ/",
+     "pos": "v.",
+     "en": "to fall or decrease suddenly and by a large amount",
+     "zh": "骤降；暴跌；急剧下降",
+     "ctx": "指德国垃圾填埋场的甲烷排放量在改革后大幅下降，降幅超过90%",
+     "ex1": "The city's air pollution levels plunged after several major factories closed.（几家大型工厂关闭后，这座城市的空气污染水平骤降。）",
+     "ex2": "The company's stock price plunged following the release of the investigation report.（调查报告公布后，这家公司的股价暴跌。）"
+    },
+    {
+     "w": "tinker with phr.",
+     "ipa": "/ˈtɪŋkə wɪð/",
+     "pos": "v.",
+     "en": "to make small changes to something, often in an attempt to improve it",
+     "zh": "小修小改；摆弄；尝试调整",
+     "ctx": "以反问的方式暗示，垃圾填埋场已经能够带来巨额利润，经营者便可能缺乏动力去改变现有经营模式",
+     "ex1": "He spent the weekend tinkering with his old bicycle to make it work better. （他整个周末都在摆弄自己的旧自行车，想让它运转得更好。）",
+     "ex2": "The company was reluctant to tinker with a business model that had generated profits for decades.（这家公司不愿轻易调整一个已经持续盈利数十年的商业模式。）"
+    }
+   ]
   }
  ],
- "proper": [],
+ "proper": [
+  {
+   "name": "Barack Obama / 巴拉克·奥巴马",
+   "def": "巴拉克·奥巴马是美国第44任总统，任期从2009年至2017年。在他的总统任期内，气候变化成为美国政府的重要政策议题之一。奥巴马政府推动清洁能源投资、汽车排放标准和国际气候合作，并积极参与《巴黎协定》的谈判。2015年巴黎气候大会期间，奥巴马公开赞扬比尔·盖茨，体现了当时美国政府希望借助私人资本和科技创新推动能源转型的思路。"
+  },
+  {
+   "name": "Breakthrough Energy Coalition / 突破能源联盟",
+   "def": "2015年，比尔·盖茨联合二十多位富豪发起突破能源联盟，希望利用私人资本支持清洁能源技术的发展。联盟关注的并非已经成熟的普通能源项目，而是那些研发周期漫长、投资风险较高、却可能大幅减少温室气体排放的突破性技术。这一倡议与各国政府推动的Mission Innovation（创新使命）形成呼应：政府增加基础研究投入，私人投资者则帮助新技术走向商业化。"
+  },
+  {
+   "name": "Bill Gates and Climate Investment / 比尔·盖茨的气候投资布局",
+   "def": "比尔·盖茨是微软公司的联合创始人，也是全球知名的慈善家和气候技术投资者。他长期强调，解决气候变化不能只依靠个人节约能源，还必须改变电力、工业、农业和交通等领域的生产方式。他投资的技术包括先进核能、地热能源和直接空气碳捕集。其中，直接空气碳捕集技术试图从空气中提取二氧化碳，而先进核反应堆则旨在提供稳定的低碳电力。这些项目通常需要长期研发和大量资金投入。"
+  },
+  {
+   "name": "Republic Services / 共和服务公司",
+   "def": "Republic Services是美国最大的垃圾处理企业之一，总部位于亚利桑那州凤凰城。其主要业务包括垃圾收集、运输、回收和填埋场运营。与许多依赖消费者兴趣或技术潮流的企业不同，垃圾处理行业具有相对稳定的市场需求，因为居民、企业和城市每天都会产生废弃物。盖茨通过投资这家公司持有了大量股份。文章指出，他的持股比例达到 38%，价值约290亿美元，使垃圾处理成为其投资组合中极为重要的一部分。"
+  },
+  {
+   "name": "Landfills and Methane Emissions / 垃圾填埋场与甲烷排放",
+   "def": "垃圾填埋场不仅是储存垃圾的地方，也是重要的温室气体排放源。当食物残渣、纸张和其他有机废弃物被埋在地下时，由于氧气不足，微生物会通过厌氧分解过程产生甲烷。美国环境保护署长期将垃圾填埋场列为美国人为甲烷排放的重要来源之一。甲烷虽然在大气中停留的时间比二氧化碳短，但短期增温能力非常强，因此控制垃圾填埋场的甲烷泄漏，是减缓全球变暖的重要措施。"
+  },
+  {
+   "name": "Michael Larson / 迈克尔·拉尔森",
+   "def": "迈克尔·拉尔森是长期负责管理比尔·盖茨私人财富的重要投资经理。他于1994年开始为盖茨管理资产，并长期参与其投资组合的配置。与盖茨作为微软创始人的科技企业家形象不同，拉尔森的投资策略更加注重资产多元化和长期稳定收益。随着盖茨逐渐减少对微软股票的依赖，其财富被配置到股票、房地产和其他传统行业资产中。垃圾处理企业正是这种长期投资策略的代表之一。"
+  },
+  {
+   "name": "Dividends and Long-Term Investment / 股息与长期投资收益",
+   "def": "股息是公司将部分利润分配给股东的一种方式。投资者购买股票后，除了可能通过股价上涨获得资本收益，还可能定期收到公司发放的股息。垃圾处理行业通常具有持续性的服务需求，因此部分成熟企业能够形成相对稳定的收入来源。文章指出，自1999年盖茨被披露持有共和服务公司股份以来，该公司的股价上涨至原来的约30倍，而盖茨个人累计获得了26亿美元的股息。这说明他的收益不仅来自股票升值，也来自长期持股产生的现金回报。"
+  },
+  {
+   "name": "UNEP / 联合国环境规划署",
+   "def": "联合国环境规划署成立于1972年，总部位于肯尼亚内罗毕，是联合国系统内负责推动全球环境合作的重要机构。其工作涉及气候变化、生物多样性、污染治理和资源利用等领域。联合国环境规划署特别重视甲烷减排，因为甲烷是当前全球变暖的重要推动因素之一。该机构支持各国改善能源、农业和垃圾处理行业的甲烷排放管理，并强调现有技术已经能够减少相当一部分人为甲烷排放。"
+  },
+  {
+   "name": "The American Landfill System / 美国垃圾填埋制度",
+   "def": "美国长期依赖垃圾填埋处理大量城市生活垃圾。垃圾通常由专门的车辆收集并运输到填埋场，再由大型压实设备碾压成较薄的层状结构，随后进行覆盖处理。现代填埋场通常需要建设防渗系统、渗滤液收集系统以及填埋气体收集设施，以降低地下水污染和气体泄漏风险。然而，填埋场即使停止接收垃圾，地下有机物仍可能继续分解并产生甲烷，因此其环境管理责任往往持续多年。"
+  },
+  {
+   "name": "Manhattan / 曼哈顿",
+   "def": "曼哈顿是美国纽约市的五个行政区之一，也是世界知名的金融和商业中心，华尔街、中央公园和众多摩天大楼都位于这里。曼哈顿面积相对有限，却具有极高的国际知名度，因此美国媒体经常使用曼哈顿作为描述巨大体积或面积的比较对象。文章将美国每年产生的约2.4亿吨垃圾形容为足以用100英尺厚的垃圾掩埋曼哈顿，目的是让读者直观感受到垃圾总量的惊人规模。"
+  },
+  {
+   "name": "Environmental Protection Agency / 美国环境保护署",
+   "def": "美国环境保护署简称EPA，成立于1970年，是美国联邦政府负责环境保护的重要机构。其监管领域包括空气污染、水污染、危险废弃物以及部分温室气体排放。对于垃圾填埋场，EPA制定了相关的气体收集、监测和排放控制要求，并可以通过检查、执法通知和处罚等方式推动企业遵守规定。文章提到的2024年执法警示，反映出美国垃圾填埋场在甲烷监测和设备维护方面存在的监管问题。"
+  },
+  {
+   "name": "Public Records Request / 美国公共记录申请制度",
+   "def": "美国的信息公开制度允许公众、记者和研究人员向政府机构申请获取符合公开条件的记录。联邦层面的重要法律依据是1966年制定的《信息自由法》（Freedom of Information Act，简称FOIA）。通过这一制度，记者可以申请检查报告、政府通信、数据表格和其他行政文件，但部分涉及隐私、安全或法律豁免的信息可能不予公开。 ProPublica正是利用公共记录申请取得环保署的相关数据，从而发现共和服务公司在被调查设施中占有相当比例。"
+  },
+  {
+   "name": "Landfill Gas Collection System / 垃圾填埋场的甲烷收集系统",
+   "def": "现代垃圾填埋场通常会安装由气体收集井、地下管道、抽气设备和处理设施组成的系统，用于收集垃圾分解过程中产生的填埋气体。收集到的气体可以被燃烧处理，也可以经过净化后用于能源生产。然而，如果管道堵塞、收集井损坏、覆盖层出现裂缝，或者动物在土壤中挖出洞穴，甲烷就可能绕过收集系统直接进入大气。文章中提到的动物洞穴和堵塞的收集井，正是可能导致甲烷泄漏的具体问题。"
+  },
+  {
+   "name": "Science Based Targets initiative / 科学碳目标倡议",
+   "def": "科学碳目标倡议简称SBTi，是一个帮助企业根据气候科学制定温室气体减排目标的国际合作项目，由CDP、联合国全球契约、世界资源研究所和世界自然基金会等机构共同发起。其核心理念是，企业不能只提出笼统的环保承诺，而应当制定与全球气候目标相一致、可以追踪的减排计划。不过，企业设定或获得认可的减排目标，并不意味着其实际排放数据已经得到全面独立验证。文章正是质疑共和服务公司公布的减排成果是否能够准确反映真实的甲烷泄漏情况。"
+  },
+  {
+   "name": "Hannah Nesser / 汉娜·内瑟与垃圾填埋场甲烷研究",
+   "def": "汉娜·内瑟（Hannah Nesser）是一位研究大气环境和甲烷排放的科学家，文章提到她后来任职于乔治城大学。她参与领导的研究通过观测数据分析美国大型垃圾填埋场的甲烷排放情况，并将研究结果与企业向政府申报的排放数据进行比较。研究发现，一些填埋场的实际甲烷排放量远高于申报数字。其中，印第安纳州的National Serv-All垃圾填埋场被发现释放的甲烷约为企业报告数值的13倍。这类研究揭示了传统排放估算方法可能低估实际污染的问题。"
+  },
+  {
+   "name": "Fossil Fuel Divestment / 化石燃料撤资运动",
+   "def": "化石燃料撤资运动主张投资者减少或退出对煤炭、石油和天然气企业的投资，以降低金融资本对高碳产业的支持。参与这一运动的机构包括部分大学、基金会、养老基金和宗教组织。支持者认为，投资选择不仅是财务决策，也能够表达环境立场。2019年，盖茨出售了自己持有的石油和天然气公司股票，后来解释说，他不希望因为零碳替代技术未能发展而从传统能源企业股价上涨中获利。文章由此提出疑问：为什么他退出了化石燃料投资，却继续持有大型垃圾填埋场运营商的股份？"
+  },
+  {
+   "name": "Germany's Landfill Reform / 德国垃圾填埋改革",
+   "def": "德国是欧洲较早推动垃圾分类、资源回收和减少有机垃圾填埋的国家之一。1993年，德国开始实施更严格的废弃物处理政策，逐步限制未经充分处理的可生物降解垃圾直接进入填埋场。 2005年，德国进一步实施了对未经处理的城市生活垃圾直接填埋的严格限制。这些措施促使更多有机垃圾进入回收、堆肥、生物处理或其他处理体系，从源头减少填埋场产生甲烷的条件。文章指出，德国垃圾填埋场的甲烷排放量因此下降了90%以上，说明通过改变垃圾处理制度，可以实现显著的减排效果。"
+  }
+ ],
  "sources_note": "依据《CNN》2026-11-29 报道。",
- "practice": {},
+ "practice": {
+  "intro": "",
+  "items": [],
+  "critical_en": "",
+  "critical_zh": "",
+  "answer": "",
+  "exercise_verbatim": "请根据今天学习的文章，用 80–100个英文单词复述文章内容。<br><br>1. 2015年，盖茨在巴黎气候峰会上成为备受关注的气候行动倡导者，并承诺投资清洁能源。（climate change / summit / invest / clean energy）<br><br>2. 然而，他同时也是美国大型垃圾处理公司Republic Services的重要股东，并从中获得巨额收益。（shareholder / landfill / profit / lucrative）<br><br>3. 垃圾填埋场会释放大量甲烷，这是一种强效温室气体，对全球变暖产生严重影响。（methane / greenhouse gas / emission / global warming）<br><br>4. 调查发现，共和服务公司旗下部分垃圾填埋场存在严重的甲烷泄漏问题，实际排放量远高于报告数据。（investigation / release / exceed / report）<br><br>5. 尽管盖茨出售了石油和天然气公司的股票，却始终保留着垃圾处理公司的股份，引发了人们对环保理念与商业利益之间矛盾的思考。（principle / investment / profit / contradiction）<br><br>思考题<br><br>Can someone truly be a climate leader while making billions of dollars from a polluting industry?<br><br>一个人一边从污染环境的行业中赚取数十亿美元，一边倡导应对气候变化，他还能真正被称为气候领袖吗？",
+  "answer_verbatim": "参考答案：<br><br>In 2015, Bill Gates became a leading figure in the fight against climate change. He promised to invest billions in clean energy. However, he was also a major shareholder in Republic Services, a large landfill operator. Landfills release methane, a powerful greenhouse gas. An investigation found that some Republic landfills produced far more emissions than the company reported. Although Gates sold his shares in oil and gas companies, he kept his investment in Republic. His story raises an important question: Can environmental principles and financial profits always go together?<br><br>2015年，比尔·盖茨成为应对气候变化的领军人物。他承诺向清洁能源投资数十亿美元。然而，他同时也是大型垃圾填埋场运营商共和服务公司的重要股东。垃圾填埋场会释放甲烷，这是一种强效温室气体。一项调查发现，共和服务公司旗下部分垃圾填埋场的排放量远远超过公司报告的数值。尽管盖茨出售了石油和天然气公司的股票，他却保留了对共和服务公司的投资。他的故事引出了一个重要问题：环保原则与经济利益真的总能兼顾吗？<br><br>思考题参考答案（选做）<br><br>I believe a true climate leader should not only make promises but also take responsibility for their investments. Bill Gates has supported clean energy, which is important. However, making billions from a polluting industry creates a contradiction. If he wants to lead by example, he should use his influence to reduce emissions from Republic Services. Protecting the environment should be more than a public message. It should also guide business decisions.<br><br>我认为，一位真正的气候领袖不仅应该作出承诺，还应该对自己的投资负责。比尔·盖茨一直支持清洁能源，这一点非常重要。然而，从污染环境的行业中赚取数十亿美元，却形成了一种矛盾。如果他想以身作则，就应该利用自己的影响力，推动共和服务公司减少排放。保护环境不应该仅仅是一句公开宣言，它还应该成为商业决策的指导原则。"
+ },
  "mindmap": {
   "aria": "",
   "alt": "",
   "svg": "",
   "img": ""
  },
+ "audio": true,
+ "print_compact": true,
  "print_compact_dense": true
 }
