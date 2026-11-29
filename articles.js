@@ -1,6 +1,13 @@
 // ===== 文章数据库（独立静态资源；正文全文见 search-index.js） =====
     const ARTICLES = [
       {
+        title: "Inside the Luxury Senior Community Where Everyone Lives Like Royals",
+        publishDate: "2026-11-30",
+        fileKey: "2026-11-30_001",
+        readingPath: "/outward-reading/articles/2026/11/2026-11-30_001.reading.html",
+        source: "华尔街日报"
+      },
+      {
         title: "The Garbage Man: Bill Gates has earned billions investing in climate-polluting landfills",
         publishDate: "2026-11-29",
         fileKey: "2026-11-29_001",
