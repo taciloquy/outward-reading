@@ -17,6 +17,7 @@
 import argparse
 import datetime as dt
 import fcntl
+import importlib.util
 import glob
 import html
 import json
@@ -253,6 +254,11 @@ def find_card_surface(word, text):
                 m = re.search(regex_for_tokens(trial), text, re.I)
                 if m:
                     return re.sub(r"\s+", " ", m.group(0))
+    # ③ 以 be 动词开头的短语：正文可能用缩写（They’re / it’s），剥掉 be 再定位
+    if len(toks) > 1 and toks[0].lower() in {
+        "be", "am", "is", "are", "was", "were", "been", "being",
+    }:
+        return find_card_surface(" ".join(toks[1:]), text)
     return None
 
 
@@ -397,6 +403,19 @@ def extract_preview_paragraphs(pdf_path):
 
 # ---------------- 核验 ----------------
 
+def print_page_count(html_path):
+    if not CHROME or not os.path.exists(CHROME):
+        raise PublishError("找不到 Chrome，无法核验")
+    with tempfile.TemporaryDirectory(prefix="auto-pdf-") as td:
+        pdf = os.path.join(td, "count.pdf")
+        subprocess.run([CHROME, "--headless", "--no-sandbox", "--disable-gpu",
+                        "--no-pdf-header-footer", f"--print-to-pdf={pdf}",
+                        "file://" + str(html_path)], capture_output=True, text=True)
+        if not os.path.exists(pdf):
+            raise PublishError("打印 PDF 生成失败")
+        return pymupdf.open(pdf).page_count
+
+
 def verify_page_stage(html_path, paras, cards, audio, stage_audio_dir=None):
     if not CHROME or not os.path.exists(CHROME):
         raise PublishError("找不到 Chrome，无法核验")
@@ -438,22 +457,60 @@ def verify_page_stage(html_path, paras, cards, audio, stage_audio_dir=None):
     log(f"核验通过：打印 2 页、段落 {n_par}、词卡 {n_card}、朗读按钮 {n_audio}")
 
 
+def find_verbatim_pages(pdf_path):
+    """按引导语定位练习区首页、答案区首页；练习区含其后的思考题页。返回 1-based 页码区间。"""
+    doc = pymupdf.open(str(pdf_path))
+    texts = [p.get_text() for p in doc]
+    ex_start = None
+    for i, t in enumerate(texts):
+        if any(k in t for k in (
+            "请将以下中文句子翻译为英文", "请将以下句子翻译为英文",
+            "请根据今天学习的", "复述文章内容",
+        )):
+            ex_start = i
+            break
+    an_start = None
+    for i, t in enumerate(texts):
+        if "参考答案" in t and i > len(texts) // 2:
+            an_start = i
+            break
+    if ex_start is None or an_start is None or an_start <= ex_start:
+        raise PublishError("找不到练习/答案页，逐字校验失败")
+    return f"{ex_start + 1}-{an_start}", f"{an_start + 1}-{len(texts)}"
+
+
+def load_fix_radicals():
+    """复用解析器的异体字归正，避免 NFKC 改动全角标点。"""
+    spec = importlib.util.spec_from_file_location("pnp", ROOT / "scripts/parse-notes-pdf.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.fix_radicals
+
+
 def verify_verbatim(content, pdf_path):
     doc = pymupdf.open(str(pdf_path))
-    pages = [p.get_text() for p in doc]
-    ex_pages, an_pages = [], []
-    for i, t in enumerate(pages):
-        if "请将以下中文句子翻译为英文" in t:
-            ex_pages.append(i)
-        if "参考答案" in t and i > len(pages) // 2:
-            an_pages.append(i)
-    if not ex_pages or not an_pages:
-        raise PublishError("找不到练习/答案页，逐字校验失败")
-    norm = lambda s: re.sub(r"\s+", "", s)
-    ex_src = "".join(pages[i] for i in range(ex_pages[0], max(ex_pages) + 1))
-    an_src = "".join(pages[i] for i in range(an_pages[0], max(an_pages) + 1))
+    ex_range, an_range = find_verbatim_pages(pdf_path)
+    ex_first, ex_last = (int(x) for x in ex_range.split("-"))
+    an_first, an_last = (int(x) for x in an_range.split("-"))
+    fix = load_fix_radicals()
+    norm = lambda s: re.sub(r"\s+", "", fix(strip_tags(s)))
+    # 源文本按 skill 的同款行过滤（去页眉/页码），否则页眉会打断跨页连续匹配
+    spec = importlib.util.spec_from_file_location("ev", SKILL_SCRIPTS / "extract-verbatim.py")
+    ev = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(ev)
+    m = re.search(r"(\d{8})", pdf_path.name)
+    date_prefix = m.group(1) if m else ""
+    rows = lambda i: [t for _, t in ev.page_rows(doc, i, fix, date_prefix)]
+    ex_src = "".join(t for i in range(ex_first - 1, ex_last) for t in rows(i))
+    an_src = "".join(t for i in range(an_first - 1, an_last) for t in rows(i))
     practice = content["practice"]
-    items = practice.get("exercise_verbatim") or practice.get("items") or []
+    ex_verbatim = practice.get("exercise_verbatim")
+    if isinstance(ex_verbatim, str) and ex_verbatim:
+        if norm(ex_verbatim) not in norm(ex_src):
+            raise PublishError("练习区 verbatim 未逐字命中源 PDF")
+        items = []  # 整串已强校验，无需逐条重复
+    else:
+        items = practice.get("items") or []
     answers = practice.get("answer_verbatim") or practice.get("answer") or ""
     if isinstance(answers, list):
         answers = "<br><br>".join(answers)
@@ -464,7 +521,7 @@ def verify_verbatim(content, pdf_path):
         ans = re.sub(r"^\s*\d+\.\s*", "", strip_tags(ans))
         if ans and norm(ans) not in norm(an_src):
             raise PublishError(f"答案第 {i} 条未逐字命中源 PDF")
-    log(f"练习/答案逐字校验通过：{len(items)} 题")
+    log(f"练习/答案逐字校验通过：{len(items) if items else 1} 区")
 
 
 # ---------------- 流程 ----------------
@@ -541,6 +598,12 @@ def stage_notes(date, pdf, stage):
     c["mindmap"] = {"aria": "", "alt": "", "svg": "", "img": ""}
     c["audio"] = True
     json.dump(c, open(content, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # 练习/答案按 skill 的 extract-verbatim.py 逐字还原（含题号、引导语、思考题），不做改写
+    ex_pages, an_pages = find_verbatim_pages(pdf)
+    py(SKILL_SCRIPTS / "extract-verbatim.py",
+       "--pdf", pdf, "--json", content, "--ex-pages", ex_pages,
+       "--an-pages", an_pages, "--date", date.replace("-", ""), "--write")
+    c = json.load(open(content, encoding="utf-8"))
     for i, para in enumerate(c["paragraphs"], 1):
         marks = para["en_html"].count('<mark class="voc">')
         if marks != len(para["notes"]):
@@ -550,6 +613,15 @@ def stage_notes(date, pdf, stage):
     py(ROOT / "scripts/gen-paragraph-audio.py", content, audio_dir)
     page = stage / "page.html"
     py(ROOT / "scripts/build-reading-page.py", content, page)
+    # 打印档位兜底：只收紧打印态留白，不合段、不改屏幕版式
+    if print_page_count(page) > 2:
+        c["print_compact"] = True
+        json.dump(c, open(content, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        py(ROOT / "scripts/build-reading-page.py", content, page)
+        if print_page_count(page) > 2:
+            c["print_compact_dense"] = True
+            json.dump(c, open(content, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            py(ROOT / "scripts/build-reading-page.py", content, page)
     cards = sum(len(x["notes"]) for x in c["paragraphs"]) + len(c["headline"]["notes"])
     verify_page_stage(page, len(c["paragraphs"]), cards, True, audio_dir)
     return {
