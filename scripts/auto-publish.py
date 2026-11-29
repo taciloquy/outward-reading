@@ -741,7 +741,10 @@ def apply_to_repo(item, no_push=False):
     ds = [d for d in ds if d < date]
     if ds:
         prev_date = ds[-1]
-        py(ROOT / "scripts/patch-back-cal.py", ROOT / "articles" / ym / f"{prev_date}_001.reading.html")
+        prev_page = ROOT / "articles" / ym / f"{prev_date}_001.reading.html"
+        py(ROOT / "scripts/patch-back-cal.py", prev_page)
+        # inject-seq-nav 会改上一期的 next，必须一并提交，否则线上翻页链断在本期
+        files.append(prev_page)
     idx_args = ["--refresh", date] if refresh else []
     py(ROOT / "scripts/sync-search-index.py", *idx_args)
     run(["node", "--check", "articles.js"])
