@@ -65,6 +65,7 @@ IRREGULAR = {
     "meet": ["met", "meeting"], "hold": ["held", "holding"],
     "bring": ["brought", "bringing"], "buy": ["bought", "buying"],
     "catch": ["caught", "catching"], "deal": ["dealt", "dealing"],
+    "drive": ["drove", "driven", "driving"],
     "find": ["found", "finding"], "get": ["got", "gotten", "getting"],
     "give": ["gave", "given", "giving"], "grow": ["grew", "grown", "growing"],
     "keep": ["kept", "keeping"], "know": ["knew", "known", "knowing"],
@@ -210,13 +211,16 @@ def token_variants(tok):
     low = tok.lower()
     vs |= {v for v in IRREGULAR.get(low, [])}
     if low.endswith("e"):
-        vs |= {low[:-1] + "ing", low + "d", low + "s"}
+        vs |= {low[:-1] + "ing", low + "d", low + "s", low + "r", low + "st"}
     elif low.endswith("y") and len(low) > 2:
-        vs |= {low[:-1] + "ies", low[:-1] + "ied", low[:-1] + "ying", low + "s"}
+        vs |= {low[:-1] + "ies", low[:-1] + "ied", low[:-1] + "ying", low + "s",
+               low[:-1] + "ier", low[:-1] + "iest"}
     else:
-        vs |= {low + "s", low + "es", low + "ed", low + "d", low + "ing"}
+        vs |= {low + "s", low + "es", low + "ed", low + "d", low + "ing",
+               low + "er", low + "est"}
         if len(low) >= 3 and low[-1] not in "aeiou" and low[-2] in "aeiou" and low[-3] not in "aeiou":
-            vs |= {low + low[-1] + "ing", low + low[-1] + "ed", low + low[-1] + "d"}
+            vs |= {low + low[-1] + "ing", low + low[-1] + "ed", low + low[-1] + "d",
+                   low + low[-1] + "er", low + low[-1] + "est"}
     out = set(vs)
     for v in vs:
         if v:
@@ -484,7 +488,8 @@ def find_verbatim_pages(pdf_path):
             break
     an_start = None
     for i, t in enumerate(texts):
-        if "参考答案" in t and i > len(texts) // 2:
+        # 练习页引导语可能写「参考答案见后」，故只认页面以「参考答案」开头
+        if t.strip().startswith("参考答案") and i > len(texts) // 2:
             an_start = i
             break
     if ex_start is None or an_start is None or an_start <= ex_start:
@@ -696,6 +701,8 @@ def apply_to_repo(item, no_push=False):
     content_path = ROOT / "scripts/content" / f"{date}.json"
     issue_path = ROOT / "scripts/content/issues" / f"{date}.json"
     files = [page_path, content_path]
+    # 跨月首期时目标月份目录尚不存在，先补齐 articles/YYYY/MM 及 audio 父目录
+    page_path.parent.mkdir(parents=True, exist_ok=True)
 
     # 英文原文相对预习版是否修订：决定索引是否 refresh
     refresh = False
@@ -736,12 +743,11 @@ def apply_to_repo(item, no_push=False):
 
     py(ROOT / "scripts/inject-seq-nav.py", date)
     py(ROOT / "scripts/patch-back-cal.py", page_path)
-    prev_date = None
-    ds = sorted(p.stem[:10] for p in (ROOT / "articles" / ym).glob("*_001.reading.html"))
-    ds = [d for d in ds if d < date]
-    if ds:
-        prev_date = ds[-1]
-        prev_page = ROOT / "articles" / ym / f"{prev_date}_001.reading.html"
+    # 跨月首期时上一期在另一月份目录，必须全局查找，否则线上翻页链断在本期
+    all_pages = sorted((ROOT / "articles").glob("*/*/*_001.reading.html"), key=lambda p: p.stem[:10])
+    earlier = [p for p in all_pages if p.stem[:10] < date]
+    if earlier:
+        prev_page = earlier[-1]
         py(ROOT / "scripts/patch-back-cal.py", prev_page)
         # inject-seq-nav 会改上一期的 next，必须一并提交，否则线上翻页链断在本期
         files.append(prev_page)
