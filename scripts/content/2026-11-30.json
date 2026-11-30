@@ -1,82 +1,822 @@
 {
- "date": "2026-11-30",
- "title_tag": "Inside the Luxury Senior Community Where Everyone Lives Like Royals —— 英国《华尔街日报》外刊讲解第1244天",
- "h1": "Inside the Luxury Senior Community Where Everyone Lives Like Royals",
- "source_label": "华尔街日报",
- "category": "英国《华尔街日报》外刊讲解 第1244天",
- "read_minutes": 9,
- "nav_hint": "走进这家豪华养老社区：住在这里的人，个个活得像王室成员",
- "audio": false,
- "headline": {
-  "en_html": "",
-  "zh": "",
-  "notes": []
- },
- "paragraphs": [
-  {
-   "en_html": "At the Sunrise senior-housing community in Midtown Manhattan, residents enjoy their golden years in a style fit for royalty. They snack on caviar or sip Champagne while getting their hair styled. Tony Award-winning performers and Juilliard musicians entertain them at the parlor’s grand piano. Senior housing is going five-star. A new wave of establishments is bringing white-glove service run by executives recruited from some of the world’s poshest hotels. Meals are often prepared by renowned chefs.",
-   "zh": "",
-   "notes": []
+  "date": "2026-11-30",
+  "title_tag": "Inside the Luxury Senior Community Where Everyone Lives Like Royals —— 英国《华尔街日报》外刊讲解第1244天",
+  "h1": "Inside the Luxury Senior Community Where Everyone Lives Like Royals",
+  "source_label": "华尔街日报",
+  "category": "英国《华尔街日报》外刊讲解 第1244天",
+  "read_minutes": 12,
+  "nav_hint": "《走进这家豪华养老社区：住在这里的人，个个活得像王室成员》走进美国每月20万的养",
+  "headline": {
+    "en_html": "Inside the <mark class=\"voc\">Luxury</mark> Senior Community Where Everyone Lives Like <mark class=\"voc\">Royals</mark>",
+    "zh": "《走进这家豪华养老社区：住在这里的人，个个活得像王室成员》走进美国每月20万的养老院：有钱人的晚年，到底过着怎样的生活？美国华尔街日报外刊讲解第1244天",
+    "notes": [
+      {
+        "w": "luxury",
+        "ipa": "/ˈlʌkʃəri/",
+        "pos": "n.（名词作定语）",
+        "en": "luxury (n.) means great comfort and expensive possessions; before another noun it labels a whole category of goods at the top of the market",
+        "zh": "\"过度、奢靡\"（拉丁语luxuria，luxus 意为\"过度、扭伤\"——凡是超出需要的都算），商业语境核心义为高端、豪华（品类级）",
+        "ctx": "",
+        "ex1": "The brand moved from luxury watches into luxury travel. 这个品牌从豪华腕表跨进了豪华旅行。",
+        "ex2": "Even in a downturn, the luxury sector held its prices. 即便在低迷期，奢侈品行业也没有降价。"
+      },
+      {
+        "w": "royal",
+        "ipa": "/ˈrɔɪəl/",
+        "pos": "n.（royals）",
+        "en": "royals (n.) means members of a royal family; royal (adj.) means belonging or connected to a king or queen",
+        "zh": "\"属于国王的\"（古法语roial，拉丁语regalis，rex 国王——同根有regal、 regime、regulate），本文语境核心义为王室成员（一群人的活法）",
+        "ctx": "美国人写royal 很妙，因为美国没有王室。在读者脑子里，royal 等于三件事：顶级奢华、有人伺候、不用上班，是一个纯粹的想象符号。而且标题抛出的词，正文第一句就用fit for royalty 接住了——抛出去的球，第一句必须捡回来",
+        "ex1": "The hotel treats every guest as if they were royals. 这家酒店把每位客人都当王室成员待。",
+        "ex2": "He was given the royal treatment from the moment he landed. 他一落地就受到了王室级待遇。"
+      }
+    ]
   },
-  {
-   "en_html": "Perhaps most important of all, the quality of care is first-rate. Extensive healthcare services, from intravenous antibiotics to on-site lab work, are available. And these luxury senior communities employ nearly one worker for every resident, compared with six or seven for every 10 residents at conventional senior-housing communities.",
-   "zh": "",
-   "notes": []
+  "paragraphs": [
+    {
+      "en_html": "At the Sunrise senior-housing community in Midtown Manhattan, residents enjoy their <mark class=\"voc\">golden years</mark> in a style <mark class=\"voc\">fit for royalty</mark>. They <mark class=\"voc\">snack on</mark> <mark class=\"voc\">caviar</mark> or <mark class=\"voc\">sip</mark> Champagne while getting their hair styled. Tony Award-winning performers and Juilliard musicians entertain them at the <mark class=\"voc\">parlor</mark>’s grand piano. Senior housing is going five-star. A new wave of establishments is bringing <mark class=\"voc\">white-glove service</mark> run by executives recruited from some of the world’s <mark class=\"voc\">poshest</mark> hotels. Meals are often prepared by renowned chefs.",
+      "zh": "在曼哈顿中城的Sunrise养老社区，住户们以一种配得上王室的派头，度过自己的金色年华。他们拿鱼子酱当零嘴，一边抿着香槟，一边让人给做头发。拿过托尼奖的演员、茱莉亚音乐学院的音乐家，在会客厅的三角钢琴旁为他们演奏。养老住宅，正在走向五星级。一批新兴机构带来了“白手套”式的服务，运营者是从全球最顶级的酒店挖来的高管；餐食也常由名厨掌勺。",
+      "notes": [
+        {
+          "w": "golden years",
+          "ipa": "/ˌɡoʊldən ˈjɪrz/",
+          "pos": "n. phrase",
+          "en": "golden years (n. phrase) means the period of life after retirement, when a person is free from work and expected to enjoy life",
+          "zh": "\"金色年华\"（golden 金色的+ years 岁月；golden age 黄金时代、golden handshake 退休金、golden opportunity 良机同一族），养老语汇核心义为晚年",
+          "ctx": "这是1960 年一个开发商为了卖亚利桑那的退休房造出来的广告词。当年美国人形容退休的原话是too old to work, too young to die——\"干活太老，死又太早\"。华尔街日报这篇报道的第一个实词，就是养老地产商的广告语",
+          "ex1": "They sold the house and spent their golden years near the sea. 他们卖掉房子，在海边度过晚年。",
+          "ex2": "The phrase \"golden years\" was invented to sell houses, not to describe old age. \"金色年华\"这个词是为了卖房子造出来的，不是为了描述老年。"
+        },
+        {
+          "w": "fit for royalty",
+          "ipa": "/fɪt fər ˈrɔɪəlti/",
+          "pos": "adj. phrase",
+          "en": "fit for royalty (adj. phrase) means of a standard good enough to be given to a king or queen",
+          "zh": "\"配得上王室的\"（fit for 够格、适合+ royalty 王室），描写语境核心义为王室级、顶级",
+          "ctx": "",
+          "ex1": "The suite is fit for royalty, with a butler on call around the clock. 这间套房够得上王室规格，管家全天候待命。",
+          "ex2": "The flat was returned to the landlord in a state fit for habitation. 这套房子交还房东时状况良好，可以住人。"
+        },
+        {
+          "w": "snack on",
+          "ipa": "/snæk ɒn/",
+          "pos": "phrasal v.",
+          "en": "snack on (phrasal v.) means to eat small amounts of something between meals",
+          "zh": "\"吃零嘴\"（snack 名词零食，源自中古荷兰语snacken\"咬一口\"），饮食语境核心义为拿……当零嘴吃",
+          "ctx": "鱼子酱本该配小勺、端上桌、讲仪式。作者偏用\"当零嘴\"这个动词，一下把它降格成了薯片。他一个字都没评价，那股\"有钱到不在乎\"的劲儿全在动词里。对比 eat（中性）、nibble（小口啃，多用于兔子，或紧张时啃东西）",
+          "ex1": "Residents snack on caviar while their hair is being styled. 住户们一边让人做头发，一边拿鱼子酱当零嘴。",
+          "ex2": "Nutritionists suggest snacking on fruit rather than biscuits. 营养师建议拿水果而不是饼干当零食。"
+        },
+        {
+          "w": "caviar",
+          "ipa": "/ˈkæviɑːr/",
+          "pos": "n.",
+          "en": "caviar (n.) means the salted eggs of a sturgeon, eaten as an expensive delicacy",
+          "zh": "\"鱼卵\"（源自波斯语khāvyār，经土耳其语havyar 传入欧洲），饮食语境核心义为鱼子酱",
+          "ctx": "",
+          "ex1": "A single ounce of top-grade caviar can cost more than a steak dinner. 一盎司顶级鱼子酱，可能比一顿牛排还贵。",
+          "ex2": "Caviar is served with a mother-of-pearl spoon because metal taints the taste. 鱼子酱要用贝壳勺盛，因为金属会坏味。"
+        },
+        {
+          "w": "sip",
+          "ipa": "/sɪp/",
+          "pos": "v.",
+          "en": "sip (v.) means to drink something slowly, taking small mouthfuls",
+          "zh": "\"小口抿\"（源自古法语siper，一说与sup 同源），饮食语境核心义为抿、小口喝",
+          "ctx": "sip 这个动作本身就是阶级符号——你不会sip 一瓶可乐。对比gulp （大口吞）、chug（灌，口语，喝啤酒那种）、swig（对瓶吹）。作者用sip 配香槟，一个动作写完了\"慢、讲究、不着急\"",
+          "ex1": "They sipped Champagne while the pianist played. 钢琴家弹琴的时候，他们抿着香槟。",
+          "ex2": "She sipped her coffee and said nothing for a long moment. 她小口抿着咖啡，很久没有说话。"
+        },
+        {
+          "w": "parlor",
+          "ipa": "/ˈpɑːrlər/",
+          "pos": "n.",
+          "en": "parlor (n.) means a sitting room in a large house, used for receiving guests; in modern English it survives mostly in fixed compounds",
+          "zh": "\"说话的屋子\"（古法语parler 说话，parole 言语——同根有parliament 议会、 parley 谈判），住宅语境核心义为会客厅",
+          "ctx": "",
+          "ex1": "Residents gather at the parlor's grand piano every evening. 住户们每晚聚在会客厅的三角钢琴旁。",
+          "ex2": "The old house still has a formal parlor that nobody uses. 这栋老宅还留着一间没人用的正式会客厅。"
+        },
+        {
+          "w": "white-glove service",
+          "ipa": "/ˌwaɪt ˈɡlʌv/",
+          "pos": "n. phrase",
+          "en": "white-glove service (n. phrase) means service so careful and attentive that the client never has to handle anything",
+          "zh": "\"白手套式的服务\"（white-glove 白手套+ service 服务），服务与地产语境核心义为精细到不沾手、不留痕的服务",
+          "ctx": "",
+          "ex1": "The firm offers white-glove service, from packing to unpacking. 这家公司提供白手套式服务，从打包到拆箱全包。",
+          "ex2": "Investors expect white-glove treatment when they commit this much capital. 投这么多钱，投资人自然期待白手套级的待遇。"
+        },
+        {
+          "w": "posh",
+          "ipa": "/pɒʃ/",
+          "pos": "adj.",
+          "en": "posh (adj.) means expensive, stylish and typical of a high social class",
+          "zh": "\"钱\"（较可信的说法来自罗姆语posh\"一半\"，先指半便士，再指钱、有钱人，最后指时髦），社会语境核心义为高级的、上流的",
+          "ctx": "",
+          "ex1": "Executives were recruited from some of the world's poshest hotels. 高管是从全球最顶级的几家酒店挖来的。",
+          "ex2": "They send their children to a posh school in the countryside. 他们把子女送进乡下一所贵族学校。"
+        }
+      ]
+    },
+    {
+      "en_html": "Perhaps most important of all, the quality of care is <mark class=\"voc\">first-rate</mark>. <mark class=\"voc\">Extensive</mark> healthcare services, from <mark class=\"voc\">intravenous</mark> antibiotics to <mark class=\"voc\">on-site</mark> lab work, are available. And these luxury senior communities employ nearly one worker for every resident, compared with six or seven for every 10 residents at conventional senior-housing communities.",
+      "zh": "也许最重要的是，这里的照护水准是一流的。医疗服务覆盖面很广，从静脉注射抗生素到楼内化验，都能提供。而且这类豪华养老社区，差不多一位住户配一名员工；相比之下，常规养老社区是十位住户配六到七名员工。",
+      "notes": [
+        {
+          "w": "first-rate",
+          "ipa": "/ˌfɜːrst ˈreɪt/",
+          "pos": "adj.",
+          "en": "first-rate (adj.) means of the highest quality or standard",
+          "zh": "\"一等（战舰）\"（first 第一+ rate 等级），评价语境核心义为一流的、头等的",
+          "ctx": "",
+          "ex1": "Perhaps most important of all, the quality of care is first-rate. 也许最重要的是，这里的照护水准是一流的。",
+          "ex2": "The hospital is first-rate, but it is two hours away by car. 这家医院水平一流，可惜开车要两小时。"
+        },
+        {
+          "w": "extensive",
+          "ipa": "/ɪkˈstensɪv/",
+          "pos": "adj.",
+          "en": "extensive (adj.) means covering a large area or including a great deal of detail or range",
+          "zh": "\"向外铺开的\"（ex- 向外+ tendere 伸展→ extend 延伸），服务语境核心义为内容广泛的、成体系的",
+          "ctx": "它说的不是\"多\"，是\"铺得开\"——从打点滴到化验，一整条线都铺在楼里。同根词一次记一串：extend 延伸、extent 程度、tension 张力、intense 强烈的、 tent 帐篷（用绳子撑开的布）",
+          "ex1": "Extensive healthcare services are available on site. 楼内提供成体系的医疗服务。",
+          "ex2": "The report is based on extensive interviews with former staff. 这份报告基于对前员工的广泛访谈。"
+        },
+        {
+          "w": "intravenous",
+          "ipa": "/ˌɪntrəˈviːnəs/",
+          "pos": "adj.",
+          "en": "intravenous (adj.) means into or within a vein",
+          "zh": "\"在静脉之内的\"（intra- 在内+ venus 静脉→ vein），医学语境核心义为静脉注射的",
+          "ctx": "",
+          "ex1": "Residents can receive intravenous antibiotics without leaving the building. 住户不用出楼就能打静脉抗生素。",
+          "ex2": "The drug is usually given intravenously over two hours. 这种药通常要静脉给药两个小时。"
+        },
+        {
+          "w": "on-site",
+          "ipa": "/ˌɒn ˈsaɪt/",
+          "pos": "adj. & adv.",
+          "en": "on-site (adj. & adv.) means located at or happening at the place itself, rather than somewhere else",
+          "zh": "\"在场地上的\"（on 在+ site 场地、工地——拉丁语situs 位置），设施语境核心义为楼内的、驻场的",
+          "ctx": "一个连字符，省掉了一句\"你不用出门\"。同族对照：off-site 场外、site visit 现场踏勘、building site 工地。这类\"介词+ 名词\"的复合形容词在外刊里极高频： on-demand、on-call、in-house、off-grid",
+          "ex1": "On-site lab work means results come back the same morning. 楼内化验意味着当天上午就能出结果。",
+          "ex2": "The contractor keeps an on-site supervisor at all times. 承包商随时有一名现场主管在场。"
+        }
+      ]
+    },
+    {
+      "en_html": "Barbara Fleischman, a 102-year-old who has lived at Sunrise at East 56th for about three years, <mark class=\"voc\">praised</mark> the community’s cultural <mark class=\"voc\">programming</mark>. She helps organize lectures at the city’s world-famous museums like MoMA and <mark class=\"voc\">outings</mark> to art galleries for her <mark class=\"voc\">fellow</mark> <mark class=\"voc\">residents</mark>. “You don’t want to be a <mark class=\"voc\">vegetable</mark>,” she said.",
+      "zh": "芭芭拉·弗莱施曼今年一百零二岁，在日出东56街社区住了大约三年。她很称道这里的文化活动安排：住户们去MoMA这类世界级美术馆听讲座，去画廊看展，都是她在帮着张罗。她说：“人总不想变成一个植物人吧。”",
+      "notes": [
+        {
+          "w": "praise",
+          "ipa": "/preɪz/",
+          "pos": "v.",
+          "en": "praise (v.) means to express approval or admiration for someone or something",
+          "zh": "\"定价、估价\"（古法语preisier，拉丁语pretium 价格——同根有price、 precious、appreciate），评价语境核心义为称赞",
+          "ctx": "",
+          "ex1": "She praised the community's cultural programming. 她称赞这个社区的文化活动安排。",
+          "ex2": "The nurse was praised for staying with the patient all night. 那位护士因为整夜守着病人受到称赞。"
+        },
+        {
+          "w": "programming",
+          "ipa": "/ˈproʊɡræmɪŋ/",
+          "pos": "n.",
+          "en": "programming (n.) means the shows or activities arranged for a group of people; it also means the writing of computer code",
+          "zh": "\"事先写好的安排\"（希腊语programma，pro- 在前+ graphein 写——原指贴在剧场门口的节目单），两义同源：节目编排／编写程序",
+          "ctx": "这里不是\"编程\"，是\"活动安排\"。养老行业里这个岗位叫life enrichment director，直译\"生活丰富总监\"——听着像笑话，其实是个正经职位：排讲座、排画展、排合唱。作者的用词透露了一件事：这栋楼把\"日子\"当成节目单来排",
+          "ex1": "She helps organise the community's cultural programming. 她帮忙张罗社区的文化活动。",
+          "ex2": "The channel's evening programming is aimed at older viewers. 这个频道的晚间节目面向年长观众。"
+        },
+        {
+          "w": "outing",
+          "ipa": "/ˈaʊtɪŋ/",
+          "pos": "n.",
+          "en": "outing (n.) means a short trip away from home for pleasure, usually with a group",
+          "zh": "\"出去一趟\"（out 出+ -ing），生活语境核心义为集体出游",
+          "ctx": "它不是trip（一趟行程），也不是excursion（偏旅游、偏正式）， outing 的关键是\"一群人有组织地出去放个风\"——学校叫field trip，养老院叫outing。这个词本身就在说明：出门这件事，在这里是一件需要被\"组织\"的事",
+          "ex1": "She arranges outings to art galleries for her fellow residents. 她为同住的老人安排去美术馆的出游。",
+          "ex2": "The home takes residents on a weekly outing to the park. 这家养老院每周带住户去公园放风。"
+        },
+        {
+          "w": "fellow",
+          "ipa": "/ˈfeloʊ/",
+          "pos": "adj.",
+          "en": "fellow (adj.) means belonging to the same group, or sharing the same situation as you",
+          "zh": "\"一起的伙伴\"（古北欧语felagi，fé 钱财+ lag 放——\"把钱放在一起的人\"，即合伙人），语境核心义为同类的、同住的",
+          "ctx": "",
+          "ex1": "She organises lectures and gallery outings for her fellow residents. 她为同住的老人张罗讲座和看画展的出游。",
+          "ex2": "He and his fellow prisoners were released in the spring. 他和狱友们在春天获释。"
+        },
+        {
+          "w": "resident",
+          "ipa": "/ˈrezɪdənt/",
+          "pos": "n.",
+          "en": "resident (n.) means a person who lives in a particular place",
+          "zh": "\"坐在那儿的人\"（re- 在后+ sedere 坐→ residence 住所、reside 居住——同根有sediment 沉淀、session 会期、sedative 镇静剂），居住语境核心义为住户",
+          "ctx": "",
+          "ex1": "Residents praise the community's cultural programming. 住户们称赞社区的文化活动。",
+          "ex2": "The building has ninety flats and about a hundred and fifty residents. 这栋楼有九十套房子、一百五十来位住户。"
+        },
+        {
+          "w": "vegetable",
+          "ipa": "/ˈvedʒtəbl/",
+          "pos": "n.",
+          "en": "vegetable (n.) means a plant grown for food; in informal medical use it means a person who is alive but unable to move or think",
+          "zh": "\"能生长的东西\"（拉丁语vegetus 有生气的、活跃的→ vegetare 生长），医学口语核心义为植物人（正式说法vegetative state）（本文特指：这一段的爆点，也是全篇第一个扎人的地方。谈失能，英语有一整套软话： bedridden 卧床、incapacitated 丧失能力、no longer independent 不能自理——她一个都没用，直接说\"一棵菜\"。同族还能顺手记：vegetarian 素食者、vegetation 植被、 veg out（口语：瘫着什么都不干）。而couch potato 沙发土豆是同一套隐喻：人一不动，就成了地里长出来的东西。区别在中文——我们说\"废了\"\"躺平了\"\"成天瘫着\"，拿动作说事；英语直接把你从动物界划到植物界去了） ・\"You don't want to be a vegetable,\" she said.她说：\"人总不想变成一棵菜吧。\" ・He has been in a vegetative state since the accident.事故之后他一直处于植物人状态",
+          "ctx": "",
+          "ex1": "\"You don't want to be a vegetable,\" she said.她说：\"人总不想变成一棵菜吧。\"",
+          "ex2": "He has been in a vegetative state since the accident.事故之后他一直处于植物人状态。"
+        }
+      ]
+    },
+    {
+      "en_html": "Decades of stock-market gains have helped seniors build their wealth through the growth of 401(k) plans and other retirement accounts. <mark class=\"voc\">Soaring</mark> home values have provided another <mark class=\"voc\">windfall</mark>. Older homeowners who bought their properties decades ago have watched their values <mark class=\"voc\">multiply</mark>, leaving them with a valuable asset to help pay for high-end senior housing. The number of U.S. households <mark class=\"voc\">headed by</mark> someone 75 or older with a <mark class=\"voc\">net worth</mark> of at least $2 million climbed to 3.7 million in 2025 from 2.3 million in 2022, according to figures based on the Federal Reserve’s Survey of Consumer Finances. This rise in <mark class=\"voc\">late-in-life</mark> wealth is driving the development of places like the Midtown Sunrise location.",
+      "zh": "几十年的股市涨幅，靠着401(k)这类退休账户越滚越大，帮着这一代人攒起了家底。飞涨的房价又送来第二笔意外之财：那些几十年前买下房子的年长房主，眼看着自己的房产翻了几番，于是手里多了一笔值钱的资产，正好用来支付高端养老的开销。美国由75岁以上人士当家、净资产不低于两百万美元的家庭，从2022年的230万户增至2025年的370万户。据基于美联储“消费者财务调查”数据所作的统计，正是这股晚年财富的上涨，推动了曼哈顿中城日出社区这类项目的开发。",
+      "notes": [
+        {
+          "w": "soaring",
+          "ipa": "/ˈsɔːrɪŋ/",
+          "pos": "adj.",
+          "en": "soaring (adj.) means rising very quickly to a high level",
+          "zh": "\"高飞\"（soar 翱翔，古法语essorer 让鸟飞起来），经济语境核心义为飙升的、一飞冲天的",
+          "ctx": "",
+          "ex1": "Soaring home values have provided another windfall. 飞涨的房价又送来了一笔意外之财。",
+          "ex2": "Soaring energy costs pushed inflation above ten per cent. 能源成本飙升把通胀推高到百分之十以上。"
+        },
+        {
+          "w": "windfall",
+          "ipa": "/ˈwɪndfɔːl/",
+          "pos": "n.",
+          "en": "windfall (n.) means an amount of money that you get unexpectedly, without having worked for it",
+          "zh": "\"被风刮落的果子\"（wind 风+ fall 落——中世纪英国惯例：被风刮倒的树、刮落的果子归地主或归捡到的人，算白得的），财富语境核心义为意外之财",
+          "ctx": "这个词的妙处在于它天生默认\"你没出力\"。房价翻倍，不是因为房主做了什么，而是因为他买得早、活得久。作者在别处还用过它一次（这里指的是这篇报道的第4 段），前后一致——他要说的不是\"老人很能干\"，是\"老人很幸运\"",
+          "ex1": "Soaring home values have provided another windfall for older owners. 房价飞涨，又给年长的业主送来一笔意外之财。",
+          "ex2": "The government imposed a windfall tax on energy firms. 政府对能源企业征收了暴利税。"
+        },
+        {
+          "w": "multiply",
+          "ipa": "/ˈmʌltɪplaɪ/",
+          "pos": "v.",
+          "en": "multiply (v.) means to increase greatly in number or amount; it also means to do arithmetic multiplication",
+          "zh": "\"使变多\"（拉丁语multiplicare，multus 多+ plicare 折叠——同根有multiple、 multitude、multi-），财经语境核心义为翻倍、成倍增长",
+          "ctx": "他们\"看着自己的房子翻了几倍\"——注意作者用的是watched（看着），不是earned（挣到）。没创业、没加班，只是活得够久，然后房子自己涨了。这个\"看\"字，把他们的姿态写得太准了：旁观",
+          "ex1": "Older homeowners have watched their property values multiply.年长的业主眼看着自家房子翻了几倍。",
+          "ex2": "Errors multiply when nobody checks the work.没人核对，错误就会成倍增加。"
+        },
+        {
+          "w": "headed by",
+          "ipa": "/hed/",
+          "pos": "v. phrase（过去分词作定语）",
+          "en": "headed by means led or managed by a particular person",
+          "zh": "\"以……为头\"（head 头→ 领头），统计与组织语境核心义为由……当家的、以……为首的",
+          "ctx": "households headed by someone 75 or older，\"户主是七十五岁以上的人\"。这里headed by 是过去分词短语作后置定语，一个短语塞进了中文要说一整句的信息。同款：a committee headed by a former judge、a team headed by her",
+          "ex1": "Households headed by someone over 75 are growing fast. 由七十五岁以上老人当家的家庭户增长很快。",
+          "ex2": "The inquiry will be headed by a retired judge. 这项调查将由一位退休法官牵头。"
+        },
+        {
+          "w": "net worth",
+          "ipa": "/net wɜːrθ/",
+          "pos": "n. phrase",
+          "en": "net worth (n. phrase) means the total value of everything a person owns minus everything they owe",
+          "zh": "\"净值\"（net 净的+ worth 价值），财务语境核心义为净资产",
+          "ctx": "",
+          "ex1": "Households with a net worth of at least $2 million climbed to 3.7 million. 净资产至少两百万美元的家庭增加到了三百七十万户。",
+          "ex2": "Most of his net worth is tied up in the house. 他的净资产大部分压在那套房上。"
+        },
+        {
+          "w": "late-in-life",
+          "ipa": "/ˌleɪt ɪn ˈlaɪf/",
+          "pos": "adj.",
+          "en": "late-in-life (adj.) means happening in the later part of a person's life",
+          "zh": "\"人生后段的\"（late 晚+ in life 在人生中），人口与财富语境核心义为晚年的",
+          "ctx": "这个词组是作者自己的概括，也是一句判断——财富不是在人生前半段攒的，是\"到晚年才冒出来的\"。英文里这类\"时间+ in life\"的构词很能产：early-in-life、midlife、 end-of-life care（临终关怀）",
+          "ex1": "This rise in late-in-life wealth is driving development. 这种晚年财富的增长，正在推动这类项目的开发。",
+          "ex2": "Late-in-life marriages are increasingly common.晚年再婚越来越常见。"
+        }
+      ]
+    },
+    {
+      "en_html": "The huge baby boomer generation promises to <mark class=\"voc\">supersize</mark> the trend. The oldest boomers hit 80 this year while the youngest are nearing retirement age. Most are middle class, often trying to <mark class=\"voc\">stretch</mark> savings to meet basic needs rather than an <mark class=\"voc\">opulent</mark> retirement. Still, the generation’s huge numbers and relative wealth are expected to fuel soaring demand for <mark class=\"voc\">evermore</mark> luxurious senior <mark class=\"voc\">digs</mark>.",
+      "zh": "庞大的婴儿潮一代，看样子会把这个趋势再放大一号。最年长的那批今年满八十，最年轻的也已逼近退休的门槛。他们多数是中产，常常得把存款抻着花，先顾基本开销，而不是去指望一个金光闪闪的晚年。话虽如此，这一代人庞大的数量和相对厚实的家底，预计还是会给越来越豪华的养老居所再添一把柴。只不过，是“窝”的那种豪华。",
+      "notes": [
+        {
+          "w": "supersize",
+          "ipa": "/ˈsuːpərsaɪz/",
+          "pos": "v.",
+          "en": "supersize (v.) means to make something much larger, especially a portion of food",
+          "zh": "\"加大一号\"（super- 超过+ size 尺寸），商业语境核心义为加码放大（带快餐味）",
+          "ctx": "",
+          "ex1": "A generation this large promises to supersize the trend. 这么庞大的一代人，看样子会把这个趋势再放大一号。",
+          "ex2": "The chain stopped supersizing its meals in 2004. 这家连锁店2004 年取消了套餐加大。"
+        },
+        {
+          "w": "stretch",
+          "ipa": "/stretʃ/",
+          "pos": "v.",
+          "en": "stretch (v.) means to make something last longer or cover more than it naturally would, especially money",
+          "zh": "\"把……拉长\"（古英语streccan），财务语境核心义为抻着用、撑着使",
+          "ctx": "stretch savings 的画面是一根橡皮筋——本来只够这么长，硬拉着让它覆盖更多月份。这个词组在美国养老语境里几乎是固定说法（make ends meet 是\"勉强收支相抵\"，stretch 更强调\"把有限的东西摊薄\"）。作者加了一个often：不是所有人都这样，但常常这样。这一句还是他对标题的第一次自我修正——标题说everyone，这里说most are middle class。全篇的诚实，从这一句开始",
+          "ex1": "Most are middle class, trying to stretch savings to meet basic needs. 大多数其实是中产，攥着存款抻着用，只够应付基本开支。",
+          "ex2": "They stretched the budget by skipping holidays that year. 那一年他们不出门旅行，把预算抻着用。"
+        },
+        {
+          "w": "opulent",
+          "ipa": "/ˈɑːpjələnt/",
+          "pos": "adj.",
+          "en": "opulent (adj.) means expensive, luxurious and showing great wealth",
+          "zh": "\"财源滚滚的\"（拉丁语opulentus，ops 财富、资源——同根有opus 作品、 operate 运作、cooperate），财富语境核心义为奢华的、铺张的",
+          "ctx": "比luxurious 更\"看得见钱\"——luxurious 说的是感受，opulent 说的是摆出来的排场。同义词按\"炫\"的程度排一排：comfortable → affluent 富裕的→ lavish 大手笔的→ sumptuous 极尽丰盛的→ opulent 金碧辉煌的。作者用它修饰an opulent retirement，语气已经有点不以为然",
+          "ex1": "Most are not planning an opulent retirement.大多数人并没有打算过一个金碧辉煌的晚年。",
+          "ex2": "The lobby is opulent, all marble and gold leaf.大堂金碧辉煌，全是大理石和贴金。"
+        },
+        {
+          "w": "evermore",
+          "ipa": "/ˌevərˈmɔːr/",
+          "pos": "adj.（限定词用法）",
+          "en": "evermore (adj. & adv.) means increasingly, more and more, for all future time",
+          "zh": "\"永远更多\"（ever 始终+ more 更多），文学语境核心义为越来越……（书面语）",
+          "ctx": "",
+          "ex1": "Demand for evermore luxurious senior housing keeps rising. 对越来越豪华的养老住宅的需求持续上升。",
+          "ex2": "The industry faces ever-tighter rules on staffing. 这个行业面临越来越紧的人员配置规定。"
+        },
+        {
+          "w": "digs",
+          "ipa": "/dɪɡz/",
+          "pos": "n.（复数口语）",
+          "en": "digs (n.) means a place to live, especially a rented room or lodgings",
+          "zh": "\"挖出来的地方\"（dig 挖→ diggings 矿区、住处），口语语境核心义为住处、窝",
+          "ctx": "全段的包袱。前半句还是opulent（拉丁词根、正式、看得出有钱），后半句突然换成digs——一个演员行话里的口语词，相当于中文的\"我那窝\"。而且它正好落在句尾，英文句尾是重音落点。所以evermore luxurious senior digs 的真正意思不在\"越来越豪华\"，在那声笑。顺带说：digs 也常被人说成来自澳洲淘金热，其实最早的书面记录是1838 年一个美国作家，缩写形式首次出现在1893 年英国《The Stage》——一份给演员看的行业报",
+          "ex1": "Demand keeps rising for ever more luxurious senior digs. 对越来越豪华的养老\"窝\"的需求一路上涨。",
+          "ex2": "He found cheap digs near the theatre and stayed for years. 他在剧院附近找了个便宜的住处，一住就是几年。"
+        }
+      ]
+    },
+    {
+      "en_html": "The <mark class=\"voc\">cost of admission</mark> is <mark class=\"voc\">steep</mark>. Monthly rates at ultraluxury senior-housing facilities in cities like New York and San Francisco start around $14,000 and can climb above $25,000, compared with the national <mark class=\"voc\">median</mark> of $6,600 for assisted living. But many of America’s seniors with <mark class=\"voc\">deep pockets</mark> have little interest in fading away quietly, and the housing industry is scrambling to meet their needs. After a <mark class=\"voc\">devastating</mark> pandemic that emptied rooms and <mark class=\"voc\">drove up</mark> costs, profits are <mark class=\"voc\">rebounding</mark> as demand from aging Americans <mark class=\"voc\">accelerates</mark>.",
+      "zh": "进这道门的价钱很陡。纽约、旧金山这类城市的超豪华养老机构，月费一万四千美元左右起步，高的能爬到两万五以上；而全美辅助养老的中位数，是六千六。但美国有很多口袋极深的老人，并不打算悄无声息地淡出。整个养老地产行业，正手忙脚乱地抢着接住他们。在经历了一场把房间清空、把成本推高的毁灭性疫情之后，随着美国老年人的需求加速释放，利润正在弹回来。",
+      "notes": [
+        {
+          "w": "cost of admission",
+          "ipa": "/ədˈmɪʃn/",
+          "pos": "n. phrase",
+          "en": "the cost of admission (n. phrase) means the price you must pay to be allowed in; admission also means the act of admitting that something is true",
+          "zh": "\"准许进入\"（ad- 向+ mittere 送→ admit 放进来），两义同源：放人进来／把事实放进来（承认）",
+          "ctx": "",
+          "ex1": "The cost of admission is steep: from $14,000 a month. 进这道门的价钱很陡：每月一万四千美元起。",
+          "ex2": "Admission is free for residents of the city. 本市居民免费入场。"
+        },
+        {
+          "w": "steep",
+          "ipa": "/stiːp/",
+          "pos": "adj.",
+          "en": "steep (adj.) means rising or falling sharply; of a price, it means very high, often unreasonably so",
+          "zh": "\"陡的\"（古英语steap 高而陡），价格语境核心义为高得吓人、贵得离谱（本文特指：它的核心不是\"贵\"，是\"斜率\"。你站在山脚下抬头看，脖子要往后仰，腿先软一下——这才是steep。所以它形容价格时不是中性的expensive，是\"贵得你得仰头看，还爬不上去\"。而且它什么\"陡然\"都能形容：a steep decline 急剧下跌、a steep learning curve 陡峭的学习曲线（以后想说一件事难上手，别用very difficult，用这个）。再留意一处呼应：上一句steep，下一句动词是climb，作者一路没换山）",
+          "ctx": "",
+          "ex1": "The cost of admission is steep.进门的价格高得吓人。",
+          "ex2": "The class has a steep learning curve, but it pays off.这门课上手很陡，但值得。"
+        },
+        {
+          "w": "median",
+          "ipa": "/ˈmiːdiən/",
+          "pos": "n. & adj.",
+          "en": "median (n. & adj.) means the middle value in a set of numbers arranged in order",
+          "zh": "\"中间的\"（拉丁语medianus，medius 中间——同根有medium、mediate、 Mediterranean\"被陆地围在中间的海\"），统计语境核心义为中位数",
+          "ctx": "",
+          "ex1": "The national median for assisted living is $6,600 a month. 全美辅助照护的月费中位数是六千六百美元。",
+          "ex2": "Median pay at the firm is well below the industry average. 这家公司的薪酬中位数远低于行业平均。"
+        },
+        {
+          "w": "deep pockets",
+          "ipa": "/diːp ˈpɑːkɪts/",
+          "pos": "n. phrase",
+          "en": "deep pockets (n. phrase) means a person or organisation with a lot of money, or the financial resources to pay for something",
+          "zh": "\"口袋很深\"（deep 深+ pockets 口袋），财富语境核心义为财大气粗、有钱的主",
+          "ctx": "口袋深，所以掏得出——这个意象比rich 具体得多。它在法律语境里还有一层：deep pockets 指\"赔得起的那一方\"，所以打官司时大家专挑有钱的告。同族说法： have deep pockets、an unwillingness to dig into one's pockets（舍不得掏钱）",
+          "ex1": "Many seniors with deep pockets have no interest in fading away quietly. 很多口袋很深的老人，并不想悄无声息地退场。",
+          "ex2": "Plaintiffs usually go after the defendant with the deepest pockets. 原告通常会盯上赔得起钱的那一方。"
+        },
+        {
+          "w": "devastating",
+          "ipa": "/ˈdevəsteɪtɪŋ/",
+          "pos": "adj.",
+          "en": "devastating (adj.) means causing great damage or destruction; it also means extremely shocking or upsetting",
+          "zh": "\"夷为平地\"（de- 彻底+ vastare 使荒芜← vastus 空的——同根有vast 广阔的、 waste 荒废），灾害语境核心义为毁灭性的",
+          "ctx": "这个词不讲，你就不知道为什么作者非要在这儿插一句\"疫情\"。2020 年3 月到2022 年1 月，不到两年，美国养老机构里死了二十多万人，约占全美新冠死亡的四分之一；2020 年一年，养老院住户少了23.9 万，是直接死于新冠人数的近三倍——大部分是被接走了，或者不敢来了。所以后面那个emptied rooms 不是形容词，是事实：房间真空了",
+          "ex1": "After a devastating pandemic that emptied rooms, profits are rebounding. 经历了一场把房间都清空的毁灭性疫情之后，利润正在回升。",
+          "ex2": "The flood was devastating for the farmers downstream. 这场洪水对下游的农户是毁灭性的。"
+        },
+        {
+          "w": "drive up",
+          "ipa": "/draɪv ʌp/",
+          "pos": "phrasal v.",
+          "en": "drive up (phrasal v.) means to cause something to rise",
+          "zh": "\"往上赶\"（drive 驱赶+ up 向上），经济语境核心义为推高",
+          "ctx": "",
+          "ex1": "The pandemic emptied rooms and drove up costs. 疫情清空了房间，也推高了成本。",
+          "ex2": "Speculation drove up the price of copper.投机把铜价推了上去。"
+        },
+        {
+          "w": "rebound",
+          "ipa": "/rɪˈbaʊnd/",
+          "pos": "v.",
+          "en": "rebound (v.) means to recover in value or level after a fall",
+          "zh": "\"弹回来\"（re- 回+ 古法语bondir 跳、弹——bound 的\"跳跃\"旧义同源），财经语境核心义为反弹、回升",
+          "ctx": "它来自球撞到板上弹回来那个动作——所以比recover（恢复）多一层力道：跌下去，撞到底，弹起来。这也是篮球\"篮板球\"叫rebound 的原因。财经报道里它是固定词：profits rebounded、shares rebounded sharply、a rebound in demand",
+          "ex1": "Profits are rebounding as demand accelerates.随着需求加速，利润正在回升。",
+          "ex2": "The shares rebounded 8 per cent after the announcement.消息公布后股价反弹了百分之八。"
+        },
+        {
+          "w": "accelerate",
+          "ipa": "/əkˈseləreɪt/",
+          "pos": "v.",
+          "en": "accelerate (v.) means to go faster or to make something happen faster",
+          "zh": "\"加上速度\"（ac- 向+ celer 快——拉丁语celer 迅速的，同根有celerity 敏捷），语境核心义为加速",
+          "ctx": "词根celer 只剩在几个书面词里了，但一旦认出来就是一串。它还解释了一个日常现象：accelerator 油门，就是\"让它更快\"的那个踏板。demand from aging Americans accelerates——需求不是在\"增长\"，是在\"提速\"",
+          "ex1": "Demand accelerated sharply once the new wing opened.新楼一开，需求立刻提速。",
+          "ex2": "The government wants to accelerate the shift to electric cars.政府想加快向电动车转型。"
+        }
+      ]
+    },
+    {
+      "en_html": "Generating the income to pay for this high-end senior living often means selling a home an elder once hoped to <mark class=\"voc\">pass on</mark> to children or grandchildren. “A lot of the second generation see the house as a <mark class=\"voc\">surefire</mark> <mark class=\"voc\">inheritance</mark>,” said Patrick Marcinko, a financial adviser at Bogart Wealth in Northern Virginia. “But Mom and Dad may have already <mark class=\"voc\">set</mark> that aside in their mind, as that’s going to pay for our long-term care.”",
+      "zh": "要撑起这种高端养老的开销，多半只能卖掉一套房子。那套房子，老人原本是想留给儿女、留给孙辈的。“在不少子女眼里，这套房就是板上钉钉的遗产，”北弗吉尼亚BogartWealth的理财顾问帕特里克·马辛科说，“但爸妈心里，可能早就把这笔钱划到别处去了——那是留着给我们自己付护理费的。”",
+      "notes": [
+        {
+          "w": "pass on",
+          "ipa": "/pæs ɒn/",
+          "pos": "phrasal v.",
+          "en": "pass on (phrasal v.) means to give something to someone else, especially after your death; it is also a polite way of saying someone has died",
+          "zh": "\"传过去\"（pass 经过+ on 向前），继承语境核心义为传给（下一代）／（委婉）去世",
+          "ctx": "",
+          "ex1": "A home an elder once hoped to pass on to children. 一套老人曾希望能传给儿女的房子。",
+          "ex2": "She passed the business on to her daughter. 她把生意交给了女儿。"
+        },
+        {
+          "w": "surefire",
+          "ipa": "/ˈʃʊrfaɪər/",
+          "pos": "adj.",
+          "en": "surefire (adj.) means certain to succeed or happen",
+          "zh": "\"枪一定打得响\"（sure 稳+ fire 开火；1817 年匹兹堡报纸的悬赏告示里已有guns of sure fire，1833 年起专指枪械），口语语境核心义为万无一失的、板上钉钉的",
+          "ctx": "为什么\"打得响\"值得造一个词？因为那个年代的燧发枪经常打不响，战场上一半的伤亡不是敌人造成的，是枪哑火。所以surefire 的词根里就带着一个前提：这件事本来是有可能不响的。它的反义词你今天还在用——misfire。子女觉得遗产是surefire，可这个词本身就是从\"枪可能打不响\"里长出来的",
+          "ex1": "A lot of the second generation see the house as a surefire inheritance. 很多子女把房子看成板上钉钉的遗产。",
+          "ex2": "There is no surefire way to predict the market.没有万无一失的办法能预测市场。"
+        },
+        {
+          "w": "inheritance",
+          "ipa": "/ɪnˈherɪtəns/",
+          "pos": "n.",
+          "en": "inheritance (n.) means money, property or qualities received from someone who has died or from earlier generations",
+          "zh": "\"被指定为继承人\"（in- 使+ heres 继承人→ heir 继承人、heredity 遗传），法律语境核心义为遗产",
+          "ctx": "跟heritage 分清——inheritance 是钱和房子（能分割、能变现）， heritage 是文脉与传承（不能分，也不能卖）。中文里都叫\"遗产\"，所以最容易混。文章这里说的是前者：一笔能变成月费的现金",
+          "ex1": "They see the flat as a surefire inheritance.他们把这套房子看成板上钉钉的遗产。",
+          "ex2": "She used her inheritance to pay off the mortgage.她用继承来的钱还清了房贷。"
+        },
+        {
+          "w": "set aside",
+          "ipa": "/set əˈsaɪd/",
+          "pos": "phrasal v.",
+          "en": "set aside (phrasal v.) means to keep something for a particular purpose; it also means to ignore or cancel something temporarily",
+          "zh": "\"放到一边\"（set 放+ aside 在一旁），理财语境核心义为预留出来（另有安排）",
+          "ctx": "全篇最容易听错的一句。set that aside 不是\"放在一边不管\"，是\"已经划分出去了\"——父母心里早就把这笔钱划给自己的长期护理。而紧接着的that's going to pay for 里的那个that，指的是同一笔钱、同一个房子，收款人却换了。一个留，一个付；同一个房子，两种命运",
+          "ex1": "Mom and Dad may have already set that aside for their own care. 可爸妈心里可能早就把这笔钱划出来，付自己的护理费了。",
+          "ex2": "They set aside a sum every month for repairs.他们每月留出一笔钱做维修。"
+        }
+      ]
+    },
+    {
+      "en_html": "<mark class=\"voc\">Hashing out</mark> how to prepare for those future care expenses is often a <mark class=\"voc\">multigenerational</mark> process. Peter Kosanke Jr., himself a financial planner focusing on physicians, said he and his sister had considered ways to <mark class=\"voc\">hold on to</mark> the family home. But they ultimately decided that selling would create a vital <mark class=\"voc\">nest egg</mark> for their parents’ future care. The Kosankes sold the house near the <mark class=\"voc\">market peak</mark> in 2022.",
+      "zh": "要把“将来这些护理费怎么办”掰扯清楚，往往是一家几代人的事。小彼得·科桑基——他本人就是一位专做医生客户的理财规划师——说他和姐姐想过各种办法，想把老宅保住。但他们最终还是决定，把它卖掉，才能给父母往后的护理攒下一笔保命的老本。科桑基一家，在2022年房价接近顶部的时候，把房子卖了。",
+      "notes": [
+        {
+          "w": "hash out",
+          "ipa": "/hæʃ aʊt/",
+          "pos": "phrasal v.",
+          "en": "hash out (phrasal v.) means to discuss something thoroughly in order to reach an agreement",
+          "zh": "\"剁碎了谈\"（hash 剁碎← 法语hache 斧头→ hacher 砍——hash browns 薯饼就是这个hash），谈判语境核心义为反复掰扯清楚",
+          "ctx": "",
+          "ex1": "The family spent months hashing out who would pay for what. 一家人花了好几个月，才把谁付哪一笔掰扯清楚。",
+          "ex2": "The two sides hashed out an agreement over the weekend. 双方在周末把协议细节谈定了。"
+        },
+        {
+          "w": "multigenerational",
+          "ipa": "/ˌmʌltiˈdʒenəˈreɪʃənl/",
+          "pos": "adj.",
+          "en": "multigenerational (adj.) means involving or consisting of several generations of a family",
+          "zh": "\"多代的\"（multi- 多+ generation 代← generare 生育），家庭语境核心义为跨代的、几代同堂的",
+          "ctx": "美国现在有近六千万人（约18%）住在多代同堂的家庭里，是有记录以来的最高比例——所以对美国是\"回潮\"，对中国是\"常态\"。作者用 process（过程）而不是meeting（会议），也在说这件事：它不是坐下来开个会就完了，是拖着、反复、耗上几年",
+          "ex1": "Working out how to prepare for those costs is often a multigenerational process.把将来这笔钱怎么备好，往往是一家几代人一起磨的过程。",
+          "ex2": "Multigenerational households are at a record high in America. 美国的多代同堂家庭比例创下历史新高。"
+        },
+        {
+          "w": "hold on to",
+          "ipa": "/hoʊld ɑːn tə/",
+          "pos": "phrasal v.",
+          "en": "hold on to (phrasal v.) means to keep something rather than give it away or lose it",
+          "zh": "\"抓住不放\"（hold 握+ on 在上+ to 朝向），语境核心义为保住、留住",
+          "ctx": "别跟hold on 混——hold on 是\"等一下\"（打电话时）或\"坚持住\"，加上to 才是\"抓住某个东西不放\"。ways to hold on to the family home：不是\"拥有\"，是\"想办法别让它走\"。中文的\"保住\"最准，因为里面有一层使劲",
+          "ex1": "They considered ways to hold on to the family home. 他们想过各种办法，想把老宅保住。",
+          "ex2": "Hold on to the receipt in case you need a refund. 收好小票，万一要退货。"
+        },
+        {
+          "w": "nest egg",
+          "ipa": "/nest eɡ/",
+          "pos": "n. phrase",
+          "en": "nest egg (n. phrase) means an amount of money saved for the future, especially for retirement",
+          "zh": "\"放在窝里的那颗蛋\"（nest 巢+ egg 蛋；十四世纪已有nest ei 的写法，1700 年前后开始指积蓄），理财语境核心义为养老本、储备金",
+          "ctx": "养鸡的人有个老办法——在鸡窝里放一个蛋，真的也行，瓷的、石膏的也行。母鸡看见了，会以为这个窝已经在用、已经有蛋，就愿意在这个窝里下，不乱跑。词典给它的释义我特别喜欢：something laid up as the beginning of a continued growth——为了往后能不断增长，先存下的一点东西。说的不是一个数额，是一个开头。顺手一串： seed money 种子资金、cash cow 现金牛、golden goose 下金蛋的鹅、fatten the pig 养肥了再卖——英语谈钱，谈的全是养殖业",
+          "ex1": "Selling the house would create a vital nest egg for their parents. 卖掉房子，能给父母攒下一笔关键的养老本。",
+          "ex2": "They built a nest egg over thirty years of saving.他们靠三十年储蓄攒下一笔养老钱。"
+        },
+        {
+          "w": "market peak",
+          "ipa": "/piːk/",
+          "pos": "n. phrase",
+          "en": "market peak (n. phrase) means the highest point a market reaches before it falls",
+          "zh": "“山顶”（peak 山峰、尖顶），财经语境核心义为市场顶部、行情最高点",
+          "ctx": "",
+          "ex1": "They sold the house near the market peak in 2022. 他们在2022 年市场接近顶部时卖掉了房子。",
+          "ex2": "Demand peaks in the week before the holiday.节前那一周需求达到顶峰。"
+        }
+      ]
+    },
+    {
+      "en_html": "The elder Kosanke, whose wife has since died, pays about $5,000 a month for his one-bedroom apartment in an <mark class=\"voc\">independent</mark>-living community. In the future, if he requires <mark class=\"voc\">assisted living</mark>, that might add another $2,000 or more in expenses. The funds from the home sale would come as a <mark class=\"voc\">relief</mark> in that case, the younger Kosanke said. The financial pressures facing families like the Kosankes stand <mark class=\"voc\">in contrast to</mark> the opportunities developers see in serving the nation’s wealthiest retirees. “If you can build an extremely high-end product, you can charge significantly higher rents,” Stroyeck said.",
+      "zh": "老科桑基住在一家独立生活社区，一间一居室，每月付大约五千美元。他太太已经在那之后过世了。将来如果他需要辅助生活照护，那可能还要再加两千甚至更多的开销。真到那一步，卖房那笔钱会让他松一口气，小科桑基说。像科桑基这样的家庭所面对的财务压力，与开发商在服务全国最富的那批退休者时所看到的机会，形成了对照。“只要你能盖出极高端的产品，你就能把租金收得高得多，”斯特罗耶克说。",
+      "notes": [
+        {
+          "w": "independent living",
+          "ipa": "/ˌɪndɪˈpendənt ˈlɪvɪŋ/",
+          "pos": "n. phrase",
+          "en": "independent living (n. phrase) means housing for older people who can still look after themselves, with meals and activities but no daily personal care",
+          "zh": "\"独立生活\"（in- 不+ dependere 悬挂、依附→ depend 依赖），美国养老体系核心义为自理型老年公寓（本文特指：这是三档里的第一档：independent living 能自理→ assisted living 需要日常协助→ nursing home 二十四小时护理（还有一档 memory care 认知症照护）。关键区别不在房型，在执照：独立生活社区在美国不算照护机构，不需要照护执照，受房东—租客法管——你签的是租约，身份是租客。所以它便宜，也所以它出了事，管它的不是卫生部门） ・He pays about $5,000 a month for a one-bedroom in an independent-living community.他住自理型社区的一居室，每月付大约五千美元。 ・Independent living suits people who need company, not care. 自理型公寓适合那些需要陪伴、但不需要照护的人",
+          "ctx": "",
+          "ex1": "He pays about $5,000 a month for a one-bedroom in an independent-living community.他住自理型社区的一居室，每月付大约五千美元。",
+          "ex2": "Independent living suits people who need company, not care. 自理型公寓适合那些需要陪伴、但不需要照护的人。"
+        },
+        {
+          "w": "assisted living",
+          "ipa": "/əˈsɪstɪd ˈlɪvɪŋ/",
+          "pos": "n. phrase",
+          "en": "assisted living (n. phrase) means housing for older people who need help with daily activities such as washing, dressing or taking medicine",
+          "zh": "\"有人协助的生活\"（assist 协助← ad- 向+ sistere 站——\"站到你旁边\"），美国养老体系核心义为辅助照护型养老（本文特指：这一档要拿州执照、要接受检查、要报事故。所以原文那句\"将来如果需要辅助照护，每月再加两千以上\"，买的不是更好的房间，是跨过一道执照门槛——那两千块换来的是有人帮你洗澡、穿衣、扶你上厕所。行业里这些服务是明码分层的：一级加六百、二级加一千五、三级加两千七，用药管理还单收五百五。所以原文的$2,000 or more，那个or more 是真的会往上走） ・If he needs assisted living, that might add $2,000 or more a month. 如果将来需要辅助照护，每月可能还要再加两千以上",
+          "ctx": "",
+          "ex1": "If he needs assisted living, that might add $2,000 or more a month. 如果将来需要辅助照护，每月可能还要再加两千以上。",
+          "ex2": ""
+        },
+        {
+          "w": "relief",
+          "ipa": "/rɪˈliːf/",
+          "pos": "n.",
+          "en": "relief (n.) means the feeling of comfort when a worry or pain stops; it also means help given to people in need",
+          "zh": "\"把重担抬起来\"（拉丁语relevare， re- 加强+ levare 举起← levis 轻——同根有lever 杠杆、elevate 提升、alleviate 缓解），语境核心义为宽慰、如释重负",
+          "ctx": "一个动作，五个面孔。把重担从肩上抬起来，是\"减轻\"；把图案从平面抬起来，是\"浮雕\"（bas-relief 低浮雕）；把人从困境里抬起来，是\"救济\"（relief funds 救济金、disaster relief 灾后救援）；把地势抬起来，是地形图（relief map）；棒球里先发撑不住了、上来接手的那个人，叫relief pitcher——中文叫\"救援投手\"，因为他把那个人背的锅抬走了。还有一条：relevant 同源，中世纪拉丁语里它的意思是\"能帮上忙、能扶你一把的\"，所以this is not relevant 的本义是\"这个帮不上忙\"",
+          "ex1": "The funds from the home sale would come as a relief.卖房那笔钱，到那时候就是一口气。",
+          "ex2": "To her relief, the tests came back clear.让她松一口气的是，检查结果没问题。"
+        },
+        {
+          "w": "in contrast to",
+          "ipa": "/ˈkɑːntræst/",
+          "pos": "prep. phrase",
+          "en": "in contrast to means used to compare two things and show how clearly they differ",
+          "zh": "“站在对面”（contra- 相反+ stare 站→ contrast 对比），语境核心义为与……形成对照",
+          "ctx": "",
+          "ex1": "Their pressures stand in contrast to the opportunities developers see. 他们承受的压力，与开发商看到的机会形成鲜明对照。",
+          "ex2": "In contrast to last year, sales rose in every region.与去年不同，今年各地区的销售都在增长。"
+        }
+      ]
+    },
+    {
+      "en_html": "That began to change about <mark class=\"voc\">on</mark>e decade ago when developers introduced <mark class=\"voc\">a breed of</mark> ultraluxury senior living to some of the country’s wealthiest urban neighborhoods. Over at Sunrise, residents dine like <mark class=\"voc\">gourmands</mark>. They can enjoy <mark class=\"voc\">clambakes</mark> and weekend <mark class=\"voc\">brunches</mark> on terraces. Daily offerings include <mark class=\"voc\">the catch of the day</mark>, Parmesan truffle fries and Kobe beef burgers. This assisted-living community also has a registered nurse on duty or on-call 24 hours and a <mark class=\"voc\">geriatrician</mark> that visits three days a week. Residents can receive blood tests and <mark class=\"voc\">sonograms</mark> without leaving the building.",
+      "zh": "这种局面，大约在十年前开始改变。那时候，开发商把一种超豪华的养老居住方式，引进了国内一些最富的城市街区。回到Sunrise那边，住户们吃得像个老饕。他们能吃到海滩上蒸出来的蛤蜊宴，能在露台上吃周末早午餐。每日供应的菜里有当日鲜鱼、帕玛森松露薯条，还有神户牛肉汉堡。这家辅助生活社区还配有注册护士，24小时在岗或待命；另有一位老年科医生，每周来三次。住户不用走出这栋楼，就能验血、能做超声。",
+      "notes": [
+        {
+          "w": "on call",
+          "ipa": "/ɑːn kɔːl/",
+          "pos": "phrase",
+          "en": "on call (phrase) means available to work or respond if needed, often outside normal hours",
+          "zh": "\"随叫随到\"（on 处于+ call 召唤），医疗与值班语境核心义为待命、备班（人不在现场）",
+          "ctx": "",
+          "ex1": "There is a registered nurse on duty or on-call 24 hours. 楼里二十四小时有注册护士值班或待命。",
+          "ex2": "She is on call this weekend and cannot leave the city.她这个周末备班，不能离开本市。"
+        },
+        {
+          "w": "a breed of",
+          "ipa": "/briːd/",
+          "pos": "n.",
+          "en": "a breed of (n.) means a particular type or kind of something, originally of animals",
+          "zh": "\"（牲畜的）品种\"（古英语brēdan 孵化、孕育——breed 既是动词\"繁殖\"，也是名词\"品种\"），语境核心义为一类、一种（带\"养出来的\"味道）",
+          "ctx": "",
+          "ex1": "Developers introduced a breed of ultraluxury senior living. 开发商推出了一类超豪华的养老住宅。",
+          "ex2": "She is a rare breed: a banker who reads poetry. 她是个稀有品种：一个读诗的银行家。"
+        },
+        {
+          "w": "gourmand",
+          "ipa": "/ɡʊrˈmɑːnd/",
+          "pos": "n.",
+          "en": "gourmand (n.) means a person who enjoys eating and often eats too much",
+          "zh": "\"贪吃的人\"（十五世纪末进入英语，古法语gourmant 饕客），饮食语境核心义为好吃嘴、能吃会吃的人",
+          "ctx": "作者写dine like gourmands，是故意的。换成gourmet 是\"细细品鉴\"，太装；用gourmand 是\"吃得香、吃得不客气\"，有一点点损，也有一点点可爱——像老人夹起第三块红烧肉被孙子看见。1898 年一本英国典故词典把两个词分得特别干净：gourmand 看量，gourmet 看质",
+          "ex1": "Residents dine like gourmands, on clambakes and truffle fries. 住户们吃得毫不客气：蒸海鲜、松露薯条。",
+          "ex2": "He is a gourmand rather than a gourmet: quantity over refinement. 他是好吃嘴而不是美食家：看重分量，不讲究精细。"
+        },
+        {
+          "w": "clambake",
+          "ipa": "/ˈklæmbeɪk/",
+          "pos": "n.",
+          "en": "clambake (n.) means a social gathering on a beach where seafood is cooked outdoors, traditionally over heated stones and seaweed",
+          "zh": "\"烤蛤蜊的聚会\"（clam 蛤蜊+ bake 烘烤），美国地域文化核心义为海滩蒸海鲜宴",
+          "ctx": "",
+          "ex1": "They can enjoy clambakes on the terrace at weekends. 周末他们可以在露台上吃海滩式蒸海鲜。",
+          "ex2": "The club holds a clambake every August. 这家俱乐部每年八月办一次蒸海鲜宴。"
+        },
+        {
+          "w": "brunch",
+          "ipa": "/brʌntʃ/",
+          "pos": "n.",
+          "en": "brunch (n.) means a late morning meal that combines breakfast and lunch",
+          "zh": "\"早午餐\"（breakfast + lunch 各取一段拼成的混成词，1895 年英国作家Guy Beringer 在《Hunter's Weekly》发文《Brunch: A Plea》推广），饮食语境核心义为早午餐",
+          "ctx": "",
+          "ex1": "They enjoy weekend brunches on the terraces. 周末他们会在露台上吃早午餐。",
+          "ex2": "Sunday brunch here is booked a month ahead. 这里周日的早午餐要提前一个月订。"
+        },
+        {
+          "w": "the catch of the day",
+          "ipa": "/kætʃ/",
+          "pos": "n. phrase",
+          "en": "the catch of the day (n. phrase) means the fish that has been caught that day and is served fresh in a restaurant",
+          "zh": "\"当天捕到的东西\"（catch 抓、捕→ 捕获量），餐饮语境核心义为当日鲜鱼",
+          "ctx": "这是西餐菜单上的固定说法，重点不在\"鱼\"，在\"今天\"——它承诺的是新鲜，卖的是时效。作者把它和松露薯条、神户汉堡并排写，是在说明一件事：这张菜单不是养老院的菜单，是酒店的菜单。而catch 这个词本身也有\"陷阱\"的意思（a catch 是\"暗藏的条件\"），That's the catch 就是\"问题就出在这儿\"",
+          "ex1": "Daily offerings include the catch of the day and truffle fries. 每日供应包括当日鲜鱼和松露薯条。",
+          "ex2": "The menu lists the catch of the day on a blackboard. 当天的鲜鱼写在黑板上。"
+        },
+        {
+          "w": "geriatrician",
+          "ipa": "/ˌdʒeriəˈtrɪʃn/",
+          "pos": "n.",
+          "en": "a geriatrician (n.) is a doctor who specialises in the health of older people",
+          "zh": "\"治老人病的医生\"（希腊语geras 老年+ iatrikos 医术），医学语境核心义为老年科医生",
+          "ctx": "",
+          "ex1": "A geriatrician visits three days a week. 一位老年科医生每周来三次。",
+          "ex2": "Geriatrics only became a recognised specialty after the war. 老年医学要到战后才成为被承认的专科。"
+        },
+        {
+          "w": "sonogram",
+          "ipa": "/ˈsɑːnəɡræm/",
+          "pos": "n.",
+          "en": "sonogram (n.) means an image made by ultrasound, showing structures inside the body",
+          "zh": "\"声音画出来的图\"（拉丁语sonus 声音+ 希腊语gramma 记录），医学语境核心义为超声影像",
+          "ctx": "",
+          "ex1": "Residents can receive blood tests and sonograms without leaving the building. 住户不用出楼就能验血、做超声。",
+          "ex2": "The doctor ordered a sonogram of her abdomen. 医生让她做腹部超声。"
+        }
+      ]
+    },
+    {
+      "en_html": "Another Sunrise resident, Fleischman, lived for decades in a spacious apartment at one of Manhattan’s most <mark class=\"voc\">prestigious</mark> addresses. Fleischman considers herself <mark class=\"voc\">fortunate</mark> that her family can <mark class=\"voc\">afford</mark> Sunrise. But that doesn’t mean she’s <mark class=\"voc\">indifferent</mark> to the price. “I wish that they won’t keep raising rates,” she said.",
+      "zh": "另一位Sunrise的住户Fleischman，几十年来一直住在曼哈顿一处最有名望的地址上的一套宽敞公寓里。Fleischman觉得自己很幸运，因为家里付得起Sunrise。但这并不意味着她对价钱无动于衷。“我希望他们别再涨了，”她说。",
+      "notes": [
+        {
+          "w": "prestigious",
+          "ipa": "/preˈstɪdʒəs/",
+          "pos": "adj.",
+          "en": "prestigious (adj.) means admired and respected because of success, wealth or importance",
+          "zh": "\"障眼法、耍戏法的\"（拉丁语praestigiae 杂耍艺人的把戏← praestringere，prae- 在前+ stringere 绑——把眼睛蒙住、让你眼花），语境核心义为有声望的、显赫的",
+          "ctx": "",
+          "ex1": "The address is prestigious, and the board interviews every buyer. 这个地段很显赫，而且住户董事会要对每位买家面试。",
+          "ex2": "The prize is prestigious but carries no cash. 这个奖很有声望，但没有奖金。"
+        },
+        {
+          "w": "fortunate",
+          "ipa": "/ˈfɔːrtʃənət/",
+          "pos": "adj.",
+          "en": "fortunate (adj.) means lucky",
+          "zh": "\"被命运照顾的\"（拉丁语fortuna 命运、运气——同根有fortune 财富、 fortunate、fortunately），语境核心义为幸运的",
+          "ctx": "这个词里藏着英语的一个巧合：fortune 既是\"命运\"，也是\"财富\"。所以 fortunate 的底层意思是\"命好\"，而不是\"努力\"。她用的是fortunate that her family can afford it——不是proud，不是grateful，是\"运气好\"。一个102 岁的老人，把自己住得起这栋楼归结为运气",
+          "ex1": "She considers herself fortunate that her family can afford it. 她觉得自己运气好，家里付得起。",
+          "ex2": "We were fortunate to get the last two seats. 我们运气好，抢到了最后两个座位。"
+        },
+        {
+          "w": "afford",
+          "ipa": "/əˈfɔːrd/",
+          "pos": "v.",
+          "en": "afford (v.) means to have enough money or time for something; it can also mean to bear the cost of something without damage",
+          "zh": "\"推进、办成\"（古英语geforthian，与forth 向前同源），语境核心义为付得起、承担得起",
+          "ctx": "",
+          "ex1": "Her family can afford Sunrise, and she knows it. 她家里付得起这家养老社区，这一点她很清楚。",
+          "ex2": "We cannot afford another year of delay. 再拖一年，我们扛不住。"
+        },
+        {
+          "w": "indifferent",
+          "ipa": "/ɪnˈdɪfrənt/",
+          "pos": "adj.",
+          "en": "indifferent (adj.) means not interested in or caring about something; it can also mean neither good nor bad",
+          "zh": "\"看不出区别\"（in- 不+ differre 不同→ differ——\"不区分\"，所以就不在乎），语境核心义为漠不关心的；另一义为平平的",
+          "ctx": "一个词三个意思，全从\"不区分\"来：不在乎（be indifferent to）、平庸（an indifferent performance，一场不痛不痒的演出）、中立（在科学语境里指\"无显著影响\"）。中文的\"无所谓\"最贴——不是\"没有所谓\"，是\"什么对我来说都一样\"",
+          "ex1": "That doesn't mean she's indifferent to the price. 但这不代表她对价格无所谓。",
+          "ex2": "He was indifferent to praise and blame alike. 夸奖和责骂，他都一样无感。"
+        }
+      ]
+    }
+  ],
+  "proper": [
+    {
+      "name": "Sunrise Senior Living",
+      "def": "简要介绍：1981 年由荷兰裔的Paul 与Terry Klaassen 夫妇在美国弗吉尼亚创办，灵感来自荷兰的养老模式——把老人当成\"还想过日子的人\"，而不是\"等床位的人\"。如今在北美运营两百多个社区、员工两万余人，是美国最大的养老运营商之一。<br>本文中的意思：它不是\"阳光养老院\"这种随便起的名字，是品牌。而品牌意味着它可以收溢价——这一点在读到月费一万四的时候，你就能对上账了。"
+    },
+    {
+      "name": "Sunrise at East 56th",
+      "def": "简要介绍：位于曼哈顿中城东56 街139 号，往北三条街就是中央公园。这栋楼2016 年前后开始推进，十七层、约十二万九千平方英尺、一百五十一套，是曼哈顿二十多年来第一栋从零新建的养老社区。按原文价格粗算：一百五十一套、月费一万四起、住九成，一年房费两千四百万美元上下。<br>本文中的意思：作者写\"大约十年前（about one decade ago）开发商把超豪华养老带进最富的城市社区\"，指的就是这栋楼。场景不只是场景，它也是时间戳——你听到的那个价格，是在这个坐标上收的。"
+    },
+    {
+      "name": "Midtown Manhattan",
+      "def": "简要介绍：不是行政区，是曼哈顿岛中间那一段——摩天楼、第五大道、时代广场、中央公园南缘都在这里，是全球地价最贵的地方之一。原文提到的MoMA、林肯中心（茱莉亚学院所在地）都在这个范围内。<br>本文中的意思：它给了全文一个\"贵\"的基准线。所有数字都发生在这块地上，所以\"月费一万四\"不是抽象的高，是\"在这个坐标上的高\"。"
+    },
+    {
+      "name": "Tony Award",
+      "def": "简要介绍：1947 年设立，美国戏剧界的最高奖，颁给百老汇的音乐剧与话剧，地位相当于戏剧界的奥斯卡。名字来自女演员Antoinette Perry 的昵称Tony。<br>本文中的意思：和第1 段的茱莉亚学院一起，构成\"这栋楼的演出阵容\"。作者不写\"有专业演员表演\"，他写\"拿过托尼奖的演员\"——一个奖项名，顶得上一整句形容词。"
+    },
+    {
+      "name": "Juilliard",
+      "def": "简要介绍：位于纽约林肯中心，全球最难考的音乐学院之一，录取率常年是个位数——一千多人报名，最后进来一百多个。它培养出的人数不算多，但拿格莱美、奥斯卡、普利策的比例极高。<br>本文中的意思：这两个专名放在一起，是在给这栋楼定\"规格\"。换算成中国语境：相当于请了国家话剧院的台柱子，到小区活动室给你唱堂会。"
+    },
+    {
+      "name": "MoMA",
+      "def": "简要介绍：1929 年由三位女性推动创办（Abby Aldrich Rockefeller 等），1929 年11月8 日开幕——正好是股灾之后十天。开幕那天全馆藏品只有九件：八张版画，一张素描。今天它是全球最重要的现代艺术收藏地之一。<br>本文中的意思：这位102 岁的老太太，搬进养老院之后做的第一件事，是给同楼老人排班去MoMA 听讲座。对她来说那不是景点，是客厅。一个开幕只有九件作品的美术馆，和一位一百零二岁的女人，作者一句抒情都没写，全靠事实摆着。"
+    },
+    {
+      "name": "401(k)",
+      "def": "简要介绍：名字就是税法里的一个条款编号——1978 年那部税法加进去的第401 条第(k)项，本意只是让高管把奖金先存起来、晚点交税。1980 年福利顾问泰德·本纳（TedBenna）翻到这一条，拿着方案去找客户，费城一家银行和几家保险公司全拒了，他只好拿自己公司做试点。1981 年元旦，人类第一个401(k) 计划在费城郊外上线，没有发布会。四十五年后，美国人放在里面的钱是十万亿美元级；而本纳后来说：\"我造了一个怪物。\"<br>本文中的意思：作者说老人的财富来自\"几十年股市上涨和401(k) 的增长\"。而401(k) 从未被设计成养老金的替代品，却被企业用来干掉了传统养老金——美国私营部门有传统养老金的工人比例从1979 年的38% 掉到13%。风险从公司的资产负债表，搬到了每个普通人的餐桌上。"
+    },
+    {
+      "name": "美联储与消费者财务调查",
+      "def": "简要介绍：美联储每三年做一次的住户财务调查（SCF），是美国研究家庭财富最权威的数据源，涵盖资产、负债、收入与人口特征。2025 年那一轮在2026 年10 月发布。<br>本文中的意思：原文写figures based on the Federal Reserve's Survey of ConsumerFinances，不是according to the Fed——因为\"净资产两百万以上\"这条线是记者自己切的，美联储不公布这个口径。数据是你的，切法是我的，一个介词短语就是一句免责声明。"
+    },
+    {
+      "name": "baby boomer",
+      "def": "简要介绍：指1946 至1964 年出生的美国人，约七千六百万，占全美人口约两成，却握着全美家庭财富的一半以上。1946 年出生340 万，五十年代中期突破400 万。中国也有自己的回声：1963 年出生2934 万人，是建国以来最高的一年。<br>本文中的意思：作者用它解释\"为什么是现在\"——最老的今年八十岁，最年轻的也快退休。而这批人里大多数其实是中产，攥着存款抻着用。这一句是对标题里everyone 的第一次自我修正。"
+    },
+    {
+      "name": "Medicare",
+      "def": "简要介绍：美国面向65 岁以上人群的联邦医保，1965 年设立。它管\"治病\"：住院、门诊、部分药品。但它明文不覆盖长期护理（custodial care）——官方网站上写着Not Covered：洗澡、穿衣、如厕、喂饭这些\"过日子\"的协助，它一分不付；专业护理最多一百天。<br>本文中的意思：这是\"为什么必须卖房\"的制度底座。原文说这笔钱要付long-term care（长期护理），而美国的联邦医保恰恰不付这一块——所以中产家庭只能动房子。不讲这一条，读者会以为这些老人是在追求奢侈。"
+    },
+    {
+      "name": "Medicaid",
+      "def": "简要介绍：美国面向低收入者的医疗补助，由联邦与州共同出资。长期护理的真正大买家是它，但要用它得先\"花光\"（spend down）自己的资产，还要过五年回溯审查（five-yearlook-back），人去世后各州还可以追讨房产（estate recovery）。<br>本文中的意思：这条暗线解释了美国\"房子留给子女\"本来就不自动——一旦走到Medicaid 那一步，房子很可能被用来抵账。所以文中卖房换护理，不是败家，是把主动权拿在自己手里。"
+    },
+    {
+      "name": "美国养老三档",
+      "def": "简要介绍：自理型（independent living）能自己过日子，只需要餐食与活动；辅助型（assisted living）需要日常协助，要拿州执照、接受检查；护理院（nursing home）提供二十四小时护理。此外还有认知症照护（memory care）。价格依次上升：全美独立生活中位数约三千二，辅助照护六千到六千五上下（原文用的是六千六），护理院单间接近一万一。<br>本文中的意思：不会这三档，全篇的价格对比就失效——一万四到两万五、六千六、五千、再加两千，全是站在不同台阶上报的数。而\"加两千\"不是升级房型，是跨过一道执照门槛。"
+    },
+    {
+      "name": "ADL",
+      "def": "简要介绍：Activities of Daily Living，1963 年由Katz 等人提出的评估尺子，六件事：洗澡、穿衣、如厕、转移（上下床、起坐）、进食、控便。至今仍是全球养老与保险业判断\"需要什么级别照护\"的通用标准。<br>本文中的意思：它就是这段话里care 的实际含义。作者写the quality of care is first-rate，这个care 不是\"关心\"，是\"这六件事有没有人帮你做\"。理解了它，你就知道那两千美元买的是什么。"
+    },
+    {
+      "name": "RN / LPN / CNA",
+      "def": "简要介绍：CNA（护理助理）培训几个月即可上岗，做最基础的照护；LPN（执业实务护士）需一年以上培训；RN（注册护士）要两到四年学位、通过全国执照考试并在州里注册，能做医疗判断、能签字。原文特意写registered nurse，是在标级别。<br>本文中的意思：aregistered nurse on duty or on-call 24 hours——不是\"有个护工在\"，是\"有个能签字的人二十四小时在或随时能到\"。这一句是这栋楼的定价理由之一。"
+    },
+    {
+      "name": "Kobe beef",
+      "def": "简要介绍：必须是纯种但马牛、在兵库县出生饲养并屠宰、达到A4 或A5 等级、且有十位数个体编号可查，才算认证神户牛。全球一年通过认证的约六千八百头（2024 财年6,820头），2012 年之前基本不出口美国。而美国不保护Kobe 这个商标，标\"Kobe\"或更狡猾的\"Kobe-style\"都合法。<br>本文中的意思：所以菜单上那三个字，功能是标价，不是描述。你把它和前面的鱼子酱、五星级、posh 放在一起看，就能看出作者的写法：他从不评论，只把符号一个一个摆出来，让你自己数。"
+    },
+    {
+      "name": "Barbara Fleischman",
+      "def": "简要介绍：1924 年生于纽约，与丈夫Lawrence Fleischman（1925–1997，第五大道Kennedy Galleries 董事长）收藏古希腊罗马文物。1996 年夫妇向盖蒂博物馆捐出约三百件藏品，当时估值八千万美元。弗里克的收藏档案里，她担任董事或资助过的机构包括大都会、弗里克、大英博物馆、史密森尼、底特律美术馆、纽约公共图书馆，以及MoMA 和茱莉亚学院。<br>本文中的意思：这一条把全篇缝上了。第1 段在客厅弹琴的茱莉亚音乐家，第3 段她张罗去听讲座的MoMA——都不是她被安排的福利，是她捐赠名单上的机构。她不是被招待的老人，她是那个圈子的金主之一。而这栋楼里最不稀罕这些东西的人，恰恰是最后说\"我希望他们别再涨了\"的那位。"
+    },
+    {
+      "name": "Peter Kosanke Jr. 与the Kosankes",
+      "def": "简要介绍：原文里的三个人名其实是两个人。Peter Kosanke Jr. 是儿子（Jr. 表示与父亲同名），本人是专为医生群体做规划的理财师；the elder Kosanke 是父亲，妻子已去世，住自理型社区一居室，月付约五千；The Kosankes 是一家人的统称（以s 结尾的姓氏加es 变复数，如the Joneses）。<br>本文中的意思：作者用这一家人把\"卖房换护理\"从抽象命题变成了具体账本。而让儿子\"本身就是理财规划师\"这件事，是全段最有人味的地方——一个专给别人算这笔账的人，轮到自家，也得跟姐姐坐下来磨。"
+    },
+    {
+      "name": "Stroyeck",
+      "def": "简要介绍：原文只给了姓氏，没有全名、没有机构、没有头衔——这是这篇报道唯一一处明显的编辑疏漏（按华尔街日报惯例，此处应注明某家地产或养老行业研究机构）。<br>本文中的意思：他贡献了全篇最坦率的一句：\"只要能做出极高端的产品，租金就可以收得很高。\"这句是开发商视角的自白，也是全篇从\"共情\"转向\"看结构\"的转折点。读到这种地方不必怀疑自己没读懂——大报也会漏东西。"
+    },
+    {
+      "name": "丽思卡尔顿与四季",
+      "def": "简要介绍：全球公认的服务业标杆。四季以\"员工授权\"著称——一线员工被允许自行决定如何解决客人的问题；丽思卡尔顿有一句著名的信条：\"我们是为绅士淑女提供服务的绅士淑女。\"<br>本文中的意思：原文说这批养老机构的高管\"是从全球最顶级的酒店挖来的\"，这不是修辞，是人事任命。养老行业正在整体借用酒店业的服务模型：把\"住户\"当\"客人\"，把\"照护\"当\"待客\"。"
+    },
+    {
+      "name": "NIC",
+      "def": "简要介绍：National Investment Center for Seniors Housing & Care，美国养老社区入住率与租金最常被引用的数据源。它记录的入住率低点是2021 年第一季度的78.8%（有记录以来最低），此后连续十八个季度回升，2025 年回到90% 以上。<br>本文中的意思：原文说疫情\"清空了房间、推高了成本\"，随后\"利润正在回升\"。回升的底气不只在需求——2025 年全美养老社区新开工约一万套，比2021 年少三分之二。需求在涨、供给不涨，定价权就回到了运营商手里。那位老太太说\"别再涨了\"，不是小气，是这个行业现在有本事涨。走进美国每月20万的养老院：有钱人的晚年，到底过着怎样的生活？"
+    }
+  ],
+  "sources_note": "依据《华尔街日报》2026-11-30 报道。",
+  "practice": {
+    "intro": "",
+    "items": [],
+    "critical_en": "",
+    "critical_zh": "",
+    "answer": "",
+    "exercise_verbatim": "走进美国每月20万的养老院：有钱人的晚年，到底过着怎样的生活？请将以下中文句子翻译为英文（参考答案见后）1. 几十年的股市上涨，加上几十年前买下的房子不断升值，让这批美国老人手里多出了一笔意外之财。75 岁以上、净资产至少两百万美元的家庭，从2022 年的230 万户增至2025 年的370 万户。2. 它真正的卖点不是鱼子酱，也不是香槟，而是照护：这里几乎每位住户就配一名员工，而普通养老机构是每十位住户才配六到七名。3. 在纽约、旧金山这样的城市，超豪华养老机构的月费一万四千美元起步，最高能超过两万五千美元，而全美辅助生活的月费中位数只有六千六百美元。手里有钱的老人并不打算悄无声息地退场，整个行业正抢着接住他们。4. “很多子女把父母的房子看成一份板上钉钉的遗产，”一位理财顾问说，“可爸妈心里早就把这笔钱留出来了——那是要付我们自己的长期护理的。”5. 将来这笔护理费怎么出，一家人往往要反复谈上好几轮才能谈定。他们最终决定卖掉老宅，给父母攒下一笔养老本；儿子说，真到了需要人照护那天，这笔钱算是解了燃眉之急。6. 她曾在这座城市最显赫的地段之一住了几十年。她庆幸家里付得起，但这并不代表她对价格无动于衷：“我希望他们别再涨了。”",
+    "answer_verbatim": "参考答案<br><br>1. Decades of stock-market gains, on top of the swelling value of homes bought decades ago, have handed this cohort of older Americans a windfall. The number of households headed by someone 75 or older with a net worth of at least $2 million climbed to 3.7 million in 2025 from 2.3 million in 2022. 2. Its real selling point is not the caviar or the Champagne but the care: these communities employ nearly one worker for every resident, compared with six or seven for every ten residents at a conventional one. 3. In cities like New York and San Francisco, monthly rates at ultraluxury senior-housing facilities start around $14,000 and can climb above $25,000, compared with a national median of $6,600 for assisted living. But many older Americans with deep pockets have little interest in fading away quietly, and the industry is scrambling to meet their needs. \"A lot of the second generation see the house as a surefire inheritance,\" said one financial adviser. 4. \"But Mom and Dad may have already set that aside in their mind, as that's going to pay for our long- term care.\" 5. Hashing out how to prepare for those future care expenses is often a multigenerational process. They ultimately decided that selling the family home would create a vital nest egg for their parents' future care — money that, the son said, would come as a relief if the day ever came. 6. She lived for decades at one of the city's most prestigious addresses. She counts herself fortunate that her family can afford it — but that doesn't mean she is indifferent to the price. \"I wish that they won't keep raising rates,\" she said."
   },
-  {
-   "en_html": "Barbara Fleischman, a 102-year-old who has lived at Sunrise at East 56th for about three years, praised the community’s cultural programming. She helps organize lectures at the city’s world-famous museums like MoMA and outings to art galleries for her fellow residents. “You don’t want to be a vegetable,” she said.",
-   "zh": "",
-   "notes": []
+  "mindmap": {
+    "aria": "",
+    "alt": "",
+    "svg": "",
+    "img": ""
   },
-  {
-   "en_html": "Decades of stock-market gains have helped seniors build their wealth through the growth of 401(k) plans and other retirement accounts. Soaring home values have provided another windfall. Older homeowners who bought their properties decades ago have watched their values multiply, leaving them with a valuable asset to help pay for high-end senior housing. The number of U.S. households headed by someone 75 or older with a net worth of at least $2 million climbed to 3.7 million in 2025 from 2.3 million in 2022, according to figures based on the Federal Reserve’s Survey of Consumer Finances. This rise in late-in-life wealth is driving the development of places like the Midtown Sunrise location.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "The huge baby boomer generation promises to supersize the trend. The oldest boomers hit 80 this year while the youngest are nearing retirement age. Most are middle class, often trying to stretch savings to meet basic needs rather than an opulent retirement. Still, the generation’s huge numbers and relative wealth are expected to fuel soaring demand for evermore luxurious senior digs.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "The cost of admission is steep. Monthly rates at ultraluxury senior-housing facilities in cities like New York and San Francisco start around $14,000 and can climb above $25,000, compared with the national median of $6,600 for assisted living. But many of America’s seniors with deep pockets have little interest in fading away quietly, and the housing industry is scrambling to meet their needs. After a devastating pandemic that emptied rooms and drove up costs, profits are rebounding as demand from aging Americans accelerates.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "Generating the income to pay for this high-end senior living often means selling a home an elder once hoped to pass on to children or grandchildren. “A lot of the second generation see the house as a surefire inheritance,” said Patrick Marcinko, a financial adviser at Bogart Wealth in Northern Virginia. “But Mom and Dad may have already set that aside in their mind, as that’s going to pay for our long-term care.”",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "Hashing out how to prepare for those future care expenses is often a multigenerational process. Peter Kosanke Jr., himself a financial planner focusing on physicians, said he and his sister had considered ways to hold on to the family home. But they ultimately decided that selling would create a vital nest egg for their parents’ future care. The Kosankes sold the house near the market peak in 2022.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "The elder Kosanke, whose wife has since died, pays about $5,000 a month for his one-bedroom apartment in an independent-living community. In the future, if he requires assisted living, that might add another $2,000 or more in expenses. The funds from the home sale would come as a relief in that case, the younger Kosanke said. The financial pressures facing families like the Kosankes stand in contrast to the opportunities developers see in serving the nation’s wealthiest retirees. “If you can build an extremely high-end product, you can charge significantly higher rents,” Stroyeck said.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "That began to change about one decade ago when developers introduced a breed of ultraluxury senior living to some of the country’s wealthiest urban neighborhoods. Over at Sunrise, residents dine like gourmands. They can enjoy clambakes and weekend brunches on terraces. Daily offerings include the catch of the day, Parmesan truffle fries and Kobe beef burgers. This assisted-living community also has a registered nurse on duty or on-call 24 hours and a geriatrician that visits three days a week. Residents can receive blood tests and sonograms without leaving the building.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "Another Sunrise resident, Fleischman, lived for decades in a spacious apartment at one of Manhattan’s most prestigious addresses. Fleischman considers herself fortunate that her family can afford Sunrise. But that doesn’t mean she’s indifferent to the price. “I wish that they won’t keep raising rates,” she said.",
-   "zh": "",
-   "notes": []
-  }
- ],
- "proper": [],
- "sources_note": "依据《华尔街日报》2026-11-30 报道。",
- "practice": {},
- "mindmap": {
-  "aria": "",
-  "alt": "",
-  "svg": "",
-  "img": ""
- },
- "print_compact_dense": true
+  "audio": true
 }
