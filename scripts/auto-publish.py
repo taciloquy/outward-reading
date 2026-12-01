@@ -28,6 +28,7 @@ import subprocess
 import sys
 import tempfile
 import time
+import unicodedata
 from pathlib import Path
 
 try:
@@ -48,16 +49,19 @@ SOURCE_EN = {
     "经济学人": "The Economist", "卫报": "The Guardian", "彭博社": "Bloomberg",
     "华盛顿邮报": "The Washington Post", "纽约时报": "The New York Times",
     "CNN": "CNN", "QUARTZ": "Quartz", "金融时报": "The Financial Times",
+    "国家报": "EL PAÍS",
 }
 UI_WORDS = ["朗读", "连播", "译文", "翻译练习", "生词", "导图", "返回日历", "下一篇"]
 COUNTRY = {
     "CNN": "美国", "纽约时报": "美国", "华盛顿邮报": "美国",
     "经济学人": "英国", "卫报": "英国", "金融时报": "英国", "彭博社": "美国", "QUARTZ": "美国",
+    "国家报": "西班牙",
 }
 
 # 不规则动词/名词变形；用于把词卡自动定位到正文里的实际写法。
 IRREGULAR = {
     "be": ["is", "are", "was", "were", "been", "being"],
+    "have": ["has", "had", "having"],
     "take": ["took", "taken", "taking"], "make": ["made", "making"],
     "go": ["went", "gone", "going"], "come": ["came", "coming"],
     "see": ["saw", "seen", "seeing"], "fall": ["fell", "fallen", "falling"],
@@ -322,7 +326,8 @@ def extract_headline(pdf_path, preview=False):
     for line in lines:
         if "Morning English" in line or "早安英" in line or re.fullmatch(r"\d{1,2}", line):
             continue
-        typ = "zh" if re.search(r"[\u4e00-\u9fff]", line) else "en"
+        # 康熙部首（如 ⽺ U+2F7A）也是中文，不能误判成英文 deck
+        typ = "zh" if re.search(r"[\u2e80-\u2fdf\u4e00-\u9fff]", line) else "en"
         if groups and groups[-1][0] == typ:
             groups[-1][1].append(line)
         else:
@@ -331,9 +336,48 @@ def extract_headline(pdf_path, preview=False):
     zhs = ["".join(g) for t, g in groups if t == "zh"]
     if not ens or not zhs:
         raise PublishError(f"无法从 PDF 首页抽取标题：{pdf_path.name}")
-    title_en, title_zh = ens[0], zhs[0]
+    title_en = ens[0]
+    # 中文标题以文件名（人工定稿口径）为准；PDF 首页把页眉里的栏目名也混进中文块
+    mzh = re.search(r"】(.+?)【来源", pdf_path.name)
+    title_zh = mzh.group(1) if mzh else zhs[0]
     deck_en = ens[1] if len(ens) > 1 else ""
     deck_zh = zhs[1] if len(zhs) > 1 else ""
+    # 国家报版式把 deck 单独放在第 3 页的整页插图上，首页只有标题；
+    # 标题词卡（strip / granny / province）散落在标题与 deck 两处，漏掉 deck 会导致定位失败。
+    if not deck_en:
+        for pi in range(1, min(6, len(doc))):
+            rows = []
+            for block in doc[pi].get_text("dict")["blocks"]:
+                if block.get("type") != 0:
+                    continue
+                for line in block["lines"]:
+                    t = "".join(sp["text"] for sp in line["spans"]).strip()
+                    if not t or re.search(r"早安英|Morning English|[\u4e00-\u9fff]", t):
+                        continue
+                    if re.fullmatch(r"\d{1,2}", t) or "/" in t:
+                        continue
+                    rows.append((line["bbox"][1], line["bbox"][0], t))
+            if len(rows) < 3:
+                continue
+            rows.sort(key=lambda r: (r[0], r[1]))
+            cand = join_en([r[2] for r in rows])
+            if len(cand.split()) >= 8 and (cand.endswith(".") or len(rows) >= 5) \
+                    and not re.search(r"\b(?:v|n|adj|adv|phr)\.", cand):
+                deck_en = cand
+                if pi + 1 < len(doc):
+                    zh_lines = []
+                    for l in doc[pi + 1].get_text().splitlines():
+                        t = l.strip()
+                        if not t or not re.search(r"[\u4e00-\u9fff]", t):
+                            continue
+                        if "早安英" in t or "外刊讲解" in t or t.startswith("——"):
+                            break
+                        zh_lines.append(t)
+                    deck_zh = "".join(zh_lines)
+                break
+    # 用解析器的部首归正：不能用 NFKC，否则全角中文标点也被改成半角
+    fix_zh = load_fix_radicals()
+    title_zh, deck_zh = fix_zh(title_zh), fix_zh(deck_zh)
     full = doc[0].get_text()
     m = re.search(r"第\s*(\d+)\s*天", full)
     day = int(m.group(1)) if m else None
@@ -477,7 +521,15 @@ def verify_page_stage(html_path, paras, cards, audio, stage_audio_dir=None):
 def find_verbatim_pages(pdf_path):
     """按引导语定位练习区首页、答案区首页；练习区含其后的思考题页。返回 1-based 页码区间。"""
     doc = pymupdf.open(str(pdf_path))
-    texts = [p.get_text() for p in doc]
+    mdate = re.search(r"(\d{8})", pdf_path.name)
+    date_prefix = mdate.group(1) if mdate else ""
+    texts = []
+    for p in doc:
+        lines = [l for l in p.get_text().splitlines()
+                 if not re.fullmatch(r"\d{1,2}", l.strip())
+                 and not (date_prefix and l.strip().startswith(date_prefix))
+                 and not re.search(r"早安英|Morning English", l)]
+        texts.append("\n".join(lines))
     ex_start = None
     for i, t in enumerate(texts):
         if any(k in t for k in (
