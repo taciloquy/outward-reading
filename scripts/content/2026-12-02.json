@@ -5,67 +5,877 @@
  "source_label": "纽约时报",
  "category": "美国《纽约时报》外刊讲解 第1246天",
  "read_minutes": 12,
- "nav_hint": "国家间冲突三年翻倍，创二战以来最高纪录：我们离世界大战还有多远？",
- "audio": false,
+ "nav_hint": "全球国家间战争创二战后新高：第三次世界大战离我们还有多远？",
  "headline": {
-  "en_html": "",
-  "zh": "",
+  "en_html": "<span>Are We Closer Than We Think to World War III?</span><span class=\"headline-sub\">1. While marking the fourth anniversary this year of the Russian invasion, President Volodymyr Zelensky of Ukraine said that his counterpart in the Kremlin had “already started” World War III. Given that World War III has long been shorthand for a nuclear holocaust, that idea seemed like hyperbole. But in the ensuing months, the war in Ukraine has repeatedly spilled into places well beyond the country’s borders, while the United States and Israel ignited a war with Iran that has spread across the Middle East. There is already evidence that the wars in Eastern Europe and the Middle East have become intertwined, the dynamic of one influencing the other.</span>",
+  "zh": "全球国家间战争创二战后新高：第三次世界大战离我们还有多远？英文释义：The act of entering another country or territory by military force.中文释义：入侵；侵略；侵犯。文中意：指俄罗斯对乌克兰发动的军事入侵。例句一：Thousands of families were forced to leave their homes following the invasion.入侵发生后，成千上万的家庭被迫离开家园。例句二：Many people regard unauthorized access to their personal information as aninvasion of privacy. 许多人认为未经授权获取个人信息是对隐私的侵犯。英文释义：A simple or shorter way of expressing a more complicated idea.中文释义：速记法；简略表达；代名词。文中意：指第三次世界大战这一说法长期以来代表着核战争带来的毁灭性灾难。例句一：Silicon Valley has become shorthand for technological innovation. 硅谷已经成为科技创新的代名词。例句二：For many people, a large house is shorthand for financial success. 对许多人而言，大房子是经济成功的象征。",
   "notes": []
  },
  "paragraphs": [
   {
-   "en_html": "While marking the fourth anniversary this year of the Russian invasion, President Volodymyr Zelensky of Ukraine said that his counterpart in the Kremlin had “already started” World War III. Given that World War III has long been shorthand for a nuclear holocaust, that idea seemed like hyperbole. But in the ensuing months, the war in Ukraine has repeatedly spilled into places well beyond the country’s borders, while the United States and Israel ignited a war with Iran that has spread across the Middle East. There is already evidence that the wars in Eastern Europe and the Middle East have become intertwined, the dynamic of one influencing the other.",
-   "zh": "",
-   "notes": []
+   "en_html": "While marking the fourth anniversary this year of the Russian <mark class=\"voc\">invasion</mark>, President Volodymyr Zelensky of Ukraine said that his counterpart in the Kremlin had “already started” World War III. Given that World War III has long been <mark class=\"voc\">shorthand</mark> for a nuclear <mark class=\"voc\">holocaust</mark>, that idea seemed like <mark class=\"voc\">hyperbole</mark>. But in the <mark class=\"voc\">ensuing</mark> months, the war in Ukraine has repeatedly <mark class=\"voc\">spilled into</mark> places well beyond the country’s borders, while the United States and Israel <mark class=\"voc\">ignited</mark> a war with Iran that has spread across the Middle East. There is already evidence that the wars in Eastern Europe and the Middle East have become <mark class=\"voc\">intertwined</mark>, the dynamic of one influencing the other.",
+   "zh": "今年，在纪念俄罗斯入侵乌克兰四周年之际，乌克兰总统弗拉基米尔·泽连斯基表示，他在克里姆林宫的俄罗斯总统同行已经“发动了”第三次世界大战。鉴于第三次世界大战长期以来一直是核浩劫的代名词，这种说法似乎有些夸张。然而，在随后的几个月里，乌克兰战争的影响不断蔓延至远超该国边界的地区，与此同时，美国和以色列点燃了与伊朗的战火，而这场战争已经蔓延至整个中东地区。已有证据表明，东欧和中东的战争已经相互交织，一场战争的发展态势正在影响另一场战争。",
+   "notes": [
+    {
+     "w": "invasion",
+     "ipa": "/ɪnˈveɪʒən/",
+     "pos": "n.",
+     "en": "The act of entering another country or territory by military force.",
+     "zh": "入侵；侵略；侵犯。",
+     "ctx": "指俄罗斯对乌克兰发动的军事入侵。",
+     "ex1": "Thousands of families were forced to leave their homes following the invasion. 入侵发生后，成千上万的家庭被迫离开家园。",
+     "ex2": "Many people regard unauthorized access to their personal information as an invasion of privacy. 许多人认为未经授权获取个人信息是对隐私的侵犯。"
+    },
+    {
+     "w": "shorthand",
+     "ipa": "/ˈʃɔːthænd/",
+     "pos": "n.",
+     "en": "A simple or shorter way of expressing a more complicated idea.",
+     "zh": "速记法；简略表达；代名词。",
+     "ctx": "指第三次世界大战这一说法长期以来代表着核战争带来的毁灭性灾难。",
+     "ex1": "Silicon Valley has become shorthand for technological innovation. 硅谷已经成为科技创新的代名词。",
+     "ex2": "For many people, a large house is shorthand for financial success. 对许多人而言，大房子是经济成功的象征。"
+    },
+    {
+     "w": "holocaust",
+     "ipa": "/ˈhɒləkɔːst/",
+     "pos": "n.",
+     "en": "An event involving destruction and death on a very large scale.",
+     "zh": "大规模毁灭；浩劫；大屠杀。",
+     "ctx": "指核战争可能给人类带来的大规模毁灭性灾难。",
+     "ex1": "Diplomatic efforts were aimed at preventing a nuclear holocaust. 外交努力旨在防止核浩劫的发生。",
+     "ex2": "The novel imagines a society struggling to survive after a nuclear holocaust. 这部小说想象了一个在核浩劫之后艰难求生的社会。"
+    },
+    {
+     "w": "hyperbole",
+     "ipa": "/haɪˈpɜːbəli/",
+     "pos": "n.",
+     "en": "A way of speaking or writing that makes something seem more extreme than it really is.",
+     "zh": "夸张；夸张的修辞手法。",
+     "ctx": "指泽连斯基关于第三次世界大战已经开始的说法似乎过于夸张。",
+     "ex1": "Calling this the worst day in human history is clearly hyperbole. 把这一天称为人类历史上最糟糕的一天显然是一种夸张。",
+     "ex2": "Advertising often relies on hyperbole to attract consumers' attention. 广告经常借助夸张手法来吸引消费者的注意力。"
+    },
+    {
+     "w": "ensuing",
+     "ipa": "/ɪnˈsjuːɪŋ/",
+     "pos": "adj.",
+     "en": "Happening after a particular event, often as a result of it.",
+     "zh": "随后的；接着发生的；由此产生的。",
+     "ctx": "指泽连斯基发表上述言论之后的几个月。",
+     "ex1": "In the ensuing weeks, public opinion began to change. 在随后的几周里，公众舆论开始发生变化。",
+     "ex2": "The unexpected announcement caused confusion in the ensuing discussion. 这一出人意料的公告在随后的讨论中引发了混乱。"
+    },
+    {
+     "w": "spill into",
+     "ipa": "/spɪl ˈɪntuː/",
+     "pos": "phr.",
+     "en": "To spread beyond an original area or situation into another.",
+     "zh": "蔓延至；波及；扩散到。",
+     "ctx": "指乌克兰战争及其影响从乌克兰境内扩散到其他地区。",
+     "ex1": "The financial crisis quickly spilled into other sectors of the economy. 这场金融危机迅速波及经济的其他领域。",
+     "ex2": "Their disagreement at work eventually spilled into their personal lives. 他们在工作中的分歧最终影响到了各自的私人生活。"
+    },
+    {
+     "w": "ignite",
+     "ipa": "/ɪɡˈnaɪt/",
+     "pos": "v.",
+     "en": "To cause something to start burning or to cause a strong reaction or serious event to begin.",
+     "zh": "点燃；引发；激起。",
+     "ctx": "指美国和以色列引发了与伊朗之间的战争。",
+     "ex1": "The government's decision ignited a nationwide debate about education. 政府的决定引发了一场关于教育的全国性讨论。",
+     "ex2": "A single misunderstanding can ignite a much larger conflict. 一个小小的误会可能引发一场更大的冲突。"
+    },
+    {
+     "w": "intertwined",
+     "ipa": "/ˌɪntəˈtwaɪnd/",
+     "pos": "adj.",
+     "en": "Closely connected in a way that makes things difficult to separate.",
+     "zh": "相互交织的；紧密关联的；错综复杂的。",
+     "ctx": "指东欧与中东的战争已经不再是彼此独立的事件，而是相互联系、相互影响。",
+     "ex1": "Economic development and environmental protection are deeply intertwined. 经济发展与环境保护密切相关。",
+     "ex2": "Our personal identities are often intertwined with our cultural backgrounds. 我们的个人身份认同往往与自身的文化背景紧密交织。"
+    }
+   ]
   },
   {
-   "en_html": "Overall, the number of conflicts between states doubled each year from 2023 to 2025, rising to eight, the highest level recorded since World War II, according to the conflict data program at Uppsala University in Sweden. That does not include major wars involving nonstate actors in places like Gaza and Sudan. Could we indeed be on the precipice of a World War III? While the violence has not yet reached the pervasive levels of previous global conflagrations, some analysts say that the current situation constitutes a world at war, if not yet a world war. “We are going to be living in a period of persistent violence and a period in which crises in different regions around the world are tied together,” said Hal Brands, a professor of global affairs at the Johns Hopkins School of Advanced International Studies.",
-   "zh": "",
-   "notes": []
+   "en_html": "Overall, the number of conflicts between states doubled each year from 2023 to 2025, rising to eight, the highest level recorded since World War II, according to the conflict data program at Uppsala University in Sweden. That does not include major wars involving <mark class=\"voc\">nonstate actors</mark> in places like Gaza and Sudan. Could we indeed be <mark class=\"voc\">on the precipice of</mark> a World War III? While the violence has not yet reached the <mark class=\"voc\">pervasive</mark> levels of previous global <mark class=\"voc\">conflagrations</mark>, some analysts say that the current situation <mark class=\"voc\">constitutes</mark> a world at war, if not yet a world war. “We are going to be living in a period of persistent violence and a period in which crises in different regions around the world <mark class=\"voc\">are tied together</mark>,” said Hal Brands, a professor of global affairs at the Johns Hopkins School of Advanced International Studies.",
+   "zh": "总体而言，根据瑞典乌普萨拉大学的冲突数据研究项目，从2023年到2025年，国家间冲突的数量每年翻一番，增至八起，达到第二次世界大战以来有记录的最高水平。这还不包括加沙和苏丹等地涉及非国家行为体的大规模战争。我们是否真的已经站在第三次世界大战爆发的悬崖边缘？尽管目前的暴力冲突尚未达到以往全球性战争那种广泛蔓延的程度，但一些分析人士认为，即使当前局势还不能称为一场世界大战，也已经构成了一个处于战争状态的世界。约翰斯·霍普金斯大学高级国际研究学院全球事务教授哈尔·布兰兹表示：“我们将生活在一个暴力冲突持续不断的时期，一个世界不同地区的危机相互关联的时期。”",
+   "notes": [
+    {
+     "w": "nonstate actor",
+     "ipa": "/ˌnɒnˈsteɪt ˈæktə/",
+     "pos": "n.",
+     "en": "An individual or organization that influences political or international affairs without being a sovereign state.",
+     "zh": "非国家行为体；非国家行动者。",
+     "ctx": "指参与战争或武装冲突、但并非主权国家的组织或团体。",
+     "ex1": "Nonstate actors play an increasingly important role in international affairs. 非国家行为体在国际事务中发挥着越来越重要的作用。",
+     "ex2": "Modern conflicts often involve both governments and nonstate actors. 现代冲突往往同时涉及政府和非国家行为体。"
+    },
+    {
+     "w": "on the precipice of",
+     "ipa": "/ɒn ðə ˈpresɪpɪs əv/",
+     "pos": "phr.",
+     "en": "Very close to experiencing a dangerous or disastrous event.",
+     "zh": "处于……的悬崖边缘；濒临；即将陷入。",
+     "ctx": "指人类可能已经接近第三次世界大战爆发的危险临界点。",
+     "ex1": "Without immediate financial support, the company could be on the precipice of bankruptcy. 如果不能立即获得资金支持，这家公司可能会濒临破产。",
+     "ex2": "The failure of peace negotiations left the region on the precipice of another war. 和平谈判的失败使该地区处于另一场战争爆发的边缘。"
+    },
+    {
+     "w": "pervasive",
+     "ipa": "/pəˈveɪsɪv/",
+     "pos": "adj.",
+     "en": "Existing or spreading throughout a particular place, group, or situation.",
+     "zh": "普遍存在的；广泛蔓延的；无处不在的。",
+     "ctx": "形容以往世界大战中的暴力冲突广泛蔓延、波及众多地区的状态。",
+     "ex1": "Social media has become a pervasive influence in modern life. 社交媒体已经成为现代生活中无处不在的影响力量。",
+     "ex2": "There is a pervasive sense of uncertainty about the future of the industry. 人们对这个行业的未来普遍感到不确定。"
+    },
+    {
+     "w": "conflagration",
+     "ipa": "/ˌkɒnfləˈɡreɪʃən/",
+     "pos": "n.",
+     "en": "A large and destructive fire, or a violent conflict involving many people or countries.",
+     "zh": "大火；大规模冲突；大战。",
+     "ctx": "指历史上具有广泛影响和巨大破坏力的全球性战争。",
+     "ex1": "A regional dispute can develop into a wider conflagration if diplomatic efforts fail. 如果外交努力失败，地区争端可能演变成一场更大规模的战争。",
+     "ex2": "The leaders hoped to prevent the political crisis from becoming an international conflagration. 各国领导人希望阻止这场政治危机演变成国际性的大规模冲突。"
+    },
+    {
+     "w": "constitute",
+     "ipa": "/ˈkɒnstɪtjuːt/",
+     "pos": "v.",
+     "en": "To form, make up, or be considered as a particular thing.",
+     "zh": "构成；组成；形成；被视为。",
+     "ctx": "指当前的国际局势已经构成了一个处于战争状态的世界。",
+     "ex1": "These actions may constitute a serious violation of international law. 这些行为可能构成对国际法的严重违反。",
+     "ex2": "Small businesses constitute an important part of the national economy. 小型企业构成了国民经济的重要组成部分。"
+    },
+    {
+     "w": "be tied together",
+     "ipa": "/biː taɪd təˈɡeðə/",
+     "pos": "phr.",
+     "en": "To be connected in such a way that different things influence or depend on one another.",
+     "zh": "相互联系；紧密关联；彼此牵连。",
+     "ctx": "指世界不同地区的危机不再彼此孤立，而是相互关联、相互影响。",
+     "ex1": "In a globalized economy, the fortunes of different countries are closely tied together. 在全球化经济中，不同国家的命运紧密相连。",
+     "ex2": "Environmental protection, economic growth, and public health are deeply tied together. 环境保护、经济增长和公共卫生彼此密切相关。"
+    }
+   ]
   },
   {
-   "en_html": "Analysts say the rising violence stems from the demise of the post-World War II order. Past world wars, which altogether claimed an estimated 85 million or more lives, coincided with the collapse of the prevailing international orders of their times. It is a historical moment susceptible to proliferating conflicts with a potential to escalate and expand, pitting great powers in direct conflict with one another, while drawing in lesser powers as well. At this point, the risks of a world war, even if not overwhelming, are too perilous to ignore.",
-   "zh": "",
-   "notes": []
+   "en_html": "Analysts say the rising violence <mark class=\"voc\">stems from</mark> the <mark class=\"voc\">demise</mark> of the post-World War II order. Past world w<mark class=\"voc\">ars</mark>, which altogether <mark class=\"voc\">claimed</mark> an estimated 85 million or more lives, <mark class=\"voc\">coincided with</mark> the collapse of the <mark class=\"voc\">prevailing</mark> international orders of their times. It is a historical moment susceptible to <mark class=\"voc\">proliferating</mark> conflicts with a potential to escalate and expand, <mark class=\"voc\">pitting</mark> great powers in direct conflict with one another, while drawing in lesser powers as well. At this point, the risks of a world war, even if not <mark class=\"voc\">overwhelming</mark>, are too <mark class=\"voc\">perilous</mark> to ignore.",
+   "zh": "分析人士表示，日益加剧的暴力冲突源于第二次世界大战后建立的国际秩序的瓦解。过去的世界大战总共夺走了估计至少8500万人的生命，而这些战争的发生恰逢各自时代占主导地位的国际秩序崩溃。当前正处于这样一个历史时刻：冲突容易大量涌现，并有可能不断升级和扩大，使大国彼此陷入直接对抗，同时也将实力较弱的国家卷入其中。在目前这个阶段，即使世界大战爆发的风险尚未高到压倒一切的程度，其危险性也已不容忽视。",
+   "notes": [
+    {
+     "w": "stem from",
+     "ipa": "/stem frɒm/",
+     "pos": "phr.",
+     "en": "To develop from or be caused by a particular source, event, or situation.",
+     "zh": "源于；起因于；由……引起。",
+     "ctx": "指全球暴力冲突的增加源于二战后国际秩序的瓦解。",
+     "ex1": "Many relationship problems stem from a lack of honest communication. 许多人际关系中的问题源于缺乏坦诚的沟通。",
+     "ex2": "Her fear of failure stems from the pressure she experienced as a child. 她对失败的恐惧源于童年时期所承受的压力。"
+    },
+    {
+     "w": "demise",
+     "ipa": "/dɪˈmaɪz/",
+     "pos": "n.",
+     "en": "The end, failure, or disappearance of something that once existed or was successful.",
+     "zh": "终结；消亡；衰亡；瓦解。",
+     "ctx": "指第二次世界大战后建立的国际秩序逐渐走向瓦解。",
+     "ex1": "The rise of digital photography contributed to the demise of many traditional camera companies. 数码摄影的兴起促使许多传统相机公司走向衰亡。",
+     "ex2": "The demise of the old political system created opportunities for major social reforms. 旧政治体制的瓦解为重大的社会改革创造了机会。"
+    },
+    {
+     "w": "be susceptible to",
+     "ipa": "/biː səˈseptəbəl tuː/",
+     "pos": "phr.",
+     "en": "To be likely to be affected or harmed by a particular influence or condition.",
+     "zh": "容易受到……的影响；易受……侵害；容易发生……",
+     "ctx": "指当前国际局势容易出现并受到大量冲突的影响。",
+     "ex1": "People who do not get enough sleep may be more susceptible to illness. 睡眠不足的人可能更容易生病。",
+     "ex2": "Young investors can be susceptible to unrealistic promises of quick wealth. 年轻投资者容易受到快速致富的不切实际承诺的影响。"
+    },
+    {
+     "w": "claim",
+     "ipa": "/kleɪm/",
+     "pos": "v.",
+     "en": "To cause someone's death, or to state that something is true.",
+     "zh": "夺走生命；声称；宣称；索取。",
+     "ctx": "指过去的世界大战造成了大量人员死亡，夺走了众多生命。",
+     "ex1": "The earthquake claimed hundreds of lives and left thousands homeless. 这场地震夺走了数百人的生命，并使数千人无家可归。",
+     "ex2": "The company claims that its new product is more environmentally friendly. 该公司声称其新产品更加环保。"
+    },
+    {
+     "w": "coincide with",
+     "ipa": "/ˌkəʊɪnˈsaɪd wɪð/",
+     "pos": "phr.",
+     "en": "To happen at the same time as something else, or to agree with something.",
+     "zh": "与……同时发生；恰逢；与……一致。",
+     "ctx": "指过去世界大战的发生与当时国际秩序的崩溃在时间上相重合。",
+     "ex1": "The company's rapid expansion coincided with a period of strong economic growth. 该公司的快速扩张恰逢经济强劲增长的时期。",
+     "ex2": "Her visit to Japan coincided with the cherry blossom season. 她访问日本时恰逢樱花盛开的季节。"
+    },
+    {
+     "w": "prevailing",
+     "ipa": "/prɪˈveɪlɪŋ/",
+     "pos": "adj.",
+     "en": "Existing or being accepted by most people at a particular time or place.",
+     "zh": "盛行的；普遍存在的；占主导地位的。",
+     "ctx": "形容在过去各个历史时期占据主导地位的国际秩序。",
+     "ex1": "The prevailing view among economists is that inflation will gradually decline. 经济学家普遍认为通货膨胀将逐渐下降。",
+     "ex2": "Her ideas challenged the prevailing attitudes toward women's education. 她的观点挑战了当时社会对女性教育的主流看法。"
+    },
+    {
+     "w": "proliferate",
+     "ipa": "/prəˈlɪfəreɪt/",
+     "pos": "v.",
+     "en": "To increase rapidly in number or spread widely.",
+     "zh": "迅速增加；大量涌现；激增；扩散。",
+     "ctx": "原文使用 proliferating，形容数量不断增加、在不同地区持续涌现的冲突。",
+     "ex1": "Online learning platforms have proliferated in recent years. 近年来，在线学习平台大量涌现。",
+     "ex2": "False information tends to proliferate during periods of social uncertainty. 在社会充满不确定性的时期，虚假信息往往会迅速扩散。"
+    },
+    {
+     "w": "pit",
+     "ipa": "/pɪt/",
+     "pos": "v.",
+     "en": "To make two people, groups, or forces compete or fight against each other.",
+     "zh": "使对抗；使竞争；使相互较量。",
+     "ctx": "原文使用 pitting，指不断升级的冲突可能使世界大国陷入直接对抗。",
+     "ex1": "The competition pits experienced professionals against talented newcomers. 这场比赛让经验丰富的专业人士与才华横溢的新人展开较量。",
+     "ex2": "The debate has pitted economic interests against environmental concerns. 这场争论使经济利益与环境保护方面的担忧形成了对立。"
+    },
+    {
+     "w": "overwhelming",
+     "ipa": "/ˌəʊvəˈwelmɪŋ/",
+     "pos": "adj.",
+     "en": "Very great, powerful, or intense in amount, degree, or effect.",
+     "zh": "压倒性的；巨大的；强烈的；令人难以承受的。",
+     "ctx": "形容世界大战爆发的风险尚未达到极其巨大或压倒性的程度。",
+     "ex1": "The proposal received overwhelming support from the local community. 这项提议获得了当地社区压倒性的支持。",
+     "ex2": "The amount of information available online can sometimes feel overwhelming. 网络上数量庞大的信息有时会让人感到无所适从。"
+    },
+    {
+     "w": "perilous",
+     "ipa": "/ˈperələs/",
+     "pos": "adj.",
+     "en": "Full of serious danger or involving a high level of risk.",
+     "zh": "危险的；充满风险的；危机重重的。",
+     "ctx": "强调世界大战爆发的风险具有严重的危险性，不能被轻视。",
+     "ex1": "Without proper preparation, the journey through the mountains could be perilous. 如果没有做好充分准备，穿越山区的旅程可能会十分危险。",
+     "ex2": "Ignoring the early signs of a financial crisis can put a company in a perilous position. 忽视金融危机的早期迹象可能会使一家公司陷入危险境地。"
+    }
+   ]
   },
   {
-   "en_html": "Political scientists define a world war based on a few criteria. Major powers must be in direct military conflict with one another, with the hostilities spreading to multiple regions. In addition, the fighting is integrated enough so that actions in one arena directly affect another. The world today is far from that. But the moment holds unique dangers, analysts said, because two nuclear powers have launched attacks on other countries — the United States in Iran, and Russia in Ukraine.",
-   "zh": "",
-   "notes": []
+   "en_html": "Political scientists define a world war based on a few criteria. Major powers must be in direct military conflict with one another, with the <mark class=\"voc\">hostilities</mark> spreading to multiple regions. In addition, the fighting is <mark class=\"voc\">integrated</mark> enough so that actions in one <mark class=\"voc\">arena</mark> directly affect another. The world today is far from that. But the moment holds unique dangers, analysts said, because two nuclear powers have launched attacks on other countries — the United States in Iran, and Russia in Ukraine.",
+   "zh": "政治学家依据几个标准来界定世界大战。主要大国必须彼此陷入直接的军事冲突，而且敌对行动必须蔓延至多个地区。此外，各地的战事必须具有足够紧密的关联性，以至于一个战场上的行动能够直接影响另一个战场。当今世界距离这种状态还很远。然而，分析人士指出，当前这一时期存在着特殊的危险，因为两个拥有核武器的大国已经对其他国家发动了攻击——美国在伊朗，俄罗斯在乌克兰。",
+   "notes": [
+    {
+     "w": "hostility",
+     "ipa": "/hɒˈstɪləti/",
+     "pos": "n.",
+     "en": "Unfriendly or aggressive feelings or behavior; in the plural, acts of fighting between opposing sides.",
+     "zh": "敌意；敌对态度；敌对行动；军事冲突。",
+     "ctx": "原文使用复数形式 hostilities，指交战各方之间的军事敌对行动。",
+     "ex1": "Years of misunderstanding created deep hostility between the two communities. 多年的误解使两个社区之间产生了深深的敌意。",
+     "ex2": "International mediators called for an immediate end to hostilities. 国际调解人员呼吁立即停止敌对行动。"
+    },
+    {
+     "w": "integrated",
+     "ipa": "/ˈɪntɪɡreɪtɪd/",
+     "pos": "adj.",
+     "en": "Having different parts that are connected and work together as a whole.",
+     "zh": "一体化的；相互关联的；整合在一起的。",
+     "ctx": "形容不同地区的军事冲突具有紧密的关联性，不再是相互独立的战争。",
+     "ex1": "The city is developing an integrated public transport system. 这座城市正在建设一个一体化的公共交通系统。",
+     "ex2": "An increasingly integrated global economy means that problems in one country can affect many others. 日益一体化的全球经济意味着一个国家的问题可能影响许多其他国家。"
+    },
+    {
+     "w": "arena",
+     "ipa": "/əˈriːnə/",
+     "pos": "n.",
+     "en": "A place or field in which a particular activity, competition, or conflict takes place.",
+     "zh": "竞技场；活动场所；领域；竞争或冲突的舞台。",
+     "ctx": "指军事冲突发生的不同区域或战场。",
+     "ex1": "Artificial intelligence has become a major arena of international competition. 人工智能已经成为国际竞争的一个重要领域。",
+     "ex2": "After years of working in business, she decided to enter the political arena. 在商界工作多年之后，她决定进入政坛。"
+    }
+   ]
   },
   {
-   "en_html": "For now, the United States and Russia are not directly engaged against each other. But it is already evident that the wars in the Middle East and Eastern Europe are affecting each other through a network of alliances with the potential for deeper entanglement. “Obviously Russia is directly fighting in Ukraine, and the U.S. is directly fighting in Iran, but then they do everything but pull the triggers in each other’s war,” said Paul Poast, a political science professor at the University of Chicago. The prevailing strategy seems to be providing assistance to the other’s enemies, and in Russia’s case, at least, the potential use of sabotage and hybrid warfare. Such hybrid attacks are shy of outright conflict, but they are a kind of conflict nonetheless.",
-   "zh": "",
-   "notes": []
+   "en_html": "For now, the United States and Russia <mark class=\"voc\">are</mark> not directly engaged against each other. But it is already evident that the wars in the Middle East and Eastern Europe are affecting each other through a network of alliances with the potential for deeper <mark class=\"voc\">entanglement</mark>. “Obviously Russia is directly fighting in Ukraine, and the U.S. is directly fighting in Iran, but then they do everything but pull the triggers in each other’s war,” said Paul Poast, a political science professor at the University of Chicago. The prevailing strategy seems to be providing assistance to the other’s enemies, and in Russia’s case, at least, the potential use of <mark class=\"voc\">sabotage</mark> and <mark class=\"voc\">hybrid</mark> warfare. Such hybrid attacks <mark class=\"voc\">are shy of</mark> <mark class=\"voc\">outright</mark> conflict, but they are a kind of conflict <mark class=\"voc\">nonetheless</mark>.",
+   "zh": "目前，美国和俄罗斯尚未直接交战。但显而易见的是，中东和东欧的战争正在通过一个联盟网络相互影响，并有可能使各方更深地卷入彼此的冲突。芝加哥大学政治学教授保罗·波斯特表示：“显然，俄罗斯正在乌克兰直接参战，美国正在伊朗直接参战，但在对方参与的战争中，除了亲自扣动扳机之外，他们几乎什么都做了。”目前占主导地位的战略似乎是向对方的敌人提供援助，而至少就俄罗斯而言，还可能采取破坏活动和混合战争手段。这类混合攻击尚未达到公开直接冲突的程度，但尽管如此，它们仍然是冲突的一种形式。",
+   "notes": [
+    {
+     "w": "be engaged against",
+     "ipa": "/biː ɪnˈɡeɪdʒd əˈɡenst/",
+     "pos": "phr.",
+     "en": "To be involved in fighting or organized action against an opposing force.",
+     "zh": "与……交战；参与针对……的对抗行动。",
+     "ctx": "指美国和俄罗斯目前尚未直接参与针对彼此的军事行动。",
+     "ex1": "The opposing forces were engaged against each other for several months. 敌对双方持续交战了数月。",
+     "ex2": "Several military units were engaged against opposing forces in the region. 多支军事部队正在该地区与敌对武装交战。"
+    },
+    {
+     "w": "entanglement",
+     "ipa": "/ɪnˈtæŋɡəlmənt/",
+     "pos": "n.",
+     "en": "A complicated involvement or connection that is difficult to escape from or separate.",
+     "zh": "纠缠；牵连；复杂的关系；难以摆脱的卷入。",
+     "ctx": "指不同国家通过联盟和相互支持逐渐更深地卷入彼此的军事冲突。",
+     "ex1": "The company tried to avoid unnecessary legal entanglements when expanding overseas. 这家公司在拓展海外业务时努力避免不必要的法律纠纷。",
+     "ex2": "Economic entanglement between countries can make political disagreements more complicated. 国家之间错综复杂的经济联系可能使政治分歧变得更加复杂。"
+    },
+    {
+     "w": "sabotage",
+     "ipa": "/ˈsæbətɑːʒ/",
+     "pos": "n.",
+     "en": "Deliberate actions intended to damage, destroy, or prevent something from working successfully.",
+     "zh": "蓄意破坏；破坏活动；人为阻挠。",
+     "ctx": "指可能被用于间接对抗、损害对方利益或干扰对方正常运作的蓄意破坏活动。",
+     "ex1": "Investigators are trying to determine whether the equipment failure was caused by sabotage. 调查人员正在试图确定设备故障是否由蓄意破坏造成。",
+     "ex2": "The failure of the negotiations raised concerns about deliberate sabotage. 谈判的失败引发了人们对蓄意破坏的担忧。"
+    },
+    {
+     "w": "hybrid",
+     "ipa": "/ˈhaɪbrɪd/",
+     "pos": "adj.",
+     "en": "Combining two or more different types, methods, or elements.",
+     "zh": "混合的；混合型的；由不同元素组合而成的。",
+     "ctx": "形容将不同形式的对抗手段结合起来的战争方式。",
+     "ex1": "Many companies have adopted a hybrid working model that combines remote work with office work. 许多公司采用了将远程办公与办公室办公相结合的混合工作模式。",
+     "ex2": "The restaurant offers a hybrid style of cooking that combines Asian and European influences. 这家餐厅提供一种融合亚洲与欧洲特色的混合烹饪风格。"
+    },
+    {
+     "w": "be shy of",
+     "ipa": "/biː ʃaɪ əv/",
+     "pos": "phr.",
+     "en": "To be slightly below or not quite reach a particular amount, level, or threshold.",
+     "zh": "略低于；尚未达到；距离……还差一点。",
+     "ctx": "指混合攻击尚未达到公开、直接军事冲突的程度。",
+     "ex1": "The final cost of the renovation was just shy of $20,000. 装修的最终费用略低于两万美元。",
+     "ex2": "The two sides reached an understanding that fell just shy of a formal agreement. 双方达成了某种共识，但尚未形成正式协议。"
+    },
+    {
+     "w": "outright",
+     "ipa": "/ˈaʊtraɪt/",
+     "pos": "adj.",
+     "en": "Complete, direct, and obvious, without any attempt to hide or limit something.",
+     "zh": "彻底的；完全的；公开的；毫不掩饰的。",
+     "ctx": "outright conflict 指公开而直接的冲突，而非通过间接方式展开的对抗。",
+     "ex1": "The proposal was met with outright rejection from several members of the committee. 这项提议遭到了委员会数名成员的断然拒绝。",
+     "ex2": "What began as a minor disagreement eventually developed into outright hostility. 最初的小小分歧最终演变成了公开的敌对关系。"
+    },
+    {
+     "w": "nonetheless",
+     "ipa": "/ˌnʌnðəˈles/",
+     "pos": "adv.",
+     "en": "Despite what has just been mentioned or despite a particular difficulty or condition.",
+     "zh": "尽管如此；然而；仍然；不过。",
+     "ctx": "强调即使混合攻击尚未达到公开直接冲突的程度，它们仍然属于冲突的一种形式。",
+     "ex1": "The task was extremely challenging, but she completed it nonetheless. 这项任务极具挑战性，但尽管如此，她还是完成了它。",
+     "ex2": "The evidence is incomplete. Nonetheless, the findings raise several important questions. 现有证据并不完整。尽管如此，这些研究结果仍然提出了几个重要的问题。"
+    }
+   ]
   },
   {
-   "en_html": "Looking at the global tempo of violence, analysts refer to historical precedents as cautionary tales. World War II started as a series of regional wars in the 1930s, Mr. Brands and other analysts pointed out. Germany was flexing its muscles in Europe, the Italians conquered pieces of Africa, and Japan invaded Manchuria, in China. It took the better part of a decade before the three powers formed the Tripartite Pact in September 1940, pledging to establish a new order in Europe and East Asia, as well as mutual defense, which escalated World War II.",
-   "zh": "",
-   "notes": []
+   "en_html": "Looking at the global <mark class=\"voc\">tempo</mark> of violence, analysts refer to historical precedents as <mark class=\"voc\">cautionary tales</mark>. World War II started as a series of regional wars in the 1930s, Mr. Brands and other analysts pointed out. Germany was <mark class=\"voc\">flexing</mark> its muscles in Europe, the Italians conquered pieces of Africa, and Japan invaded Manchuria, in China. It took the better part of a decade before the three powers formed the <mark class=\"voc\">Tripartite</mark> <mark class=\"voc\">Pact</mark> in September 1940, pledging to establish a new order in Europe and East Asia, as well as <mark class=\"voc\">mutual defense</mark>, which escalated World War II.",
+   "zh": "在审视全球暴力冲突的发展态势时，分析人士将历史先例作为具有警示意义的故事。布兰兹先生和其他分析人士指出，第二次世界大战最初是20世纪30年代发生的一系列地区性战争。德国当时正在欧洲展示其军事力量，意大利征服了非洲的部分地区，而日本则入侵了中国东北地区。经过将近十年的时间，这三个国家才于1940年9月签订《三国同盟条约》，承诺在欧洲和东亚建立新的秩序，并实行共同防御，这进一步加剧了第二次世界大战。",
+   "notes": [
+    {
+     "w": "tempo",
+     "ipa": "/ˈtempəʊ/",
+     "pos": "n.",
+     "en": "The speed or rhythm at which an activity, event, or process develops.",
+     "zh": "节奏；速度；发展速率。",
+     "ctx": "指全球暴力冲突发生和发展的速度及整体态势。",
+     "ex1": "The rapid development of technology has changed the tempo of modern life. 科技的快速发展改变了现代生活的节奏。",
+     "ex2": "As the deadline approached, the tempo of work in the office increased considerably. 随着截止日期临近，办公室里的工作节奏明显加快。"
+    },
+    {
+     "w": "cautionary tale",
+     "ipa": "/ˈkɔːʃənəri teɪl/",
+     "pos": "n.",
+     "en": "A story or experience that warns people about the dangers or consequences of certain actions.",
+     "zh": "警示故事；具有警示意义的经历；前车之鉴。",
+     "ctx": "指过去局部战争演变为世界大战的历史，为当今国际社会提供警示。",
+     "ex1": "The collapse of the once-successful company is a cautionary tale about uncontrolled expansion. 这家曾经成功的公司的倒闭，是一个关于盲目扩张的警示故事。",
+     "ex2": "Her experience is a cautionary tale for anyone who sacrifices their health in pursuit of professional success. 她的经历对于任何为了追求事业成功而牺牲健康的人来说，都是一个前车之鉴。"
+    },
+    {
+     "w": "flex one's muscles",
+     "ipa": "/fleks wʌnz ˈmʌsəlz/",
+     "pos": "phr.",
+     "en": "To demonstrate one's strength, power, or influence, especially to show what one is capable of doing.",
+     "zh": "展示实力；炫耀力量；显示自己的影响力。",
+     "ctx": "Germany was flexing its muscles in Europe 指德国当时正在欧洲展示其军事力量和政治影响力。",
+     "ex1": "The young designer finally had an opportunity to flex her creative muscles on an international stage. 这位年轻设计师终于有机会在国际舞台上展示自己的创造力。",
+     "ex2": "As the company grew larger, it began to flex its economic muscles in the global market. 随着公司规模不断扩大，它开始在全球市场上展示自己的经济实力。"
+    },
+    {
+     "w": "tripartite",
+     "ipa": "/traɪˈpɑːtaɪt/",
+     "pos": "adj.",
+     "en": "Involving three parties, groups, countries, or separate parts.",
+     "zh": "三方的；三部分组成的；三国参与的。",
+     "ctx": "Tripartite Pact 中的 tripartite 指由德国、意大利和日本三个国家共同参与的条约。",
+     "ex1": "The government proposed a tripartite agreement involving employers, workers, and public institutions. 政府提出了一项涉及雇主、劳动者和公共机构的三方协议。",
+     "ex2": "The project was developed through a tripartite partnership between a university, a company, and a nonprofit organization. 该项目通过一所大学、一家公司和一个非营利组织之间的三方合作得以开展。"
+    },
+    {
+     "w": "pact",
+     "ipa": "/pækt/",
+     "pos": "n.",
+     "en": "A formal agreement between two or more people, groups, or countries.",
+     "zh": "条约；协定；公约；正式协议。",
+     "ctx": "指德国、意大利和日本于1940年9月签订的《三国同盟条约》。",
+     "ex1": "Several countries signed a regional trade pact to strengthen economic cooperation. 多个国家签署了一项区域贸易协定，以加强经济合作。",
+     "ex2": "The two friends made a pact to support each other no matter what happened. 这两个朋友约定，无论发生什么，都要相互支持。"
+    },
+    {
+     "w": "mutual defense",
+     "ipa": "/ˈmjuːtʃuəl dɪˈfens/",
+     "pos": "n.",
+     "en": "An arrangement in which countries agree to help protect one another against certain external threats or attacks.",
+     "zh": "共同防御；相互防卫；共同防卫机制。",
+     "ctx": "指德国、意大利和日本通过《三国同盟条约》作出的相互防卫承诺。",
+     "ex1": "The two countries signed a mutual defense agreement to strengthen their security cooperation. 两国签署了一项共同防御协议，以加强安全合作。",
+     "ex2": "Mutual defense commitments can influence the foreign policy decisions of allied countries. 共同防御承诺可能影响同盟国家的外交政策决策。"
+    }
+   ]
   },
   {
-   "en_html": "Mr. Poast at the University of Chicago cites the Seven Years’ War from 1756 to 1763, which largely started from tensions between Britain and France over colonizing North America. This dynamic spread to other European powers and gradually inflamed colonies elsewhere. In World War I, the web of military alliances binding different European empires set the entire continent alight after the spark created by the assassination in 1914 of the Archduke Franz Ferdinand, the heir to the Austro-Hungarian throne. The alliances meant to deter any wider war actually served to aggravate one.",
-   "zh": "",
-   "notes": []
+   "en_html": "Mr. Poast at the University of Chicago cites the Seven Years’ War from 1756 to 1763, which largely started from tensions between Britain and France over <mark class=\"voc\">colonizing</mark> North America. This dynamic spread to other European powers and gradually <mark class=\"voc\">inflamed</mark> colonies elsewhere. In World War I, the web of military alliances <mark class=\"voc\">binding</mark> different European empires <mark class=\"voc\">set</mark> the entire continent alight after the spark created by the <mark class=\"voc\">assassination</mark> in 1914 of the <mark class=\"voc\">Archduke</mark> Franz Ferdinand, the <mark class=\"voc\">heir</mark> to the Austro-Hungarian <mark class=\"voc\">throne</mark>. The alliances meant to deter any wider war actually <mark class=\"voc\">served to</mark> <mark class=\"voc\">aggravate</mark> one.",
+   "zh": "芝加哥大学的波斯特先生援引了1756年至1763年的七年战争作为例证。这场战争主要源于英国和法国在北美殖民问题上的紧张关系。这种对抗态势蔓延至其他欧洲强国，并逐渐使其他地区的殖民地也陷入冲突。在第一次世界大战中，将不同欧洲帝国紧密联系在一起的军事联盟网络，在1914年奥匈帝国皇位继承人弗朗茨·斐迪南大公遇刺这一事件点燃导火索之后，使整个欧洲大陆陷入战火。那些原本旨在阻止更大规模战争爆发的联盟，实际上却加剧了一场这样的战争。",
+   "notes": [
+    {
+     "w": "colonize",
+     "ipa": "/ˈkɒlənaɪz/",
+     "pos": "v.",
+     "en": "To establish control over a foreign territory and settle people there.",
+     "zh": "在……建立殖民地；对……进行殖民统治；殖民。",
+     "ctx": "指英国和法国试图在北美建立殖民地并扩大各自的控制范围。",
+     "ex1": "Several European powers attempted to colonize territories across the world. 多个欧洲强国曾试图在世界各地建立殖民地。",
+     "ex2": "Scientists are exploring whether humans might one day colonize other planets. 科学家正在探索人类是否有朝一日能够在其他星球建立定居点。"
+    },
+    {
+     "w": "inflame",
+     "ipa": "/ɪnˈfleɪm/",
+     "pos": "v.",
+     "en": "To make a situation, emotion, or conflict more intense, angry, or violent.",
+     "zh": "激化；加剧；煽动；使发炎。",
+     "ctx": "指欧洲强国之间的对抗进一步激化了其他地区殖民地的冲突。",
+     "ex1": "His controversial remarks further inflamed public anger. 他具有争议性的言论进一步激起了公众的愤怒。",
+     "ex2": "Spreading unverified information during a crisis can inflame existing social tensions. 在危机期间传播未经证实的信息可能会加剧现有的社会矛盾。"
+    },
+    {
+     "w": "bind",
+     "ipa": "/baɪnd/",
+     "pos": "v.",
+     "en": "To tie or connect people or things together, especially through shared interests, duties, or agreements.",
+     "zh": "捆绑；连接；使紧密联系；约束。",
+     "ctx": "原文使用 binding，指军事联盟通过共同义务和承诺将不同欧洲帝国紧密联系在一起。",
+     "ex1": "Shared experiences can bind people together in ways that are difficult to explain. 共同的经历能够以一种难以解释的方式将人们紧密联系在一起。",
+     "ex2": "The contract binds both parties to a set of legal obligations. 这份合同使双方都受到一系列法律义务的约束。"
+    },
+    {
+     "w": "set something alight",
+     "ipa": "/set ˈsʌmθɪŋ əˈlaɪt/",
+     "pos": "phr.",
+     "en": "To cause something to catch fire, or figuratively, to cause widespread excitement, unrest, or conflict.",
+     "zh": "点燃某物；使某物燃烧；引发大范围的骚动或冲突。",
+     "ctx": "set the entire continent alight 比喻军事联盟使战争迅速扩展，让整个欧洲大陆陷入战火。",
+     "ex1": "The young musician's extraordinary performance set the festival alight. 这位年轻音乐家非凡的表演点燃了整个音乐节的热情。",
+     "ex2": "The author's controversial new book set the literary world alight. 这位作家颇具争议的新书在文学界引起了轰动。"
+    },
+    {
+     "w": "assassination",
+     "ipa": "/əˌsæsɪˈneɪʃən/",
+     "pos": "n.",
+     "en": "The deliberate killing of an important or well-known person, especially for political reasons.",
+     "zh": "暗杀；刺杀；政治谋杀。",
+     "ctx": "指1914年奥匈帝国皇位继承人弗朗茨·斐迪南大公遇刺的历史事件。",
+     "ex1": "The assassination of the political leader shocked the international community. 这位政治领导人遇刺震惊了国际社会。",
+     "ex2": "The historian examined the political consequences of the assassination. 这位历史学家研究了此次暗杀事件所产生的政治后果。"
+    },
+    {
+     "w": "archduke",
+     "ipa": "/ˌɑːtʃˈdjuːk/",
+     "pos": "n.",
+     "en": "A historical title given to certain male members of the Austrian ruling family.",
+     "zh": "大公；奥地利皇室男性成员的一种贵族头衔。",
+     "ctx": "指弗朗茨·斐迪南所拥有的奥地利大公头衔。",
+     "ex1": "The museum displays several portraits of an Austrian archduke. 这座博物馆展出了几幅奥地利大公的肖像。",
+     "ex2": "The biography explores the life and political views of the archduke. 这部传记探讨了这位大公的人生经历与政治观点。"
+    },
+    {
+     "w": "heir",
+     "ipa": "/eə/",
+     "pos": "n.",
+     "en": "A person who has the legal right to receive another person's property, title, or position after their death.",
+     "zh": "继承人；财产继承者；王位继承人。",
+     "ctx": "指弗朗茨·斐迪南是奥匈帝国皇位的继承人。",
+     "ex1": "As the only child in the family, she became the heir to a considerable fortune. 作为家中唯一的孩子，她成为了一笔巨额财富的继承人。",
+     "ex2": "The young prince was raised with the responsibilities of being heir to the throne. 这位年轻的王子从小便接受教育，以承担王位继承人的责任。"
+    },
+    {
+     "w": "throne",
+     "ipa": "/θrəʊn/",
+     "pos": "n.",
+     "en": "A special chair used by a king or queen, or the position and authority of a monarch.",
+     "zh": "王座；宝座；王位；皇位。",
+     "ctx": "指奥匈帝国皇帝的皇位。",
+     "ex1": "The queen came to the throne at a relatively young age. 这位女王在相对年轻的时候继承了王位。",
+     "ex2": "The struggle for the throne divided the royal family for generations. 对王位的争夺使这个皇室家族经历了数代人的分裂。"
+    },
+    {
+     "w": "serve to",
+     "ipa": "/sɜːv tuː/",
+     "pos": "phr.",
+     "en": "To have a particular effect or function, especially by contributing to a certain result.",
+     "zh": "起到……的作用；产生……的效果；促使。",
+     "ctx": "served to aggravate one 指军事联盟实际上起到了加剧战争的作用。",
+     "ex1": "His repeated explanations only served to make the situation more confusing. 他反复作出的解释反而使情况变得更加令人困惑。",
+     "ex2": "The experience served to remind her of what truly mattered in life. 这段经历使她重新意识到人生中真正重要的东西。"
+    },
+    {
+     "w": "aggravate",
+     "ipa": "/ˈæɡrəveɪt/",
+     "pos": "v.",
+     "en": "To make an existing problem, condition, or situation worse or more serious.",
+     "zh": "加剧；恶化；使更加严重；激怒。",
+     "ctx": "指原本旨在阻止战争的军事联盟反而加剧了战争，使冲突变得更加严重。",
+     "ex1": "Ignoring small disagreements can aggravate existing problems in a relationship. 忽视小小的分歧可能会加剧一段关系中已经存在的问题。",
+     "ex2": "A shortage of affordable housing has aggravated the financial difficulties faced by young families. 经济适用住房的短缺加剧了年轻家庭所面临的经济困难。"
+    }
+   ]
   },
   {
-   "en_html": "A world war is hardly inevitable. In the decades since World War II, nuclear weapons and the principle of mutually assured destruction have added a measure of restraint to great powers tangling head-to-head. Both the United States and the Europeans have been averse to deploying troops in Ukraine, just as Russia does not want to get pulled directly into a conflict in the Middle East. Today, Washington would be hard-pressed to fight wars simultaneously on two major fronts as it did in Europe and Asia during World War II. Then there is the risk of nuclear annihilation. Even the idea of using smaller nuclear weapons limited to the battlefield begs the question of how to control what happens afterward, analysts said.",
-   "zh": "",
-   "notes": []
+   "en_html": "A world war is hardly <mark class=\"voc\">inevitable</mark>. In the decades since World War II, nuclear weapons and the principle of <mark class=\"voc\">mutually assured destruction</mark> have added <mark class=\"voc\">a measure of</mark> restraint to great powers <mark class=\"voc\">tangling</mark> <mark class=\"voc\">head-to-head</mark>. Both the United States and the Europeans have <mark class=\"voc\">been averse to</mark> deploying troops in Ukraine, just as Russia does not want to get <mark class=\"voc\">pulled</mark> directly into a conflict in the Middle East. Today, Washington would <mark class=\"voc\">be hard-pressed to</mark> fight wars <mark class=\"voc\">simultaneously</mark> on two major fronts as it did in Europe and Asia during World War II. Then there is the risk of nuclear <mark class=\"voc\">annihilation</mark>. Even the idea of using smaller nuclear weapons limited to the battlefield <mark class=\"voc\">begs the question</mark> of how to control what happens afterward, analysts said.",
+   "zh": "世界大战远非不可避免。在第二次世界大战结束后的几十年里，核武器以及“相互确保摧毁”原则，为大国之间的正面对抗增添了一定程度的约束。美国和欧洲国家一直不愿向乌克兰部署军队，正如俄罗斯也不愿被直接卷入中东地区的冲突一样。如今，美国政府将很难像第二次世界大战期间在欧洲和亚洲那样，同时在两条主要战线上作战。此外，还有核毁灭的风险。分析人士表示，即使是仅在战场上使用威力较小的核武器这一想法，也引出了一个问题：如何控制随后发生的事态发展？",
+   "notes": [
+    {
+     "w": "inevitable",
+     "ipa": "/ɪnˈevɪtəbəl/",
+     "pos": "adj.",
+     "en": "Certain to happen and impossible to avoid or prevent.",
+     "zh": "不可避免的；必然发生的；无法阻止的。",
+     "ctx": "指世界大战并不是注定会发生、无法避免的事件。",
+     "ex1": "Making mistakes is an inevitable part of learning a new language. 犯错是学习一门新语言过程中不可避免的一部分。",
+     "ex2": "As technology continues to develop, changes in the job market seem inevitable. 随着科技不断发展，就业市场的变化似乎不可避免。"
+    },
+    {
+     "w": "mutually assured destruction",
+     "ipa": "/ˈmjuːtʃuəli əˈʃʊəd dɪˈstrʌkʃən/",
+     "pos": "n.",
+     "en": "A nuclear deterrence doctrine based on the idea that a nuclear attack could result in the devastating destruction of both opposing sides.",
+     "zh": "相互确保摧毁；相互保证毁灭，简称 MAD。",
+     "ctx": "指拥有核报复能力的大国由于担心双方都遭受毁灭性打击，而对发动核战争保持克制的战略原则。",
+     "ex1": "Mutually assured destruction was a central concept in Cold War nuclear strategy. 相互确保摧毁是冷战时期核战略的核心概念之一。",
+     "ex2": "Historians continue to debate whether mutually assured destruction helped prevent direct conflict between major powers. 历史学家仍在讨论相互确保摧毁原则是否有助于防止大国之间发生直接冲突。"
+    },
+    {
+     "w": "a measure of",
+     "ipa": "/ə ˈmeʒər əv/",
+     "pos": "phr.",
+     "en": "A certain amount or degree of a particular quality, feeling, or condition.",
+     "zh": "一定程度的；某种程度的；一定量的。",
+     "ctx": "a measure of restraint 指核武器和核威慑原则为大国之间的军事对抗带来了一定程度的约束。",
+     "ex1": "Having some savings gives people a measure of financial security. 拥有一定的储蓄能够给人们带来某种程度的经济安全感。",
+     "ex2": "The agreement restored a measure of stability to the struggling economy. 这项协议使陷入困境的经济恢复了一定程度的稳定。"
+    },
+    {
+     "w": "tangle",
+     "ipa": "/ˈtæŋɡəl/",
+     "pos": "v.",
+     "en": "To become twisted together, or to become involved in a difficult disagreement or fight.",
+     "zh": "缠绕；纠缠；发生争执；陷入对抗。",
+     "ctx": "原文使用 tangling，指世界大国之间发生直接的军事对抗。",
+     "ex1": "The earphone cables became tangled inside her handbag. 耳机线在她的手提包里缠在了一起。",
+     "ex2": "The small business found itself tangling with a much larger competitor over copyright issues. 这家小企业发现自己因版权问题与一家规模大得多的竞争对手陷入了纠纷。"
+    },
+    {
+     "w": "head-to-head",
+     "ipa": "/ˌhed tə ˈhed/",
+     "pos": "adv.",
+     "en": "In direct competition or confrontation with another person, group, or organization.",
+     "zh": "正面地；直接对抗地；面对面地较量。",
+     "ctx": "指世界大国之间不通过第三方，而是直接展开军事对抗。",
+     "ex1": "The two technology companies are competing head-to-head in the global smartphone market. 这两家科技公司正在全球智能手机市场上展开正面竞争。",
+     "ex2": "The two candidates went head-to-head in a televised debate. 两位候选人在一场电视辩论中展开了正面交锋。"
+    },
+    {
+     "w": "be averse to",
+     "ipa": "/biː əˈvɜːs tuː/",
+     "pos": "phr.",
+     "en": "To strongly dislike or be unwilling to accept or do something.",
+     "zh": "不愿意……；反对……；对……持排斥态度。",
+     "ctx": "be averse to deploying troops 指美国和欧洲国家不愿向乌克兰部署军队。",
+     "ex1": "He is averse to borrowing money because he values financial independence. 他不愿借钱，因为他十分重视经济独立。",
+     "ex2": "Some companies are averse to adopting new technologies because of the initial costs. 一些公司由于初期成本而不愿采用新技术。"
+    },
+    {
+     "w": "pull into",
+     "ipa": "/pʊl ˈɪntuː/",
+     "pos": "phr.",
+     "en": "To cause someone or something to become involved in a situation, especially an unwanted or difficult one.",
+     "zh": "使卷入；使陷入；将……牵扯进来。",
+     "ctx": "get pulled directly into a conflict 指俄罗斯被直接卷入中东地区的军事冲突。",
+     "ex1": "She did not want to get pulled into an argument between her colleagues. 她不想被卷入同事之间的争吵。",
+     "ex2": "Several smaller companies were pulled into a legal dispute between two major corporations. 几家小型公司被卷入了两家大型企业之间的法律纠纷。"
+    },
+    {
+     "w": "be hard-pressed to do sth.",
+     "ipa": "/biː ˌhɑːd ˈprest tə duː ˈsʌmθɪŋ/",
+     "pos": "phr.",
+     "en": "To find it extremely difficult to achieve or accomplish something.",
+     "zh": "很难做到某事；难以完成某事；做某事面临很大困难。",
+     "ctx": "表示美国同时在两个主要战场上开展战争将面临很大的困难。",
+     "ex1": "You would be hard-pressed to find a better opportunity at this stage of your career. 在你职业生涯的这个阶段，你很难找到一个更好的机会。",
+     "ex2": "Even experienced professionals would be hard-pressed to solve such a complicated problem overnight. 即使是经验丰富的专业人士，也很难在一夜之间解决如此复杂的问题。"
+    },
+    {
+     "w": "simultaneously",
+     "ipa": "/ˌsɪməlˈteɪniəsli/",
+     "pos": "adv.",
+     "en": "At exactly the same time as another event or action.",
+     "zh": "同时地；同步地；在同一时间。",
+     "ctx": "指美国同时在两个不同的主要战场上进行军事作战。",
+     "ex1": "The new product will be launched simultaneously in several international markets. 这款新产品将在多个国际市场同步推出。",
+     "ex2": "Many working parents struggle to manage their professional and family responsibilities simultaneously. 许多职场父母很难同时兼顾工作与家庭责任。"
+    },
+    {
+     "w": "annihilation",
+     "ipa": "/əˌnaɪəˈleɪʃən/",
+     "pos": "n.",
+     "en": "The complete destruction of something so that it no longer exists.",
+     "zh": "彻底毁灭；消灭；灭绝。",
+     "ctx": "nuclear annihilation 指核战争可能造成的毁灭性后果，甚至可能威胁人类文明的存续。",
+     "ex1": "The threat of nuclear annihilation shaped international politics during the Cold War. 核毁灭的威胁影响了冷战时期的国际政治格局。",
+     "ex2": "The novel explores how civilization might survive the near annihilation of human society. 这部小说探讨了在人类社会几乎彻底毁灭之后，文明可能如何延续。"
+    },
+    {
+     "w": "beg the question",
+     "ipa": "/beɡ ðə ˈkwestʃən/",
+     "pos": "phr.",
+     "en": "In common modern usage, to raise an obvious question that needs to be considered or answered.",
+     "zh": "引出一个问题；令人不禁产生疑问；引发进一步思考。",
+     "ctx": "即使核武器的使用被限制在战场范围内，也会引出如何控制后续事态发展的重要问题。",
+     "ex1": "If artificial intelligence can perform most routine tasks, it begs the question of what skills future workers will need. 如果人工智能能够完成大多数常规任务，那么这就引出了一个问题：未来的劳动者需要具备哪些技能？",
+     "ex2": "The dramatic rise in housing prices begs the question of whether ordinary families can still afford to live in the city. 房价的大幅上涨引出了一个问题：普通家庭是否仍然能够负担在这座城市生活的费用。"
+    }
+   ]
   },
   {
-   "en_html": "“The nuclear threat lends itself to not engaging in full-on confrontation,” Mr. Brands said. “We’re just going to be dealing with pretty sticky levels of international violence, and conflicts that are fueled by tensions in other theaters, that can escalate into a world war.” The world is stumbling through a dangerous phase — more violent, more volatile — with deterrence gradually eroding. New drone technology — making them easy to obtain and highly mobile — is transforming warfare. There is no clear exit. If today’s festering conflicts converge into a world war, it will not resemble anything that has come before.",
-   "zh": "",
-   "notes": []
+   "en_html": "“The nuclear threat <mark class=\"voc\">lends itself to</mark> not engaging in <mark class=\"voc\">full-on</mark> confrontation,” Mr. Brands said. “We’re just going to be dealing with pretty <mark class=\"voc\">sticky</mark> levels of international violence, and conflicts that are fueled by tensions in other <mark class=\"voc\">theaters</mark>, that can escalate into a world war.” The world is <mark class=\"voc\">stumbling through</mark> a dangerous phase — more violent, more <mark class=\"voc\">volatile</mark> — with <mark class=\"voc\">deterrence</mark> gradually <mark class=\"voc\">eroding</mark>. New drone technology — making them easy to obtain and highly mobile — is transforming warfare. There is no clear exit. If today’s <mark class=\"voc\">festering</mark> conflicts <mark class=\"voc\">converge</mark> into a world war, it will not resemble anything that has come before.",
+   "zh": "布兰兹先生表示：“核威胁使各方更倾向于避免全面的正面对抗。我们将不得不面对相当难以消除的国际暴力冲突，以及受到其他战场紧张局势助推、可能升级为世界大战的冲突。”世界正在跌跌撞撞地度过一个危险的阶段——变得更加暴力，也更加动荡不安，与此同时，威慑力量正在逐渐削弱。新型无人机技术使无人机易于获取且具有很强的机动性，正在改变战争的方式。目前尚无明确的出路。如果当今不断恶化的冲突最终汇聚成一场世界大战，那么这场战争将不同于以往发生过的任何战争。",
+   "notes": [
+    {
+     "w": "lend itself to",
+     "ipa": "/lend ɪtˈself tuː/",
+     "pos": "phr.",
+     "en": "To be naturally suitable for a particular purpose, activity, or outcome, or to make that outcome more likely.",
+     "zh": "适合于；有利于；使某种结果更容易发生。",
+     "ctx": "指核威胁使相关国家更倾向于避免全面的正面军事对抗。",
+     "ex1": "This short story lends itself to a deeper discussion of human nature. 这篇短篇小说非常适合用来深入探讨人性。",
+     "ex2": "The flexible structure of the course lends itself to independent learning. 这门课程灵活的结构非常适合自主学习。"
+    },
+    {
+     "w": "full-on",
+     "ipa": "/ˌfʊl ˈɒn/",
+     "pos": "adj.",
+     "en": "Complete, intense, or involving the greatest possible degree of effort or activity.",
+     "zh": "全面的；彻底的；全力以赴的；十分激烈的。",
+     "ctx": "形容国家之间毫无保留、直接而全面的军事对抗。",
+     "ex1": "What began as a minor disagreement soon turned into a full-on argument. 最初的小小分歧很快演变成了一场激烈的争吵。",
+     "ex2": "The company launched a full-on marketing campaign to attract younger customers. 这家公司发起了一场全面的营销活动，以吸引年轻顾客。"
+    },
+    {
+     "w": "sticky",
+     "ipa": "/ˈstɪki/",
+     "pos": "adj.",
+     "en": "Covered with a substance that sticks to things, or difficult to change, remove, or resolve.",
+     "zh": "黏性的；黏糊糊的；棘手的；难以改变或消除的。",
+     "ctx": "形容国际暴力冲突长期持续、难以缓解或消除的状态。",
+     "ex1": "Inflation has proved surprisingly sticky despite several increases in interest rates. 尽管利率已经多次上调，通货膨胀仍然出乎意料地难以缓解。",
+     "ex2": "Consumer habits can be remarkably sticky, even when better alternatives become available. 即使出现了更好的替代选择，消费者的习惯仍然可能非常难以改变。"
+    },
+    {
+     "w": "theater",
+     "ipa": "/ˈθɪətə/",
+     "pos": "n.",
+     "en": "A building where performances take place, or a geographical area in which military operations are conducted.",
+     "zh": "剧院；戏剧；战区；军事行动区域。",
+     "ctx": "other theaters 指世界其他地区的军事战场或冲突区域，而不是通常意义上的剧院。",
+     "ex1": "The military museum examines the history of several major theaters of war. 这座军事博物馆研究了几个主要战区的历史。",
+     "ex2": "The Pacific theater played an important role in the history of World War II. 太平洋战区在第二次世界大战的历史中发挥了重要作用。"
+    },
+    {
+     "w": "stumble through",
+     "ipa": "/ˈstʌmbəl θruː/",
+     "pos": "phr.",
+     "en": "To make one's way through a difficult experience or period with uncertainty, mistakes, or limited control.",
+     "zh": "跌跌撞撞地度过；艰难地经历；在摸索中前进。",
+     "ctx": "stumbling through a dangerous phase 指世界正在缺乏明确方向和有效控制的情况下，艰难地经历一个危险的历史阶段。",
+     "ex1": "Many people stumble through their twenties without knowing exactly what they want from life. 许多人跌跌撞撞地度过自己的二十多岁，并不清楚自己究竟想从人生中获得什么。",
+     "ex2": "The organization stumbled through a difficult period of financial uncertainty before finally recovering. 该组织艰难地度过了一段财务状况不明朗的时期，最终才恢复过来。"
+    },
+    {
+     "w": "volatile",
+     "ipa": "/ˈvɒlətaɪl/",
+     "pos": "adj.",
+     "en": "Likely to change suddenly and unexpectedly, especially in a way that may be dangerous or unstable.",
+     "zh": "不稳定的；动荡的；易变的；容易突然恶化的；易挥发的。",
+     "ctx": "形容当前国际局势高度不稳定，可能突然发生变化或进一步恶化。",
+     "ex1": "Investors are becoming increasingly cautious in an unusually volatile market. 在一个异常动荡的市场中，投资者正变得越来越谨慎。",
+     "ex2": "Political uncertainty has made the economic situation increasingly volatile. 政治上的不确定性使经济形势变得越来越不稳定。"
+    },
+    {
+     "w": "deterrence",
+     "ipa": "/dɪˈterəns/",
+     "pos": "n.",
+     "en": "The act or policy of discouraging an action by making its possible consequences appear too costly or dangerous.",
+     "zh": "威慑；遏制；阻止；威慑机制。",
+     "ctx": "指通过军事力量、核报复风险等因素阻止国家发动直接战争的威慑机制。",
+     "ex1": "Nuclear deterrence played a significant role in international relations during the Cold War. 核威慑在冷战时期的国际关系中发挥了重要作用。",
+     "ex2": "The effectiveness of deterrence depends partly on whether the potential consequences are considered credible. 威慑是否有效，部分取决于潜在后果是否被认为真实可信。"
+    },
+    {
+     "w": "erode",
+     "ipa": "/ɪˈrəʊd/",
+     "pos": "v.",
+     "en": "To gradually wear away, weaken, damage, or reduce something over time.",
+     "zh": "侵蚀；腐蚀；逐渐削弱；逐步损害。",
+     "ctx": "原文使用 eroding，指过去能够阻止大国直接交战的威慑力量正在逐渐减弱。",
+     "ex1": "Repeated dishonesty can gradually erode trust in a relationship. 反复的不诚实行为可能逐渐侵蚀一段关系中的信任。",
+     "ex2": "Persistent inflation continues to erode the purchasing power of ordinary households. 持续的通货膨胀不断削弱普通家庭的购买力。"
+    },
+    {
+     "w": "festering",
+     "ipa": "/ˈfestərɪŋ/",
+     "pos": "adj.",
+     "en": "Becoming increasingly serious, painful, or difficult because of a lack of attention or resolution.",
+     "zh": "正在恶化的；不断加剧的；长期积压而未得到解决的。",
+     "ctx": "festering conflicts 指当今世界长期得不到有效解决、并且正在不断恶化的地区性冲突。",
+     "ex1": "The government is under increasing pressure to address the country's festering housing crisis. 政府正面临越来越大的压力，需要解决该国不断恶化的住房危机。",
+     "ex2": "Years of poor communication left the organization with several festering internal disputes. 多年来缺乏有效沟通，使该组织内部留下了几项长期未得到解决且不断恶化的纠纷。"
+    },
+    {
+     "w": "converge",
+     "ipa": "/kənˈvɜːdʒ/",
+     "pos": "v.",
+     "en": "To move toward the same point, come together, or gradually combine into a single situation or outcome.",
+     "zh": "汇聚；聚集；会合；趋于一致；融合。",
+     "ctx": "指原本发生在不同地区的国际冲突逐渐相互联系，最终可能汇聚成一场世界大战。",
+     "ex1": "Several major technological trends are beginning to converge and reshape the global economy. 几项重要的科技发展趋势正开始汇聚，并重塑全球经济。",
+     "ex2": "People from different cultural backgrounds converged on the city for the international festival. 来自不同文化背景的人们汇聚到这座城市，参加这场国际节日庆典。"
+    }
+   ]
   }
  ],
- "proper": [],
+ "proper": [
+  {
+   "name": "Volodymyr Zelensky / 弗拉基米尔·泽连斯基",
+   "def": "乌克兰总统，2019年当选。进入政坛之前，他是一名演员、喜剧演员和电视制作人，曾在电视剧《人民公仆》中饰演一名意外成为总统的普通教师。2022年俄乌冲突全面升级后，他成为国际政治舞台上备受关注的人物。文章以他关于第三次世界大战的言论开篇，引出对全球战争风险的讨论。"
+  },
+  {
+   "name": "The Kremlin / 克里姆林宫",
+   "def": "克里姆林宫位于俄罗斯首都莫斯科，是俄罗斯重要的政治中心，也是俄罗斯总统的官方办公地点之一。在英语新闻报道中，the Kremlin 经常被用来代指俄罗斯政府或俄罗斯最高领导层。这是一种常见的借代手法，类似于用 Washington 指代美国政府、用 the White House 指代美国总统及其行政团队。"
+  },
+  {
+   "name": "Nuclear Holocaust / 核浩劫",
+   "def": "指大规模核战争可能造成的灾难性后果，包括人员伤亡、城市毁灭、放射性污染以及长期的生态和社会危机。自冷战以来，第三次世界大战在大众文化中经常与核浩劫联系在一起，因此人们往往认为第三次世界大战意味着人类文明面临生存危机。但文章指出，未来的世界大战未必会以人们传统想象中的形式出现。"
+  },
+  {
+   "name": "Uppsala Conflict Data Program / 乌普萨拉冲突数据项目，UCDP",
+   "def": "由瑞典乌普萨拉大学开展的国际冲突研究项目，是全球具有重要影响力的武装冲突数据库之一。该项目长期收集和分析世界各地的战争、武装冲突及有组织暴力事件的数据，为学者、政府和国际组织提供研究依据。文章引用该项目的数据，旨在说明近年来国家之间的武装冲突呈现增长趋势。"
+  },
+  {
+   "name": "State Actors and Nonstate Actors / 国家行为体与非国家行为体",
+   "def": "在国际关系研究中，国家行为体通常指拥有主权的国家及其政府，而非国家行为体则包括不具备国家主权、但能够影响国际事务的组织，例如武装组织、跨国企业和国际非政府组织。在武装冲突的语境下，nonstate actors 通常指参与军事冲突的非政府武装力量。文章强调，仅统计国家之间的战争，并不能全面反映全球暴力冲突的严重程度。"
+  },
+  {
+   "name": "Hal Brands / 哈尔·布兰兹",
+   "def": "美国国际关系学者、军事战略与外交政策研究专家，任教于约翰斯·霍普金斯大学高级国际研究学院（SAIS）。他的研究领域包括美国外交政策、大国竞争、国际秩序以及冷战历史。文章引用他的观点，强调未来世界可能长期处于持续性暴力冲突之中，而且不同地区的危机将越来越紧密地联系在一起。"
+  },
+  {
+   "name": "Post-World War II Order / 二战后的国际秩序",
+   "def": "第二次世界大战结束后，国际社会逐步建立了一套以国际机构、国际规则和大国协调为基础的国际体系，包括1945年成立的联合国，以及国际货币基金组织、世界银行等机构。这套体系旨在维护国际和平、促进经济合作并减少大规模战争发生的可能性。文章认为，当前国际冲突增加的深层原因之一，是这套战后国际秩序正在受到越来越大的挑战。"
+  },
+  {
+   "name": "Great Powers and Lesser Powers / 大国与实力相对较弱的国家",
+   "def": "Great powers 指在军事、经济、外交和国际政治领域具有重要影响力，并能够对国际秩序产生重大影响的国家。Lesser powers 则指相较于大国而言，综合实力和国际影响力较为有限的国家。历史上的世界大战往往不仅涉及主要大国之间的竞争，还会通过军事联盟、地缘政治和经济利益等关系，将其他国家卷入其中。"
+  },
+  {
+   "name": "World War / 世界大战的判断标准",
+   "def": "世界大战并没有一个得到所有学者一致认可的严格定义。按照本文所引用的政治学研究观点，一场世界大战通常需要具备三个重要条件：第一，主要大国之间发生直接军事冲突；第二，战争蔓延至多个地理区域；第三，不同战场之间存在紧密联系，一个战场上的行动能够直接影响另一个战场。文章据此认为，当前国际局势虽然危险，但尚未完全达到世界大战的标准。"
+  },
+  {
+   "name": "Nuclear Powers / 核武器国家",
+   "def": "指拥有核武器的国家。目前通常认为世界上有九个国家拥有核武器，分别是美国、俄罗斯、英国、法国、中国、印度、巴基斯坦、朝鲜和以色列，其中以色列长期采取核模糊政策，并未正式承认拥有核武器。核武器国家之间的军事对抗具有特殊危险性，因为常规军事冲突一旦失去控制，就可能带来更严重的升级风险。"
+  },
+  {
+   "name": "Paul Poast / 保罗·波斯特",
+   "def": "美国芝加哥大学政治学学者，主要研究国际关系、军事联盟、战争与国际安全等问题。他尤其关注国家为什么建立军事联盟，以及联盟如何影响战争的爆发与发展。文章引用他的观点，说明即使两个大国没有直接交战，也可能通过支持彼此的对手等方式间接参与对方所在的冲突。"
+  },
+  {
+   "name": "Hybrid Warfare / 混合战争",
+   "def": "混合战争是现代国际安全研究中的一个重要概念，指将传统军事行动与非传统对抗手段相结合的冲突形式，例如网络攻击、虚假信息传播、经济施压和破坏活动等。与传统战争相比，混合战争往往使和平与战争之间的界限变得更加模糊。文章指出，这类行为虽然尚未达到公开军事交战的程度，但仍然属于国家之间的对抗形式。"
+  },
+  {
+   "name": "Regional Wars Before World War II / 二战前的地区性战争",
+   "def": "第二次世界大战并非毫无征兆地突然爆发。在20世纪30年代，世界多个地区已经出现严重的军事冲突，包括日本对中国的侵略、意大利对埃塞俄比亚的侵略以及德国在欧洲的扩张。1939年通常被视为第二次世界大战在欧洲全面爆发的年份，而亚洲的战争则有更早的历史背景。文章借此说明，发生在不同地区的战争可能逐渐产生联系，最终演变为更大规模的国际冲突。"
+  },
+  {
+   "name": "The Tripartite Pact / 三国同盟条约",
+   "def": "1940年9月27日，德国、意大利和日本在柏林签署《三国同盟条约》，进一步确立了三个国家之间的政治与军事同盟关系。这三个国家是第二次世界大战期间轴心国阵营的核心成员。条约涉及建立所谓的欧洲和东亚新秩序，以及在特定条件下提供相互援助。文章将这一历史事件作为地区性冲突逐渐走向全球性战争的例证。"
+  },
+  {
+   "name": "The Seven Years’ War / 七年战争",
+   "def": "七年战争发生于1756年至1763年，是一场涉及欧洲、北美、加勒比地区、非洲和亚洲等多个地区的大规模国际战争。其重要背景之一是英国与法国之间的殖民利益竞争，同时也涉及欧洲大陆内部的权力斗争。战争最终改变了欧洲列强之间的力量平衡和全球殖民格局。由于其涉及范围十分广泛，一些历史学家将其视为早期具有全球性质的战争。"
+  },
+  {
+   "name": "Archduke Franz Ferdinand / 弗朗茨·斐迪南大公",
+   "def": "奥匈帝国皇位继承人。1914年，他在萨拉热窝遇刺身亡，这一事件引发了严重的欧洲外交危机，并成为第一次世界大战爆发的直接导火索。不过，第一次世界大战并非单纯由一次刺杀事件造成，其背后还存在长期积累的民族主义、帝国竞争、军备竞赛和军事联盟等复杂因素。"
+  },
+  {
+   "name": "Military Alliance System Before World War I / 一战前的军事联盟体系",
+   "def": "第一次世界大战前，欧洲逐渐形成了以德国、奥匈帝国和意大利为核心的三国同盟，以及以英国、法国和俄罗斯为核心的三国协约。各国建立联盟的重要目的之一，是通过集体力量威慑潜在对手，维护自身安全。然而，当欧洲陷入严重危机时，复杂的联盟关系和各国的战略决策却使冲突进一步扩大。值得注意的是，意大利在一战初期保持中立，后来加入协约国一方。这段历史揭示了国际政治中的一个悖论：原本为了防止战争而建立的安全机制，有时反而可能加剧战争。"
+  },
+  {
+   "name": "Mutually Assured Destruction / 相互确保摧毁，MAD",
+   "def": "这是冷战时期形成的一种重要核威慑理论。其核心思想是，如果两个拥有可靠核报复能力的国家爆发全面核战争，双方都可能遭受毁灭性后果，因此任何一方都缺乏主动发动核战争的合理动机。这种建立在相互毁灭风险之上的威慑机制，被部分学者认为是冷战期间美国和苏联没有爆发全面直接战争的重要原因之一。但它并不能彻底消除误判、意外和冲突升级的风险。"
+  },
+  {
+   "name": "Tactical Nuclear Weapons / 战术核武器",
+   "def": "战术核武器通常指为特定军事行动或战场目标而设计的核武器，与主要用于战略威慑的战略核武器有所区别。虽然战术核武器通常被认为具有相对有限的使用范围，但其破坏性和政治影响依然十分严重。文章提出的关键问题是：即使核武器最初被设想为仅在局部战场使用，人们是否真的能够控制由此引发的后续冲突升级？"
+  },
+  {
+   "name": "Drone Warfare / 无人机战争",
+   "def": "无人机战争是指无人驾驶飞行器在军事冲突中的广泛应用。随着电子技术、通信技术和自动化技术的发展，无人机在现代军事活动中的重要性不断提高。与传统军事装备相比，部分无人机具有成本相对较低、易于获取和机动性较强等特点。无人机的普及不仅改变了现代战争的形式，也带来了有关平民保护、军事责任和国际人道主义法律的新问题。文章以无人机技术为例，强调如果未来真的爆发世界大战，其性质和表现形式可能与过去两次世界大战截然不同。早安英文 MORNING ENGLISH 20261127 20261202 全球国家间战争创二战后新高：第三次世界大战离我们还有多远？"
+  }
+ ],
  "sources_note": "依据《纽约时报》2026-12-02 报道。",
- "practice": {},
+ "practice": {
+  "intro": "",
+  "items": [],
+  "critical_en": "",
+  "critical_zh": "",
+  "answer": "",
+  "exercise_verbatim": "请根据今天学习的文章，用 80–100个英文单词复述文章内容。<br><br>1. 当前国际局势：近年来国际冲突不断增加，东欧和中东的战争开始相互影响，引发人们对第三次世界大战的担忧。<br><br>international conflict, intertwined, persistent violence<br><br>2. 深层原因：二战后建立的国际秩序正在逐渐瓦解，大国之间的对抗风险不断上升。<br><br>international order, collapse, great powers, escalate<br><br>3. 世界大战的判断标准：主要大国直接交战，冲突波及多个地区，不同战场之间相互影响。<br><br>criteria, direct military conflict, multiple regions, integrated<br><br>4. 历史的警示：过去的世界大战表明，局部冲突可能通过军事联盟不断扩大，最终演变成全球性战争。<br><br>historical precedents, military alliances, cautionary tale, aggravate<br><br>5. 未来的风险与不确定性：核威慑使大国保持一定程度的克制，但威慑力量正在减弱，新技术也在改变战争方式。<br><br>nuclear deterrence, restraint, inevitable, erode, transform warfare<br><br>思考题<br><br>History shows that military alliances intended to prevent wars have sometimes made conflicts worse. Do you think lasting peace depends more on military strength or mutual trust between countries? Why?<br><br>历史表明，那些原本旨在阻止战争的军事联盟，有时反而加剧了冲突。你认为持久的和平更多地依赖于军事力量，还是国家之间的相互信任？为什么？<br><br>请结合今天的文章内容以及自己的理解，用50–80个英文单词表达你的观点。",
+  "answer_verbatim": "参考答案：<br><br>International conflicts are increasing, and wars in Eastern Europe and the Middle East are becoming intertwined. Analysts believe this growing violence is connected to the collapse of the international order established after World War II. A world war involves direct military conflict between great powers across multiple regions. Historical precedents show that regional wars can escalate through military alliances. Although nuclear deterrence encourages restraint, its effectiveness is gradually eroding. Meanwhile, new technologies are transforming warfare. A third world war is not inevitable, but the growing risks should not be ignored.<br><br>国际冲突正在不断增加，东欧和中东的战争正逐渐交织在一起。分析人士认为，日益加剧的暴力冲突与第二次世界大战后建立的国际秩序的瓦解有关。世界大战涉及主要大国之间发生在多个地区的直接军事冲突。历史先例表明，地区性战争可能通过军事联盟不断升级。尽管核威慑促使各国保持克制，但其有效性正在逐渐减弱。与此同时，新技术正在改变战争方式。第三次世界大战并非不可避免，但日益增长的风险不应该被忽视。<br><br>思考题参考答案（选做）<br><br>I believe lasting peace depends more on mutual trust than military strength. Military power may deter countries from attacking each other, but fear alone cannot create genuine peace. Without trust, even defensive actions may be misunderstood as threats. History shows that such misunderstandings can aggravate tensions and escalate conflicts. Countries should therefore strengthen communication, respect each other's interests, and resolve disagreements through diplomacy rather than violence.<br><br>我认为，持久的和平更多地依赖于相互信任，而不是军事力量。军事力量或许能够威慑各国，使其不敢相互攻击，但仅仅依靠恐惧无法创造真正的和平。如果缺乏信任，即使是防御性的行动也可能被误解为威胁。历史表明，这样的误解可能加剧紧张关系，并使冲突不断升级。因此，各国应该加强沟通，尊重彼此的利益，并通过外交而非暴力解决分歧。"
+ },
  "mindmap": {
   "aria": "",
   "alt": "",
   "svg": "",
   "img": ""
- }
+ },
+ "audio": true,
+ "print_compact": true,
+ "print_compact_dense": true
 }
