@@ -1,6 +1,13 @@
 // ===== 文章数据库（独立静态资源；正文全文见 search-index.js） =====
     const ARTICLES = [
       {
+        title: "SpaceX and Tesla Close In on Merger to Consolidate Musk's Empire",
+        publishDate: "2026-12-04",
+        fileKey: "2026-12-04_001",
+        readingPath: "/outward-reading/articles/2026/12/2026-12-04_001.reading.html",
+        source: "华尔街日报"
+      },
+      {
         title: "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
         publishDate: "2026-12-03",
         fileKey: "2026-12-03_001",
