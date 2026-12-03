@@ -99,6 +99,14 @@ IRREGULAR = {
 }
 
 
+# 卡片词 → 正文实际写法覆盖：用于短语被插入语拆散、自动定位会选到吞卡泛词的情况。
+# 例：「sin of commission」正文写作「sins of omission rather than commission」，
+# 前缀截断会退到「sins of」与同段「sin of omission」卡冲突，改取特质词「commission」。
+MARK_SURFACE_OVERRIDE = {
+    "sin of commission": "commission",
+}
+
+
 class PublishError(RuntimeError):
     pass
 
@@ -214,7 +222,10 @@ def token_variants(tok):
     vs = {tok}
     low = tok.lower()
     vs |= {v for v in IRREGULAR.get(low, [])}
-    if low.endswith("e"):
+    if low.endswith("ie") and len(low) > 3:
+        # lie→lying / belie→belying / die→dying（去掉 ie 加 ying）
+        vs |= {low[:-2] + "ying", low[:-2] + "ies", low[:-2] + "ied"}
+    elif low.endswith("e"):
         vs |= {low[:-1] + "ing", low + "d", low + "s", low + "r", low + "st"}
     elif low.endswith("y") and len(low) > 2:
         vs |= {low[:-1] + "ies", low[:-1] + "ied", low[:-1] + "ying", low + "s",
@@ -274,7 +285,10 @@ def generate_marks(cards, text):
     pairs = []
     for c in cards:
         w = c["w"]
-        s = find_card_surface(w, text)
+        if w in MARK_SURFACE_OVERRIDE:
+            s = find_card_surface(MARK_SURFACE_OVERRIDE[w], text)
+        else:
+            s = find_card_surface(w, text)
         if not s:
             raise PublishError(f"词卡无法在原文定位：{w}")
         pairs.append([w, s])
@@ -655,11 +669,13 @@ def stage_notes(date, pdf, stage):
         "marks": {},
         "mindmap": {"template": "scripts/content/2026-11-21.json", "aria": "", "alt": "", "repl": []},
     }
-    for n in p["paragraphs"]:
-        n = str(n["n"])
+    # 段号→原文映射：导语段 n=0 不能用 int(n)-1 索引（会落到最后一段）。
+    para_en_by_n = {str(pp["n"]): pp["en"] for pp in p["paragraphs"]}
+    for pp in p["paragraphs"]:
+        n = str(pp["n"])
         cards = p["para_cards"].get(n) or []
         if cards:
-            config["marks"][n] = generate_marks(cards, p["paragraphs"][int(n) - 1]["en"])
+            config["marks"][n] = generate_marks(cards, para_en_by_n[n])
     issue = stage / "issue.json"
     json.dump(config, open(issue, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     content = stage / "content.json"
