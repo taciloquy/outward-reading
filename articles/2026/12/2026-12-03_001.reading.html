@@ -1,0 +1,1546 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96 —— 美国《纽约时报》外刊讲解第1247天</title>
+<style>
+/* ========== 全局变量：改这里即可换配色 ========== */
+:root{
+  --bg: #f7f5f0;
+  --paper: #ffffff;
+  --paper-trans: #f0ede6;
+  --ink: #3d3a34;
+  --ink-light: #8a857c;
+  --accent: #6b8f71;
+  --accent-light: #e6efe7;
+  --line: #e2ddd3;
+  --hl: #f5e6a8;
+  --voc: #eef3d8;          /* 正文中「有注释的单词」底色 */
+  --voc-line: #c3d19b;
+  --radius: 10px;
+  --side-w: clamp(288px,30%,404px); /* 侧栏宽度 */
+  --header-h: 116px;       /* 顶部固定栏高度，JS 会实时校准 */
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  line-height:1.75;
+}
+.en, .mono{font-family:Menlo, Monaco, "Courier New", monospace}
+
+/* ========== 页面头部 ========== */
+/* 顶部标题栏：固定在页面顶端，滚动时不动 */
+header{
+  position:sticky; top:0; z-index:60;
+  max-width:1400px;margin:0 auto;
+  padding:0 clamp(36px,5vw,80px); /* header-gutter-v5：可见栏占满内容区整宽，左缘对正文、右缘对查询面板 */
+}
+.head-inner{
+  max-width:100%;
+  padding:14px 20px 12px; /* header-inner-gutter-v1：与 headline 卡片内边距对齐，页头两头不顶格 */
+  background:rgba(255,255,255,.95);
+  -webkit-backdrop-filter:saturate(180%) blur(10px);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.meta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:baseline}
+h1{font-size:22px;font-weight:700}
+.meta{color:var(--ink-light);font-size:13px}
+.meta span{margin-right:14px}
+.tool-row{display:flex;align-items:center;gap:10px;margin-top:10px}
+.anchors{display:flex;flex-wrap:wrap;gap:8px;flex:1;min-width:0}
+.anchors a{
+  text-decoration:none;font-size:13px;color:var(--accent);
+  background:var(--accent-light);padding:4px 12px;border-radius:999px;
+}
+.anchors a:hover{filter:brightness(.96)}
+
+/* ========== 左右分栏 ========== */
+.layout{
+  display:flex;gap:24px;align-items:flex-start;
+  max-width:1400px;margin:0 auto;padding:24px clamp(36px,5vw,80px);
+}
+.main{flex:7;min-width:0}
+/* 右侧面板：固定悬浮，高度不超一屏 */
+.side{
+  flex:0 0 var(--side-w);min-width:0;
+  position:sticky; top:calc(var(--header-h) + 12px);
+  height:calc(100vh - var(--header-h) - 24px);
+  display:flex;
+}
+
+/* ========== 左侧主阅读区 ========== */
+.mindmap{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 14px 16px;color:var(--ink-light);font-size:14px;margin-bottom:24px;
+}
+.mindmap img{max-width:100%;border-radius:8px}
+/* 导图双版本切换 */
+.mm-switch{display:flex;justify-content:flex-end;gap:8px;margin-bottom:10px}
+.mm-btn{
+  font-size:13.5px;padding:4px 14px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-light);
+}
+.mm-btn:hover{border-color:var(--accent)}
+.mm-btn.active{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:600}
+.mm-view img{width:100%;display:block;border-radius:8px}
+/* 矢量导图交互：分支可点击折叠 */
+.mm-branch rect,.mm-branch text,.mm-arrow{cursor:pointer}
+.mm-branch:hover rect{stroke-width:2.5}
+.mm-children.collapsed{display:none}
+.mm-arrow{font-size:12.5px;user-select:none}
+
+.headline-block{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;margin-bottom:22px;
+}
+.headline-en{font-size:19.5px;font-weight:700;line-height:1.6;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+.headline-sub{display:block;font-size:15px;font-weight:400;color:var(--ink-light);margin-top:6px}
+
+.paragraph{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;margin-bottom:22px;
+}
+.p-label{
+  font-size:12.5px;color:var(--ink-light);letter-spacing:.08em;
+  margin-bottom:8px;text-transform:uppercase;
+}
+.en-block{
+  background:var(--paper);border-radius:6px;padding:4px 0;
+  font-size:17px;line-height:1.9;white-space:pre-wrap;
+}
+.zh-block{
+  background:var(--paper-trans);border-radius:8px;padding:12px 16px;
+  margin-top:10px;font-size:15.5px;color:#55524b;white-space:pre-wrap;
+}
+mark.hl{background:var(--hl);border-radius:3px;padding:0 1px}
+/* 正文中「有注释的单词」：淡绿底 + 虚线下划线，点击跳到该词注释 */
+mark.voc{
+  background:var(--voc);border-bottom:1px dashed var(--voc-line);
+  border-radius:3px;padding:0 1px;cursor:pointer;color:inherit;
+}
+mark.voc:hover{background:#e0eabf;border-bottom-color:var(--accent)}
+.note-item.flash{background:#fdf6db;border-radius:6px;box-shadow:0 0 0 6px #fdf6db}
+
+/* —— 本段注释组（默认收起） —— */
+.notes-toggle{
+  margin-top:12px;font-size:13.5px;color:var(--accent);background:none;
+  border:1px solid var(--accent);border-radius:6px;padding:4px 12px;cursor:pointer;
+}
+.notes-group{display:none;margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}
+.notes-group.open{display:block}
+.note-item{font-size:15px;margin-bottom:14px;line-height:1.8}
+.note-item b{color:var(--accent)}
+
+/* 锚点跳转补偿：不被固定标题栏挡住 */
+.paragraph,.headline-block,#practice,#main-reading,.mindmap,#side-panel{
+  scroll-margin-top:calc(var(--header-h) + 16px);
+}
+
+/* ========== 右侧查询面板（固定悬浮 + 分页） ========== */
+.side-inner{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px;display:flex;flex-direction:column;width:100%;height:100%;overflow:hidden;
+}
+.side-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;flex:none}
+.side-head h2{font-size:15px}
+.side-collapse{font-size:12px;color:var(--accent);background:var(--accent-light);border:none;border-radius:6px;padding:4px 10px;cursor:pointer}
+.side-body{display:flex;flex-direction:column;flex:1;min-height:0}
+.side-body.hidden{display:none}
+
+.search-box{margin-bottom:10px;flex:none}
+.search-box input{
+  width:100%;border:1px solid var(--line);border-radius:8px;
+  padding:9px 12px;font-size:15.5px;background:var(--bg);color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--accent-light);border-color:var(--accent)}
+.search-result{font-size:13.5px;color:var(--ink-light);margin-top:6px;line-height:1.9}
+.search-result a{color:var(--accent);text-decoration:none;margin-right:10px}
+
+/* 分页内容区：只有这一块滚动，搜索框与分页按钮固定 */
+.tab-panes{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;padding-right:2px}
+.tab-pane{display:none}
+.tab-pane.active{display:block}
+.tab-list{display:flex;flex-direction:column}
+.row{padding:7px 8px;border-radius:7px;border-bottom:1px solid var(--bg)}
+.row.row-hit{background:var(--hl)}
+.row:hover{background:#faf8f3}
+.row-top{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.row-top .w{font-weight:700;font-size:15px;color:var(--ink)}
+.row-top .ph{font-size:12.5px;color:var(--ink-light)}
+.row-top .src{
+  margin-left:auto;font-size:11.5px;color:var(--accent);text-decoration:none;
+  background:var(--accent-light);padding:1px 7px;border-radius:5px;white-space:nowrap;
+}
+.row .def{font-size:13.5px;color:#55524b;line-height:1.76;margin-top:4px}
+.row .def.role{color:var(--ink-light);border-left:2px solid var(--accent-light);padding-left:8px;margin-top:6px}
+
+/* 段落导航（第 3 页） */
+.p-nav{display:flex;flex-direction:column;gap:2px}
+.p-nav a{
+  display:block;padding:7px 10px;border-radius:6px;text-decoration:none;
+  color:var(--ink);font-size:14px;border-left:2px solid transparent;
+}
+.p-nav a:hover{background:var(--accent-light);border-left-color:var(--accent)}
+.p-nav a.sub{font-size:13.5px;color:var(--ink-light);padding-left:22px}
+.p-nav a .hint{display:block;font-size:12px;color:var(--ink-light);margin-top:1px;font-family:Menlo,monospace}
+
+/* 底部分页按钮 1 / 2 / 3 */
+.tab-bar{
+  flex:none;display:flex;gap:6px;margin-top:10px;padding-top:10px;
+  border-top:1px solid var(--line);
+}
+.tab-btn{
+  flex:1;font-size:12.5px;padding:8px 4px;border-radius:7px;cursor:pointer;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-light);
+  font-family:inherit;white-space:nowrap;
+}
+.tab-btn:hover{border-color:var(--accent);color:var(--accent)}
+.tab-btn.active{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:600}
+
+/* ========== 底部：翻译练习 ========== */
+.practice{
+  max-width:1400px;margin:0 auto;padding:0 clamp(36px,5vw,80px) 40px;
+}
+.practice h2{font-size:18px;margin-bottom:12px}
+.fold{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:12px;overflow:hidden;
+}
+.fold-head{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:12px 18px;font-size:14.5px;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;
+}
+.fold-body{display:none;padding:0 18px 16px;font-size:14.5px;white-space:pre-wrap}
+.fold.open .fold-body{display:block}
+.fold.open .fold-head .arrow{transform:rotate(90deg)}
+.fold-head .arrow{color:var(--ink-light);font-size:12px;transition:transform .2s}
+
+/* ========== 移动端自适应 ========== */
+@media (max-width:767px){
+  header{padding:0 clamp(24px,5.5vw,40px)}
+  header .head-inner{max-width:none}
+  .layout{flex-direction:column}
+  .main{flex:none;width:100%}
+  /* 窄屏：面板下沉页面底部，不再固定高度 */
+  .side{flex:none;width:100%;position:static;order:2;height:auto;display:block}
+  .side-inner{height:auto}
+  .tab-panes{max-height:56vh}
+  .practice{order:3}
+  header{padding:12px clamp(24px,5.5vw,40px) 10px}
+  .layout,.practice{padding-left:clamp(24px,5.5vw,40px);padding-right:clamp(24px,5.5vw,40px)}
+}
+
+/* ========== 手机（≤700px）：头部不再固定，压缩高度，把屏幕留给正文 ========== */
+@media (max-width:700px){
+  header{position:static;padding:12px clamp(24px,5.5vw,40px) 10px}
+  h1{font-size:17px;line-height:1.45}
+  .meta-row{display:block}
+  .meta{font-size:12px;margin-top:5px}
+  .meta span{margin-right:10px}
+  .tool-row{margin-top:8px;gap:8px}
+  .anchors{flex-wrap:nowrap;overflow-x:auto;gap:6px;padding-bottom:2px;-webkit-overflow-scrolling:touch}
+  .anchors::-webkit-scrollbar{display:none}
+  .anchors a{flex:none;font-size:12.5px;padding:4px 10px}
+  .print-btn{font-size:15px;padding:5px 9px;border-radius:999px}
+  .paragraph,.headline-block,#practice,#main-reading,.mindmap,#side-panel{scroll-margin-top:10px}
+  .layout{padding-top:14px}
+  .mindmap{padding:10px;margin-bottom:16px}
+  .paragraph,.headline-block{padding:14px}
+  header .head-inner{padding:14px}
+}
+
+/* ========== 打印按钮（屏幕显示） ========== */
+.print-btn{
+  flex:none;
+  border:1px solid var(--line);background:var(--paper);color:var(--ink-light);
+  font-size:15px;line-height:1;border-radius:8px;padding:6px 10px;cursor:pointer;
+  font-family:inherit;white-space:nowrap;
+}
+.print-btn:hover{color:var(--accent);border-color:var(--accent)}
+
+/* ========== 打印提示条：手机 / 微信内兜底 ========== */
+.print-tip{
+  position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));
+  transform:translate(-50%,10px);
+  max-width:min(92vw,460px);width:max-content;
+  background:rgba(28,32,38,.94);color:#f5f2ec;
+  font-size:13px;line-height:1.6;letter-spacing:.01em;
+  padding:10px 14px;border-radius:12px;
+  box-shadow:0 8px 24px rgba(0,0,0,.22);
+  z-index:9999;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;
+  text-align:center;
+}
+.print-tip.show{opacity:1;transform:translate(-50%,0)}
+
+/* ========== 打印引导卡片：iPhone / 微信内 ========== */
+.pg-mask{
+  position:fixed;inset:0;z-index:10000;
+  background:rgba(28,24,20,.44);
+  display:flex;align-items:flex-end;justify-content:center;
+  opacity:0;transition:opacity .22s ease;
+}
+.pg-mask.show{opacity:1}
+.pg-card{
+  width:100%;max-width:480px;
+  background:var(--paper,#fbf8f2);color:var(--ink,#2b2622);
+  border-radius:18px 18px 0 0;
+  padding:20px 20px calc(20px + env(safe-area-inset-bottom));
+  box-shadow:0 -10px 34px rgba(0,0,0,.2);
+  transform:translateY(16px);transition:transform .26s ease;
+  font-family:-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;
+}
+.pg-mask.show .pg-card{transform:translateY(0)}
+.pg-card h3{margin:0 0 6px;font-size:16px;font-weight:600;letter-spacing:.01em}
+.pg-card p{margin:0 0 12px;font-size:13px;line-height:1.7;color:var(--ink-light,#6b6259)}
+.pg-card ol{margin:0 0 16px;padding-left:20px;font-size:13.5px;line-height:1.85}
+.pg-card ol li{margin-bottom:2px}
+.pg-acts{display:flex;gap:10px}
+.pg-acts button{
+  flex:1;font-size:14px;padding:11px 0;border-radius:10px;cursor:pointer;
+  font-family:inherit;-webkit-tap-highlight-color:transparent;
+}
+.pg-primary{border:1px solid var(--accent,#8a6b4f);background:var(--accent,#8a6b4f);color:#fff}
+.pg-ghost{border:1px solid var(--line,#e2dad0);background:transparent;color:var(--ink-light,#6b6259)}
+@media print{.print-tip{display:none !important}.pg-mask{display:none !important}}
+
+/* ========== 打印样式：A4，仅标题 + 英文正文（v3 / Safari 兼容） ========== */
+@page{size:A4 portrait;margin:14mm 13mm}
+
+@media print{
+  html,body{
+    width:auto !important;max-width:none !important;
+    margin:0 !important;padding:0 !important;
+    background:#fff !important;color:#111 !important;
+    -webkit-text-size-adjust:100% !important;text-size-adjust:100% !important;
+  }
+  /* 一律不打印：导航 / 元信息 / 按钮 / 导图 / 侧栏 / 译文 / 注释 / 练习 / 提示层 */
+  .anchors,.meta,.tool-row,.print-btn,.mindmap,.side,.practice,
+  .zh-block,.notes-toggle,.notes-group,.mm-switch,
+  .print-tip,.pg-mask{display:none !important}
+  .meta-row{display:block !important;margin:0 !important}
+  header{
+    position:static !important;display:block !important;
+    background:#fff !important;border:none !important;box-shadow:none !important;
+    padding:0 0 6pt !important;margin:0 !important;
+  }
+  h1{font-size:17pt !important;line-height:1.35 !important;margin:0 0 5pt !important;color:#111 !important}
+  .layout{
+    display:block !important;max-width:none !important;
+    padding:0 !important;margin:0 !important;gap:0 !important;
+  }
+  .main,main{width:100% !important;max-width:none !important;flex:none !important;min-width:0 !important}
+  .paragraph,.headline-block{
+    background:#fff !important;border:none !important;border-radius:0 !important;
+    box-shadow:none !important;padding:0 !important;margin:0 0 8pt !important;
+  }
+  .p-label{font-size:8.5pt !important;color:#777 !important;letter-spacing:.06em !important;margin:0 0 3pt !important}
+  .en-block{
+    background:#fff !important;border:none !important;border-left:2px solid #ccc !important;
+    border-radius:0 !important;box-shadow:none !important;
+    padding:1pt 0 1pt 8pt !important;
+    font-size:10pt !important;line-height:1.55 !important;color:#111 !important;
+  }
+  mark.voc{
+    background:transparent !important;border-bottom:none !important;
+    padding:0 !important;color:inherit !important;font-weight:600 !important;
+  }
+  .headline-en{font-size:12pt !important;line-height:1.45 !important;color:#111 !important}
+  .headline-sub{font-size:9.5pt !important;color:#444 !important;font-style:italic !important;margin-top:3pt !important}
+  h2,h3{page-break-after:avoid}
+  a{color:#111 !important;text-decoration:none !important}
+}
+
+/* 紧凑打印：段落数较多（≥11）时启用，把打印从 3 页压回 2 页，只改间距不改内容 */
+@media print{
+  body.print-compact .paragraph,body.print-compact .headline-block{margin:0 0 4pt !important}
+  body.print-compact .p-label{margin:0 0 2pt !important}
+  body.print-compact .en-block{line-height:1.44 !important;padding:1pt 0 1pt 7pt !important}
+  body.print-compact h1{margin:0 0 4pt !important}
+}
+
+
+/* ========== 打印视图兜底：body.print-sheet（普通规则，任何 WebKit 都生效） ========== */
+body.print-sheet{background:#fff !important;margin:0 !important;padding:0 !important}
+body.print-sheet .layout{display:block !important}
+body.print-sheet .side,body.print-sheet .mindmap,body.print-sheet .practice,
+body.print-sheet .zh-block,body.print-sheet .notes-toggle,body.print-sheet .notes-group,
+body.print-sheet .mm-switch,body.print-sheet .anchors,body.print-sheet .tool-row,
+body.print-sheet .meta,body.print-sheet .print-tip,body.print-sheet .pg-mask{display:none !important}
+body.print-sheet .meta-row{display:block !important}
+body.print-sheet .main{width:100% !important;max-width:100% !important;margin:0 !important;padding:0 !important}
+body.print-sheet header,body.print-sheet .headline-block{background:none !important;border:none !important;box-shadow:none !important;padding:0 0 5pt !important;margin:0 0 8pt !important}
+body.print-sheet .paragraph{background:none !important;border:none !important;border-radius:0 !important;box-shadow:none !important;padding:0 0 8pt !important;color:#000 !important}
+body.print-sheet .paragraph .en-block{font-size:10pt !important;line-height:1.55 !important;color:#000 !important}
+body.print-sheet mark,body.print-sheet mark.voc{background:none !important;color:inherit !important}
+body.print-sheet .p-label{color:#555 !important}
+
+/* 打印分页控制：段落序号 / 标题不孤悬页底 */
+.p-label{break-after:avoid !important;page-break-after:avoid !important}
+h1,.headline-block{break-after:avoid !important;page-break-after:avoid !important}
+
+/* 返回日历入口：文章页独立打开时（首页点击直达），顶部提供回日历链接 */
+.back-cal{display:inline-block;font-size:13px;color:#4a6fa5;text-decoration:none;padding:0 0 8px}
+.back-cal:hover{color:#2c4a7c}
+.back-cal:active{opacity:.55}
+/* 上一篇 / 下一篇 跳转 */
+.seq-nav{display:flex;gap:14px;margin:2px 0 8px;font-size:13px;flex-wrap:wrap}
+.seq-nav a{display:inline-flex;flex-direction:column;max-width:48%;text-decoration:none;color:#4a6fa5;padding:5px 12px;border:1px solid #d8e0ec;border-radius:9px;background:#f7f9fc;transition:.15s}
+.seq-nav a:hover{color:#2c4a7c;border-color:#9fb6d6;background:#eef3fa}
+.seq-nav .seq-l{font-weight:600;font-size:12px;color:#6b7d97;letter-spacing:.5px}
+.seq-nav .seq-t{font-size:13px;color:#33475f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;margin-top:1px}
+.seq-nav .seq-next{text-align:right;align-items:flex-end;margin-left:auto}
+@media print{.back-cal,.seq-nav{display:none !important}}
+body.print-sheet .back-cal,body.print-sheet .seq-nav{display:none !important}
+
+/* ===== print-hardened-v1：WebKit / Safari 打印分页加固，勿删 ===== */
+@media print{
+  html,body{height:auto !important;min-height:0 !important;overflow:visible !important}
+  /* 非正文块彻底移出流：固定定位 / 视口高元素是 Safari 空白页的头号来源 */
+  .side,.mindmap,.mm-switch,.mm-legend,.practice,.anchors,.tool-row,.meta,
+  .zh-block,.notes-toggle,.notes-group,.print-tip,.pg-mask,.back-cal,.print-btn{
+    display:none !important;position:static !important;
+    height:0 !important;min-height:0 !important;max-height:0 !important;
+    margin:0 !important;padding:0 !important;border:0 !important;
+    overflow:hidden !important;
+  }
+  /* flex 容器分页在 WebKit 上不可靠，一律摊成块级文档流 */
+  .layout,.main,main,.paragraph,.headline-block,header,section,.en-block{
+    display:block !important;float:none !important;
+    width:auto !important;max-width:none !important;
+  }
+  header{
+    position:static !important;
+    -webkit-backdrop-filter:none !important;backdrop-filter:none !important;
+  }
+  header .head-inner{
+    position:static !important;max-width:none !important;margin:0 !important;padding:0 !important;
+    background:none !important;border:0 !important;
+    -webkit-backdrop-filter:none !important;backdrop-filter:none !important;
+  }
+  /* 分页控制：只留低风险的 avoid，高块不 avoid */
+  h1{break-after:avoid !important;page-break-after:avoid !important}
+  .headline-block{break-after:auto !important;page-break-after:auto !important;
+                   break-inside:auto !important;page-break-inside:auto !important}
+  .paragraph,.en-block{break-inside:auto !important;page-break-inside:auto !important}
+  .p-label{break-after:avoid !important;page-break-after:avoid !important}
+  p{orphans:2 !important;widows:2 !important}
+}
+body.print-sheet header{position:static !important;
+  -webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+body.print-sheet .head-inner{background:none!important;border:0!important;padding:0!important;max-width:none!important}
+body.print-sheet .layout,body.print-sheet .main{display:block !important}
+/* ========== 右侧查询面板：宽屏默认收成竖条，点击展开（side-rail-v1） ========== */
+/* 平板（768–1080）：展开态是右侧抽屉浮层，正文宽度不变、不重排，只盖住右侧一小条 */
+@media (min-width:768px) and (max-width:1080px){
+  body:not(.side-collapsed) .side{
+    position:fixed;z-index:70;right:12px;
+    top:calc(var(--header-h) + 12px);
+    width:min(360px,64vw);height:calc(100vh - var(--header-h) - 24px);
+    flex:none;min-width:0;
+  }
+  body:not(.side-collapsed) .side-inner{
+    box-shadow:0 16px 40px rgba(24,25,28,.22),0 2px 8px rgba(24,25,28,.10);
+  }
+  body:not(.side-collapsed) .side-collapse{font-size:12.5px;padding:4px 8px}
+  header .head-inner{max-width:none}
+}
+@media (min-width:768px){
+  body.side-collapsed .layout{gap:14px}
+  body.side-collapsed .side{flex:0 0 60px;width:60px;min-width:0;height:auto}
+  body.side-collapsed .side-inner{
+    background:transparent;border:0;padding:0;height:auto;display:block;overflow:visible;
+  }
+  body.side-collapsed .side-head{margin:0;padding:0;display:block}
+  body.side-collapsed .side-head h2{display:none}
+  body.side-collapsed .side-collapse{
+    writing-mode:vertical-rl;-webkit-writing-mode:vertical-rl;
+    display:block;margin:0 auto;width:38px;height:auto;padding:18px 0;
+    border-radius:999px;border:1px solid var(--line);
+    background:var(--accent-light);color:var(--accent);
+    font-size:13px;letter-spacing:.2em;line-height:1;
+  }
+  body.side-collapsed .side-collapse:hover{border-color:var(--accent);filter:brightness(.98)}
+  body.side-collapsed .side-body{display:none}
+}
+/* ===== 逐段朗读 para-audio-v3 ===== */
+.p-label{display:flex;align-items:center;gap:8px}
+.p-label .p-label-text{flex:none}
+.p-audio{appearance:none;border:none;background:transparent;cursor:pointer;
+  padding:3px;line-height:0;color:var(--ink-light);border-radius:6px;
+  transition:color .15s,background .15s}
+.p-audio:hover{color:#0F6E56;background:rgba(15,110,86,.08)}
+.p-audio:focus-visible{outline:2px solid #0F6E56;outline-offset:1px}
+.p-audio svg{width:16px;height:16px;display:block}
+.p-audio .pa-w1,.p-audio .pa-w2{opacity:.45;transition:opacity .15s}
+.p-audio:hover .pa-w1,.p-audio:hover .pa-w2{opacity:.75}
+.p-audio.playing{color:#0F6E56}
+.p-audio.playing .pa-w1{opacity:1;animation:paWave 1.2s ease-in-out infinite}
+.p-audio.playing .pa-w2{opacity:1;animation:paWave 1.2s ease-in-out infinite reverse}
+@keyframes paWave{0%,100%{opacity:.2}50%{opacity:1}}
+.p-audio.error{color:#b3543e}
+@media print{.p-audio{display:none !important}}
+/* ===== 连续播放 para-audio-title-v2 ===== */
+.pa-loop{appearance:none;border:1px solid rgba(24,25,28,.25);background:transparent;cursor:pointer;
+  font:inherit;font-size:12px;line-height:1;color:var(--ink-light);
+  padding:4px 9px;border-radius:999px;transition:color .15s,background .15s,border-color .15s;
+  white-space:nowrap;flex:none}
+.pa-loop:hover{color:#0F6E56;border-color:#0F6E56;background:rgba(15,110,86,.08)}
+.pa-loop.on{color:#fff;background:#0F6E56;border-color:#0F6E56}
+.pa-loop:focus-visible{outline:2px solid #0F6E56;outline-offset:1px}
+@media print{.pa-loop{display:none !important}}
+</style>
+<style id="print-compact">@media print{
+  .paragraph,.headline-block{margin:0 0 5pt !important}
+  .p-label{margin:0 0 2pt !important}
+  .en-block{line-height:1.48 !important}
+  h1{margin:0 0 4pt !important}
+}</style>
+<style id="print-compact-dense">@page{size:A4 portrait;margin:11mm 12mm}
+@media print{
+  body.print-compact .paragraph,body.print-compact .headline-block{margin:0 0 2pt !important}
+  body.print-compact .p-label{margin:0 0 1pt !important}
+  body.print-compact .en-block{line-height:1.32 !important;padding:0 0 0 7pt !important;font-size:9.5pt !important}
+  body.print-compact h1{font-size:16pt !important;margin:0 0 2pt !important}
+}</style>
+<style id="pager-css">
+/* 上一篇 / 下一篇：与「返回日历」同行，右侧双箭头，悬停出字 */
+.head-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.pager{display:flex;align-items:center;gap:6px;flex:none;margin:0}
+.pg-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;
+  width:30px;height:30px;border-radius:50%;flex:none;
+  color:#4a6fa5;background:rgba(74,111,165,.10);text-decoration:none;
+  font:600 15px/1 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-tap-highlight-color:transparent;transition:background .15s,color .15s,transform .15s}
+.pg-btn:hover,.pg-btn:focus-visible{background:#4a6fa5;color:#fff;transform:translateY(-1px)}
+.pg-btn:active{transform:translateY(0)}
+.pg-btn.is-off{background:transparent;color:#cfc9bd;pointer-events:none;cursor:default}
+.pg-tip{position:absolute;top:calc(100% + 7px);left:50%;
+  transform:translateX(-50%) translateY(-4px);
+  padding:4px 9px;border-radius:6px;background:#3d3a34;color:#fff;
+  font:500 12px/1.3 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  white-space:nowrap;opacity:0;visibility:hidden;pointer-events:none;z-index:90;
+  transition:opacity .15s,visibility .15s,transform .15s}
+.pg-tip:before{content:"";position:absolute;bottom:100%;left:50%;transform:translateX(-50%);
+  border:5px solid transparent;border-bottom-color:#3d3a34}
+.pg-btn:hover .pg-tip,.pg-btn:focus-visible .pg-tip{opacity:1;visibility:visible;
+  transform:translateX(-50%) translateY(0)}
+@media print{.pager{display:none !important}}
+body.print-sheet .pager{display:none !important}
+</style>
+</head>
+<body class="print-compact">
+
+<!-- ==================== 页面头部 ==================== -->
+<header>
+  <div class="head-inner">
+  <div class="head-top"><a class="back-cal" href="../../../index.html?d=2026-12-03" onclick="try{var h=new URL(this.href,location.href),r=document.referrer?new URL(document.referrer):null,f=function(p){return p.replace(/index\.html$/,'').replace(/\/$/,'')};if(history.length-1&&r&&r.origin===location.origin&&f(r.pathname)===f(h.pathname)){event.preventDefault();setTimeout(function(){history.back()},0)}}catch(e){}">← 返回日历</a><nav class="pager" aria-label="文章翻页"><a class="pg-btn pg-prev" href="/outward-reading/articles/2026/12/2026-12-02_001.reading.html" aria-label="上一篇"><span class="pg-ico" aria-hidden="true">←</span><span class="pg-tip" role="tooltip">上一篇</span></a><span class="pg-btn pg-next is-off" aria-hidden="true"><span class="pg-ico">→</span></span></nav></div>
+  <div class="meta-row">
+    <h1>Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96</h1>
+    <div class="meta">
+      <span>日期：2026-12-03</span>
+      <span>分类：美国《纽约时报》外刊讲解 第1247天</span>
+      <span>阅读时长：约 12 分钟</span>
+    </div>
+  </div>
+  <div class="tool-row">
+    <nav class="anchors">
+      <a href="#main-reading">正文</a>
+      <a href="#side-panel" onclick="showTab(1)">词汇</a>
+      <a href="#side-panel" onclick="showTab(2)">专有名词</a>
+      <a href="#practice">练习</a>
+    </nav>
+    <button class="print-btn" onclick="doPrint()" title="A4 打印：仅标题与英文正文" aria-label="打印">🖨</button>
+  </div>
+  </div>
+</header>
+
+<div class="layout">
+
+  <!-- ==================== 左侧主阅读区 ==================== -->
+  <main class="main" id="main-reading">
+
+    <!-- 思维导图 -->
+        <section class="paragraph headline-block" id="p-headline">
+      <div class="p-label">纽约时报 · 标题</div>
+      <div class="headline-en"><span>Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96</span><span class="headline-sub">One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.</span></div>
+      <div class="zh-block">“股神”巴菲特去世，享年96岁：世界上最伟大的投资人留给普通人的5条财富忠告他是这个世界上最富有的人之一。难得的是，华尔街敬他，普通人那条主街也敬他。敬的是他在钱上那份过人的敏锐，和那套从不玩虚的投资哲学。“股神”巴菲特去世，享年96岁：世界上最伟大的投资人留给普通人的5条财富忠告美国纽约时报外刊讲解第1247天</div>
+    </section>
+
+    <!-- Paragraph 1 -->
+        <section class="paragraph" id="p1">
+      <div class="p-label">Paragraph 1</div>
+      <div class="en-block en">One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial <mark class="voc" data-note="n-p1-1">acumen</mark> and <mark class="voc" data-note="n-p1-2">practical</mark> investment <mark class="voc" data-note="n-p1-3">philosophies</mark>.</div>
+      <div class="zh-block">他是这个世界上最富有的人之一。难得的是，华尔街敬他，普通人那条主街也敬他。敬的是他在钱上那份过人的敏锐，和那套从不玩虚的投资哲学。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p1-1"><b>acumen</b> /ˈækjəmən/ n.<br>英文释义：acumen (n.) means the ability to think quickly and make good judgments, especially in business or politics<br>中文释义：“尖锐”（拉丁acuere 磨尖→ acumen 尖、刺），与acute（尖锐的）、 acid（酸）、acupuncture（针灸）同根；商业语境核心义为敏锐、精明<br>文中意：这个词的画面是“脑子是尖的”——不是“知识多”，是“扎得准”。中文夸人聪明爱用“灵光”“开窍”，那是“光”的意象；英文用“尖”的意象。一个照亮，一个扎穿<br>例句一：Her business acumen turned a small family shop into a national chain. 她的商业敏锐把一家小作坊做成了全国连锁。<br>例句二：Directors were chosen for their financial acumen rather than their connections.选这些董事看的是财务上的精明，不是人脉。</div>
+        <div class="note-item" id="n-p1-2"><b>practical</b> /ˈpræktɪkl/ adj.<br>英文释义：practical (adj.) means relating to real situations and actions rather than ideas or theories<br>中文释义：“适合行动的”（希腊praktikos，源自prassein 做、行动），与practice、 pragmatic、praxis 同根；形容一套理念时核心义为实用的、不讲空话的<br>例句一：What investors wanted from him was practical advice, not economic theory. 投资者想从他那儿得到的是能落地的建议，不是经济学理论。<br>例句二：Her approach is practical: try it small, see what breaks, then scale. 她的做法很实在：先小规模试，看哪里会崩，再放大。</div>
+        <div class="note-item" id="n-p1-3"><b>philosophy</b> /fəˈlɑːsəfi/ n.<br>英文释义：philosophy (n.) means a set of beliefs or principles that guides someone‘s behaviour<br>中文释义：“爱智慧”（希腊philos 爱+ sophia 智慧），据传由毕达哥拉斯造词——他不肯自称“智者”，只说自己是“爱智慧的人”；思想语境核心义为理念、原则<br>例句一：His investment philosophy can be summed up in one sentence: buy well, then do nothing. 他的投资理念一句话能说完：买对了，然后什么都别做。<br>例句二：The company's philosophy is to hire slowly and trust completely. 这家公司的原则是：招人慢慢来，招进来就完全信任。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p2">
+      <div class="p-label">Paragraph 2</div>
+      <div class="en-block en">Warren Buffett, <mark class="voc" data-note="n-p2-1">the</mark> billionaire investor and <mark class="voc" data-note="n-p2-2">philanthropist</mark> whose enormous financial success made him a <mark class="voc" data-note="n-p2-3">modern-day</mark> Midas, and whose Midwestern <mark class="voc" data-note="n-p2-4">aphorisms</mark> and market advice made him an <mark class="voc" data-note="n-p2-5">idol</mark> for capitalists all over the world, died on Tuesday. He was 96.</div>
+      <div class="zh-block">沃伦·巴菲特，这位亿万投资人、慈善家，于周二辞世，享年九十六岁。他一生财富之巨，令其成为当代的点金手；而他那些带着中西部土味的老话，连同他对市场的判断，让他成了全世界资本家心中的偶像。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p2-1"><b>the Midas touch</b> /ˈmaɪdəs tʌtʃ/ n. phr.<br>英文释义：the Midas touch (n. phr.) means the ability to make money or to succeed in everything one does 出自希腊神话：佛律癸亚国王迈达斯（Midas）向酒神求“手碰之物皆成金”，如愿之后面包入口成金、酒成金、女儿被他抱住也成了一尊金像，最后只能求神收回。the Midas touch 因此同时背着“点石成金”和“碰什么毁什么”两层意思（本文特指：中文的“点石成金”只留了正面那一半，英文的Midas touch 一直留着另一半阴影。作者偏用它当全文第一个比喻——一个住1958 年老房子、早饭吃麦当劳的人，和“有金山却吃不上那口面包”的迈达斯，是同一个结构。这不是夸他，是给他定性） ・For two decades everything he touched turned to gold; then, briefly, the Midas touch failed him.二十年间他碰什么什么成金，后来有很短一阵，点金的手不灵了。 ・People said she had the Midas touch, forgetting that Midas starved.人们说她的手能点石成金，却忘了迈达斯是饿死的。<br>中文释义：<br>例句一：For two decades everything he touched turned to gold; then, briefly, the Midas touch failed him.二十年间他碰什么什么成金，后来有很短一阵，点金的手不灵了。<br>例句二：People said she had the Midas touch, forgetting that Midas starved.人们说她的手能点石成金，却忘了迈达斯是饿死的。</div>
+        <div class="note-item" id="n-p2-2"><b>philanthropist</b> /fɪˈlænθrəpɪst/ n.<br>英文释义：philanthropist (n.) means a rich person who gives a lot of money to help others<br>中文释义：“爱人类的人”（希腊philos 爱+ anthrōpos 人→ philanthropia），18 世纪进入英文；与anthropology（人类学）、misanthrope （厌世者）同根；慈善语境核心义为慈善家<br>例句一：The philanthropist gave away most of his fortune before he died. 这位慈善家在去世前把大部分财产都捐了出去。<br>例句二：She was a philanthropist long before she was famous. 她早在出名之前就一直在做慈善。</div>
+        <div class="note-item" id="n-p2-3"><b>modern-day</b> /ˈmɑːdərn deɪ/ adj.<br>英文释义：modern-day (adj.) means existing now, used when comparing someone to a famous person or thing from the past<br>中文释义：“今天的”（modern 现代的+ day 日子，复合形容词），比较语境核心义为当代的、现代版的<br>例句一：He is a modern-day Carnegie, except he never built anything with his hands. 他是当代的卡内基，只不过他从没亲手造过任何东西。<br>例句二：The app has been called a modern-day town square.这个应用被称作现代版的城镇广场。</div>
+        <div class="note-item" id="n-p2-4"><b>aphorism</b> /ˈæfərɪzəm/ n.<br>英文释义：aphorism (n.) means a short, clever statement that contains a general truth<br>中文释义：“划了界的一句话”（希腊apo 离开+ horizein 划界→ aphorismos， horizon 地平线同根），原指希波克拉底医书里那种一句一条的断语；表达语境核心义为格言、警句<br>例句一：“Buy when others are fearful” is an aphorism that is far easier to repeat than to follow. “别人恐惧时买入”是句格言，说起来远比做起来容易。<br>例句二：His speeches are full of aphorisms that people quote without knowing where they came from. 他的演讲里全是金句，人们到处引用，却不知道出处。</div>
+        <div class="note-item" id="n-p2-5"><b>idol</b> /ˈaɪdl/ n.<br>英文释义：idol (n.) means someone that a lot of people admire and respect very much<br>中文释义：“影像、幻象”（希腊eidōlon，源自eidos 形状、所见之形，与idea 同根），先指神像，后指被崇拜的人；崇拜语境核心义为偶像<br>文中意：这个词的祖上是“一个看得见的形像”，不是“那个人本身”。所以idol 天生带一点“投射”的意味——人们拜的其实是自己心里那尊像。作者用它而不是hero，是在埋伏笔：第九段要拆的，正是这尊像<br>例句一：For a generation of Chinese investors, he was less a teacher than an idol. 对一代中国投资者来说，他更像一尊被供起来的像，而不是一位老师。<br>例句二：The singer became an idol to millions without ever giving an interview. 那位歌手从没接受过采访，却成了千万人的偶像。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p3">
+      <div class="p-label">Paragraph 3</div>
+      <div class="en-block en">Mr. Buffett <mark class="voc" data-note="n-p3-1">wielded</mark> his financial brush not from the gleaming <mark class="voc" data-note="n-p3-2">citadels</mark> of Manhattan but from his hometown, Omaha. Key to his distinctive image of being a <mark class="voc" data-note="n-p3-3">down-to-earth</mark>-billionaire was his <mark class="voc" data-note="n-p3-4">self-deprecating</mark> Nebraskan <mark class="voc" data-note="n-p3-5">demeanor</mark>: He drove himself to work every day, regularly picked up breakfast at the <mark class="voc" data-note="n-p3-6">drive-through</mark> at McDonald’s, lived in the same house he bought in 1958 for $31,500 where he raised his children, and called his first private jet the <mark class="voc" data-note="n-p3-7">Indefensible</mark>.</div>
+      <div class="zh-block">巴菲特先生挥舞他那支金融画笔的地方，不在曼哈顿那些俯瞰全城的玻璃高堡，而在他的老家奥马哈。他之所以给人留下"接地气的亿万富翁"这个独一无二的印象，靠的是他那副内布拉斯加式的自嘲做派：他每天自己开车上班，常常在麦当劳的得来速窗口买份早饭，住在一九五八年花三万一千五百美元买下的那栋老房子里，孩子也是在那儿养大的，还给自己第一架私人飞机取名叫"说不过去号"。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p3-1"><b>wield</b> /wiːld/ v.<br>英文释义：wield (v.) means to hold and use a tool or weapon, or to have and use power or influence<br>中文释义：“掌管、支配”（古英语wealdan，与德语walten 同源），长期只配权力与武器，后来才配工具；比喻语境核心义为挥舞、运用<br>文中意：wielded his financial brush——他把投资当成在老家画画。注意wield 的对象本来是剑、权杖、权力，作者硬把这个词安在一支“画笔”上，一句话就把金融从数字变成了手艺<br>例句一：Central banks wield enormous power over ordinary people's mortgages. 央行对普通人的房贷握着巨大的影响力。<br>例句二：She wields a pen the way other people wield a knife. 她用一支笔的样子，像别人握一把刀。</div>
+        <div class="note-item" id="n-p3-2"><b>citadel</b> /ˈsɪtədəl/ n.<br>英文释义：citadel (n.) means a strong castle, especially one built to protect a city<br>中文释义：“小城”（意大利cittadella，源自città 城市，拉丁civitas 公民全体、城邦），与city、civic、civil、civilian 同根；地理语境核心义为堡垒、核心地带<br>例句一：For a century, that street was the citadel of global finance. 一个世纪里，那条街都是全球金融的堡垒。<br>例句二：He never moved to the citadel; he made the citadel come to him. 他从没搬进那座堡垒，是让堡垒来找他。</div>
+        <div class="note-item" id="n-p3-3"><b>down-to-earth</b> /ˌdaʊn tu ˈɜːrθ/ adj.<br>英文释义：down-to-earth (adj.) means practical, honest and ordinary in the way one behaves<br>中文释义：“脚踩在地上的”（down 向下+ to + earth 土地，20 世纪起流行的复合形容词），正好是head in the clouds 的反面；人物描写语境核心义为接地气、不飘<br>例句一：Despite the fortune, he remained stubbornly down-to-earth. 他有钱到这个地步，还是固执地过着普通日子。<br>例句二：What people liked was how down-to-earth she was about her own success. 大家喜欢她的地方，是她谈自己的成功时一点都不飘。</div>
+        <div class="note-item" id="n-p3-4"><b>self-deprecating</b> /ˌself ˈdeprəkeɪtɪŋ/ adj.<br>英文释义：self-deprecating (adj.) means talking about oneself in a way that makes one's own abilities seem unimportant<br>中文释义：“祈求解脱的”（拉丁de- 向下+ precari 祈祷→ deprecari 祷告以求挡开），词义从“求神免祸”滑到“贬低、不赞成”，加self- 之后成为“贬自己”；与pray、 precarious、imprecate 同根；性格语境核心义为自嘲的<br>例句一：His self-deprecating jokes were a way of controlling the story before anyone else could. 他的自嘲，是一种抢在别人之前把故事讲完的手段。<br>例句二：She opened with a self-deprecating line about her own accent. 她一开口先拿自己的口音开了个玩笑。</div>
+        <div class="note-item" id="n-p3-5"><b>demeanor</b> /dɪˈmiːnər/ n.<br>英文释义：demeanor (n.) means the way someone looks and behaves<br>中文释义：“举止、待人接物的样子”（源自古法语demener 带领、驱使：de- + mener 驱赶），与“贬低”义的demean（de- + mean 卑下）同形而异源，别混；人物描写语境核心义为神态、气度<br>例句一：His calm demeanor in the hearing did more than any lawyer's argument. 他在听证会上的镇定，比任何律师的辩词都管用。<br>例句二：Nothing in her demeanor suggested she had just lost a billion dollars. 她的神态里看不出刚亏了十亿美元。</div>
+        <div class="note-item" id="n-p3-6"><b>drive-through</b> /ˈdraɪv θruː/ n.<br>英文释义：drive-through (n.) means a place where you can buy food without getting out of your car<br>中文释义：“开着车穿过去”（drive 开车+ through 穿过，20 世纪30 年代美国汽车文化的产物），生活场景核心义为汽车餐厅、得来速<br>文中意：这个细节选得极准。它说的不是“他吃麦当劳”，是“他连车都不下”。一个身家千亿的人，早饭从一个窗口递出来——这个画面比任何形容词都省力<br>例句一：He picked up breakfast at the drive-through and ate it on the way to the office. 他在得来速窗口买了早饭，边开车边吃。<br>例句二：The drive-through line was longer than the queue inside. 车道上的队比店里排的还长。</div>
+        <div class="note-item" id="n-p3-7"><b>indefensible</b> /ˌɪndɪˈfensəbl/ adj.<br>英文释义：indefensible (adj.) means impossible to defend or justify<br>中文释义：“守不住的”（in- 不+ defend 防守+ -ible 可……的；defend 源自拉丁 defendere：de- 离开+ fendere 打击，与offend、fend 同根）；判断语境核心义为说不过去的、无法辩解的<br>文中意：他给第一架私人飞机起名The Indefensible——“说不过去号”。这个词同时干两件事：承认自己破戒，并抢在所有人之前把自己骂了。十二年后第二架叫The Indispensable（“不可或缺号”），从“我不该买”到“我没它不行”，中间隔了十二年<br>例句一：He named his first private jet “The Indefensible”, which tells you he knew exactly how it looked. 他把第一架私人飞机叫“说不过去号”，可见他清楚这事在别人眼里什么样。<br>例句二：Charging patients for basic information is indefensible. 为基本信息向病人收费，是说不过去的。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p4">
+      <div class="p-label">Paragraph 4</div>
+      <div class="en-block en">Mr. Buffett would talk as much about his successful investments as his biggest mistakes — what he called his “<mark class="voc" data-note="n-p4-1">sins of omission</mark> rather than <mark class="voc" data-note="n-p4-2">commission</mark>,” like <mark class="voc" data-note="n-p4-3">declining to</mark> invest early on in Microsoft. What at most companies are <mark class="voc" data-note="n-p4-4">perfunctory</mark>, <mark class="voc" data-note="n-p4-5">staid</mark> gatherings became, at Berkshire, a celebration of investing that Mr. Buffett himself <mark class="voc" data-note="n-p4-6">dubbed</mark> “Woodstock for capitalists.”</div>
+      <div class="zh-block">巴菲特先生聊起自己成功的投资，跟他聊起最大的失误一样来劲。他管后者叫"不作为之罪，而不是作为之罪"，比如早年没投微软。在别的公司，股东大会不过是走过场、死气沉沉的形式；到了伯克希尔，它变成了一场投资的庆典，巴菲特自己给它封了个号，叫"资本家的伍德斯托克"。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p4-1"><b>sin of omission</b> /sɪn əv əˈmɪʃn/ n. phr.<br>英文释义：a sin of omission (n. phr.) means a failure to do something that one should have done 天主教道德神学的固定分类：omission 源自拉丁omittere（ob- 放开+ mittere 送），字面是“把它放走”。关键在于教义里它与“作为之罪”同等重量，不是轻一档（本文特指：中文的道德直觉里，“我没做”天生比“我做错”轻，“我又没害人”就是一张免罪符。而这两个词在其源头一样重：你没救人，和你把人推下去，是两笔账。这个反差，就是这段话真正的锋刃） ・Most of what went wrong was not done by anyone; it was simply left undone. 出问题的地方，大多不是有人做了什么，是没人去做。 ・Lying by omission is still lying.该说的不说，仍然是撒谎。<br>中文释义：<br>例句一：Most of what went wrong was not done by anyone; it was simply left undone. 出问题的地方，大多不是有人做了什么，是没人去做。<br>例句二：Lying by omission is still lying.该说的不说，仍然是撒谎。</div>
+        <div class="note-item" id="n-p4-2"><b>sin of commission</b> /sɪn əv kəˈmɪʃn/ n. phr.<br>英文释义：a sin of commission (n. phr.) means a wrong thing that one has actually done commission 源自拉丁committere（com- 一起+ mittere 送），字面是“交出去、付诸行动”。它与omission 是同一个mittere 的两个方向：一个放走，一个递出（本文特指：巴菲特说“我这辈子的错，都是不作为之罪”。这句话表面自责，实则极狂——等于在说：我出手的时候基本没打偏，我所有的遗憾都因为我没出手。最高级的自夸，是用认罪的方式夸自己准） ・Auditors look for both sins of commission and sins of omission. 审计既查“做错的”，也查“该做没做的”。 ・His mistakes were nearly all of the second kind: things he decided not to do. 他的错几乎都是第二类：他决定不做的事。<br>中文释义：<br>例句一：Auditors look for both sins of commission and sins of omission. 审计既查“做错的”，也查“该做没做的”。<br>例句二：His mistakes were nearly all of the second kind: things he decided not to do. 他的错几乎都是第二类：他决定不做的事。</div>
+        <div class="note-item" id="n-p4-3"><b>decline to</b> /dɪˈklaɪn tu/ v. phr.<br>英文释义：decline to (v. phr.) means to politely refuse to do something<br>中文释义：“偏开”（拉丁de- 向下+ clinare 弯→ declinare 偏离），与incline（倾向）、recline（后仰）、climate（原义“倾斜地带”）同根；所以decline 既能“下降”也能“婉拒”，底层都是“从正道上偏开”；态度语境核心义为婉言拒绝<br>例句一：He declined to invest in Microsoft, a decision he later called a mistake. 他当年拒绝投资微软，后来自己说那是个错误。<br>例句二：The company declined to comment on the report. 公司对该报道不予置评。</div>
+        <div class="note-item" id="n-p4-4"><b>perfunctory</b> /pərˈfʌŋktəri/ adj.<br>英文释义：perfunctory (adj.) means done quickly and without care or interest, only because it is expected<br>中文释义：“走个过场的”（拉丁per- 穿过+ fungi 履行→ perfunctorius，“把事情过一遍就算完”），与function 同根；态度语境核心义为敷衍的、例行公事的（本文特指：它修饰的是gatherings——“大部分公司的股东大会”。一个形容词就把全世界的股东大会判成了走过场，然后立刻把伯克希尔抬出来做反例。省掉了一整段对比）<br>例句一：Most annual meetings are perfunctory affairs that end in twenty minutes. 大部分股东大会是走个过场，二十分钟就散了。<br>例句二：He gave the report a perfunctory glance and signed it. 他把报告扫了一眼就签了字。</div>
+        <div class="note-item" id="n-p4-5"><b>staid</b> /steɪd/ adj.<br>英文释义：staid (adj.) means serious, old-fashioned and rather boring 本是stay 的过去分词（“待着不动”），16 世纪由“固定、不变”引申为“拘谨、一本正经”；与stay 同源；气质语境核心义为古板的、四平八稳的（本文特指：perfunctory 说的是“不用心”，staid 说的是“不好玩”。两个词一叠，股东大会在读者脑子里就成了一场念PPT 的会——反差铺到这个程度，“资本家的伍德斯托克”才有地方落）<br>中文释义：<br>例句一：The bank has a staid image that it has never tried to change.这家银行形象古板，而且从不打算改。<br>例句二：Behind the staid facade was a remarkably aggressive trading desk.在那副四平八稳的门面后面，是一张极其凶悍的交易台。</div>
+        <div class="note-item" id="n-p4-6"><b>dub</b> /dʌb/ v.<br>英文释义：dub (v.) means to give someone or something a name or title<br>中文释义：“授骑士爵位”（古英语dubban，源自古法语adober 披甲、装备）：候选人跪着，领主用剑拍其肩，说“我封你为爵士”；命名语境核心义为封为、戏称为<br>例句一：The press dubbed the event “Woodstock for capitalists”, and he happily adopted the name. 媒体把这活动叫作“资本家的伍德斯托克”，他欣然照用。<br>例句二：The technology was dubbed “the next internet” long before it worked. 这项技术还没跑通，就被封为“下一个互联网”。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p5">
+      <div class="p-label">Paragraph 5</div>
+      <div class="en-block en">A key <mark class="voc" data-note="n-p5-1">appeal</mark> of Mr. Buffett was his <mark class="voc" data-note="n-p5-2">steadfast</mark> commitment to <mark class="voc" data-note="n-p5-3">straightforward</mark> talk and to a seemingly simple investment philosophy of buying <mark class="voc" data-note="n-p5-4">underloved</mark> companies and staying invested for a long time. Or, as he put it, “Our favorite holding period is forever.” His oft-quotable commentary frequently offered <mark class="voc" data-note="n-p5-5">unstinting</mark> praise for companies — many times ones he had invested in, though not always — and sharp criticism for industries that he thought sought to take advantage of others.</div>
+      <div class="zh-block">巴菲特先生身上有一种特别的吸引力，那来自于他那份咬定不放的坚持：说话直来直去，方法看似简单——买没人疼的公司，然后拿很久。或者用他自己的话说："我们最喜欢的持有期，是永远。"他的话常被人摘出来当名言，对公司从不吝惜赞美，很多时候是他自己投了的，但也不全是；对某些行业则毫不客气，他觉得那些行业就是在占别人的便宜。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p5-1"><b>appeal</b> /əˈpiːl/ n.<br>英文释义：appeal (n.) means a quality that makes people like something or want it<br>中文释义：“朝某人说话”（拉丁ad- 向+ pellere 推→ appellare 招呼、诉求），与 pulse、compel、expel、impel 同根；所以appeal 一身兼三义——“吸引力”“上诉”“恳求”，底层都是“向人开口”；吸引语境核心义为吸引力、感召力<br>例句一：Part of his appeal was that he never pretended to be anything else. 他的吸引力有一部分来自：他从不假装自己是别的人。<br>例句二：The idea has lost much of its appeal among younger investors. 这个说法在年轻投资者那里已经没那么吃香了。</div>
+        <div class="note-item" id="n-p5-2"><b>steadfast</b> /ˈstedfæst/ adj.<br>英文释义：steadfast (adj.) means refusing to change one's beliefs or actions<br>中文释义：“站得牢”（古英语stede 位置、地方+ fæst 牢固），与steady、instead （in + stead）、fasten 同根；注意fast 在这里不是“快”，是“紧”——hold fast、 fast asleep、fasten 全是“紧”；品格语境核心义为坚定不渝的<br>文中意：steadfast commitment to straightforward talk——把它和“说话直”配在一起，意思就不只是“他敢说”，是“他几十年说法不变”。坚定的对象不是观点，是习惯<br>例句一：He was steadfast in his refusal to forecast the market. 他始终拒绝预测市场，几十年没变。<br>例句二：Her support for the project never wavered; it was steadfast to the end. 她对这项目的支持从没动摇，一直到底。</div>
+        <div class="note-item" id="n-p5-3"><b>straightforward</b> /ˌstreɪtˈfɔːrwərd/ adj.<br>英文释义：straightforward (adj.) means honest and direct, without trying to hide anything<br>中文释义：“笔直朝前的”（straight 直+ forward 向前，16 世纪起由“路好走”引申为“人不绕弯”）；表达语境核心义为直截了当的<br>文中意：straightforward talk 不等于rude。它说的是“不设弯”，不是“不给人留面子”——这个区别，他自己在第六段做成了规矩：点名表扬，分类批评<br>例句一：He gave a straightforward answer, which in his industry was almost rude. 他给了个直截了当的回答，在他那一行里这几乎算失礼。<br>例句二：The instructions are straightforward: buy, hold, and stop checking the price. 道理很简单：买，拿着，然后别再刷价格。</div>
+        <div class="note-item" id="n-p5-4"><b>underloved</b> /ˌʌndərˈlʌvd/ adj.<br>英文释义：underloved (adj.) means not appreciated as much as it deserves to be<br>中文释义：“被爱得不够”（under- 不足+ loved 被爱的）。它和unloved（没人爱）只差一个前缀，态度却相反：unloved 说“它没人要”，underloved 说“它本该被要”；投资语境核心义为被低估的、没人疼的<br>例句一：He made a career of buying underloved companies and then waiting. 他一辈子的生意就是买那些被爱得不够的公司，然后等。<br>例句二：The fund specialises in underloved corners of the market. 这只基金专做市场上没人疼的那些角落。</div>
+        <div class="note-item" id="n-p5-5"><b>unstinting</b> /ʌnˈstɪntɪŋ/ adj.<br>英文释义：unstinting (adj.) means given generously and without any limit<br>中文释义：“不设限的”（un- 不+ stint 吝惜、限量；stint 古英语styntan 使钝、截断，与 stunt 同源）；态度语境核心义为毫不吝惜的<br>文中意：unstinting praise 配sharp criticism，一宽一窄。作者用一个“不吝”和一个“尖”，把这人夸人夸到满、骂人骂到点的脾气，一句话摆平<br>例句一：He was unstinting in his praise of companies he admired, whether or not he owned them.他夸起自己佩服的公司来毫不吝惜，不管自己有没有持股。<br>例句二：The staff gave unstinting help to the families. 工作人员给了这些家庭毫无保留的帮助。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p6">
+      <div class="p-label">Paragraph 6</div>
+      <div class="en-block en">“Praise by name, criticize by category,” was his polite <mark class="voc" data-note="n-p6-1">mantra</mark>. He <mark class="voc" data-note="n-p6-2">routinely</mark> <mark class="voc" data-note="n-p6-3">derided</mark> Wall Street firms for turning the stock market into a “<mark class="voc" data-note="n-p6-4">gambling parlor</mark>” and told investors to do their own research and avoid taking advice from <mark class="voc" data-note="n-p6-5">brokers</mark>. “Never ask a <mark class="voc" data-note="n-p6-6">barber</mark> if you need a haircut” was one of his favorite aphorisms.</div>
+      <div class="zh-block">"点名表扬，分类批评"，是他那句客气的信条。他三天两头讥讽华尔街的那些公司，说它们把股市变成了"赌场"；他也劝投资人自己去做功课，别听券商的。他最爱的一句格言是："你要是需要理发，千万别去问理发师。"</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p6-1"><b>mantra</b> /ˈmæntrə/ n.<br>英文释义：mantra (n.) means a word or phrase that is repeated often and that people believe in<br>中文释义：“思想的工具”（梵语manas 心、思+ -tra 工具后缀→ mantra，即念诵用的短句），与man（思考，见mania、automatic）、mind 同源；现代语境核心义为信条、口头禅<br>例句一：His mantra was simple: praise in public, never name names when you criticise. 他的信条很简单：公开夸人，批评的时候绝不点名。<br>例句二：“Move fast” became the mantra of an entire generation of founders. “快”成了整整一代创业者的口头禅。</div>
+        <div class="note-item" id="n-p6-2"><b>routinely</b> /ruːˈtiːnli/ adv.<br>英文释义：routinely (adv.) means as part of a regular way of doing things<br>中文释义：“按老路走地”（routine 源自法语route 道路→ “走熟了的那条路” → 例行程序），与route 同源；习惯语境核心义为惯常地、例行地<br>文中意：这个词在讣告里很值钱——它把一件事从“发生过”升级为“一直如此”。讣告写的是人的常态，不是偶发事件；所以凡是带routinely 的句子，都是在给他定性格<br>例句一：He routinely ignored quarterly earnings and read annual reports instead. 他从不看季报，只读年报——年年如此。<br>例句二：Such warnings are routinely ignored until something breaks. 这类警告一向被无视，直到哪里真的崩了。</div>
+        <div class="note-item" id="n-p6-3"><b>deride</b> /dɪˈraɪd/ v.<br>英文释义：deride (v.) means to laugh at someone or something in a way that shows you think they are stupid<br>中文释义：“笑下来”（拉丁de- 向下+ ridere 笑→ deridere），与ridicule、ridiculous、 risible 同根；一个de 就把“笑”压成了“看不起”；批评语境核心义为讥讽、嗤笑<br>文中意：He routinely derided Wall Street firms——注意routinely（例行地），不是偶尔吐槽，是逢讲必骂。这个词让“骂华尔街”从情绪变成了他的固定节目<br>例句一：He routinely derided firms that turned investing into trading. 他逢讲必骂那些把投资做成交易的公司。<br>例句二：The proposal was derided as unworkable by every economist in the room. 在场每一位经济学家都讥笑这个方案行不通。</div>
+        <div class="note-item" id="n-p6-4"><b>gambling parlor</b> /ˈɡæmblɪŋ ˈpɑːrlər/ n. phr.<br>英文释义：a gambling parlor (n. phr.) means a place where people go to bet money parlor 源自法语parler 说话→ 原指“修道院里供交谈的房间”，后指“家里的客厅”，再滑向“对外营业的厅”——beauty parlor（美容院）、ice-cream parlor（冷饮店）、 funeral parlor（殡仪馆）都是这个路子；parlor 的共同点是：一个体面的门面，里面办一件有点让人难为情的事<br>中文释义：<br>例句一：He called the stock market a gambling parlor, and he meant the word “parlor”. 他说股市是个赌厅，而“厅”这个字才是重点。<br>例句二：The street outside was lined with betting parlors and pawn shops. 外面那条街上全是赌档和当铺。</div>
+        <div class="note-item" id="n-p6-5"><b>broker</b> /ˈbroʊkər/ n.<br>英文释义：broker (n.) means a person or firm that buys and sells things for other people<br>中文释义：“开桶零售的人”（古法语brocour，源自broc 桶，动词brochier 撬开桶塞）。中世纪酒整桶运来，普通人买不起也搬不动，得有人把桶撬开、分装小份卖出；金融语境核心义为券商、经纪人<br>例句一：Never ask a broker whether now is a good time to trade. 永远别问券商“现在是不是好时机”——他靠成交吃饭。<br>例句二：The broker takes a cut of every deal, win or lose. 券商从每笔交易里抽成，你赚你赔他都拿。</div>
+        <div class="note-item" id="n-p6-6"><b>barber</b> /ˈbɑːrbər/ n.<br>英文释义：barber (n.) means a person whose job is to cut men's hair<br>中文释义：“管胡子的人”（拉丁barba 胡子→ 中世纪拉丁barbarius），与barb（胡须状物）同根；日常语境核心义为理发师<br>文中意：Never ask a barber if you need a haircut——这句话的狠处不在“理发师想骗你”，而在“靠这件事吃饭的人，对这件事的判断被他的饭碗污染了，而且他自己都不知道”。理发师真心觉得你该剪：他一天看二十个脑袋，二十个都需要剪，他没撒谎<br>例句一：Asking him whether you need a haircut is like asking a barber. 你问他该不该剪头发，等于去问理发师。<br>例句二：The barber was honest: he told me to come back in six weeks. 那位理发师倒是实在，说六周后再来。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p7">
+      <div class="p-label">Paragraph 7</div>
+      <div class="en-block en">By far the most <mark class="voc" data-note="n-p7-1">consequential</mark> professional <mark class="voc" data-note="n-p7-2">bond</mark> Mr. Buffett formed was with Mr. Munger, a <mark class="voc" data-note="n-p7-3">fellow</mark> Nebraskan who as a teen had worked at the Buffett family’s grocery chain. After they were introduced in 1959 in Omaha, with Mr. Munger in town after his father’s death, the two later <mark class="voc" data-note="n-p7-4">reconnected</mark> over a dinner and quickly <mark class="voc" data-note="n-p7-5">hit it off</mark>. It was Mr. Munger, later becoming Mr. Buffett’s most trusted <mark class="voc" data-note="n-p7-6">lieutenant</mark> as Berkshire’s vice chairman, who <mark class="voc" data-note="n-p7-7">persuaded</mark> Mr. Buffett to change his investing approach from buying what they called “<mark class="voc" data-note="n-p7-8">cigar butts</mark>” — cheap, near-failed companies that had one more <mark class="voc" data-note="n-p7-9">puff</mark> in them — to high-quality companies.</div>
+      <div class="zh-block">巴菲特先生一生中结下的最重要的职业纽带，是与芒格先生的。他们是内布拉斯加老乡，芒格十几岁的时候，还在巴菲特家的杂货连锁店里打过工。一九五九年，两人在奥马哈经人介绍相识，当时芒格因为父亲过世正好回城。后来他们又在一顿饭上重新接上了头，一聊就停不下来。正是芒格，后来出任伯克希尔副董事长、成为巴菲特最信任的副手，劝动了巴菲特：把投资的路子从买"烟蒂"改成买好公司。所谓烟蒂，就是那种便宜、快倒闭、但还能再抽一口的公司。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p7-1"><b>consequential</b> /ˌkɑːnsɪˈkwenʃl/ adj.<br>英文释义：consequential (adj.) means important, or having a significant effect<br>中文释义：“跟着来的”（拉丁con- 一起+ sequi 跟随→ consequi 随后而至），与 sequence、pursue、sect、consecutive 同根；由“有后果的”引申为“重要的”——注意它的逻辑：不是“本身大”，是“后面拖着的东西多”；影响语境核心义为后果重大的<br>文中意：the most consequential professional bond——作者不是说“最重要的”，是说“后果最长的那一段”。这个词让后面所有事（改投资方法、五十年搭档、股东大会的双人相声）都成了它的“后果”<br>例句一：It was the most consequential friendship of his life, and it started over dinner. 那是他一生中后果最长的一段友谊，而它始于一顿饭。<br>例句二：Small procedural choices can be hugely consequential.程序上的小选择，后果可能极大。</div>
+        <div class="note-item" id="n-p7-2"><b>bond</b> /bɑːnd/ n.<br>英文释义：bond (n.) means a strong feeling of friendship or connection between people<br>中文释义：“绑住的东西”（古诺斯语band，与bind 同源）；从“绳索”到“契约”到“债券”到“情感纽带”，一路都是同一个动作：把两样东西捆在一起；关系语境核心义为纽带<br>例句一：The bond between them survived fifty years of disagreement. 他们之间的纽带，熬过了五十年的意见不合。<br>例句二：Trauma can create a bond as fast as affection can. 创伤结成纽带的速度，不比好感慢。</div>
+        <div class="note-item" id="n-p7-3"><b>fellow</b> /ˈfeloʊ/ adj.<br>英文释义：fellow (adj.) means belonging to the same group or having the same status<br>中文释义：“一起放钱的人”（古诺斯语félagi：fé 钱财、牲畜+ lag 放置→ “把本钱放在一起的伙伴”），与fee、lay 同源；关系语境核心义为同乡的、同行的人（本文特指：a fellow Nebraskan——这一个词把两个亿万富翁降级成“两个内布拉斯加人”。作者在提醒你：他们的第一层关系不是商业，是地缘） ・They met as fellow Nebraskans long before they met as investors. 他们先是两个内布拉斯加人，很久以后才是两个投资人。 ・He was treated as a fellow patient, not as a celebrity. 大家把他当病友，不当名人<br>例句一：They met as fellow Nebraskans long before they met as investors. 他们先是两个内布拉斯加人，很久以后才是两个投资人。<br>例句二：He was treated as a fellow patient, not as a celebrity. 大家把他当病友，不当名人。</div>
+        <div class="note-item" id="n-p7-4"><b>reconnect</b> /ˌriːkəˈnekt/ v.<br>英文释义：reconnect (v.) means to establish a relationship with someone again after a period apart<br>中文释义：“重新系上”（re- 再+ connect 连接；connect 源自拉丁con- 一起+ nectere 系、绑，与annex、nexus 同根）；关系语境核心义为重新联系上<br>文中意：the two later reconnected over a dinner——注意是later。1959 年被人介绍认识，之后并没有立刻成为搭档，是多年后一顿饭才真正接上。作者用re- 这个前缀，等于说：第一次见面根本不算数<br>例句一：They were introduced in 1959 and reconnected over dinner years later. 他们1959 年被介绍认识，多年后一顿饭才真正接上。<br>例句二：She reconnected with her old teacher on a trip home. 她回老家时重新联系上了当年的老师。</div>
+        <div class="note-item" id="n-p7-5"><b>hit it off</b> /hɪt ɪt ɔːf/ phr. v.<br>英文释义：hit it off (phr. v.) means to like each other immediately and get along well<br>中文释义：“一下就撞上了”（hit 撞击+ it + off，19 世纪初的英语口语），画面是两个人一碰就合上了；人际语境核心义为一见如故<br>例句一：They hit it off so quickly that the dinner ran four hours. 他们一见如故，那顿饭吃了四个小时。<br>例句二：I didn't expect to hit it off with my new boss. 我没想到能跟新上司这么合得来。</div>
+        <div class="note-item" id="n-p7-6"><b>lieutenant</b> /luːˈtenənt/ n.<br>英文释义：a lieutenant (n.) means an officer of middle rank, or a trusted assistant who acts for a leader<br>中文释义：“替人守位置的人”（法语lieu 位置+ tenant 持有，源自拉丁locum tenens “代行其职者”）；军事与组织语境核心义为副手、心腹<br>文中意：most trusted lieutenant as Berkshire's vice chairman——作者把公司职位（副董事长）翻译成了军事职位（副将）。一个词就说清了这段关系的性质：他不是合伙人，是能替他下令的人<br>例句一：For fifty years he was the boss's most trusted lieutenant. 五十年里，他都是老板最信任的那个副手。<br>例句二：Every strong founder needs a lieutenant who will say no. 每个强势的创始人都需要一个敢说“不”的副手。</div>
+        <div class="note-item" id="n-p7-7"><b>persuade</b> /pərˈsweɪd/ v.<br>英文释义：persuade (v.) means to make someone agree to do something by giving them reasons<br>中文释义：“彻底劝透”（拉丁per- 彻底+ suadere 劝告→ persuadere），与dissuade （劝阻）、suasion 同根；说服语境核心义为说服、劝服<br>例句一：It took years to persuade him that a great business was worth paying for. 劝他相信“好公司值得付高价”，花了好几年。<br>例句二：Nobody could persuade him to move the office out of Omaha. 没人能劝动他把办公室搬出奥马哈。</div>
+        <div class="note-item" id="n-p7-8"><b>cigar butt</b> /sɪˈɡɑːr bʌt/ n. phr.<br>英文释义：a cigar butt (n. phr.) means the short remaining end of a smoked cigar cigar 源自西班牙语cigarro；butt 不是“屁股”，是“粗的那一头、残端”（源自古法语 bot 端头，与butt of a rifle、cigarette butt 同用）。所以cigar butt 是“烟屁股”，字面干净得很（本文特指：巴菲特早期专买“便宜的、快死的公司”，他说这类公司像地上的烟屁股——“还能再抽一口”。这个比喻的锋利之处在于它承认了两件事：一、这口烟是真的；二、抽完就没了。赚的钱不是“公司变好”的钱，是“别人绝望”的钱）<br>中文释义：<br>例句一：He once described cheap, dying companies as cigar butts with one puff left. 他曾把那些便宜又快死的公司比作还能再抽一口的烟屁股。<br>例句二：Picking up cigar butts pays once, and then you have to find another. 捡烟屁股能赚一次，然后你得去找下一个。</div>
+        <div class="note-item" id="n-p7-9"><b>puff</b> /pʌf/ n.<br>英文释义：a puff (n.) means a short, quick breath or a small amount of smoke blown out<br>中文释义：“一口（气、烟）”（拟声词，模仿吹气的扑声，与huff、bluff 同类），14 世纪起用；日常语境核心义为一口烟、一股<br>文中意：had one more puff in them——这个复数them 指的是那些公司。一句极短的比喻，把“低价买烂公司”这件事的全部经济学都装进去了：剩下的价值是真的，但只剩下最后一口<br>例句一：The business had one more puff in it, and he took it. 这门生意还剩最后一口，他抽了。<br>例句二：A puff of wind took the paper off the table. 一阵风把纸从桌上吹走了。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p8">
+      <div class="p-label">Paragraph 8</div>
+      <div class="en-block en">“A great business at a fair price is <mark class="voc" data-note="n-p8-1">superior to</mark> a fair business at a great price,” Mr. Munger told him. The two eventually established <mark class="voc" data-note="n-p8-2">complementary</mark> <mark class="voc" data-note="n-p8-3">personas</mark>, most evident at the company’s annual meetings: Mr. Buffett the sunny optimist <mark class="voc" data-note="n-p8-4">straight-man</mark>, Mr. Munger, the <mark class="voc" data-note="n-p8-5">sardonic</mark>, <mark class="voc" data-note="n-p8-6">cutting</mark> <mark class="voc" data-note="n-p8-7">pessimist</mark>. “Warren, if people weren’t so often wrong, we wouldn’t be so rich,” Mr. Munger once <mark class="voc" data-note="n-p8-8">deadpanned</mark> to a stadium of laughing admirers.</div>
+      <div class="zh-block">"以公道的价钱买下一门好生意，胜过以低廉的价钱买下一门平庸的生意。"芒格先生这样对他说。后来，两个人慢慢磨出了一对互相补台的形象。这一点在公司的年度股东大会上看得最清楚：巴菲特先生是那个一脸阳光的乐观主义者，负责把话递出去；芒格先生则是那个刻薄、锋利、张口就见血的悲观主义者。"沃伦，要是人们不这么经常犯错，我们也不会这么有钱。"芒格有一次面无表情地这么说，满场崇拜他的人笑成一片。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p8-1"><b>superior to</b> /suːˈpɪriər tu/ adj. phr.<br>英文释义：superior to (adj. phr.) means better than someone or something else superior 源自拉丁superus 上方的（super 在上），是super 的拉丁比较级；关键语法点：拉丁比较级后面跟to，不跟than——所以是superior to，不是superior than。同类还有inferior to、senior to、junior to、prior to<br>中文释义：<br>例句一：A fair price for a great business beats a great price for a fair one. 好公司的公道价，胜过普通公司的跳楼价。<br>例句二：His judgment was superior to mine on almost every question of value. 在几乎每一个关于价值的问题上，他的判断都比我强。</div>
+        <div class="note-item" id="n-p8-2"><b>complementary</b> /ˌkɑːmplɪˈmentri/ adj.<br>英文释义：complementary (adj.) means combining well with something else so that each improves the other<br>中文释义：“补满的”（拉丁com- 一起+ plere 填满→ complere 补足，complete 的同一个根）；注意它和complimentary（恭维的、免费的）只差一个字母，两个都源自 complere——“把礼数做满”就成了恭维。一个是“补齐”，一个是“说好话”；关系语境核心义为互补的<br>例句一：Their styles were complementary: one sold hope, the other sold doubt. 两人的风格是互补的：一个卖希望，一个卖怀疑。<br>例句二：The two treatments are complementary rather than competing. 这两种疗法是互补的，不是互相替代的。</div>
+        <div class="note-item" id="n-p8-3"><b>persona</b> /pərˈsoʊnə/ n.<br>英文释义：persona (n.) means the aspect of someone's character that they present to other people<br>中文释义：“面具”（拉丁persona，古罗马剧演员戴的那种面具，后来指“戏里的角色”），与personality、person 同根；社会语境核心义为人设、公众形象<br>例句一：On stage he wore a persona that he never used at home. 在台上他戴着一张在家从不用的脸。<br>例句二：The gap between his persona and his private life was enormous. 他的人设和私生活之间，差得很远。</div>
+        <div class="note-item" id="n-p8-4"><b>straight-man</b> /ˈstreɪt mæn/ n.<br>英文释义：a straight-man (n.) means the performer in a comedy act who plays it serious so that the other one gets the laughs<br>中文释义：“绷着脸的那个人”（straight 在这里不是“直”，是“不笑、正经”，19 世纪杂耍剧场的行话+ man）；喜剧语境核心义为捧哏<br>文中意：这个词最大的坑是它不是“直男”。它是喜剧工种——负责把对方的荒唐衬出来的人，中文里叫捧哏。于是这一段最妙的地方出现了：巴菲特是董事长，是几万人飞过来要看的那个人，结果在笑话的结构里，他是垫包袱的。而且他一辈子没抢过芒格的戏<br>例句一：He spent fifty years as the straight man to a better comedian. 他做了五十年捧哏，逗哏的那个人比他更好笑。<br>例句二：Every funny duo needs a straight man who never breaks. 每一对好笑的搭档，都需要一个始终不笑的人。</div>
+        <div class="note-item" id="n-p8-5"><b>sardonic</b> /sɑːrˈdɑːnɪk/ adj.<br>英文释义：sardonic (adj.) means showing that you think something is stupid, in a way that is slightly cruel 本义与撒丁岛有关（希腊sardanios，一说源自Sardinia 岛上一种叫sardanion 的毒草）：吃了会死，死前面部肌肉抽搐成一个像笑的表情，即“sardonic grin”。所以这个词说的不是“他幽默”，是“他笑的时候，那笑里有一点毒”；言语语境核心义为冷笑式的、带讥意的（本文特指：the sardonic, cutting pessimist——sardonic 是“笑里带毒”，cutting 是“有刃的”。一个往里，一个往外：一个让你不确定他是不是在开玩笑，一个让你确定他就是在扎你）<br>中文释义：<br>例句一：His sardonic smile made it impossible to tell whether he was joking. 他那个笑，让你根本分不清他是不是在开玩笑。<br>例句二：She answered with a sardonic “of course”, which meant the opposite. 她回了一句带着讥意的“当然”，意思正好相反。</div>
+        <div class="note-item" id="n-p8-6"><b>cutting</b> /ˈkʌtɪŋ/ adj.<br>英文释义：cutting (adj.) means unkind and likely to hurt someone's feelings<br>中文释义：“切、割”（cut 中古英语cutten，与中低德语kotten 同源）+ -ing 构成形容词，由“有刃”引申为“话有刃”；言语语境核心义为刻薄的、一针见血的<br>例句一：His cutting remarks were always accurate, which is what made them hurt. 他那些刻薄话从来都说得准，所以才疼。<br>例句二：She had a cutting way of summarising other people's ideas. 她总结别人观点的方式，锋利得让人难受。</div>
+        <div class="note-item" id="n-p8-7"><b>pessimist</b> /ˈpesɪmɪst/ n.<br>英文释义：a pessimist (n.) means a person who expects bad things to happen 源自拉丁pessimus“最坏的”（malus 坏的的最高级）+-ist 表人；它的反义词 optimist 来自optimus“最好的”——两个词是一对拉丁最高级，天生对称；性格语境核心义为悲观主义者（本文特指：作者用pessimist 配optimist，不是随口。这一对词在拉丁语里就是一对——一个“最坏”，一个“最好”。所以台上这两个人，不是“性格不同”，是“一个看最好、一个看最坏”，正好把一件事的两头都占住了） ・A pessimist by temperament, he was nevertheless an optimist about America. 他天性悲观，但对美国一直乐观。 ・Every partnership needs a pessimist who is paid to worry. 每个合伙关系里都得有一个专门负责担心的悲观者。<br>中文释义：<br>例句一：A pessimist by temperament, he was nevertheless an optimist about America. 他天性悲观，但对美国一直乐观。<br>例句二：Every partnership needs a pessimist who is paid to worry. 每个合伙关系里都得有一个专门负责担心的悲观者。</div>
+        <div class="note-item" id="n-p8-8"><b>deadpan</b> /ˈdedpæn/ adv. / adj.<br>英文释义：deadpan (adv.) means saying something funny while keeping a completely serious face<br>中文释义：“脸死了”（dead 死的+ pan 俚语“脸”（原义平底锅），20 世纪20 年代美国演艺行话）；表达方式语境核心义为面无表情地（说）<br>例句一：“We'd be nothing without your mistakes,” he deadpanned. “没有你们犯的错，我们什么都不是。”他面无表情地说。<br>例句二：Her deadpan delivery made the joke land harder. 她面无表情地讲，那句笑话反而更狠。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p9">
+      <div class="p-label">Paragraph 9</div>
+      <div class="en-block en">As much as Mr. Buffett was known for his <mark class="voc" data-note="n-p9-1">folksiness</mark>, his rare public displays of <mark class="voc" data-note="n-p9-2">steel</mark> are <mark class="voc" data-note="n-p9-3">etched</mark> into the wider public consciousness. When he <mark class="voc" data-note="n-p9-4">testified</mark> before Congress in 1991 about the investment bank Salomon Brothers, which he had recently <mark class="voc" data-note="n-p9-5">taken over</mark> as chief executive after its <mark class="voc" data-note="n-p9-6">near-collapse</mark>, he warned its employees at the hearing: “Lose money for the firm, and I will be <mark class="voc" data-note="n-p9-7">understanding</mark>; lose a <mark class="voc" data-note="n-p9-8">shred</mark> of reputation for the firm, and I will be <mark class="voc" data-note="n-p9-9">ruthless</mark>.”</div>
+      <div class="zh-block">巴菲特先生以那股乡亲气闻名，但他极少公开露出的那一面钢铁，已经被刻进了更广泛的公众记忆里。一九九一年，他为投资银行所罗门兄弟到国会作证。这家公司不久前险些崩掉，他刚刚接手出任首席执行官。听证会上，他警告公司的员工："让公司亏了钱，我会体谅；让公司丢掉一丝名誉，我会毫不留情。"</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p9-1"><b>folksiness</b> /ˈfoʊksinəs/ n.<br>英文释义：folksiness (n.) means the quality of being simple, friendly and informal, like ordinary people<br>中文释义：“像老百姓的样子”（folk 古英语folc 民众、普通人+ -sy + -ness），与folk song、folklore 同根；人物语境核心义为质朴、随和<br>例句一：Beneath the folksiness was a man who had read every contract himself. 在那股子乡土气下面，是一个每份合同都亲自读过的人。<br>例句二：His folksiness was real, but it was also useful. 他的朴实是真的，但同时也很好用。</div>
+        <div class="note-item" id="n-p9-2"><b>steel</b> /stiːl/ n.<br>英文释义：steel (n.) means a very strong hard metal, used here as a metaphor for firmness of character<br>中文释义：“钢”（古英语stīele，与德语Stahl 同源）；比喻义在英语里成系统——nerves of steel（钢铁般的神经）、steely gaze（冷硬的目光）、steel oneself（硬起心肠）；品格语境核心义为硬气、钢性<br>例句一：The steel showed only once, and everyone in the room remembered it. 那份硬气只露过一次，屋里所有人都记住了。<br>例句二：She steeled herself and read the letter twice. 她硬起心肠，把那封信读了两遍。</div>
+        <div class="note-item" id="n-p9-3"><b>etch</b> /etʃ/ v.<br>英文释义：etch (v.) means to cut a pattern into a hard surface, or to fix something firmly in the memory<br>中文释义：“用酸咬”（荷兰语etsen，源自德语ätzen 腐蚀）。蚀刻版画的做法是：铜板涂一层蜡，用针划开线条，再把板子泡进酸里——酸只咬被划开的地方，凹槽留住墨，印出来就是画。所以etched 不是“被写上去的”，是“被咬进去的”；记忆语境核心义为鲍刻、深深刻下<br>例句一：That hearing is etched into the public memory of Wall Street. 那场听证会，在公众对华尔街的记忆里留下了坑。<br>例句二：The names were etched on the wall in letters a metre high.那些名字用一米高的字刻在墙上。</div>
+        <div class="note-item" id="n-p9-4"><b>testify</b> /ˈtestɪfaɪ/ v.<br>英文释义：testify (v.) means to make a formal statement about something in a court of law or before a committee<br>中文释义：“充当证人”（拉丁testis 证人+ facere 做→ testificari），与testimony、 testament、contest（原义“传证人上来”）同根；法律语境核心义为作证、出席听证作证<br>例句一：He testified for three hours without once losing his temper.他作了三个小时的证，一次都没发火。<br>例句二：Two former employees agreed to testify against the firm.两名前雇员同意出庭作证，指控这家公司。</div>
+        <div class="note-item" id="n-p9-5"><b>take over</b> /teɪk ˈoʊvər/ phr. v.<br>英文释义：take over (phr. v.) means to begin to have control of a company or an organisation<br>中文释义：“接到手上”（take 拿+ over 越过、转过来），19 世纪起用于商业，指“把管理权接过来”；商业语境核心义为接管、接任<br>例句一：He took over on a Sunday and faced a congressional hearing a month later. 他周日接手，一个月后就坐进了国会听证会。<br>例句二：She took over from a founder who had run the place for thirty years. 她接手的，是一个管了这地方三十年的创始人。</div>
+        <div class="note-item" id="n-p9-6"><b>near-collapse</b> /nɪr kəˈlæps/ n.<br>英文释义：a near-collapse (n.) means a situation in which something almost fails completely<br>中文释义：“差一点垮掉”（near 接近、差一点+ collapse 倒塌；collapse 源自拉丁com- 一起+ labi 滑落→ collabi “一起塌下去”）；商业语境核心义为濒临倒闭<br>文中意：near- 这个前缀很省事——它不是“塌了”，是“差一点塌了”。这个词组一出现，后面的问题就自动成立：谁把它扶住的，怎么扶的。整段的悬念是它给的<br>例句一：The firm survived a near-collapse that almost took the market with it. 这家公司熬过了一次差点把整个市场一起拖下去的崩塌。<br>例句二：After the near-collapse, nobody trusted the numbers any more. 那次濒临倒闭之后，再没人相信那些数字了。</div>
+        <div class="note-item" id="n-p9-7"><b>understanding</b> /ˌʌndərˈstændɪŋ/ adj.<br>英文释义：understanding (adj.) means kind and willing to forgive mistakes<br>中文释义：“站在下面托住”（understand 古英语understandan：under 在下+ standan 站——“站在一件事底下”，先有“懂”，再有“体谅”）；形容词语境核心义为通情达理的、宽容的<br>文中意：Lose money... and I will be understanding——注意这个形容词在这里是“我会体谅”的意思，不是“我很理解”。他把“亏钱”和“丢名声”放在天平两端，一端用understand，一端用ruthless，中间没有任何过渡<br>例句一：He was understanding about losses and merciless about excuses. 亏钱他能体谅，找借口他一点不留情。<br>例句二：My editor was surprisingly understanding about the delay. 我的编辑对这次拖延意外地宽容。</div>
+        <div class="note-item" id="n-p9-8"><b>shred</b> /ʃred/ n.<br>英文释义：a shred (n.) means a very small piece torn or cut from something<br>中文释义：“削下来的一片”（古英语scrēade 碎片、削下的薄片），比bit、piece 都更强调“从整块上撕下来的”；否定语境核心义为一丝、一丁点<br>例句一：He would forgive a loss, but not a shred of lost reputation. 亏钱他能原谅，名声掉一丝都不行。<br>例句二：There is not a shred of evidence that the policy worked. 没有任何一丝证据表明那项政策起过作用。</div>
+        <div class="note-item" id="n-p9-9"><b>ruthless</b> /ˈruːθləs/ adj.<br>英文释义：ruthless (adj.) means willing to be cruel or unfair in order to get what you want 拆开是ruth + less。ruth 是个真词（古英语hrēowth 怜悯、恻隐），今天基本不用了，只活在这个否定形式里。所以ruthless 的字面不是“狠”，是“没有怜悯的”；同类的“孤儿词”还有uncouth、disgruntled、feckless、unkempt——一个词死了，只活在它的反义词里<br>中文释义：<br>例句一：He was ruthless about one thing only: the firm's reputation. 他只对一件事不讲情面：公司的名声。<br>例句二：The industry is ruthless to anyone who slows down. 这个行业对任何慢下来的人都不留情。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p10">
+      <div class="p-label">Paragraph 10</div>
+      <div class="en-block en">Mr. Buffett’s mostly cheery <mark class="voc" data-note="n-p10-1">mien</mark> <mark class="voc" data-note="n-p10-2">masked</mark> an often unemotional, sometimes <mark class="voc" data-note="n-p10-3">stone-cold</mark> approach to business, driven by a sharply analytical financial mind and a <mark class="voc" data-note="n-p10-4">fierce</mark> <mark class="voc" data-note="n-p10-5">devotion</mark> to becoming as wealthy as possible. Much of Mr. Buffett’s life was a <mark class="voc" data-note="n-p10-6">thicket</mark> of contradictions, with his private life <mark class="voc" data-note="n-p10-7">belying</mark> his <mark class="voc" data-note="n-p10-8">avuncular</mark>, modest public persona. He was a devoted family man in public, but his marriage to Susan Buffett was far more complicated, with the two living thousands of miles apart. In the 1970s, Mr. Buffett had an affair with Katharine Graham, the widowed heiress and longtime publisher of The Washington Post, to Ms. Buffett’s <mark class="voc" data-note="n-p10-9">consternation</mark> but eventual acceptance.</div>
+      <div class="zh-block">巴菲特先生那张大多时候兴冲冲的脸，遮住的是一套常年不动感情、有时冷得像石头的做事方式。驱动这套方式的，是一个极其锋利的财务头脑，和一份对"尽可能富有"的凶猛投入。巴菲特先生的一生，大半是一团绞在一起的矛盾。他的私生活，跟他那个慈祥、谦逊的公众形象对不上。在公众面前，他是个顾家的男人；但他和苏珊·巴菲特的婚姻要复杂得多，两个人隔着几千英里各自过日子。七十年代，巴菲特先生与凯瑟琳·格雷厄姆有过一段私情。她是遗孀，是女继承人，也是《华盛顿邮报》多年的发行人。这件事让巴菲特太太惊愕不已，但她最终还是接受了。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p10-1"><b>mien</b> /miːn/ n.<br>英文释义：mien (n.) means a person's appearance or manner, especially one that shows their character<br>中文释义：“神情、样子”（一般认为源自法语mine 外貌，也可能与demean 同源），只用于书面，几乎只说“一个人的神情”；人物语境核心义为神情、气度<br>例句一：His cheery mien gave no hint of what the accounts showed. 他那副乐呵呵的神情，看不出账上是什么样。<br>例句二：She listened with a mien of complete calm. 她听着，神情完全平静。</div>
+        <div class="note-item" id="n-p10-2"><b>mask</b> /mæsk/ v.<br>英文释义：mask (v.) means to hide something, especially a feeling<br>中文释义：“面具”（法语masque，源自意大利maschera），16 世纪起作动词“戴面具、遮盖”，与masquerade（假面舞会）同源；心理语境核心义为掩盖<br>文中意：masked an often unemotional, sometimes stone-cold approach——主语是mien（神情），宾语是approach（做事方式）。也就是说：脸遮住了手。作者在这里换了动作的方向，从“他看起来怎样”转到“他实际怎样”，一个字没评价，立场已经变了<br>例句一：A friendly manner masked a very cold set of calculations. 一副和气，遮住了一套极冷的算计。<br>例句二：She masked her disappointment with a joke. 她用一个笑话盖住了失望。</div>
+        <div class="note-item" id="n-p10-3"><b>stone-cold</b> /ˌstoʊn ˈkoʊld/ adj.<br>英文释义：stone-cold (adj.) means completely cold, or completely without feeling<br>中文释义：“冷得像石头”（stone 石头+ cold 冷，复合形容词）；英语里有个固定搭配叫 stone-cold sober（滴酒未沾、清醒得很），所以这个词组自带“一点温度都没有”的语感；态度语境核心义为冷硬的<br>文中意：sometimes stone-cold approach to business——作者先用 unemotional（不动感情），再加sometimes stone-cold（有时候冷得像石头）。两层递进，把“冷酷”从性格问题变成了方法问题<br>例句一：His approach to failing businesses was stone-cold: close them or sell them. 他对做不下去的生意冷得像石头：关掉，或者卖掉。<br>例句二：He was stone-cold sober at his own party.在自己的派对上，他一滴酒都没喝。</div>
+        <div class="note-item" id="n-p10-4"><b>fierce</b> /fɪrs/ adj.<br>英文释义：fierce (adj.) means very strong, intense, or violent<br>中文释义：“野的”（古法语fers、fier 骄傲、凶猛，源自拉丁ferus 野性的、未驯服的），与ferocious、feral 同根；程度语境核心义为强烈的、凶猛的<br>文中意：a fierce devotion to becoming as wealthy as possible——fierce 修饰的不是“有钱”，是“想有钱的那股劲”。作者把贪心写成了一个动词性的东西：不是状态，是驱动力。这样写，骂得更准，也更难反驳<br>例句一：His fierce devotion to the business left little room for anything else. 他对这门生意的那股狠劲，几乎没给别的东西留位置。<br>例句二：There is fierce competition for those few places. 那几个名额争得非常凶。</div>
+        <div class="note-item" id="n-p10-5"><b>devotion</b> /dɪˈvoʊʃn/ n.<br>英文释义：devotion (n.) means great love and loyalty for someone or something<br>中文释义：“发愿献出”（拉丁de- 完全+ vovere 许愿→ devovere 献身），与vow、 votive、vote（原义“许愿”）同根；情感语境核心义为挚爱、投入<br>文中意：这一段里devotion 出现了两次——a fierce devotion to becoming wealthy（对钱），和a devoted family man（对家）。同一个词，两种忠诚。作者没有比较，只是把它们放在同一页上，然后加三个字：in public<br>例句一：He showed the same devotion to his ledger as to his family. 他对账本的投入，和对家人的投入是一样的。<br>例句二：Her devotion to the students never became sentimental. 她对学生的投入，从没变成煽情。</div>
+        <div class="note-item" id="n-p10-6"><b>thicket</b> /ˈθɪkɪt/ n.<br>英文释义：a thicket (n.) means a group of bushes or small trees growing closely together<br>中文释义：“厚成一片的地方”（古英语þiccet：þicce 厚、密+ -et 指小/集合后缀），与 thick 同根；抽象语境核心义为一团缠在一起、钻不进去的东西<br>例句一：His life was a thicket of contradictions that no one could walk through. 他的一生是一团绞在一起的矛盾，没人能穿过去。<br>例句二：The contract disappeared into a thicket of exceptions. 那份合同淹没在一堆例外条款里。</div>
+        <div class="note-item" id="n-p10-7"><b>belie</b> /bɪˈlaɪ/ v.<br>英文释义：belie (v.) means to give a false impression of something, or to show that something is not true<br>中文释义：“用谎话盖住”（古英语belēogan：be- 加在……上+ lēogan 说谎，与lie 同根）。所以它长得像believe，其实和“相信”一点关系没有；也不是“背叛”。核心意思是“给出一个假的印象”。中文最准的三个字是：对不上；判断语境核心义为与……对不上、使……显得不实<br>例句一：His calm voice belied how frightened he was.他平静的声音，和他心里的害怕对不上。<br>例句二：The tidy numbers belie a chaotic operation.那些整齐的数字，掩盖着一团乱的运作。</div>
+        <div class="note-item" id="n-p10-8"><b>avuncular</b> /əˈvʌŋkjələr/ adj.<br>英文释义：avuncular (adj.) means kind and friendly towards younger people, like an uncle<br>中文释义：“舅舅的”（拉丁avunculus 母系舅舅，是avus 祖父的指小形式，字面就是“小爷爷”）。有意思的是，拉丁语分得很细：父系的叔伯叫patruus，母系的舅舅叫 avunculus；英语的uncle 把两边合并了，只有avuncular 还保留着“舅舅”这一支——它是语言的活化石；形容长辈语境核心义为慈祥的、像舅舅的<br>例句一：He had an avuncular habit of explaining things twice. 他有个长辈的习惯：什么事都讲两遍。<br>例句二：The avuncular tone disappeared the moment money was mentioned. 一提到钱，那副慈祥长辈的腔调就没了。</div>
+        <div class="note-item" id="n-p10-9"><b>consternation</b> /ˌkɑːnstərˈneɪʃn/ n.<br>英文释义：consternation (n.) means a feeling of shock and worry<br>中文释义：“被摊平在地”（拉丁con- 完全+ sternere 铺开、压倒→ consternare 使人惊倒），与stratum、prostrate、strategy（原义“铺开的军阵”）同根；情绪语境核心义为惊愕、慌乱<br>文中意：to Ms. Buffett's consternation but eventual acceptance——五个词走完了一段婚姻里最难的那几年：先是吓瘫，然后是接受。作者不写争吵、不写眼泪，只给了一个情绪起点和一个终点，中间全部留白。这就是讣告的分寸<br>例句一：To her consternation, he had already told everyone. 让她惊愕的是，他已经告诉了所有人。<br>例句二：The announcement caused consternation in the markets. 那项公告在市场里引起了一阵慌乱。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p11">
+      <div class="p-label">Paragraph 11</div>
+      <div class="en-block en">Mr. Buffett often <mark class="voc" data-note="n-p11-1">chalked up</mark> his success, in part, to winning what he called the “<mark class="voc" data-note="n-p11-2">ovarian lottery</mark>”: “I’ve had it so good in this world, you know. The <mark class="voc" data-note="n-p11-3">odds</mark> were 50 to 1 against me being born in the United States in 1930. I won the lottery the day I emerged from the <mark class="voc" data-note="n-p11-4">womb</mark> by being in the United States instead of in some other country where my chances would have been way different”.</div>
+      <div class="zh-block">巴菲特先生常常把自己成功的一部分，归功于他所说的"卵巢彩票"："你知道，我在这世上过得太好了。我一九三〇年出生在美国，这个赔率是五十比一。我从娘胎里出来那天就中了奖，因为我落在美国，而不是别的什么地方——换一个地方，我的机会会完全不一样。"</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p11-1"><b>chalk up</b> /tʃɔːk ʌp/ phr. v.<br>英文释义：chalk up (phr. v.) means to achieve something, or to say that something is caused by a particular thing<br>中文释义：“用粉笔记在账上”（chalk 源自拉丁calx 石灰石；几百年前的英国酒馆，客人赊账，老板用粉笔把欠款写在石板上挂在墙上，月底结账擦掉）；所以chalk it up to 的字面是“把它记在……的账上”；同一块粉笔还生出not by a long chalk（差得远）、 chalk and cheese（天壤之别）；归因语境核心义为归因于、记在……账上<br>文中意：chalked up his success, in part, to winning...——这个动词很妙：它把“成功”写成了一笔可以入账的东西，然后告诉你这笔账记在哪个科目下面。而科目名是“抽签”<br>例句一：He chalked the whole thing up to luck and went back to work. 他把这一切都记在运气账上，然后回去干活。<br>例句二：The team chalked up its tenth win in a row.这支队伍拿下了十连胜。</div>
+        <div class="note-item" id="n-p11-2"><b>ovarian lottery</b> /oʊˈveriən ˈlɑːtəri/ n. phr.<br>英文释义：the ovarian lottery (n. phr.) means the random luck of the circumstances a person is born into ovarian 源自拉丁ovarium（卵巢），再往前是ovum“蛋”（与oval、ovulate 同根）；lottery 源自意大利lotteria，词根lotto“签、份额、命运”，再往上同于英语lot （抽签、命运）。所以这五个字的字面是：在卵巢那一步抽的签 ・He called being born in America in 1930 winning the ovarian lottery. 他把1930 年生在美国，称作“在卵巢那一步抽中了签”。 ・Nobody chooses their lottery ticket, and nobody earns it either. 没人能选自己的那张签，也没人是凭本事抽中的。<br>中文释义：<br>例句一：He called being born in America in 1930 winning the ovarian lottery. 他把1930 年生在美国，称作“在卵巢那一步抽中了签”。<br>例句二：Nobody chooses their lottery ticket, and nobody earns it either. 没人能选自己的那张签，也没人是凭本事抽中的。</div>
+        <div class="note-item" id="n-p11-3"><b>odds</b> /ɑːdz/ n.<br>英文释义：odds (n.) means the probability that something will or will not happen<br>中文释义：“不均、差额”（odd 原义“奇数、不成双的” → 赌桌上赔率不是整数→ odds 成了“赔率、可能性”）；固定搭配一整套：against all odds（排除万难）、beat the odds（战胜概率）、at odds with（与……不合）、what are the odds（这么巧）；概率语境核心义为可能性、赔率<br>文中意：The odds were 50 to 1 against me being born in the United States in 1930——注意against 的方向：against 后面跟的是“我”，意思是“概率站在我的对面”。这个介词一换，整句话就从“我很幸运”变成了“我本来不该在这儿”<br>例句一：The odds were against him from the day he was born. 从他出生那天起，概率就站在他对面。<br>例句二：She beat the odds and finished the race on a broken ankle. 她战胜了概率，脚踝骨折还跑完了全程。</div>
+        <div class="note-item" id="n-p11-4"><b>womb</b> /wuːm/ n.<br>英文释义：the womb (n.) means the organ inside a woman where a baby grows<br>中文释义：“肚子、子宫”（古英语wamb 腹、子宫，与德语Wamme 同源）；日常语境核心义为子宫、娘胎<br>例句一：From the womb, the odds were already settled. 还在娘胎里，概率就已经定了。<br>例句二：The study tracked the same people from the womb to retirement. 这项研究追踪同一批人，从娘胎一直到退休。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p12">
+      <div class="p-label">Paragraph 12</div>
+      <div class="en-block en">In a 2022 interview with The Times, Mr. Buffett <mark class="voc" data-note="n-p12-1">reiterated</mark> a <mark class="voc" data-note="n-p12-2">life-lesson</mark> Mr. Munger had <mark class="voc" data-note="n-p12-3">instilled</mark> in him and one that he sought to teach students who came to visit him in Omaha and one that he told his shareholders: “Write your <mark class="voc" data-note="n-p12-4">obituary</mark>, and then try and figure out how to <mark class="voc" data-note="n-p12-5">live up to</mark> it.”</div>
+      <div class="zh-block">二〇二二年接受《纽约时报》采访时，巴菲特先生又讲了一遍那个人生道理。这个道理是芒格先生一滴一滴灌进他心里的，也是他试图教给那些专程到奥马哈来看他的学生的，还是他讲给他股东听的："先写下你的讣告，然后再想办法，活成它的样子。"</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p12-1"><b>reiterate</b> /riˈɪtəreɪt/ v.<br>英文释义：reiterate (v.) means to say something again in order to emphasise it<br>中文释义：“再说一遍”（拉丁re- 再+ iterare 重复，源自iterum 再一次→ iterum 与 ite（走）有关，“第二趟”），与iterate、iteration 同根；表达语境核心义为重申<br>文中意：注意一个常见冗余错：reiterate 本身已经含“再”，所以不能说reiterate again（repeat again 同理）。作者用它，是在说这话他说过很多次了——不是临终遗言，是一辈子的口头禅<br>例句一：He reiterated the same lesson in every shareholder letter. 每一封股东信里，他都在重复同一个道理。<br>例句二：Let me reiterate: nothing has been decided yet. 我再强调一遍：什么都还没定。</div>
+        <div class="note-item" id="n-p12-2"><b>life-lesson</b> /ˈlaɪf ˌlesn/ n.<br>英文释义：a life-lesson (n.) means something important that you learn from experience and keep for life<br>中文释义：“人生的一课”（life 生命+ lesson 课；lesson 源自拉丁lectio 诵读→ 一段被读出来的东西）；经验语境核心义为人生教训<br>例句一：It was the only life-lesson he ever repeated without embarrassment. 这是他唯一一个反复讲、而且不觉得尴尬的人生教训。<br>例句二：Some life-lessons only land after you have ignored them twice. 有些人生教训，非得你无视两次之后才落地。</div>
+        <div class="note-item" id="n-p12-3"><b>instill</b> /ɪnˈstɪl/ v.<br>英文释义：instill (v.) means to gradually put an idea or feeling into someone's mind<br>中文释义：“一滴一滴滴进去”（拉丁in- 进+ stillare 滴，源自stilla 一滴水），与distill （蒸馏、滴出来）、instillation 同根。对照关系很清楚：distill 是滴出来，instill 是滴进去；教育语境核心义为一点点灌输<br>例句一：Munger instilled it in him over four decades of dinners. 这个道理，是芒格用四十年的饭局，一滴一滴滴进去的。<br>例句二：Good teachers instil habits, not facts. 好老师种下的是习惯，不是知识点。</div>
+        <div class="note-item" id="n-p12-4"><b>obituary</b> /oʊˈbɪtʃueri/ n.<br>英文释义：an obituary (n.) means a report in a newspaper about someone's death, usually including their life story<br>中文释义：“走完了”（拉丁obire：ob 向着+ ire 走→ obitus 走到尽头、逝世），与exit、 initial、itinerary、ambition（原义“四处奔走拉票”）同根。所以这个字的祖上不含“死”，含的是“走”——死是一个瞬间，走完是一段路；新闻语境核心义为讣告、讣闻<br>例句一：Writing your own obituary forces you to drop the intentions. 给自己写讣告，会逼你把“打算”全部删掉。<br>例句二：The paper keeps ready-made obituaries for people who are still alive. 这家报纸为还在世的重要人物，预先写好了讣告。</div>
+        <div class="note-item" id="n-p12-5"><b>live up to</b> /lɪv ʌp tu/ phr. v.<br>英文释义：live up to (phr. v.) means to be as good as something that is expected or promised<br>中文释义：“够得着”（live 活+ up 向上+ to 到）；up to 的画面是“一条标准挂在你上面，你得往上长”——所以它的反面是fall short of（差一截），不是“低于”；标准语境核心义为不负、配得上<br>文中意：live up to it——it 指的是前面那份你自己写的讣告。这就有意思了：标准是自己定的，所以没人可反抗。别人定的标准你可以抱怨，自己定的，你反抗谁去<br>例句一：The hard part is not writing the obituary but living up to it. 难的不是写那份讣告，是活成它。<br>例句二：The film never quite lives up to its opening scene. 这部电影始终没达到开场那一幕的水准。</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 右侧查询面板 ==================== -->
+  <aside class="side" id="side-panel">
+    <div class="side-inner">
+      <div class="side-head">
+        <h2>查询面板</h2>
+        <button class="side-collapse" onclick="toggleSide()">收起面板</button>
+      </div>
+
+      <div class="side-body" id="side-body">
+
+        <div class="search-box">
+          <input type="text" id="search-input" placeholder="输入单词 / 短语，实时检索全文…"
+                 oninput="doSearch(this.value)">
+          <div class="search-result" id="search-result"></div>
+        </div>
+
+        <div class="tab-panes">
+          <div class="tab-pane active" id="tab-1">
+            <div class="tab-list" id="vocab-list">
+<div class="row" id="v-1"><div class="row-top"><span class="w en">acumen</span><span class="ph en">/ˈækjəmən/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：acumen (n.) means the ability to think quickly and make good judgments, especially in business or politics</div></div>
+<div class="row" id="v-2"><div class="row-top"><span class="w en">practical</span><span class="ph en">/ˈpræktɪkl/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：practical (adj.) means relating to real situations and actions rather than ideas or theories</div></div>
+<div class="row" id="v-3"><div class="row-top"><span class="w en">philosophy</span><span class="ph en">/fəˈlɑːsəfi/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：philosophy (n.) means a set of beliefs or principles that guides someone‘s behaviour</div></div>
+<div class="row" id="v-4"><div class="row-top"><span class="w en">the Midas touch</span><span class="ph en">/ˈmaɪdəs tʌtʃ/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：the Midas touch (n. phr.) means the ability to make money or to succeed in everything one does 出自希腊神话：佛律癸亚国王迈达斯（Midas）向酒神求“手碰之物皆成金”，如愿之后面包入口成金、酒成金、女儿被他抱住也成了一尊金像，最后只能求神收回。the Midas touch 因此同时背着“点石成金”和“碰什么毁什么”两层意思（本文特指：中文的“点石成金”只留了正面那一半，英文的Midas touch 一直留着另一半阴影。作者偏用它当全文第一个比喻——一个住1958 年老房子、早饭吃麦当劳的人，和“有金山却吃不上那口面包”的迈达斯，是同一个结构。这不是夸他，是给他定性） ・For two decades everything he touched turned to gold; then, briefly, the Midas touch failed him.二十年间他碰什么什么成金，后来有很短一阵，点金的手不灵了。 ・People said she had the Midas touch, forgetting that Midas starved.人们说她的手能点石成金，却忘了迈达斯是饿死的。</div></div>
+<div class="row" id="v-5"><div class="row-top"><span class="w en">philanthropist</span><span class="ph en">/fɪˈlænθrəpɪst/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：philanthropist (n.) means a rich person who gives a lot of money to help others</div></div>
+<div class="row" id="v-6"><div class="row-top"><span class="w en">modern-day</span><span class="ph en">/ˈmɑːdərn deɪ/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：modern-day (adj.) means existing now, used when comparing someone to a famous person or thing from the past</div></div>
+<div class="row" id="v-7"><div class="row-top"><span class="w en">aphorism</span><span class="ph en">/ˈæfərɪzəm/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：aphorism (n.) means a short, clever statement that contains a general truth</div></div>
+<div class="row" id="v-8"><div class="row-top"><span class="w en">idol</span><span class="ph en">/ˈaɪdl/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：idol (n.) means someone that a lot of people admire and respect very much</div></div>
+<div class="row" id="v-9"><div class="row-top"><span class="w en">wield</span><span class="ph en">/wiːld/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：wield (v.) means to hold and use a tool or weapon, or to have and use power or influence</div></div>
+<div class="row" id="v-10"><div class="row-top"><span class="w en">citadel</span><span class="ph en">/ˈsɪtədəl/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：citadel (n.) means a strong castle, especially one built to protect a city</div></div>
+<div class="row" id="v-11"><div class="row-top"><span class="w en">down-to-earth</span><span class="ph en">/ˌdaʊn tu ˈɜːrθ/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：down-to-earth (adj.) means practical, honest and ordinary in the way one behaves</div></div>
+<div class="row" id="v-12"><div class="row-top"><span class="w en">self-deprecating</span><span class="ph en">/ˌself ˈdeprəkeɪtɪŋ/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：self-deprecating (adj.) means talking about oneself in a way that makes one's own abilities seem unimportant</div></div>
+<div class="row" id="v-13"><div class="row-top"><span class="w en">demeanor</span><span class="ph en">/dɪˈmiːnər/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：demeanor (n.) means the way someone looks and behaves</div></div>
+<div class="row" id="v-14"><div class="row-top"><span class="w en">drive-through</span><span class="ph en">/ˈdraɪv θruː/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：drive-through (n.) means a place where you can buy food without getting out of your car</div></div>
+<div class="row" id="v-15"><div class="row-top"><span class="w en">indefensible</span><span class="ph en">/ˌɪndɪˈfensəbl/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：indefensible (adj.) means impossible to defend or justify</div></div>
+<div class="row" id="v-16"><div class="row-top"><span class="w en">sin of omission</span><span class="ph en">/sɪn əv əˈmɪʃn/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：a sin of omission (n. phr.) means a failure to do something that one should have done 天主教道德神学的固定分类：omission 源自拉丁omittere（ob- 放开+ mittere 送），字面是“把它放走”。关键在于教义里它与“作为之罪”同等重量，不是轻一档（本文特指：中文的道德直觉里，“我没做”天生比“我做错”轻，“我又没害人”就是一张免罪符。而这两个词在其源头一样重：你没救人，和你把人推下去，是两笔账。这个反差，就是这段话真正的锋刃） ・Most of what went wrong was not done by anyone; it was simply left undone. 出问题的地方，大多不是有人做了什么，是没人去做。 ・Lying by omission is still lying.该说的不说，仍然是撒谎。</div></div>
+<div class="row" id="v-17"><div class="row-top"><span class="w en">sin of commission</span><span class="ph en">/sɪn əv kəˈmɪʃn/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：a sin of commission (n. phr.) means a wrong thing that one has actually done commission 源自拉丁committere（com- 一起+ mittere 送），字面是“交出去、付诸行动”。它与omission 是同一个mittere 的两个方向：一个放走，一个递出（本文特指：巴菲特说“我这辈子的错，都是不作为之罪”。这句话表面自责，实则极狂——等于在说：我出手的时候基本没打偏，我所有的遗憾都因为我没出手。最高级的自夸，是用认罪的方式夸自己准） ・Auditors look for both sins of commission and sins of omission. 审计既查“做错的”，也查“该做没做的”。 ・His mistakes were nearly all of the second kind: things he decided not to do. 他的错几乎都是第二类：他决定不做的事。</div></div>
+<div class="row" id="v-18"><div class="row-top"><span class="w en">decline to</span><span class="ph en">/dɪˈklaɪn tu/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：decline to (v. phr.) means to politely refuse to do something</div></div>
+<div class="row" id="v-19"><div class="row-top"><span class="w en">perfunctory</span><span class="ph en">/pərˈfʌŋktəri/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：perfunctory (adj.) means done quickly and without care or interest, only because it is expected</div></div>
+<div class="row" id="v-20"><div class="row-top"><span class="w en">staid</span><span class="ph en">/steɪd/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：staid (adj.) means serious, old-fashioned and rather boring 本是stay 的过去分词（“待着不动”），16 世纪由“固定、不变”引申为“拘谨、一本正经”；与stay 同源；气质语境核心义为古板的、四平八稳的（本文特指：perfunctory 说的是“不用心”，staid 说的是“不好玩”。两个词一叠，股东大会在读者脑子里就成了一场念PPT 的会——反差铺到这个程度，“资本家的伍德斯托克”才有地方落）</div></div>
+<div class="row" id="v-21"><div class="row-top"><span class="w en">dub</span><span class="ph en">/dʌb/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：dub (v.) means to give someone or something a name or title</div></div>
+<div class="row" id="v-22"><div class="row-top"><span class="w en">appeal</span><span class="ph en">/əˈpiːl/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：appeal (n.) means a quality that makes people like something or want it</div></div>
+<div class="row" id="v-23"><div class="row-top"><span class="w en">steadfast</span><span class="ph en">/ˈstedfæst/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：steadfast (adj.) means refusing to change one's beliefs or actions</div></div>
+<div class="row" id="v-24"><div class="row-top"><span class="w en">straightforward</span><span class="ph en">/ˌstreɪtˈfɔːrwərd/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：straightforward (adj.) means honest and direct, without trying to hide anything</div></div>
+<div class="row" id="v-25"><div class="row-top"><span class="w en">underloved</span><span class="ph en">/ˌʌndərˈlʌvd/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：underloved (adj.) means not appreciated as much as it deserves to be</div></div>
+<div class="row" id="v-26"><div class="row-top"><span class="w en">unstinting</span><span class="ph en">/ʌnˈstɪntɪŋ/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：unstinting (adj.) means given generously and without any limit</div></div>
+<div class="row" id="v-27"><div class="row-top"><span class="w en">mantra</span><span class="ph en">/ˈmæntrə/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：mantra (n.) means a word or phrase that is repeated often and that people believe in</div></div>
+<div class="row" id="v-28"><div class="row-top"><span class="w en">routinely</span><span class="ph en">/ruːˈtiːnli/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：routinely (adv.) means as part of a regular way of doing things</div></div>
+<div class="row" id="v-29"><div class="row-top"><span class="w en">deride</span><span class="ph en">/dɪˈraɪd/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：deride (v.) means to laugh at someone or something in a way that shows you think they are stupid</div></div>
+<div class="row" id="v-30"><div class="row-top"><span class="w en">gambling parlor</span><span class="ph en">/ˈɡæmblɪŋ ˈpɑːrlər/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：a gambling parlor (n. phr.) means a place where people go to bet money parlor 源自法语parler 说话→ 原指“修道院里供交谈的房间”，后指“家里的客厅”，再滑向“对外营业的厅”——beauty parlor（美容院）、ice-cream parlor（冷饮店）、 funeral parlor（殡仪馆）都是这个路子；parlor 的共同点是：一个体面的门面，里面办一件有点让人难为情的事</div></div>
+<div class="row" id="v-31"><div class="row-top"><span class="w en">broker</span><span class="ph en">/ˈbroʊkər/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：broker (n.) means a person or firm that buys and sells things for other people</div></div>
+<div class="row" id="v-32"><div class="row-top"><span class="w en">barber</span><span class="ph en">/ˈbɑːrbər/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：barber (n.) means a person whose job is to cut men's hair</div></div>
+<div class="row" id="v-33"><div class="row-top"><span class="w en">consequential</span><span class="ph en">/ˌkɑːnsɪˈkwenʃl/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：consequential (adj.) means important, or having a significant effect</div></div>
+<div class="row" id="v-34"><div class="row-top"><span class="w en">bond</span><span class="ph en">/bɑːnd/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：bond (n.) means a strong feeling of friendship or connection between people</div></div>
+<div class="row" id="v-35"><div class="row-top"><span class="w en">fellow</span><span class="ph en">/ˈfeloʊ/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：fellow (adj.) means belonging to the same group or having the same status</div></div>
+<div class="row" id="v-36"><div class="row-top"><span class="w en">reconnect</span><span class="ph en">/ˌriːkəˈnekt/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：reconnect (v.) means to establish a relationship with someone again after a period apart</div></div>
+<div class="row" id="v-37"><div class="row-top"><span class="w en">hit it off</span><span class="ph en">/hɪt ɪt ɔːf/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：hit it off (phr. v.) means to like each other immediately and get along well</div></div>
+<div class="row" id="v-38"><div class="row-top"><span class="w en">lieutenant</span><span class="ph en">/luːˈtenənt/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：a lieutenant (n.) means an officer of middle rank, or a trusted assistant who acts for a leader</div></div>
+<div class="row" id="v-39"><div class="row-top"><span class="w en">persuade</span><span class="ph en">/pərˈsweɪd/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：persuade (v.) means to make someone agree to do something by giving them reasons</div></div>
+<div class="row" id="v-40"><div class="row-top"><span class="w en">cigar butt</span><span class="ph en">/sɪˈɡɑːr bʌt/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：a cigar butt (n. phr.) means the short remaining end of a smoked cigar cigar 源自西班牙语cigarro；butt 不是“屁股”，是“粗的那一头、残端”（源自古法语 bot 端头，与butt of a rifle、cigarette butt 同用）。所以cigar butt 是“烟屁股”，字面干净得很（本文特指：巴菲特早期专买“便宜的、快死的公司”，他说这类公司像地上的烟屁股——“还能再抽一口”。这个比喻的锋利之处在于它承认了两件事：一、这口烟是真的；二、抽完就没了。赚的钱不是“公司变好”的钱，是“别人绝望”的钱）</div></div>
+<div class="row" id="v-41"><div class="row-top"><span class="w en">puff</span><span class="ph en">/pʌf/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：a puff (n.) means a short, quick breath or a small amount of smoke blown out</div></div>
+<div class="row" id="v-42"><div class="row-top"><span class="w en">superior to</span><span class="ph en">/suːˈpɪriər tu/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：superior to (adj. phr.) means better than someone or something else superior 源自拉丁superus 上方的（super 在上），是super 的拉丁比较级；关键语法点：拉丁比较级后面跟to，不跟than——所以是superior to，不是superior than。同类还有inferior to、senior to、junior to、prior to</div></div>
+<div class="row" id="v-43"><div class="row-top"><span class="w en">complementary</span><span class="ph en">/ˌkɑːmplɪˈmentri/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：complementary (adj.) means combining well with something else so that each improves the other</div></div>
+<div class="row" id="v-44"><div class="row-top"><span class="w en">persona</span><span class="ph en">/pərˈsoʊnə/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：persona (n.) means the aspect of someone's character that they present to other people</div></div>
+<div class="row" id="v-45"><div class="row-top"><span class="w en">straight-man</span><span class="ph en">/ˈstreɪt mæn/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：a straight-man (n.) means the performer in a comedy act who plays it serious so that the other one gets the laughs</div></div>
+<div class="row" id="v-46"><div class="row-top"><span class="w en">sardonic</span><span class="ph en">/sɑːrˈdɑːnɪk/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：sardonic (adj.) means showing that you think something is stupid, in a way that is slightly cruel 本义与撒丁岛有关（希腊sardanios，一说源自Sardinia 岛上一种叫sardanion 的毒草）：吃了会死，死前面部肌肉抽搐成一个像笑的表情，即“sardonic grin”。所以这个词说的不是“他幽默”，是“他笑的时候，那笑里有一点毒”；言语语境核心义为冷笑式的、带讥意的（本文特指：the sardonic, cutting pessimist——sardonic 是“笑里带毒”，cutting 是“有刃的”。一个往里，一个往外：一个让你不确定他是不是在开玩笑，一个让你确定他就是在扎你）</div></div>
+<div class="row" id="v-47"><div class="row-top"><span class="w en">cutting</span><span class="ph en">/ˈkʌtɪŋ/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：cutting (adj.) means unkind and likely to hurt someone's feelings</div></div>
+<div class="row" id="v-48"><div class="row-top"><span class="w en">pessimist</span><span class="ph en">/ˈpesɪmɪst/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：a pessimist (n.) means a person who expects bad things to happen 源自拉丁pessimus“最坏的”（malus 坏的的最高级）+-ist 表人；它的反义词 optimist 来自optimus“最好的”——两个词是一对拉丁最高级，天生对称；性格语境核心义为悲观主义者（本文特指：作者用pessimist 配optimist，不是随口。这一对词在拉丁语里就是一对——一个“最坏”，一个“最好”。所以台上这两个人，不是“性格不同”，是“一个看最好、一个看最坏”，正好把一件事的两头都占住了） ・A pessimist by temperament, he was nevertheless an optimist about America. 他天性悲观，但对美国一直乐观。 ・Every partnership needs a pessimist who is paid to worry. 每个合伙关系里都得有一个专门负责担心的悲观者。</div></div>
+<div class="row" id="v-49"><div class="row-top"><span class="w en">deadpan</span><span class="ph en">/ˈdedpæn/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：deadpan (adv.) means saying something funny while keeping a completely serious face</div></div>
+<div class="row" id="v-50"><div class="row-top"><span class="w en">folksiness</span><span class="ph en">/ˈfoʊksinəs/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：folksiness (n.) means the quality of being simple, friendly and informal, like ordinary people</div></div>
+<div class="row" id="v-51"><div class="row-top"><span class="w en">steel</span><span class="ph en">/stiːl/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：steel (n.) means a very strong hard metal, used here as a metaphor for firmness of character</div></div>
+<div class="row" id="v-52"><div class="row-top"><span class="w en">etch</span><span class="ph en">/etʃ/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：etch (v.) means to cut a pattern into a hard surface, or to fix something firmly in the memory</div></div>
+<div class="row" id="v-53"><div class="row-top"><span class="w en">testify</span><span class="ph en">/ˈtestɪfaɪ/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：testify (v.) means to make a formal statement about something in a court of law or before a committee</div></div>
+<div class="row" id="v-54"><div class="row-top"><span class="w en">take over</span><span class="ph en">/teɪk ˈoʊvər/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：take over (phr. v.) means to begin to have control of a company or an organisation</div></div>
+<div class="row" id="v-55"><div class="row-top"><span class="w en">near-collapse</span><span class="ph en">/nɪr kəˈlæps/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：a near-collapse (n.) means a situation in which something almost fails completely</div></div>
+<div class="row" id="v-56"><div class="row-top"><span class="w en">understanding</span><span class="ph en">/ˌʌndərˈstændɪŋ/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：understanding (adj.) means kind and willing to forgive mistakes</div></div>
+<div class="row" id="v-57"><div class="row-top"><span class="w en">shred</span><span class="ph en">/ʃred/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：a shred (n.) means a very small piece torn or cut from something</div></div>
+<div class="row" id="v-58"><div class="row-top"><span class="w en">ruthless</span><span class="ph en">/ˈruːθləs/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：ruthless (adj.) means willing to be cruel or unfair in order to get what you want 拆开是ruth + less。ruth 是个真词（古英语hrēowth 怜悯、恻隐），今天基本不用了，只活在这个否定形式里。所以ruthless 的字面不是“狠”，是“没有怜悯的”；同类的“孤儿词”还有uncouth、disgruntled、feckless、unkempt——一个词死了，只活在它的反义词里</div></div>
+<div class="row" id="v-59"><div class="row-top"><span class="w en">mien</span><span class="ph en">/miːn/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：mien (n.) means a person's appearance or manner, especially one that shows their character</div></div>
+<div class="row" id="v-60"><div class="row-top"><span class="w en">mask</span><span class="ph en">/mæsk/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：mask (v.) means to hide something, especially a feeling</div></div>
+<div class="row" id="v-61"><div class="row-top"><span class="w en">stone-cold</span><span class="ph en">/ˌstoʊn ˈkoʊld/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：stone-cold (adj.) means completely cold, or completely without feeling</div></div>
+<div class="row" id="v-62"><div class="row-top"><span class="w en">fierce</span><span class="ph en">/fɪrs/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：fierce (adj.) means very strong, intense, or violent</div></div>
+<div class="row" id="v-63"><div class="row-top"><span class="w en">devotion</span><span class="ph en">/dɪˈvoʊʃn/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：devotion (n.) means great love and loyalty for someone or something</div></div>
+<div class="row" id="v-64"><div class="row-top"><span class="w en">thicket</span><span class="ph en">/ˈθɪkɪt/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：a thicket (n.) means a group of bushes or small trees growing closely together</div></div>
+<div class="row" id="v-65"><div class="row-top"><span class="w en">belie</span><span class="ph en">/bɪˈlaɪ/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：belie (v.) means to give a false impression of something, or to show that something is not true</div></div>
+<div class="row" id="v-66"><div class="row-top"><span class="w en">avuncular</span><span class="ph en">/əˈvʌŋkjələr/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：avuncular (adj.) means kind and friendly towards younger people, like an uncle</div></div>
+<div class="row" id="v-67"><div class="row-top"><span class="w en">consternation</span><span class="ph en">/ˌkɑːnstərˈneɪʃn/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：consternation (n.) means a feeling of shock and worry</div></div>
+<div class="row" id="v-68"><div class="row-top"><span class="w en">chalk up</span><span class="ph en">/tʃɔːk ʌp/</span><a class="src" href="#p11">¶11</a></div><div class="def">英文释义：chalk up (phr. v.) means to achieve something, or to say that something is caused by a particular thing</div></div>
+<div class="row" id="v-69"><div class="row-top"><span class="w en">ovarian lottery</span><span class="ph en">/oʊˈveriən ˈlɑːtəri/</span><a class="src" href="#p11">¶11</a></div><div class="def">英文释义：the ovarian lottery (n. phr.) means the random luck of the circumstances a person is born into ovarian 源自拉丁ovarium（卵巢），再往前是ovum“蛋”（与oval、ovulate 同根）；lottery 源自意大利lotteria，词根lotto“签、份额、命运”，再往上同于英语lot （抽签、命运）。所以这五个字的字面是：在卵巢那一步抽的签 ・He called being born in America in 1930 winning the ovarian lottery. 他把1930 年生在美国，称作“在卵巢那一步抽中了签”。 ・Nobody chooses their lottery ticket, and nobody earns it either. 没人能选自己的那张签，也没人是凭本事抽中的。</div></div>
+<div class="row" id="v-70"><div class="row-top"><span class="w en">odds</span><span class="ph en">/ɑːdz/</span><a class="src" href="#p11">¶11</a></div><div class="def">英文释义：odds (n.) means the probability that something will or will not happen</div></div>
+<div class="row" id="v-71"><div class="row-top"><span class="w en">womb</span><span class="ph en">/wuːm/</span><a class="src" href="#p11">¶11</a></div><div class="def">英文释义：the womb (n.) means the organ inside a woman where a baby grows</div></div>
+<div class="row" id="v-72"><div class="row-top"><span class="w en">reiterate</span><span class="ph en">/riˈɪtəreɪt/</span><a class="src" href="#p12">¶12</a></div><div class="def">英文释义：reiterate (v.) means to say something again in order to emphasise it</div></div>
+<div class="row" id="v-73"><div class="row-top"><span class="w en">life-lesson</span><span class="ph en">/ˈlaɪf ˌlesn/</span><a class="src" href="#p12">¶12</a></div><div class="def">英文释义：a life-lesson (n.) means something important that you learn from experience and keep for life</div></div>
+<div class="row" id="v-74"><div class="row-top"><span class="w en">instill</span><span class="ph en">/ɪnˈstɪl/</span><a class="src" href="#p12">¶12</a></div><div class="def">英文释义：instill (v.) means to gradually put an idea or feeling into someone's mind</div></div>
+<div class="row" id="v-75"><div class="row-top"><span class="w en">obituary</span><span class="ph en">/oʊˈbɪtʃueri/</span><a class="src" href="#p12">¶12</a></div><div class="def">英文释义：an obituary (n.) means a report in a newspaper about someone's death, usually including their life story</div></div>
+<div class="row" id="v-76"><div class="row-top"><span class="w en">live up to</span><span class="ph en">/lɪv ʌp tu/</span><a class="src" href="#p12">¶12</a></div><div class="def">英文释义：live up to (phr. v.) means to be as good as something that is expected or promised</div></div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="tab-2">
+            <div class="tab-list" id="proper-list">
+<div class="row" id="pn-1"><div class="row-top"><span class="w">Warren Buffett</span></div><div class="def">简要介绍：1930 年8 月30 日生于美国内布拉斯加州奥马哈，父亲霍华德·巴菲特是股票经纪商，后来当过共和党众议员。十一岁买了人生第一只股票（三股Cities Service），哥伦比亚商学院师从本杰明·格雷厄姆，1956 年在奥马哈创办巴菲特合伙公司，1965 年取得伯克希尔控制权。此后六十年，他的年薪一直是十万美元，办公室一直设在奥马哈那栋不起眼的写字楼里。2006 年他宣布把85% 的伯克希尔股票逐步捐给五家基金会，其中最大一份给盖茨基金会。<br>本文中的意思：全文主角。需要说清一个容易被忽略的点：他不是“富二代”，也不是“技术天才”，他的本钱来自“把一件极简单的事重复了六十年”。文章第一句用enormous financial success（巨大的财务成功）定调，第九段突然换成aswealthy as possible（尽可能富有）——同一个人的同一件事，两个说法，中间隔着一整套道德判断。</div></div>
+<div class="row" id="pn-2"><div class="row-top"><span class="w">Berkshire Hathaway</span></div><div class="def">简要介绍：由两条纺织血脉合成：1839 年奥利弗·切斯创办的Valley Falls 纺织厂，1955 年与哈撒韦制造公司合并，取名Berkshire Hathaway。此后七年一路亏损，净资产缩掉一大块。巴菲特1962 年起以每股约七美元多买入，1965 年取得控制权，1985 年彻底关停纺织业务，把公司改造成一个“用保险浮存金买好公司”的控股平台。总部在奥马哈，办公室只有二十几个人，没有法务部、没有投资者关系部。2024 年8 月市值突破一万亿美元，是美国第一家做到这个数的非科技公司。<br>本文中的意思：文章里两个关键点都靠它撑着：一、它是家公司（所以Berkshire's vice chairman 才讲得通）；二、它就是那个“资本家的伍德斯托克”的举办方。还有一个反讽值得提：巴菲特自己说，买下这家纺织厂是他一生“最愚蠢的决定”——他一辈子的本钱，来自一次赌气。</div></div>
+<div class="row" id="pn-3"><div class="row-top"><span class="w">Charlie Munger</span></div><div class="def">简要介绍：1924 年生于奥马哈，比巴菲特大六岁。少年时在巴菲特家的杂货店打过工。哈佛法学院毕业，在洛杉矶当律师，后来自己做投资，1962 至1975 年经营惠勒·芒格合伙公司，业绩一度比巴菲特更猛。1959 年因父亲去世回奥马哈，经人介绍与巴菲特相识，多年后一顿饭才真正熟起来。1978 年起任伯克希尔副董事长，直到2023 年11 月28 日去世，九十九岁，差一个月满一百。<br>本文中的意思：文章里他出现两次，一次在第六段（改变巴菲特方法的人），一次在第七段（讲那句话的人）。而全篇最容易被漏掉的一个事实是：他2023 年先走了一步，所以巴菲特最后两年是一个人在开那场股东大会、一个人在写股东信。文章一个字没提这件事——这正是讣告的写法：只写关系，不写后续。</div></div>
+<div class="row" id="pn-4"><div class="row-top"><span class="w">Omaha</span></div><div class="def">简要介绍：内布拉斯加州最大城市，人口约五十万，坐落在密苏里河畔，十九世纪是横贯大陆铁路的起点之一，今天是农业、保险与铁路业的重镇。它在中文里唯一的知名度几乎全来自巴菲特——人们叫他“奥马哈先知”（the Oracle of Omaha）。<br>本文中的意思：第2段的地理学就是全文的立场：wielded his financial brush not from the gleamingcitadels of Manhattan but from his hometown, Omaha。</div></div>
+<div class="row" id="pn-5"><div class="row-top"><span class="w">Nebraska / Midwestern</span></div><div class="def">简要介绍：内布拉斯加位于美国大平原，人口不到两百万，农业与畜牧业为支柱，民风以“朴素、话少、不摆谱”自我标榜。Midwest（中西部）在美国文化里是一组固定印象：玉米地、教堂、小镇、说话直、不玩虚的。<br>本文中的意思：文章用self-deprecatingNebraskan demeanor 和a fellow Nebraskan 两次点这个身份。它的作用不是地理，是修辞：把“朴素”写成“出身”，而不是“选择”——一个中西部人省钱，是天性；一个纽约人省钱，才是新闻。</div></div>
+<div class="row" id="pn-6"><div class="row-top"><span class="w">Main Street</span></div><div class="def">简要介绍：美国小城镇那条主商业街的通称，后来成为“普通老百姓、实体经济、小生意人”的代称。美国政治话语里有一组固定对立：Main Street vs Wall Street——前者是街边开店的人，后者是写字楼里定价格的人。<br>本文中的意思：导语里admired by Main Street and Wall Street alike 是全文第一个文化坎。中国观众没有这个对应物，会直接滑过去。说白了就是：街边开店的和写字楼里管钱的，都服他。这句话的分量在于——这两拨人平时是互相看不上的。</div></div>
+<div class="row" id="pn-7"><div class="row-top"><span class="w">Wall Street</span></div><div class="def">简要介绍：纽约曼哈顿下城一条只有五百多米长的街，纽约证券交易所与联邦厅都在此处，后来成为美国金融业的代称。名字来自荷兰殖民时期的一道城墙（1644 年建的防御土墙）。<br>本文中的意思：文章第五段让他骂华尔街把股市变成“赌厅”，第八段他救的却是一家华尔街投行（所罗门兄弟），第九段他赚钱靠的也是华尔街。这个人物和这条街的关系是“用它的规则，骂它的活法”——这一点讲不清，他就会被误读成清高的局外人。</div></div>
+<div class="row" id="pn-8"><div class="row-top"><span class="w">The Times</span></div><div class="def">简要介绍：即The New York Times，1851 年创办，美国最具影响力的报纸之一，以讣告版（obituaries）著称——它为全球重要人物预先写好讣告存稿，只留日期空着，人一走就发。行内习惯自称The Times，与伦敦的《泰晤士报》（The Times of London）不是一家。<br>本文中的意思：两处出现：开头的报道来源，和结尾的In a 2022 interview withThe Times。这里有一个全篇最完整的闭环：纽约时报替他写好了讣告，而他2022 年讲的正是“你先自己写一份”。你正在读的这一篇，就是那一份。</div></div>
+<div class="row" id="pn-9"><div class="row-top"><span class="w">Midas</span></div><div class="def">简要介绍：希腊神话中的佛律癸亚国王。酒神狄俄尼索斯为报答他，答应实现一个愿望，他要“手碰之物皆成金”。结果面包成金、酒成金，他饿得发慌；女儿跑过来抱住他，当场成了一尊金像。他只好求神收回这份礼物，按指点到帕克托罗斯河里洗身，河沙从此含金。奥维德《变形记》第十一卷有完整记载。他另有一个“驴耳朵”的故事，也是同一类毛病：分不清什么该要。<br>本文中的意思：作者用modern-day Midas 给他定性，这个选择非常狠：不用wizard、不用genius、不用king，偏用一个“拥有金子却活不下去”的人。而后面所有细节——1958 年的老房子、得来速的早饭、叫“说不过去号”的飞机——都在替这个词作证：他有一切，他只要很少。</div></div>
+<div class="row" id="pn-10"><div class="row-top"><span class="w">Woodstock</span></div><div class="def">简要介绍：1969 年8 月15 至18 日，纽约州贝瑟尔的一个农场，原定五万人，实际涌来约四十万。连下大雨，满地泥，缺食缺水，纽约州州长一度考虑派国民警卫队。台上是吉米·亨德里克斯、詹尼斯·乔普林、The Who。它成了整个六十年代反文化运动的顶点，也成了“反资本主义”的象征——尽管它自己后来变成了一门生意。<br>本文中的意思：“资本家的伍德斯托克”这个梗的全部力量来自反差：几万个穿polo 衫的中产，从几十个国家飞到美国中部一个农业州，凌晨排队抢座位，听两个老头聊四个小时。它同时是最好的笑点和最锋利的评价——而最妙的是，这个号是他自己封的。</div></div>
+<div class="row" id="pn-11"><div class="row-top"><span class="w">Salomon Brothers</span></div><div class="def">简要介绍：1910 年创办的华尔街投行，长期是债券交易领域的霸主，与高盛、摩根士丹利等并称。它最赚钱的业务之一是美国国债拍卖——替客户、也替自己投标。1997 年被并进旅行者集团，后来归入花旗。<br>本文中的意思：第8 段整段建立在它身上。必须让听众明白一件事：这家公司不造车、不卖手机，它卖的是“别人把钱交给它”这件事本身。所以名声对它不是形象，是存货——名声没了，货架就空了。</div></div>
+<div class="row" id="pn-12"><div class="row-top"><span class="w">1991 年美国国债拍卖丑闻</span></div><div class="def">简要介绍：美国财政部规定，单一家机构在一次国债拍卖中最多只能买35%。所罗门交易员保罗·莫泽用客户名义提交虚假投标，绕开上限，等于操纵了美国政府借钱的成本。更要命的是后续：董事长古特弗罗因德1991 年4 月就知道了，却拖了几个月试图内部处理。8月事情爆出，公司濒临倒闭，巴菲特8 月9 日（周日）接任CEO；8 月18 日财政部禁止所罗门参与国债投标——他上任第九天，公司被断气。最终罚款约2.9 亿美元，古特弗罗因德被罚10 万美元并辞职，莫泽入狱四个月。<br>本文中的意思：这段背景不补，第8 段就只剩一句狠话。补上之后才有三层意思：一、他不是在讲道理，是在救火；二、真正的致命伤不是“有人犯错”，是“有人想捂”；三、他说话的对象是员工，因为能救公司的不是议员，是那八千个还在的人。</div></div>
+<div class="row" id="pn-13"><div class="row-top"><span class="w">Congress / congressional hearing</span></div><div class="def">简要介绍：美国国会的委员会可以传召企业高管、官员到现场公开接受质询，宣誓后作证，说谎可构成伪证罪。1991 年9 月4 日，巴菲特出席的是众议院银行委员会下属小组委员会的听证会。<br>本文中的意思：这个场面的默认剧本是“我在回答你们的问题”。但文章写的是he warned its employees at the hearing——他把一个对外的场，用成了一次对内的训话。这个细节读不出来，整段的层次就少一半。</div></div>
+<div class="row" id="pn-14"><div class="row-top"><span class="w">Katharine Graham</span></div><div class="def">简要介绍：1917 年生，父亲1933 年买下濒临破产的《华盛顿邮报》，她1963 年接手，1969 年出任发行人，1972 年兼任CEO，是美国第一位执掌《财富》五百强企业的女性。1971 年顶着政府威胁刊发五角大楼文件，1972 至1974 年支持水门事件调查，最终迫使尼克松辞职。1998 年凭回忆录《个人历史》获普利策奖，2001 年去世。<br>本文中的意思：文章第九段提到她，只说了一个身份：the widowed heiress and longtime publisher ofThe Washington Post。作者不需要多写，因为美国读者都知道她是谁。中国听众不知道，就得补——否则“巴菲特和她有过一段”这句话，会变成一条没有分量的八卦。补上之后，性质就变了：那不是花边，是两个各自握着巨大权力的人。</div></div>
+<div class="row" id="pn-15"><div class="row-top"><span class="w">The Washington Post</span></div><div class="def">简要介绍：1877 年创办，1933 年由尤金·迈耶（格雷厄姆的父亲）收购，此后长期由格雷厄姆家族掌控。1971 年刊发五角大楼文件，1972 年起追踪水门事件，是二十世纪美国新闻史上最重要的一份报纸。2013 年被杰夫·贝索斯以2.5 亿美元收购。</div></div>
+<div class="row" id="pn-16"><div class="row-top"><span class="w">Microsoft</span></div><div class="def">简要介绍：1975 年由比尔·盖茨与保罗·艾伦创办。巴菲特与盖茨1991 年成为朋友，盖茨2004 至2020 年在伯克希尔董事会任职，两人一起打桥牌、一起做慈善。但伯克希尔长期没有买入微软股票——巴菲特公开说过，这是他“不作为之罪”的典型：他看懂了公司，却没下手。<br>本文中的意思：文章第三段用它当“不作为之罪”的例子：declining to investearly on in Microsoft。这里值得说一句：他不是没看出来，是没出手。一个靠眼光吃饭的人，一生最大的遗憾全部来自“我知道，但我没做”——这比任何投资失误都更接近普通人的处境。</div></div>
+<div class="row" id="pn-17"><div class="row-top"><span class="w">McDonald's</span></div><div class="def">简要介绍：1940 年由麦当劳兄弟在加州创办，1955 年雷·克洛克以特许经营模式铺开，成为全球最大的快餐连锁。美国“得来速”（drive-through）文化就是这个体系最典型的产物：不用下车，窗口递出来。<br>本文中的意思：文章用regularly picked up breakfast at the drive-through atMcDonald's 这一笔，完成了对“接地气”最省力的证明。而巴菲特自己讲过早餐的算法：股市涨就点贵的那档，跌就点便宜的那档——一个把当天行情折进早餐价格的人，才是真的在算账，也才是真的不在乎。</div></div>
+<div class="row" id="pn-18"><div class="row-top"><span class="w">The Indefensible / The Indispensable</span></div><div class="def">简要介绍：巴菲特1986 年买下第一架私人飞机，给它取名The Indefensible（说不过去号）——因为他公开反对过高管买私人飞机，破了戒，索性先用这个名字把自己骂一遍。多年后他换了更大的一架，取名The Indispensable（不可或缺号）。从“我不该买”到“我没它不行”，中间隔了十来年。</div></div>
+<div class="row" id="pn-19"><div class="row-top"><span class="w">Giving Pledge</span></div><div class="def">简要介绍：2010 年由巴菲特与比尔及梅琳达·盖茨夫妇发起，号召全球最富有的个人承诺在有生之年或遗嘱中捐出过半财富。截至近年，已有二十多个国家的两百多位签署人。巴菲特本人在2006 年就宣布把85% 的伯克希尔股票逐步捐出，其中约五分之四给盖茨基金会。<br>本文中的意思：文章里没有出现这三个字，但第十段讲完“卵巢彩票”之后，逻辑必须落到这里——不然那段话就只是漂亮。承认自己抽中了签，就必须回答“没抽中的人呢”；他给出的回答是：把奖金还回去。这不是一句谦辞，是一句必须兑现的话。</div></div>
+<div class="row" id="pn-20"><div class="row-top"><span class="w">Susan Buffett</span></div><div class="def">简要介绍：苏珊·汤普森，1952 年与巴菲特结婚，育有三个子女。1977 年独自搬到旧金山，两人分居但未离婚，她仍在伯克希尔董事会任职，也长期做慈善。2004 年去世。她走后，巴菲特在2006 年再婚。<br>本文中的意思：文章写his marriage to Susan Buffett was far more complicated,with the two living thousands of miles apart——分居两地、婚没离。这一句是全篇最不客气的写法之一：记者不给原因，只给状态。听众不需要知道细节，只需要知道“他那句话说得不假，但他的日子也没过明白”。</div></div>
+<div class="row" id="pn-21"><div class="row-top"><span class="w">Berkshire 年度股东大会</span></div><div class="def">简要介绍：每年五月初的一个周六在奥马哈举行。早年在一家冰淇淋店的二楼，后来换到体育馆，如今在CHI Health Center，每年约四万人从几十个国家赶来。流程是：先放一部自制短片，然后巴菲特与芒格用五六个小时回答股东提问，中途只休息一次，边喝可乐边吃喜诗糖果。会场外搭起展棚，卖的是伯克希尔旗下公司的家具、糖果、珠宝和保险。<br>本文中的意思：文章称它“资本家的伍德斯托克”，并且明说这是他自己的叫法。这个类比之所以成立，靠的是三个数字：四万人、几十个国家、五六个小时。而之所以好笑，是因为来的人全都穿polo 衫、全都六七十岁、全都在认真记笔记——一场没有摇滚的摇滚节。“股神”巴菲特去世，享年96岁：世界上最伟大的投资人留给普通人的5条财富忠告<div class="def role">依据《纽约时报》2026-12-03 报道。</div></div></div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="tab-3">
+            <div class="p-nav">
+<a href="#p-headline">标题 · 纽约时报<span class="hint">“股神”巴菲特去世，享年96岁：世界上最伟大的投资人留给普通人的5条财富忠告</span></a>
+<a href="#p1">Paragraph 1<span class="hint">One of the richest men in the worl…</span></a>
+<a href="#p2">Paragraph 2<span class="hint">Warren Buffett, the billionaire in…</span></a>
+<a href="#p3">Paragraph 3<span class="hint">Mr. Buffett wielded his financial …</span></a>
+<a href="#p4">Paragraph 4<span class="hint">Mr. Buffett would talk as much abo…</span></a>
+<a href="#p5">Paragraph 5<span class="hint">A key appeal of Mr. Buffett was hi…</span></a>
+<a href="#p6">Paragraph 6<span class="hint">“Praise by name, criticize by cate…</span></a>
+<a href="#p7">Paragraph 7<span class="hint">By far the most consequential prof…</span></a>
+<a href="#p8">Paragraph 8<span class="hint">“A great business at a fair price …</span></a>
+<a href="#p9">Paragraph 9<span class="hint">As much as Mr. Buffett was known f…</span></a>
+<a href="#p10">Paragraph 10<span class="hint">Mr. Buffett’s mostly cheery mien m…</span></a>
+<a href="#p11">Paragraph 11<span class="hint">Mr. Buffett often chalked up his s…</span></a>
+<a href="#p12">Paragraph 12<span class="hint">In a 2022 interview with The Times…</span></a>
+              </div>
+          </div>
+        </div>
+
+        <div class="tab-bar">
+          <button class="tab-btn active" onclick="showTab(1,this)">1 词汇</button>
+          <button class="tab-btn" onclick="showTab(2,this)">2 专有名词</button>
+          <button class="tab-btn" onclick="showTab(3,this)">3 段落导航</button>
+        </div>
+
+      </div><!-- /side-body -->
+    </div>
+  </aside>
+
+</div><!-- /layout -->
+
+<!-- ==================== 底部翻译练习 ==================== -->
+<section class="practice" id="practice">
+  <h2>练习</h2>
+
+  <div class="fold" id="fold-exercise">
+    <button class="fold-head" onclick="toggleFold('fold-exercise')">
+      <span>练习题</span><span class="arrow">▶</span>
+    </button>
+    <div class="fold-body">“股神”巴菲特去世，享年96岁：世界上最伟大的投资人留给普通人的5条财富忠告请将以下中文句子翻译为英文（参考答案见后）<br><br>1. 他每天自己开车上班，常在麦当劳的得来速窗口买早饭，一直住在那栋1958 年花31,500 美元买下的房子里——孩子也是在那儿养大的——还给自己第一架私人飞机起名叫“说不过去号”。2. 正是芒格——他后来做了伯克希尔副董事长，成为巴菲特最信任的副手——劝动巴菲特把投资的路子改了过来：从此前买他们所谓的“烟蒂”，也就是那些便宜、快撑不下去、但还能再抽一口的公司，改成买真正优质的公司。3. 你让公司亏了钱，我可以体谅；你让公司的名声掉了一丝，我绝不留情。4. 巴菲特一生中很大一部分，是一团绞在一起的矛盾：他的私生活，跟那副慈祥、低调的公众形象，是对不上的。5. 我1930 年能生在美国，赔率是五十比一，而这一注，概率本来不站在我这边。6. 你先把自己的讣告写出来，然后再想办法，活成它的样子。</div>
+  </div>
+
+  <div class="fold" id="fold-answer">
+    <button class="fold-head" onclick="toggleFold('fold-answer')">
+      <span>参考答案</span><span class="arrow">▶</span>
+    </button>
+    <div class="fold-body">参考答案<br><br>1. He drove himself to work every day, regularly picked up breakfast at the drive- through at McDonald’s, lived in the same house he bought in 1958 for $31,500 where he raised his children, and called his first private jet the Indefensible. 2. It was Mr. Munger, later becoming Mr. Buffett’s most trusted lieutenant as Berkshire’s vice chairman, who persuaded Mr. Buffett to change his investing approach from buying what they called “cigar butts” — cheap, near-failed companies that had one more puff in them — to high-quality companies. 3. Lose money for the firm, and I will be understanding; lose a shred of reputation for the firm, and I will be ruthless. 4. Much of Mr. Buffett’s life was a thicket of contradictions, with his private life belying his avuncular, modest public persona. 5. The odds were 50 to 1 against me being born in the United States in 1930. 6. Write your obituary, and then try and figure out how to live up to it.</div>
+  </div>
+</section>
+
+<script>
+/* ========== 极简原生 JS：折叠 / 搜索高亮 / 面板显隐 ========== */
+
+/* ========== 打印：桌面 / iPad / Android 直调；iPhone 走分享菜单；微信先回浏览器 ========== */
+function printTip(msg, ms){
+  var old = document.getElementById('print-tip');
+  if(old && old.parentNode) old.parentNode.removeChild(old);
+  var t = document.createElement('div');
+  t.id = 'print-tip';
+  t.className = 'print-tip';
+  t.textContent = msg;
+  document.body.appendChild(t);
+  void t.offsetHeight;            /* 强制 reflow：不依赖 rAF，任何环境都能上过渡 */
+  t.classList.add('show');
+  setTimeout(function(){
+    t.classList.remove('show');
+    setTimeout(function(){ if(t.parentNode) t.parentNode.removeChild(t); }, 300);
+  }, ms || 4600);
+}
+
+function legacyCopy(text, cb){
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.setAttribute('readonly','');
+  ta.style.position = 'fixed';
+  ta.style.left = '-9999px';
+  document.body.appendChild(ta);
+  ta.select();
+  try{ document.execCommand('copy'); }catch(e){}
+  document.body.removeChild(ta);
+  if(cb) cb();
+}
+
+function copyPageLink(){
+  var url = location.href;
+  var done = function(){ printTip('链接已复制，粘到 Safari 里打开就能打印。', 3200); };
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(done, function(){ legacyCopy(url, done); });
+  }else{
+    legacyCopy(url, done);
+  }
+}
+
+function closePrintGuide(){
+  var m = document.getElementById('pg-mask');
+  if(!m) return;
+  m.classList.remove('show');
+  setTimeout(function(){ if(m.parentNode) m.parentNode.removeChild(m); }, 240);
+}
+
+/* opts: {title, desc, steps:[...], primaryLabel, primaryAction} */
+function openPrintGuide(opts){
+  closePrintGuide();
+  var m = document.createElement('div');
+  m.id = 'pg-mask';
+  m.className = 'pg-mask';
+
+  var card = document.createElement('div');
+  card.className = 'pg-card';
+
+  var h = document.createElement('h3');
+  h.textContent = opts.title;
+  card.appendChild(h);
+
+  var p = document.createElement('p');
+  p.textContent = opts.desc;
+  card.appendChild(p);
+
+  var ol = document.createElement('ol');
+  (opts.steps || []).forEach(function(s){
+    var li = document.createElement('li');
+    li.textContent = s;
+    ol.appendChild(li);
+  });
+  card.appendChild(ol);
+
+  var acts = document.createElement('div');
+  acts.className = 'pg-acts';
+  if(opts.primaryLabel && opts.primaryAction){
+    var b1 = document.createElement('button');
+    b1.className = 'pg-primary';
+    b1.textContent = opts.primaryLabel;
+    b1.onclick = function(){ closePrintGuide(); opts.primaryAction(); };
+    acts.appendChild(b1);
+  }
+  var b2 = document.createElement('button');
+  b2.className = 'pg-ghost';
+  b2.textContent = opts.primaryLabel ? '取消' : '知道了';
+  b2.onclick = closePrintGuide;
+  acts.appendChild(b2);
+  card.appendChild(acts);
+
+  m.appendChild(card);
+  document.body.appendChild(m);
+  void m.offsetHeight;            /* 强制 reflow：不依赖 rAF */
+  m.classList.add('show');
+  m.addEventListener('click', function(e){ if(e.target === m) closePrintGuide(); });
+}
+
+/* ========== 打印视图兜底：任何入口打印前切到 print-sheet 视图，打完恢复 ========== */
+window.addEventListener('beforeprint', function(){ document.body.classList.add('print-sheet'); });
+window.addEventListener('afterprint', function(){ document.body.classList.remove('print-sheet'); });
+/* print-sheet-safety：万一浏览器不触发 afterprint，用户再碰页面就自动恢复 */
+document.addEventListener('pointerdown', function(){ document.body.classList.remove('print-sheet'); }, true);
+
+function doPrint(){
+  var ua = navigator.userAgent || '';
+  var inWX = /MicroMessenger|WeChat/i.test(ua);
+  var isIPhone = /iPhone|iPod/i.test(ua);
+  var isIPad = /iPad/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/i.test(ua);
+  var isHarmony = /HarmonyOS/i.test(ua);
+  /* 0) 首页弹窗（iframe）里：打印的是外层首页（日历+弹窗叠加），必须先去独立页面 */
+  var inFrame = false;
+  try{ inFrame = (window.self !== window.top); }catch(e){ inFrame = true; }
+  if(inFrame && (inWX || isIPhone || isIPad || isAndroid || isHarmony)){
+    openPrintGuide({
+      title: '先去独立页面再打印',
+      desc: '你现在是在首页的弹窗里看这篇精读页，在这里打印会把首页的日历一起印出来。',
+      steps: [
+        '点下面的「前往独立页面」',
+        '页面会跳到精读页本体（不在弹窗里）',
+        '再点一次「🖨 打印」，按提示操作'
+      ],
+      primaryLabel: '前往独立页面',
+      primaryAction: function(){
+        try{ window.top.location.href = location.href; }
+        catch(e){ copyPageLink(); }        /* 跨域被拦时退回复制链接 */
+      }
+    });
+    return;
+  }
+
+  /* 1) 微信内置浏览器：打印接口被屏蔽，先请用户回到系统浏览器 */
+  if(inWX){
+    openPrintGuide({
+      title: '微信里打不了印',
+      desc: '微信内置浏览器屏蔽了打印功能，换到 Safari 或系统浏览器里打开就能用。',
+      steps: [
+        '点右上角 ···',
+        '选「在默认浏览器打开」（找不到就先把链接复制出来）',
+        '在浏览器里再点一次「🖨 打印」'
+      ],
+      primaryLabel: '复制链接',
+      primaryAction: copyPageLink
+    });
+    return;
+  }
+
+  /* 2) iPhone Safari：window.print() 静默失败，只能走系统分享菜单 */
+  if(isIPhone && !isIPad){
+    if(navigator.share){
+      openPrintGuide({
+        title: '在 iPhone 上打印',
+        desc: 'iPhone 的 Safari 不响应网页里的直接打印，从系统的「分享」两步就到。',
+        steps: [
+          '点下面的「打开分享菜单」',
+          '在弹出面板里向下滑，找到并点「打印」',
+          '只要 PDF：在打印预览里双指放大，即可「存储到文件」'
+        ],
+        primaryLabel: '打开分享菜单',
+        primaryAction: function(){
+          document.body.classList.add('print-sheet');   /* beforeprint 之外的冗余保险 */
+          var sheetDone = false;
+          var cleanup = function(){ if(sheetDone) return; sheetDone = true; document.body.classList.remove('print-sheet'); };
+          try{ window.addEventListener('afterprint', cleanup, {once:true}); }catch(e){}
+          try{
+            var pr = navigator.share({ title: document.title, url: location.href });
+            /* share-cleanup-safe-v1：分享面板一关就撤样式，Safari 会在排版打印预览时回流，
+               分页错位、多出一张空白页。改成 afterprint 或 120s 后再恢复。 */
+            var later = function(){ setTimeout(cleanup, 120000); };
+            if(pr && pr.then){ pr.then(later, later); }
+            else{ setTimeout(cleanup, 120000); }
+          }catch(e){ cleanup(); }
+        }
+      });
+    }else{
+      openPrintGuide({
+        title: '在 iPhone 上打印',
+        desc: '这个浏览器没有开放网页打印，用 Safari 打开后按下面两步操作。',
+        steps: [
+          '点 Safari 工具栏中间的「分享」图标 ⤴',
+          '向下滑找到「打印」；只要 PDF 就在预览里双指放大后「存储到文件」'
+        ],
+        primaryLabel: '复制链接',
+        primaryAction: copyPageLink
+      });
+    }
+    return;
+  }
+
+  /* 3) iPad / Android / 鸿蒙 / 桌面：直接调起 */
+  if(isIPad || isAndroid || isHarmony){
+    printTip('正在调起打印…若没反应，请用浏览器菜单里的「打印 / 存为 PDF」。', 4200);
+    try{ window.print(); }catch(e){}
+    return;
+  }
+  try{
+    window.print();
+  }catch(e){
+    printTip('当前浏览器没有响应打印，请用浏览器菜单里的「打印 / 存为 PDF」。');
+  }
+}
+
+function toggleNotes(btn){
+  btn.nextElementSibling.classList.toggle('open');
+  btn.textContent = btn.nextElementSibling.classList.contains('open')
+    ? '收起本段注释' : '查看本段注释';
+}
+
+/* 右侧面板分页：1 词汇总表 / 2 专有名词表 / 3 段落导航 */
+function showTab(n, btn){
+  [1,2,3].forEach(function(i){
+    var pane = document.getElementById('tab-'+i);
+    if(pane) pane.classList.toggle('active', i === n);
+  });
+  var bar = document.querySelector('.tab-bar');
+  if(bar){
+    var btns = bar.querySelectorAll('.tab-btn');
+    for(var k=0;k<btns.length;k++){
+      btns[k].classList.toggle('active', k === n-1);
+    }
+  }
+  /* 若面板处于收起状态，切换分页时自动展开 */
+  var body = document.getElementById('side-body');
+  if(body && body.classList.contains('hidden')) setSide(true, false);
+  var panes = document.querySelector('.tab-panes');
+  if(panes && !btn) panes.scrollTop = 0;
+}
+
+function toggleFold(id){
+  document.getElementById(id).classList.toggle('open');
+}
+
+/* 导图双版本切换：矢量版 / 手绘版 */
+function showMindmap(mode, btn){
+  MM_VIEWS.forEach(function(m){
+    var el = document.getElementById('mm-' + m);
+    if(el) el.style.display = (m === mode) ? '' : 'none';
+  });
+  document.querySelectorAll('.mm-btn').forEach(function(b){ b.classList.remove('active'); });
+  if(btn) btn.classList.add('active');
+}
+
+/* 导图视图清单（共读页会多出 extra=课件原图） */
+var MM_VIEWS = ['vector', 'image', 'extra'];
+
+
+/* 矢量导图：点击分支标题折叠 / 展开子节点 */
+var MM_BRANCHES = ['bc1','bc2','bc3','bc4'];
+function toggleBranch(id){
+  var kids = document.getElementById(id);
+  var collapsed = kids.classList.toggle('collapsed');
+  var arrow = document.querySelector('.mm-arrow[data-for="'+id+'"]');
+  if(arrow) arrow.textContent = collapsed ? '▸' : '▾';
+  syncAllBtn();
+}
+/* shouldExpand = true 全部展开；false 全部收起 */
+function setAllBranches(shouldExpand){
+  MM_BRANCHES.forEach(function(id){
+    var isCollapsed = document.getElementById(id).classList.contains('collapsed');
+    if(shouldExpand && isCollapsed) toggleBranch(id);
+    if(!shouldExpand && !isCollapsed) toggleBranch(id);
+  });
+}
+function syncAllBtn(){
+  var anyCollapsed = MM_BRANCHES.some(function(id){
+    return document.getElementById(id).classList.contains('collapsed');
+  });
+  document.getElementById('mm-all-btn').textContent = anyCollapsed ? '全部展开' : '全部收起';
+}
+function toggleAllMindmap(){
+  /* 若当前显示手绘版，先切回矢量版再操作 */
+  if(document.getElementById('mm-vector').style.display === 'none'){
+    showMindmap('vector', document.getElementById('mm-vector-btn'));
+  }
+  var anyCollapsed = MM_BRANCHES.some(function(id){
+    return document.getElementById(id).classList.contains('collapsed');
+  });
+  /* 有收起的 → 全部展开；全展开 → 全部收起 */
+  setAllBranches(anyCollapsed);
+  syncAllBtn();
+}
+document.querySelectorAll('.mm-branch').forEach(function(g){
+  g.addEventListener('click', function(){ toggleBranch(g.getAttribute('data-target')); });
+});
+
+/* ========== 右侧面板开合：宽屏默认收成竖条，点击展开；偏好记入 localStorage ========== */
+var SIDE_PREF = 'outward-side-open-v1';
+function sideWide(){ return window.matchMedia('(min-width:768px)').matches; }
+function sideHidden(){
+  var b = document.getElementById('side-body');
+  return !!b && b.classList.contains('hidden');
+}
+function syncSideBtn(){
+  var btn = document.querySelector('.side-collapse');
+  if(!btn) return;
+  if(sideWide() && sideHidden()){
+    btn.textContent = '展开查询面板';
+    btn.title = '点击展开查询面板，与正文并排显示';
+  }else{
+    btn.textContent = sideHidden() ? '展开面板' : '收起面板';
+    btn.title = '';
+  }
+}
+function setSide(open, remember){
+  var body = document.getElementById('side-body');
+  if(!body) return;
+  body.classList.toggle('hidden', !open);
+  document.body.classList.toggle('side-collapsed', !open);
+  if(remember){ try{ localStorage.setItem(SIDE_PREF, open ? '1' : '0'); }catch(e){} }
+  syncSideBtn();
+  if(typeof syncHeaderHeight === 'function') syncHeaderHeight();
+}
+function toggleSide(){
+  setSide(sideHidden(), true);   /* 收起状态点一下就展开 */
+}
+(function initSide(){
+  var saved = null;
+  try{ saved = localStorage.getItem(SIDE_PREF); }catch(e){}
+  /* 手机保持展开（面板在页面底部）；电脑 / iPad 首次访问默认收起，之后按用户上次的选择 */
+  var open = sideWide() ? (saved === '1') : true;
+  setSide(open, false);
+  window.addEventListener('resize', syncSideBtn);
+})();
+
+/* 实时搜索：高亮全文英文块 + 标记表格命中行 + 列出跳转链接 */
+var lastMarks = [];
+function clearMarks(){
+  lastMarks.forEach(function(m){
+    var parent = m.parentNode;
+    parent.replaceChild(document.createTextNode(m.textContent), m);
+    parent.normalize();
+  });
+  lastMarks = [];
+  document.querySelectorAll('tr.row-hit').forEach(function(r){ r.classList.remove('row-hit'); });
+}
+
+function doSearch(q){
+  clearMarks();
+  var result = document.getElementById('search-result');
+  q = q.trim();
+  if(!q){ result.textContent = ''; return; }
+
+  /* 1) 高亮左侧正文英文块 */
+  var hitParas = [];
+  document.querySelectorAll('.en-block').forEach(function(block){
+    var marksBefore = lastMarks.length;   /* 本段新增的高亮数，用于按段统计 */
+    var walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT, null, false);
+    var nodes = [];
+    while(walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function(node){
+      var text = node.nodeValue, lower = text.toLowerCase(), needle = q.toLowerCase();
+      var idx = lower.indexOf(needle);
+      if(idx === -1) return;
+      var frag = document.createDocumentFragment(), pos = 0;
+      while(idx !== -1){
+        frag.appendChild(document.createTextNode(text.slice(pos, idx)));
+        var mark = document.createElement('mark');
+        mark.className = 'hl';
+        mark.textContent = text.slice(idx, idx + q.length);
+        frag.appendChild(mark);
+        lastMarks.push(mark);
+        pos = idx + q.length;
+        idx = lower.indexOf(needle, pos);
+      }
+      frag.appendChild(document.createTextNode(text.slice(pos)));
+      node.parentNode.replaceChild(frag, node);
+    });
+    if(lastMarks.length > marksBefore){
+      var para = block.closest('.paragraph');
+      if(para) hitParas.push(para.id);
+    }
+  });
+
+  /* 2) 词汇总表 / 专有名词表：命中行加底色 */
+  var vocabHit = false, properHit = false;
+  ['vocab-list','proper-list'].forEach(function(tid){
+    document.querySelectorAll('#'+tid+' .row').forEach(function(row){
+      if(row.textContent.toLowerCase().indexOf(q.toLowerCase()) !== -1){
+        row.classList.add('row-hit');
+        if(tid === 'vocab-list') vocabHit = true; else properHit = true;
+      }
+    });
+  });
+
+  /* 3) 结果区：跳转链接 */
+  var links = hitParas.map(function(pid){
+    var label = pid === 'p-headline' ? '标题' : ('¶ ' + pid.replace('p',''));
+    return '<a href="#'+pid+'">'+label+'</a>';
+  }).join('');
+  result.innerHTML = (links || vocabHit || properHit)
+    ? ('命中 ' + hitParas.length + ' 段：' + links +
+       (vocabHit ? '<a href="javascript:void(0)" onclick="showTab(1)">→ 词汇表</a>' : '') +
+       (properHit ? '<a href="javascript:void(0)" onclick="showTab(2)">→ 专名表</a>' : ''))
+    : '未找到匹配内容';
+
+  /* 4) 自动翻到有命中的分页：保证「查到了就看得见」 */
+  if(vocabHit) showTab(1);
+  else if(properHit) showTab(2);
+}
+
+/* ========== 顶部固定栏高度校准（供侧栏 sticky 与锚点补偿使用） ========== */
+function syncHeaderHeight(){
+  var hd = document.querySelector('header');
+  if(hd) document.documentElement.style.setProperty('--header-h', hd.offsetHeight + 'px');
+}
+syncHeaderHeight();
+window.addEventListener('load', syncHeaderHeight);
+window.addEventListener('resize', syncHeaderHeight);
+
+/* ========== 点击正文中高亮的单词：展开本段注释并定位到该词条 ========== */
+document.addEventListener('click', function(e){
+  var m = e.target.closest ? e.target.closest('mark.voc') : null;
+  if(!m) return;
+  var id = m.getAttribute('data-note');
+  var item = id ? document.getElementById(id) : null;
+  if(!item) return;
+  var group = item.closest('.notes-group');
+  if(group && !group.classList.contains('open')){
+    group.classList.add('open');
+    var btn = group.previousElementSibling;
+    if(btn && btn.classList.contains('notes-toggle')) btn.textContent = '收起本段注释';
+  }
+  item.classList.add('flash');
+  item.scrollIntoView({behavior:'smooth', block:'center'});
+  setTimeout(function(){ item.classList.remove('flash'); }, 1800);
+});
+/* ===== 逐段朗读 para-audio-v3 ===== */
+var PARA_AUDIO_BASE = 'audio/2026-12-03';
+var PARA_AUDIO_ENABLED = true;   // 预习原文阶段为 false：不注入朗读按钮，避免点开 404
+var paraAudioEl = null, paraPlayingBtn = null;
+function stopParaAudio(){
+  if(paraAudioEl){ paraAudioEl.pause(); try{paraAudioEl.currentTime = 0;}catch(e){} }
+  if(paraPlayingBtn){ paraPlayingBtn.classList.remove('playing'); paraPlayingBtn = null; }
+}
+function toggleParaAudio(btn, n){
+  if(paraPlayingBtn === btn){ stopParaAudio(); return; }
+  stopParaAudio();
+  if(!paraAudioEl) paraAudioEl = new Audio();
+  paraAudioEl.src = PARA_AUDIO_BASE + '/uk-p' + n + '.m4a';
+  paraAudioEl.onended = stopParaAudio;
+  paraAudioEl.onerror = function(){
+    stopParaAudio(); btn.classList.add('error'); btn.title = '本段音频未生成';
+  };
+  paraAudioEl.play().catch(function(){});
+  paraPlayingBtn = btn; btn.classList.add('playing');
+}
+(function initParaAudio(){
+  if(!PARA_AUDIO_ENABLED) return;
+  var SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    + 'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    + '<path d="M11 5 L6.5 9 H3.5 V15 H6.5 L11 19 Z"/>'
+    + '<path class="pa-w1" d="M14.8 9.4 A4 4 0 0 1 14.8 14.6"/>'
+    + '<path class="pa-w2" d="M17.4 7 A7.6 7.6 0 0 1 17.4 17"/></svg>';
+  document.querySelectorAll('section.paragraph').forEach(function(sec){
+    var m = (sec.id || '').match(/^p(\d+)$/);
+    if(!m) return;
+    var label = sec.querySelector('.p-label');
+    if(!label || label.querySelector('.p-audio')) return;
+    label.innerHTML = '<span class="p-label-text">' + label.innerHTML + '</span>';
+    var btn = document.createElement('button');
+    btn.className = 'p-audio'; btn.type = 'button';
+    btn.setAttribute('aria-label', '朗读本段'); btn.title = '朗读本段（英音）';
+    btn.innerHTML = SVG;
+    btn.addEventListener('click', function(){ toggleParaAudio(btn, m[1]); });
+    label.appendChild(btn);
+  });
+})();
+/* ===== 标题朗读 + 连续播放 para-audio-title-v2 ===== */
+var paChain = false;
+try{ paChain = localStorage.getItem('pa-chain') === '1'; }catch(e){}
+var paOrder = [], paCur = -1, paPre = null;
+
+function paSrcOf(btn){
+  var sec = btn.closest('section');
+  var m = sec && (sec.id || '').match(/^p(\d+)$/);
+  return PARA_AUDIO_BASE + (m ? '/uk-p' + m[1] : '/uk-title') + '.m4a';
+}
+function paPreload(i){
+  var nxt = paOrder[i + 1];
+  if(!nxt) return;
+  if(!paPre) paPre = new Audio();
+  paPre.preload = 'auto';
+  paPre.src = paSrcOf(nxt);
+}
+function paAttachWatch(){
+  if(paraAudioEl && !paraAudioEl.__paWatch){
+    paraAudioEl.__paWatch = 1;
+    paraAudioEl.addEventListener('ended', function(){
+      if(!paChain || paCur < 0) return;
+      var nxt = paOrder[paCur + 1];
+      if(nxt) nxt.click();          // 复用按钮点击：状态/动画/滚动全部走同一入口
+    });
+  }
+}
+function toggleTitleAudio(btn){
+  if(paraPlayingBtn === btn){ stopParaAudio(); return; }
+  stopParaAudio();
+  if(!paraAudioEl) paraAudioEl = new Audio();
+  paraAudioEl.src = PARA_AUDIO_BASE + '/uk-title.m4a';
+  paraAudioEl.onended = stopParaAudio;
+  paraAudioEl.onerror = function(){
+    stopParaAudio(); btn.classList.add('error'); btn.title = '标题音频未生成';
+  };
+  paraAudioEl.play().catch(function(){});
+  paraPlayingBtn = btn; btn.classList.add('playing');
+}
+(function initTitleAudioV2(){
+  if(!PARA_AUDIO_ENABLED) return;
+  var sec = document.getElementById('p-headline');
+  if(!sec) return;
+  var label = sec.querySelector('.p-label');
+  if(!label) return;
+  var SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    + 'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    + '<path d="M11 5 L6.5 9 H3.5 V15 H6.5 L11 19 Z"/>'
+    + '<path class="pa-w1" d="M14.8 9.4 A4 4 0 0 1 14.8 14.6"/>'
+    + '<path class="pa-w2" d="M17.4 7 A7.6 7.6 0 0 1 17.4 17"/></svg>';
+  var titleBtn;
+  if(label.querySelector('.p-audio')){          // v1 已注入过喇叭，直接复用
+    titleBtn = label.querySelector('.p-audio');
+  }else{
+    label.innerHTML = '<span class="p-label-text">' + label.innerHTML + '</span>';
+    titleBtn = document.createElement('button');
+    titleBtn.className = 'p-audio'; titleBtn.type = 'button';
+    titleBtn.setAttribute('aria-label', '朗读标题'); titleBtn.title = '朗读标题（英音）';
+    titleBtn.innerHTML = SVG;
+    titleBtn.addEventListener('click', function(){ toggleTitleAudio(titleBtn); });
+    label.appendChild(titleBtn);
+  }
+  // 「听全文」开关（放在标题喇叭右侧）
+  var loop = document.createElement('button');
+  loop.className = 'pa-loop' + (paChain ? ' on' : '');
+  loop.type = 'button'; loop.textContent = '听全文';
+  loop.title = '听全文：从当前位置按顺序播完整篇';
+  loop.setAttribute('aria-pressed', String(paChain));
+  loop.addEventListener('click', function(){
+    paChain = !paChain;
+    loop.classList.toggle('on', paChain);
+    loop.setAttribute('aria-pressed', String(paChain));
+    try{ localStorage.setItem('pa-chain', paChain ? '1' : '0'); }catch(e){}
+  });
+  label.appendChild(loop);
+
+  // 播放序列：标题 → 各段（DOM 顺序；排除标题区自身——它的 class 也含 paragraph）
+  paOrder = [titleBtn];
+  document.querySelectorAll('section.paragraph').forEach(function(s2){
+    if(!/^p\d+$/.test(s2.id || '')) return;
+    var b = s2.querySelector('.p-audio');
+    if(b) paOrder.push(b);
+  });
+
+  // 捕获阶段监听任意喇叭点击：记录听全文起点 / 滚动跟随 / 预载下一段
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('.p-audio') : null;
+    if(!b) return;
+    paCur = paOrder.indexOf(b);
+    setTimeout(paAttachWatch, 0);               // paraAudioEl 可能刚由 v3 创建
+    if(paChain){
+      var s2 = b.closest('section');
+      if(s2 && s2.scrollIntoView) s2.scrollIntoView({behavior:'smooth', block:'center'});
+      paPreload(paCur);
+    }
+  }, true);
+})();
+</script>
+<script id="search-jump">
+/* 搜全文跳转：?q=关键词 → 定位到该句并橙色高亮（#ffc078，与列表页黄色区分） */
+(function(){
+  try{
+    var q=(new URLSearchParams(location.search)).get('q');
+    if(!q||!q.trim())return;
+    var parts=q.trim().split(/\s+/).map(function(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')});
+    var re=new RegExp(parts.join('\\s+'),'i');
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,
+      {acceptNode:function(n){return n.nodeValue.trim()?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
+    var nodes=[],nd;while((nd=walker.nextNode()))nodes.push(nd);
+    var full='',spans=[];
+    nodes.forEach(function(x){spans.push([full.length,full.length+x.nodeValue.length,x]);full+=x.nodeValue});
+    var m=full.match(re);
+    function toView(el){try{el.scrollIntoView({behavior:'smooth',block:'center'})}catch(e){el.scrollIntoView()}}
+    if(m){
+      var s=m.index,e=s+m[0].length,done=null;
+      spans.forEach(function(sp){
+        var a=sp[0],b=sp[1],x=sp[2];
+        if(b<=s||a>=e)return;
+        try{
+          var rng=document.createRange();
+          rng.setStart(x,Math.max(s,a)-a);rng.setEnd(x,Math.min(e,b)-a);
+          var mk=document.createElement('mark');
+          mk.style.background='#ffc078';mk.style.color='inherit';
+          rng.surroundContents(mk);
+          if(!done)done=mk;
+        }catch(err){}
+      });
+      if(done)toView(done);
+    }else{
+      /* 关键词跨标签拼接无法整体匹配时：退而定位到包含它的最小块级元素，橙框提示 */
+      var els=document.querySelectorAll('div,p,h1,h2,h3,li');
+      for(var i=0;i<els.length;i++){var el=els[i];
+        if(el.querySelector('div,p,li'))continue;
+        if(re.test(el.textContent)){
+          el.style.outline='3px solid #ffc078';el.style.outlineOffset='2px';
+          toView(el);break;
+        }
+      }
+    }
+  }catch(e){}
+})();
+</script></body>
+</html>

@@ -1,6 +1,13 @@
 // ===== 文章数据库（独立静态资源；正文全文见 search-index.js） =====
     const ARTICLES = [
       {
+        title: "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+        publishDate: "2026-12-03",
+        fileKey: "2026-12-03_001",
+        readingPath: "/outward-reading/articles/2026/12/2026-12-03_001.reading.html",
+        source: "The New York Times"
+      },
+      {
         title: "Are We Closer Than We Think to World War III?",
         publishDate: "2026-12-02",
         fileKey: "2026-12-02_001",
