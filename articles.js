@@ -1,6 +1,13 @@
 // ===== 文章数据库（独立静态资源；正文全文见 search-index.js） =====
     const ARTICLES = [
       {
+        title: "You, Too, Can Invest Like Warren Buffett Dismissing his success as luck overlooks the profundity of his choices.",
+        publishDate: "2026-12-05",
+        fileKey: "2026-12-05_001",
+        readingPath: "/outward-reading/articles/2026/12/2026-12-05_001.reading.html",
+        source: "大西洋月刊"
+      },
+      {
         title: "SpaceX and Tesla Close In on Merger to Consolidate Musk's Empire",
         publishDate: "2026-12-04",
         fileKey: "2026-12-04_001",
