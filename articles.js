@@ -1,6 +1,13 @@
 // ===== 文章数据库（独立静态资源；正文全文见 search-index.js） =====
     const ARTICLES = [
       {
+        title: "The Day Jensen Huang's Master of the Universe Image Crumbled on Capitol Hill",
+        publishDate: "2026-12-06",
+        fileKey: "2026-12-06_001",
+        readingPath: "/outward-reading/articles/2026/12/2026-12-06_001.reading.html",
+        source: "华尔街日报"
+      },
+      {
         title: "You, Too, Can Invest Like Warren Buffett Dismissing his success as luck overlooks the profundity of his choices.",
         publishDate: "2026-12-05",
         fileKey: "2026-12-05_001",
