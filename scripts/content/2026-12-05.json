@@ -1,66 +1,859 @@
 {
- "date": "2026-12-05",
- "title_tag": "You, Too, Can Invest Like Warren Buffett Dismissing his success as luck overlooks the profundity of his choices. —— 英国《大西洋月刊》外刊讲解第1249天",
- "h1": "You, Too, Can Invest Like Warren Buffett Dismissing his success as luck overlooks the profundity of his choices.",
- "source_label": "大西洋月刊",
- "category": "英国《大西洋月刊》外刊讲解 第1249天",
- "read_minutes": 12,
- "nav_hint": "你也可以像巴菲特那样投资。",
- "audio": false,
- "headline": {
-  "en_html": "",
-  "zh": "",
-  "notes": []
- },
- "paragraphs": [
-  {
-   "en_html": "Over the years, Warren Buffett—who died Tuesday at the age of 96—came to play the role of folksy elder statesman, known for his pronouncements on the need to raise taxes on rich people and the value of philanthropy. Upon his death, almost his entire $160 billion fortune went to various charities. But Buffett was, above all, one thing: an investor. Over the course of 70 years, he compiled one of the greatest track records in stock-market history, and did so by parlaying seemingly simple, but actually profound, investing principles into enormous success.",
-   "zh": "",
-   "notes": []
+  "date": "2026-12-05",
+  "title_tag": "You, Too, Can Invest Like Warren Buffett —— 英国《大西洋月刊》外刊讲解第1249天",
+  "h1": "You, Too, Can Invest Like Warren Buffett",
+  "source_label": "大西洋月刊",
+  "category": "英国《大西洋月刊》外刊讲解 第1249天",
+  "read_minutes": 12,
+  "nav_hint": "巴菲特用70年赚到1600亿美元：普通人能复制他的投资方法吗？",
+  "headline": {
+    "en_html": "<span>You, Too, Can Invest Like Warren Buffett</span><span class=\"headline-sub\">Dismissing his success as luck overlooks the profundity of his choices.</span>",
+    "zh": "巴菲特用70年赚到1600亿美元：普通人能复制他的投资方法吗？把他的一生归结为运气，等于没看见他每一次选择里的分量。巴菲特用70年赚到1600亿美元：普通人能复制他的投资方法吗？美国大西洋月刊外刊讲解第1249天",
+    "notes": []
   },
-  {
-   "en_html": "Buffett’s skeptics have tried to debunk his investing performance, attributing it to luck or to the fact that, once he became famous, his mere purchase of a stock made it likely to go up. But Buffett’s exceptional investing performance long preceded his ascent to superstardom, and that performance lasted for so long that if his success was due to luck, he was the luckiest man who ever lived.",
-   "zh": "",
-   "notes": []
+  "paragraphs": [
+    {
+      "en_html": "<mark class=\"voc\">Dismissing</mark> his success as luck <mark class=\"voc\">overlooks</mark> the <mark class=\"voc\">profundity</mark> of his choices.",
+      "zh": "把他的一生归结为运气，等于没看见他每一次选择里的分量。",
+      "notes": [
+        {
+          "w": "dismiss sth as sth",
+          "ipa": "/dɪsˈmɪs/",
+          "pos": "phrasal v.",
+          "en": "dismiss something as something means to decide that it is not important or not worth considering, and stop paying attention to it",
+          "zh": "\"打发走\"（dis- 离开+ miss 送，同族mission、missile、submit、remit 全是\"送\"），评论语境核心义为一句话打发了、轻蔑地否掉",
+          "ctx": "作者不用say 也不用deny——deny 是跟事实较劲，ignore 是不看， dismiss 是\"看了一眼，判定不值得花时间\"。一个动词就把对手按低了一格：这帮人不是不同意，是根本没打算认真看",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "overlook",
+          "ipa": "/ˌəʊvəˈlʊk/",
+          "pos": "v.",
+          "en": "overlook (v.) means to fail to notice something that you should have noticed",
+          "zh": "\"眼睛越过去了\"（over 越过+ look 看），评论语境核心义为该看见却看漏了",
+          "ctx": "这个词跟责任绑在一起——ignore 可以是有意不理，overlook 是\"你本该看见\"。所以这个漏，错在对方。同一个词还有相反的意思\"俯瞰\"（a room overlooking the sea），全靠上下文分，记两个场景就忘不掉",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "profundity",
+          "ipa": "/prəˈfʌndəti/",
+          "pos": "n.",
+          "en": "profundity (n.) means great depth of knowledge, thought or feeling",
+          "zh": "\"深不见底\"（拉丁语profundus，pro- 向前向下+ fundus 底部；同根 foundation、fund、fundamental），思想语境核心义为深刻、深不可测",
+          "ctx": "",
+          "ex1": "",
+          "ex2": ""
+        }
+      ]
+    },
+    {
+      "en_html": "Over the years, Warren Buffett—who died Tuesday at the age of 96— came to play the role of <mark class=\"voc\">folksy</mark> <mark class=\"voc\">elder statesman</mark>, known for his <mark class=\"voc\">pronouncements</mark> on the need to raise taxes on rich people and the value of <mark class=\"voc\">philanthropy</mark>. Upon his death, almost his entire $160 billion fortune went to various charities. But Buffett was, <mark class=\"voc\">above all</mark>, one thing: an investor. Over the course of 70 years, he <mark class=\"voc\">compiled</mark> one of the greatest <mark class=\"voc\">track records</mark> in stock-market history, and did so by <mark class=\"voc\">parlaying</mark> seemingly simple, but actually profound, investing principles into enormous success.",
+      "zh": "这些年来，沃伦·巴菲特——他于周二去世，享年九十六岁——渐渐成了那种满口乡土话的元老式人物。人们记住的，是他反复公开讲的两件事：该给富人加税，以及慈善的价值。他身后，几乎全部一千六百亿美元的身家，都捐给了各家慈善机构。但巴菲特归根结底只是一个人：一个投资者。七十年间，他攒下了股市历史上最漂亮的战绩之一。而他做到这一点的方式，是把那些看似简单、实则深刻的投资原则，一层一层滚成了巨大的成功。",
+      "notes": [
+        {
+          "w": "folksy",
+          "ipa": "/ˈfəʊksi/",
+          "pos": "adj.",
+          "en": "folksy (adj.) means simple, friendly and informal, in a way that seems typical of ordinary people",
+          "zh": "\"带着乡亲味儿的\"（folks 大伙儿+ -y；folks 本身就是口语词，正式文件里没人写），人物描写语境核心义为接地气的、土味亲切的",
+          "ctx": "",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "elder statesman",
+          "ipa": "/ˈeldə ˈsteɪtsmən/",
+          "pos": "n.",
+          "en": "an elder statesman is an experienced and respected public figure who is consulted for advice",
+          "zh": "\"元老\"（elder 年长者+ statesman 政治家），公共人物语境核心义为德高望重的长者、资深元老",
+          "ctx": "作者提这个头衔不是尊称，是转移视线——他要你先记住\"元老、谈税、捐钱\"这三样，再一句But 告诉你这些都不是重点。三个身份全是垫子，这个词是第一块",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "pronouncement",
+          "ipa": "/prəˈnaʊnsmənt/",
+          "pos": "n.",
+          "en": "a pronouncement is a formal public statement, often one that sounds authoritative",
+          "zh": "\"郑重宣告\"（pro- 向前+ nounce 宣告，同族announce、pronounce、 denounce、renounce），公共言论语境核心义为公开表态、郑重其事的说法",
+          "ctx": "",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "philanthropy",
+          "ipa": "/fɪˈlænθrəpi/",
+          "pos": "n.",
+          "en": "philanthropy (n.) means the giving of money and help to people who are in need",
+          "zh": "\"爱人类\"（希腊语phil- 爱+ anthropos 人，同族anthropology 人类学），慈善语境核心义为慈善、慈善事业",
+          "ctx": "作者把philanthropy 和\"给富人加税\"并排放，两件事指向同一处——钱从哪儿出去。一个是他自愿给，一个是他主张强制收。两个都写，人物才立得起来",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "above all",
+          "ipa": "/əˈbʌv ɔːl/",
+          "pos": "phrase",
+          "en": "above all means more than anything else, and is used to emphasize the most important point",
+          "zh": "\"在一切之上\"，强调语境核心义为最重要的是、归根结底",
+          "ctx": "",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "compile",
+          "ipa": "/kəmˈpaɪl/",
+          "pos": "v.",
+          "en": "compile (v.) means to collect information or achievements from different places and arrange them together",
+          "zh": "\"归拢到一处\"（拉丁语compilare，com- 一起+ pilare 挤压，原指把材料堆在一堆），业绩语境核心义为累积、创下（记录）",
+          "ctx": "",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "track record",
+          "ipa": "/træk ˈrekɔːd/",
+          "pos": "n.",
+          "en": "a track record is the record of past performance that shows how successful someone has been",
+          "zh": "\"跑道上的成绩单\"（track 跑道+ record 记录，源自赛马与田径），业绩语境核心义为过往战绩、历史业绩",
+          "ctx": "全文立论的地基——\"运气\"最多解释一年的成绩，解释不了七十年的 track record。作者反复用这个词，就是要把争论从\"某一次判断\"拉到\"一生轨迹\"",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "parlay",
+          "ipa": "/ˈpɑːleɪ/",
+          "pos": "v.",
+          "en": "parlay (v.) means to use your success or money to achieve something even bigger",
+          "zh": "\"赢了不下桌，连本带利再押\"（法语paroli，源自意大利语，法罗纸牌术语：赢一把，把赌注和彩头一起押下一局），投资语境核心义为把……滚成、以小博大",
+          "ctx": "一个赌桌动词，把\"复利\"这个抽象概念变成了一张桌子。作者没用turn into，也没用build into——turn into 只是变，parlay 是\"押上去再赢一次\"，它要求你每次都留在桌上",
+          "ex1": "",
+          "ex2": ""
+        }
+      ]
+    },
+    {
+      "en_html": "Buffett’s <mark class=\"voc\">skeptics</mark> have tried to <mark class=\"voc\">debunk</mark> his investing performance, <mark class=\"voc\">attributing</mark> it to luck or to the fact that, once he became famous, his <mark class=\"voc\">mere</mark> purchase of a stock made it likely to go up. But Buffett’s exceptional investing performance long <mark class=\"voc\">preceded</mark> his <mark class=\"voc\">ascent</mark> to <mark class=\"voc\">superstardom</mark>, and that performance lasted for so long that if his success was <mark class=\"voc\">due to</mark> luck, he was the luckiest man who ever lived.",
+      "zh": "巴菲特的怀疑者们，一直想戳穿他的投资业绩：他们说那靠的是运气；或者说，靠的是这么一个事实——一旦他出了名，他仅仅是把一只股票买下来，这只股票就很可能应声上涨。可巴菲特出色的业绩，远远早于他登上超巨星的位置；而这业绩持续的时间又那么长，以至于——倘若他的成功真是运气使然，那他便是古往今来最幸运的人。",
+      "notes": [
+        {
+          "w": "skeptic",
+          "ipa": "/ˈskeptɪk/",
+          "pos": "n.",
+          "en": "a skeptic is someone who doubts that a claim is true and wants evidence before accepting it",
+          "zh": "\"审视者\"（希腊语skeptikos，skepsis 察看、审视），评论语境核心义为怀疑者、持保留态度的人",
+          "ctx": "",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "debunk",
+          "ipa": "/diːˈbʌŋk/",
+          "pos": "v.",
+          "en": "debunk (v.) means to prove that an idea or belief is false or exaggerated",
+          "zh": "\"把吹出来的台子抽掉\"（de- 去掉+ bunk 鬼话；bunk 源自bunkum，1820 年美国国会一位来自邦克姆县的议员为本地选民讲了一大通废话，第二天报纸就造出了这个词），评论语境核心义为戳穿、证明是吹的",
+          "ctx": "它不是\"反驳\"——反驳只针对一句话，debunk 是把整套说法的台子抽掉。作者用这个词，等于在说：我要拆的不是你的结论，是你立论的方式",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "attribute A to B",
+          "ipa": "/əˈtrɪbjuːt/",
+          "pos": "v.",
+          "en": "attribute something to something means to say or believe that it is caused by that thing",
+          "zh": "\"把账记到谁头上\"（拉丁语attribuere，ad- 向+ tribuere 分配、给予，同族 tribute、contribute、distribute），归因语境核心义为把……归因于",
+          "ctx": "",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "mere",
+          "ipa": "/mɪə/",
+          "pos": "adj.",
+          "en": "mere (adj.) is used to emphasize that something is small or unimportant in itself",
+          "zh": "\"纯粹的、未掺杂的\"（拉丁语merus 纯的），强调语境核心义为仅仅、只不过",
+          "ctx": "his mere purchase——不是his decision to buy，也不是his investment in，就是\"买这个动作本身\"，没研究、没判断、没逻辑。一个mere 把\"巴菲特效应\"的荒诞感写完了；这个词一出现，后面的东西立刻被压小，如a mere child、 a mere five minutes",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "precede",
+          "ipa": "/prɪˈsiːd/",
+          "pos": "v.",
+          "en": "precede (v.) means to happen or exist before something else",
+          "zh": "\"走在前面\"（pre- 前+ cede 走，同族proceed、recede、concede、 succeed），时间语境核心义为先于、在……之前发生",
+          "ctx": "long preceded his ascent to superstardom——业绩在名声之前。这一句是全文最硬的反驳：如果\"他一买就涨\"真是他成功的原因，那这个原因必须发生在他成名之后；可他的业绩早就有了",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "ascent",
+          "ipa": "/əˈsent/",
+          "pos": "n.",
+          "en": "ascent (n.) means the process of rising to a higher position or level",
+          "zh": "\"往上攀\"（拉丁语ascendere，ad- 向上+ scandere 攀爬，同族descend、 ascendant），地位语境核心义为攀升、崛起",
+          "ctx": "作者用ascent 而不用rise——rise 可以是被人抬上去的，ascent 是自己一步步爬的。而且ascent 强调的是过程，暗示这不是一夜之间的事",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "superstardom",
+          "ipa": "/ˈsuːpəstɑːdəm/",
+          "pos": "n.",
+          "en": "superstardom (n.) is the state of being an extremely famous performer or public figure",
+          "zh": "\"超级明星的地位\"（super 超+ star 明星+ -dom 状态、领域，同族kingdom、 freedom），名气语境核心义为超级巨星的地位",
+          "ctx": "这是一个娱乐业词。作者拿它形容一个投资人的名气，是在说：他的名声已经大到不像投资人了，像个明星。而这，正是\"他一买就涨\"能成立的前提",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "due to",
+          "ipa": "/djuː tuː/",
+          "pos": "phrase",
+          "en": "due to means caused by or because of something",
+          "zh": "\"应归于\"（due 源自拉丁语debere 欠，同族debt、duty、duly），归因语境核心义为由于、归因于",
+          "ctx": "if his success was due to luck——due to 是\"这笔账要记在……头上\"，跟attribute to 是一个意思的两种说法。作者连着甩两个归因词，是把对方的账本摊开来看",
+          "ex1": "",
+          "ex2": ""
+        }
+      ]
+    },
+    {
+      "en_html": "Buffett succeeded largely because he had an approach to picking stocks that was <mark class=\"voc\">radically</mark> <mark class=\"voc\">out of step with</mark> today’s age of <mark class=\"voc\">frenetic</mark> <mark class=\"voc\">speculation</mark> and nonstop trading, and a <mark class=\"voc\">temperament</mark> that allowed him to remain relatively <mark class=\"voc\">impervious</mark> to the fear and <mark class=\"voc\">euphoria</mark> that the market’s swings can <mark class=\"voc\">induce</mark>. As he put it in one of his many letters to Berkshire shareholders, he and his partner, Charlie Munger, looked to invest in businesses “(a) that we can understand; (b) with favorable long-term prospects; (c) operated by honest and <mark class=\"voc\">competent</mark> people; and (d) available at a very attractive price.” The ultimate goal of investing, as he saw it, was to buy “an <mark class=\"voc\">outstanding</mark> business at a <mark class=\"voc\">sensible</mark> price.”",
+      "zh": "巴菲特之所以成功，很大程度上是因为他挑股票自有一套路子，而这套路子跟今天这个疯狂投机、交易不停的时代彻底不合拍；同时也因为他的性情，让他能相对不受市场波动所诱发的恐惧与亢奋侵扰。正如他在写给伯克希尔股东的那许多封信中的一封里所说，他和他的搭档查理·芒格，着眼于投资这样的生意：\"(a)我们看得懂的；(b)有良好长期前景的；(c)由诚实能干的人经营的；(d)能以极具吸引力的价格买到的。\"在他看来，投资的终极目标，就是以合理的价格买下一家出色的企业。",
+      "notes": [
+        {
+          "w": "radically",
+          "ipa": "/ˈrædɪkli/",
+          "pos": "adv.",
+          "en": "radically (adv.) means in a way that is extreme or affects the fundamental nature of something",
+          "zh": "\"从根上\"（拉丁语radix 根，同族radical、eradicate、radish 萝卜），程度语境核心义为根本地、彻底地",
+          "ctx": "",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "out of step with",
+          "ipa": "/aʊt əv ˈstep wɪð/",
+          "pos": "phrase",
+          "en": "out of step with means not matching or not in agreement with what others are doing",
+          "zh": "\"步伐不齐\"（step 步子，行进时踩不到一个点上），时代语境核心义为与……格格不入、跟不上（或不合拍）",
+          "ctx": "这个短语的画面是——一队人往东走，他往西走，而且走得比谁都稳。作者没说he was different（他不一样），说的是out of step with today's age（跟这个时代踏不到一个点上）。差别在于：前者是个人特质，后者是时代的问题",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "frenetic",
+          "ipa": "/frəˈnetɪk/",
+          "pos": "adj.",
+          "en": "frenetic (adj.) means fast, energetic and chaotic, often in a way that seems out of control",
+          "zh": "\"发狂的\"（希腊语phrenitis，原指脑子的炎症、精神失常；同族frantic、 frenzy），市场语境核心义为疯狂的、高频到失序的",
+          "ctx": "它跟busy 差着一整个量级——busy 是忙，frenetic 是忙到失控、忙得没方向。作者用它修饰 speculation，一个词就把今天的市场定性了：不是活跃，是发癫",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "speculation",
+          "ipa": "/ˌspekjuˈleɪʃn/",
+          "pos": "n.",
+          "en": "speculation (n.) means the act of buying something hoping to sell it at a higher price, or guessing without firm evidence",
+          "zh": "\"站在高处张望\"（拉丁语specula 瞭望塔，speculari 观察；同族spectator、 inspect、respect、suspect），金融语境核心义为投机、押注",
+          "ctx": "",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "temperament",
+          "ipa": "/ˈtemprəmənt/",
+          "pos": "n.",
+          "en": "temperament (n.) means a person's basic nature, which affects how they behave and react",
+          "zh": "\"配比\"（拉丁语temperamentum，恰当的混合；中世纪医学认为人体四种体液——血液、黏液、黄胆汁、黑胆汁——配比不同，性格就不同，于是有了sanguine、 phlegmatic、choleric、melancholic 四个词，今天还活着），性格语境核心义为性情、天性",
+          "ctx": "",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "impervious",
+          "ipa": "/ɪmˈpɜːviəs/",
+          "pos": "adj.",
+          "en": "impervious (adj.) means not affected or influenced by something",
+          "zh": "\"无路可通\"（im- 不+ per- 穿过+ via 路；同族previous、deviate、obvious、 trivial），心理语境核心义为穿不透的、不受影响的",
+          "ctx": "跟immune to（免疫）、indifferent to（不在乎）比——免疫是\"进来了但我不病\"，不在乎是\"我忍住了\"，impervious 是\"压根没进来\"。画面是一件雨衣：外面下刀子，里面是干的。作者要的正是这一层",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "euphoria",
+          "ipa": "/juːˈfɔːriə/",
+          "pos": "n.",
+          "en": "euphoria (n.) means an intense feeling of happiness and excitement that is usually temporary",
+          "zh": "\"扛得住\"（希腊语eu- 好+ pherein 承载，字面\"身体状况良好、什么都能扛\"），市场语境核心义为亢奋、狂喜",
+          "ctx": "作者把fear 和euphoria 配成一对——一头是恐慌，一头是亢奋，中间是绝大多数人。而这个词的医学出身提醒你：它是一种\"状态\"，不是判断，来得快，退得也快",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "induce",
+          "ipa": "/ɪnˈdjuːs/",
+          "pos": "v.",
+          "en": "induce (v.) means to cause a particular state or feeling",
+          "zh": "\"引进、导引\"（in- 进入+ ducere 引导，同族conduct、produce、reduce、 educate），心理语境核心义为引起、诱发出",
+          "ctx": "the fear and euphoria that the market's swings can induce——induce 是\"由外而内被引出来\"的，不是自己长出来的。一个动词就点明了：这些情绪不是你的，是市场灌给你的",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "competent",
+          "ipa": "/ˈkɒmpɪtənt/",
+          "pos": "adj.",
+          "en": "competent (adj.) means having enough skill or knowledge to do something to a satisfactory standard",
+          "zh": "\"够得上的\"（拉丁语competere，com- 一起+ petere 追求，本义\"共同争取、相称\"；同族compete、competition、petition），用人语境核心义为称职的、能干的",
+          "ctx": "作者的原话是honest and competent people——先要诚实，再要能干。这个顺序不是随手写的：一个能干但不诚实的人，比一个诚实但平庸的人危险得多",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "outstanding",
+          "ipa": "/aʊtˈstændɪŋ/",
+          "pos": "adj.",
+          "en": "outstanding (adj.) means extremely good, much better than others",
+          "zh": "\"站出来的\"（out 出+ stand 站+ -ing，本义\"突出于众人之外\"），评价语境核心义为出色的、卓越的",
+          "ctx": "这个词后面藏着全文最关键的一处替换——outstanding 修饰的是business，不是stock。同一个形容词，接不同的名词，等于换了整个人生",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "sensible",
+          "ipa": "/ˈsensəbl/",
+          "pos": "adj.",
+          "en": "sensible (adj.) means based on good judgment rather than on emotion or fashion",
+          "zh": "\"能被感知的\"（拉丁语sensus 感觉、判断；同族sense、sensitive、consensus、 nonsense），投资语境核心义为合理的、讲得通的",
+          "ctx": "全篇最重要的一个词。作者没写cheap price，写的是sensible price—— cheap 是绝对价格低，sensible 是价格配得上价值。这一字之差，是巴菲特这辈子最大的一次转身：从\"捡最便宜的烂公司\"到\"用合理价格买好公司\"。他从不买最便宜的",
+          "ex1": "",
+          "ex2": ""
+        }
+      ]
+    },
+    {
+      "en_html": "<mark class=\"voc\">Well, duh</mark>, you might say. That’s like saying if you want to be healthy, you should eat your vegetables and go to the gym. But Buffett’s language here is important. He did not say the goal was to buy an “outstanding stock,” but rather to buy an “outstanding business.” That may seem like a <mark class=\"voc\">minor</mark> difference. It’s not. When Buffett was trying to figure out whether to buy a company’s stock, he thought about it as if he were going to buy the company <mark class=\"voc\">outright</mark>. So he wasn’t interested in what the <mark class=\"voc\">stock chart</mark> looked like, or the target price that Wall Street analysts had put on the stock, or whether the stock was <mark class=\"voc\">popular with</mark> investors. Instead, he looked at how the company’s business would perform going forward.",
+      "zh": "你大概会说：这不废话吗。这就好比说，想健康就该多吃蔬菜、常去健身房。但巴菲特这里的用词，很要紧。他说的不是买一只\"出色的股票\"，而是买一家\"出色的企业\"。这听上去像是个很小的差别。并不是。巴菲特在琢磨要不要买一家公司的股票时，是把它当成\"要把整家公司买下来\"来想的。所以股价走势图长什么样，他不关心；华尔街分析师给这只股票定的目标价，他不关心；这只股票受不受投资者追捧，他也不关心。他看的只有一样：这家公司的生意，往后会做成什么样。",
+      "notes": [
+        {
+          "w": "well, duh",
+          "ipa": "/wel dʌ/",
+          "pos": "口语",
+          "en": "well, duh is used to say that something is so obvious that it did not need to be said",
+          "zh": "\"这不废话吗\"（duh 是模仿迟钝反应的拟声词，well 只是拖个前奏），口语语境核心义为那还用说、废话",
+          "ctx": "这一句不是作者在骂人，是他在替你说——你心里那句\"就这？\"还没出口，他先替你说出来，你的防御立刻就卸了。这是写文章最厉害的一招：与其说服读者，不如先让读者觉得\"你懂我\"",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "minor",
+          "ipa": "/ˈmaɪnə/",
+          "pos": "adj.",
+          "en": "minor (adj.) means small and not very important or serious",
+          "zh": "\"较小的\"（拉丁语minor 更小的，比较级；同族minimum、minute、diminish、 minimize），判断语境核心义为微小的、次要的",
+          "ctx": "minor difference 是这一段的靶子。作者先让你承认\"这差别不大\"，再用一整段证明\"这差别是全部\"。他要打的不是你的无知，是你的想当然",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "outright",
+          "ipa": "/ˈaʊtraɪt/",
+          "pos": "adj. & adv.",
+          "en": "outright (adj./adv.) means complete and total, with nothing held back or shared",
+          "zh": "\"整个端走\"（out 出+ right 直，本义\"直接、彻底\"），交易语境核心义为全资的、一次买断的",
+          "ctx": "buy the company outright 不是\"买它的股票\"，是\"整个端走\"。buy 后面接什么，决定了你是股东还是老板；outright 这个词，就是那条线",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "stock chart",
+          "ipa": "/stɒk tʃɑːt/",
+          "pos": "n.",
+          "en": "a stock chart is a graph showing how a share price has moved over time",
+          "zh": "\"股票的走势图\"（stock 股票+ chart 图表，chart 源自拉丁语charta 纸），行情语境核心义为K 线图、走势图",
+          "ctx": "作者把它列为第一个\"他不在乎\"的东西。这个排法是有讲究的——大多数人每天第一眼看的就是它，而这个人一眼都不看",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "popular with",
+          "ipa": "/ˈpɒpjələ wɪð/",
+          "pos": "phrase",
+          "en": "popular with means liked or approved of by a particular group of people",
+          "zh": "\"在人群中受拥戴\"（拉丁语popularis，populus 人民，同族population、 populist），市场语境核心义为受……追捧的",
+          "ctx": "whether the stock was popular with investors——这是第三个\"他不在乎\"。注意popular 在这儿不是褒义，是\"人多\"；而人多的地方，价格通常已经贵了",
+          "ex1": "",
+          "ex2": ""
+        }
+      ]
+    },
+    {
+      "en_html": "The way Buffett valued businesses was also key. He focused <mark class=\"voc\">relentlessly</mark> on how much cash a company was going to generate for its shareholders every year, rather than on things such as <mark class=\"voc\">reported earnings</mark> and how fast a company was growing. Again, that seems obvious. But investors often <mark class=\"voc\">fall for</mark> companies that are growing fast, but are also consuming more cash than they’re generating with little <mark class=\"voc\">prospect</mark> of that changing in the future. (Think: the internet bubble or many AI companies today.) Buffett wanted to invest in companies that were growing steadily and doing so profitably. He never <mark class=\"voc\">succumbed to</mark> the <mark class=\"voc\">cult</mark> of growth for growth’s sake.",
+      "zh": "巴菲特给企业估值的方式，同样关键。他死死盯住的只有一件事：这家公司每年能给股东产生多少现金——而不是报表上那个利润数字，也不是这家公司长得有多快。这听着又像废话。可投资者常常就栽在这种公司手里：长得飞快，花掉的现金却比产生的更多，而且看不出未来会有什么改变。（想想互联网泡沫，或者今天的一批AI公司。）巴菲特想投的，是那种稳稳地长、而且是赚钱地长的公司。他从来没有向\"为增长而增长\"这种迷信低过头。",
+      "notes": [
+        {
+          "w": "relentlessly",
+          "ipa": "/rɪˈlentləsli/",
+          "pos": "adv.",
+          "en": "relentlessly means in a way that never stops and never becomes less severe",
+          "zh": "\"不心软地\"（relent 松口、心软+ -less 不+ -ly；同族unrelenting、relent），行为语境核心义为一刻不停地、毫不放松地",
+          "ctx": "",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "reported earnings",
+          "ipa": "/rɪˈpɔːtɪd ˈɜːnɪŋz/",
+          "pos": "名词短语",
+          "en": "reported earnings are the profits a company states in its financial reports for a period",
+          "zh": "\"被报出来的那笔利润\"（report 报告+ earnings 挣到的钱），财务语境核心义为报表利润、账面利润",
+          "ctx": "",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "fall for",
+          "ipa": "/fɔːl fɔː/",
+          "pos": "phrasal v.",
+          "en": "fall for sth means to be attracted to something and be tricked by it",
+          "zh": "\"栽进去\"（fall 跌倒+ for 朝向），口语核心义为上钩、着了道、被迷住",
+          "ctx": "这个词有两个常用义——\"爱上\"（fall for someone）和\"上当\"（fall for a trick）。作者用的是第二个，但第一个的味道还在，因为买股票这件事很多人真是\"爱上\"：爱上那个故事、那条曲线、那场演讲。fall 是跌倒，不是走错——一瞬间的事，而且是自己没站稳",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "prospect",
+          "ipa": "/ˈprɒspekt/",
+          "pos": "n.",
+          "en": "a prospect (n.) is the possibility that something good will happen in the future",
+          "zh": "\"往前看能看见的东西\"（pro- 向前+ spect 看，同族spectacle、spectator、 inspect、suspect），判断语境核心义为前景、可能性",
+          "ctx": "with little prospect of that changing——注意作者用little 而不是no。no 是判死刑，little 是\"少得可怜，但我不把话说死\"。英文评论的分寸感就在这儿：留一丝余地，反而更笃定",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "succumb to",
+          "ipa": "/səˈkʌm tu/",
+          "pos": "phrasal v.",
+          "en": "succumb to sth means to be unable to resist it and finally accept it",
+          "zh": "\"躺下去\"（拉丁语sub 在下+ cumbere 躺下；同族recumbent、incumbent），心理语境核心义为屈服于、扛不住",
+          "ctx": "He never succumbed to the cult of growth——作者没用give in。give in 是谈判中让一步；succumb 是站着抵抗，最后倒了。这个词选得极准：它告诉我们诱惑一直在、而且很强，他只是没倒。一个动词，把\"他很清醒\"和\"这不容易\"同时写完了",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "cult",
+          "ipa": "/kʌlt/",
+          "pos": "n.",
+          "en": "a cult (n.) is a small religious group, or a feeling of extreme admiration for a person or idea",
+          "zh": "\"养出来的东西\"（拉丁语colere 耕作、培育；同族culture、cultivate、 agriculture），评论语境核心义为崇拜、迷信（带宗教底色）",
+          "ctx": "",
+          "ex1": "",
+          "ex2": ""
+        }
+      ]
+    },
+    {
+      "en_html": "For similar reasons, Buffett also resisted the cult of the <mark class=\"voc\">celebrity</mark> CEO. He cared about management, but he was <mark class=\"voc\">skeptical</mark> of the idea that superhero chief executives were the key to great businesses. As he once put it, “With few exceptions, when a management with a reputation for brilliance <mark class=\"voc\">tackles</mark> a business with a reputation for poor fundamental economics, it is the reputation of the business that remains <mark class=\"voc\">intact</mark>.” He wanted CEOs who were concerned with <mark class=\"voc\">the bottom line</mark>, not with <mark class=\"voc\">utopian</mark> fantasies or <mark class=\"voc\">imperial</mark> ambitions.",
+      "zh": "出于类似的理由，巴菲特同样抗拒对\"明星CEO\"的崇拜。他重视管理层，但他怀疑\"超级英雄式的CEO才是一家好企业的关键\"这种想法。正如他有一次说的：\"极少有例外——当一个以出色著称的管理层，去接手一门以基本面糟糕著称的生意，最后完好无损的，是那门生意的名声。\"他要的CEO，是那种盯着损益表最后一行的人，而不是满脑子乌托邦幻想、或者帝国野心的人。",
+      "notes": [
+        {
+          "w": "celebrity",
+          "ipa": "/səˈlebrəti/",
+          "pos": "n.",
+          "en": "a celebrity (n.) is a famous person, especially in entertainment or sport",
+          "zh": "\"人多、热闹\"（拉丁语celeber 常去的、人多的→ celebritas；同族celebrate、 celebrated），社会语境核心义为名人",
+          "ctx": "这个词的底色常被忽略——celebrity 的本义不是\"厉害\"，是\"人多\"。所以the celebrity CEO 说的不是\"有名的CEO\"，是\"被围观的CEO\"。围观跟价值没有关系，这就是作者的刀",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "skeptical",
+          "ipa": "/ˈskeptɪkl/",
+          "pos": "adj.",
+          "en": "skeptical means doubting that something is true or useful",
+          "zh": "\"要察看\"（希腊语skepsis 察看，skeptesthai 看；同族skeptic、skepticism），态度语境核心义为持怀疑态度",
+          "ctx": "作者没写he did not believe，写的是he was skeptical of the idea。 doubt 是结论已经有了（我不信）；skeptical 是结论还没有（我先看看证据）。这个词替巴菲特保住了风度：他不是不信人，他是要证据",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "tackle",
+          "ipa": "/ˈtækl/",
+          "pos": "v.",
+          "en": "tackle (v.) means to deal with a difficult problem or situation",
+          "zh": "\"扑上去抱住\"（原为航海索具tackle，后指橄榄球的擒抱动作），处理语境核心义为对付、硬着头皮处理",
+          "ctx": "when a management...tackles a business——这个词有身体感：不是\"研究\"，不是\"管理\"，是扑上去抱住。作者用它，是让\"管理层\"和\"生意\"之间有了一个动作，好让后面的反转有落点：抱住了，也没抱住",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "intact",
+          "ipa": "/ɪnˈtækt/",
+          "pos": "adj.",
+          "en": "intact means complete and not damaged",
+          "zh": "\"没被碰过\"（in- 不+ tangere 触碰，同族contact、tactile、tangible），状态语境核心义为完好无损",
+          "ctx": "it is the reputation of the business that remains intact——这是全篇最损的一句。字面意思\"没被碰过\"，用在生意上等于说：那门烂生意从头到尾一下都没被碰动过。管理层的好名声碎了，生意的烂名声一分没少",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "the bottom line",
+          "ipa": "/ðə ˈbɒtəm laɪn/",
+          "pos": "名词短语",
+          "en": "the bottom line is the final profit of a business, or the most important fact in a situation",
+          "zh": "\"最下面那一行\"（损益表的最后一行就是净利润），财务语境核心义为最终利润／底线",
+          "ctx": "作者用这个词，两个意思同时在场——账面上的\"最后一行\"，和\"最关键的那件事\"。对巴菲特来说这两个意思正好重合：最后一行的数字，就是最关键的那件事。be concerned with the bottom line，译成\"盯着损益表最后一行\"最准",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "utopian",
+          "ipa": "/juːˈtəʊpiən/",
+          "pos": "adj.",
+          "en": "utopian means idealistic and unrealistic",
+          "zh": "\"不存在的好地方\"（Utopia，托马斯·莫尔1516 年的书名；eu-topos 好地方/ ou-topos 不存在的地方，两个读音合成了一个词），评价语境核心义为乌托邦式的、不切实际的",
+          "ctx": "这个词从诞生那天起就带着双关：一个完美到不存在的地方。所以你说一个人的计划是utopian，不是在说他理想主义，是在说——他要去的那个地方，地图上没有。作者把它和imperial 并排，一个往天上飘，一个往外面扩，共同点是都不看脚下那一行数字",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "imperial",
+          "ipa": "/ɪmˈpɪəriəl/",
+          "pos": "adj.",
+          "en": "imperial means relating to an empire or an emperor",
+          "zh": "\"命令权\"（拉丁语imperium 统治权，imperare 命令；同族emperor、empire、 imperative），商业语境核心义为帝国式的、扩张成性的",
+          "ctx": "imperial ambitions——为什么用\"帝国\"形容CEO？因为有一种CEO 把公司当疆土：要扩张、要并购、要进入每一个市场、要到处插旗。他关心的不是这门生意赚不赚钱，是版图有多大。这个词把\"想得太大\"写成了画面",
+          "ex1": "",
+          "ex2": ""
+        }
+      ]
+    },
+    {
+      "en_html": "That <mark class=\"voc\">speaks to</mark> the final <mark class=\"voc\">ingredient</mark> of Buffett’s success, which was that he had a <mark class=\"voc\">near-infinite</mark> <mark class=\"voc\">time horizon</mark>. This was partly thanks to that <mark class=\"voc\">unflappable</mark> temperament, but also because he controlled Berkshire, which included various businesses that generated lots of investable cash (including, most <mark class=\"voc\">notably</mark>, the insurance company Geico). So Berkshire’s steady cash flows <mark class=\"voc\">insulated</mark> Buffett, unlike most <mark class=\"voc\">mutual</mark>-fund managers, from the risk of <mark class=\"voc\">panicked</mark> clients. Buffett described the stock market as a <mark class=\"voc\">vehicle</mark> for moving money from active investors to patient ones, and his career was <mark class=\"voc\">a testament to</mark> that fact: No one was more patient than he was, and no one was more successful.",
+      "zh": "这就要说到巴菲特成功的最后一样配料了：他有一个近乎无限长的时间视野。这一部分要归功于他那副晃不动的性情，但也要归功于他掌控着伯克希尔——这家公司旗下有各种生意，源源不断地产出可以拿去投资的现金（其中最著名的一家，是保险公司盖可）。于是，伯克希尔稳定的现金流给巴菲特裹上了一层绝缘层，让他不必像大多数公募基金经理那样，去承担客户惊慌失措的风险。巴菲特说，股市是一个装置，它把钱从性急的人手里，搬到有耐心的人手里。他的职业生涯就是这句话的证词：没有人比他更有耐心，也没有人比他更成功。",
+      "notes": [
+        {
+          "w": "speak to",
+          "ipa": "/spiːk tu/",
+          "pos": "phrasal v.",
+          "en": "speak to sth means to show or express something indirectly",
+          "zh": "\"对着……说话\"（speak 说+ to 朝向），论述语境核心义为说明了、印证了",
+          "ctx": "That speaks to the final ingredient——这不是\"谈到\"，是\"指向、证明\"。作者用这个短语做段落接口：上一段讲他怎么看人，这一段讲他为什么等得起，两段之间不是并列，是\"上一条正好指向下一条\"",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "ingredient",
+          "ipa": "/ɪnˈɡriːdiənt/",
+          "pos": "n.",
+          "en": "an ingredient (n.) is one of the things that are combined to make something",
+          "zh": "\"走进去的那一味\"（拉丁语ingredi 进入，in- 入+ gradi 走；同族ingress、 progress、graduate），分析语境核心义为成分、要素",
+          "ctx": "作者用ingredient 串了全篇——第3 段是两条（路子、性情），第5 段是\"最大优势\"，这里是\"最后一味\"。做菜的说法让人放松，但底下是硬逻辑：少一味，这道菜就出不来。这个词是全文的暗线",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "near-infinite",
+          "ipa": "/nɪər ˈɪnfɪnət/",
+          "pos": "adj.",
+          "en": "near-infinite means almost unlimited, so large that it is effectively without end",
+          "zh": "\"接近无穷\"（near 接近+ infinite 无边，in- 不+ finis 边界；同族finite、finish、 define），程度语境核心义为近乎无限的",
+          "ctx": "",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "time horizon",
+          "ipa": "/taɪm həˈraɪzn/",
+          "pos": "名词短语",
+          "en": "a time horizon is the period of time over which you plan to hold an investment or achieve a goal",
+          "zh": "\"时间的地平线\"（horizon 源自希腊语horizein 划界，同族horizontal），投资语境核心义为投资期限、时间视野",
+          "ctx": "near-infinite time horizon——horizon 是你能看到的那条线，线在哪儿，你的动作就到哪儿。三年视野的人和三百年视野的人，在同一张价格图上会做出完全相反的决定。这不是心态形容词，是一个可测量的数",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "unflappable",
+          "ipa": "/ʌnˈflæpəbl/",
+          "pos": "adj.",
+          "en": "unflappable means not easily upset or confused, especially in a difficult situation",
+          "zh": "\"扇不动\"（un- 不+ flap 拍打、扇动+ -able 能……的；flap 指鸟扑翅，也指人慌乱），人物描写语境核心义为沉得住气的、怎么都不慌的",
+          "ctx": "作者本可以说calm，但他选了unflappable。calm 是状态，unflappable 是\"你扇不动他\"——外面有东西在用力，他没动。这个被动式的构词，把\"市场天天来扇他\"这层意思也带进来了",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "notably",
+          "ipa": "/ˈnəʊtəbli/",
+          "pos": "adv.",
+          "en": "notably means especially, or in a way that is worth noticing",
+          "zh": "\"值得记一笔地\"（note 记录+ -able + -ly），举例语境核心义为尤其是、特别值得一提的是",
+          "ctx": "",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "insulate sb from",
+          "ipa": "/ˈɪnsjuleɪt/",
+          "pos": "v.",
+          "en": "insulate sb from sth means to protect someone from unpleasant effects or influences",
+          "zh": "\"做成一座岛\"（拉丁语insula 岛+ -ate；同族isle、island、peninsula、 insular），保护语境核心义为使免受……的影响、隔离开",
+          "ctx": "",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "mutual fund",
+          "ipa": "/ˈmjuːtʃuəl fʌnd/",
+          "pos": "名词",
+          "en": "a mutual fund is a fund that pools money from many investors and is managed professionally",
+          "zh": "\"共同出钱的池子\"（mutual 相互的+ fund 资金），行业语境核心义为共同基金、公募基金",
+          "ctx": "unlike most mutual-fund managers——这句对比是整段最扎人的地方。基金经理不是不聪明，是\"没资格等\"：他的客户随时能赎回，他的业绩每季度排名。作者用一句话把\"能力问题\"翻译成了\"制度问题\"",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "panicked",
+          "ipa": "/ˈpænɪkt/",
+          "pos": "adj.",
+          "en": "panicked (adj.) means so frightened that you cannot think clearly",
+          "zh": "\"被潘神吓着\"（希腊语panikos，源自牧神Pan——传说他在旷野里一声喊，羊群四散奔逃；同族panic），情绪语境核心义为慌了的、六神无主的",
+          "ctx": "the risk of panicked clients——作者没写impatient clients，也没写 demanding clients，写的是panicked。这个词把\"赎回\"这件事的性质说清了：不是客户不讲道理，是客户在害怕。他躲开的不是人，是恐惧本身",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "vehicle",
+          "ipa": "/ˈviːəkl/",
+          "pos": "n.",
+          "en": "a vehicle (n.) is something used to achieve a particular purpose",
+          "zh": "\"运载工具\"（拉丁语vehere 运送，同族convey、vector、vein），比喻语境核心义为载体、工具",
+          "ctx": "the stock market as a vehicle for moving money——作者没把股市写成赌场，也没写成提款机，写成一个\"运输工具\"：它不创造钱，它只搬运钱。一句话就把\"股市能不能让人发财\"这个问题的层级降下来了",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "a testament to",
+          "ipa": "/ə ˈtestəmənt tu/",
+          "pos": "短语",
+          "en": "be a testament to sth means to be proof of how good or real it is",
+          "zh": "\"立此为证\"（拉丁语testis 见证人，同族testify、testimony、contest、protest），论证据核心义为是……的明证",
+          "ctx": "his career was a testament to that fact——testament 是\"遗嘱\"也是\"证词\"，两个意思在这儿撞上了：一个人的职业生涯，成了他那句话的证词",
+          "ex1": "",
+          "ex2": ""
+        }
+      ]
+    },
+    {
+      "en_html": "<mark class=\"voc\">For all</mark> the <mark class=\"voc\">simplicity</mark> of these rules, none of us is Warren Buffett, which is why he regularly recommended that most people should just buy index funds. And his approach may seem <mark class=\"voc\">quaint</mark> in an age of sports betting, meme stocks, and crypto, when even the stock market seems <mark class=\"voc\">dominated by</mark> <mark class=\"voc\">algorithmic</mark> <mark class=\"voc\">momentum</mark> trading and <mark class=\"voc\">speculators</mark> looking for a <mark class=\"voc\">quick fix</mark>. But Buffett’s core principles are <mark class=\"voc\">as valid as ever</mark>. Buy outstanding businesses at sensible prices and be patient. It’s <mark class=\"voc\">not much more</mark> complicated than that.",
+      "zh": "尽管这些规则如此简单，可我们谁都不是沃伦·巴菲特——这也是为什么他一再建议，大多数人干脆去买指数基金就好。在一个体育博彩、模因股、加密货币盛行的年代，在一个连股市本身都似乎被算法动量交易和寻找速效药的投机者主导的年代，他的这套做法或许显得老派。但巴菲特的核心原则，一如既往地站得住。以合理的价格，买入出色的企业，然后耐心。也没比这复杂多少。",
+      "notes": [
+        {
+          "w": "for all",
+          "ipa": "/fɔːr ɔːl/",
+          "pos": "介词短语",
+          "en": "for all sth means in spite of sth",
+          "zh": "\"就算把……全算上\"（for 尽管+ all 全部），让步语境核心义为尽管、虽然",
+          "ctx": "全篇最大的一个坑。中文没有对应结构，八成听众会读成\"为了所有的简单\"。作者用它开头，是要把\"简单\"这个优点先接过来，再一句推翻——for all the simplicity 的意思是\"简单归简单\"，后半句才是刀",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "simplicity",
+          "ipa": "/sɪmˈplɪsəti/",
+          "pos": "n.",
+          "en": "simplicity (n.) means the quality of being easy to understand or do",
+          "zh": "\"只有一层\"（拉丁语simplex，sim- 一+ plicare 折叠；同族simple、duplex、 complicated、explicit），评价语境核心义为简单、不复杂",
+          "ctx": "作者没写ease。simplicity 是\"结构上不绕\"，ease 是\"做起来不费劲\"。他要说的恰恰是：结构不绕，做起来极费劲。这一个词的取舍，就是全文的题眼",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "quaint",
+          "ipa": "/kweɪnt/",
+          "pos": "adj.",
+          "en": "quaint (adj.) means attractive because it is old-fashioned or unusual",
+          "zh": "\"认得出来的、精明的\"（拉丁语cognitus 已知，同族cognition、recognize），再经\"精巧\"漂到\"老派得可爱\"，评价语境核心义为老派的、有点过时的（但带点可爱）",
+          "ctx": "作者写may seem quaint，没写过时。may seem 三个字把自己摘出去了——\"在别人眼里可能显得老派\"。没这个seem，后面那句But 就不成立。这是全文最客气、也最锋利的一处用词",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "dominated by",
+          "ipa": "/ˈdɒmɪneɪtɪd baɪ/",
+          "pos": "短语",
+          "en": "be dominated by sth means to be controlled or affected most strongly by it",
+          "zh": "\"像个主人一样压着\"（拉丁语dominus 主人，同族dominion、dominant、 domineering），描述语境核心义为被……主导",
+          "ctx": "",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "algorithmic",
+          "ipa": "/ˌælɡəˈrɪðmɪk/",
+          "pos": "adj.",
+          "en": "algorithmic (adj.) means done or decided by a computer program rather than a person",
+          "zh": "\"按花拉子米的办法算\"（al-Khwarizmi，九世纪波斯数学家，代数学之父；其名拉丁化为algoritmi），技术语境核心义为算法驱动的",
+          "ctx": "作者把它放在 momentum trading 前面，指的是\"机器按规则自动追势头\"。这一笔是给\"quaint\"做背景的：在一个机器按毫秒下单的时代，一个人的耐心确实显得老派",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "momentum",
+          "ipa": "/məˈmentəm/",
+          "pos": "n.",
+          "en": "momentum (n.) means the force that keeps something moving or developing",
+          "zh": "\"动的势头\"（拉丁语movimentum，movere 移动；同族move、 motion、moment、promote），市场语境核心义为势头、惯性",
+          "ctx": "momentum trading——这是把\"追涨\"做成了行业。物理学词汇进了金融市场，本身就说明一件事：大家不再问\"这东西值多少\"，只问\"它还在往上走吗\"",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "speculator",
+          "ipa": "/ˈspekjuleɪtə/",
+          "pos": "n.",
+          "en": "a speculator (n.) is a person who buys things hoping to sell them at a higher price, accepting a high risk",
+          "zh": "\"站在瞭望塔上往下看的人\"（拉丁语specula 瞭望塔，specere 看；同族 spectacle、spectator、inspect、suspect），市场语境核心义为投机者",
+          "ctx": "这个词的词根就是\"站在高处猜\"。作者用它，跟第4 段的business 形成对照：猜的人看远处，看的人下地看庄稼。同一个\"看\"，一个在塔上，一个在田里",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "quick fix",
+          "ipa": "/kwɪk fɪks/",
+          "pos": "名词短语",
+          "en": "a quick fix is a fast solution to a problem that usually does not last",
+          "zh": "\"快速的一剂\"（fix 在旧俚语里指\"一针、一剂毒品\"），口语核心义为快解、速效药",
+          "ctx": "speculators looking for a quick fix——作者没有骂人。quick fix 是中性偏贬的口语，说的是一种人人都有的期待：给我一个能马上见效的东西。全文最后一句\"它没那么复杂\"，就是给这批人的答案——不是复杂，是慢",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "as valid as ever",
+          "ipa": "/æz ˈvælɪd æz ˈevə/",
+          "pos": "短语",
+          "en": "as ... as ever means still just as much as before",
+          "zh": "\"跟从前一样\"（as...as ever 比较结构），时间语境核心义为一如既往地有效",
+          "ctx": "",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "not much more than",
+          "ipa": "/nɒt mʌtʃ mɔː ðæn/",
+          "pos": "短语",
+          "en": "not much more than that means it is almost as simple as what has just been said",
+          "zh": "\"比那多不了多少\"（not much 不多+ more than 超过），收束语境核心义为差不多就这样、也就这么点",
+          "ctx": "It's not much more complicated than that——全篇最后一句，作者用一个\"减法\"收尾。整篇文章讲了七段，最后告诉你：删掉那些花活儿，剩下的就这么几行。这个句式本身就是在演示\"简单\"",
+          "ex1": "",
+          "ex2": ""
+        }
+      ]
+    }
+  ],
+  "proper": [
+    {
+      "name": "Warren Buffett",
+      "def": "简要介绍：1930 年8 月30 日生于美国内布拉斯加州奥马哈，父亲是股票经纪人、后来做过国会议员。11 岁买入人生第一只股票（Cities Service 优先股，三股），十几岁送报纸、报税，哥伦比亚大学师从本杰明·格雷厄姆。1956 年在奥马哈成立合伙基金，1965 年取得伯克希尔·哈撒韦控制权，此后六十年把一家濒临关厂的纺织公司变成万亿美元级的控股集团。他至今住在1958 年买的那栋房子里（当年价格31,500 美元），早餐常年在麦当劳解决，可乐一天五罐。<br>本文中的意思：全文的绝对主角，但作者写他的方式很特别——没写传奇，只写\"一个人七十年做同一件事\"。文章开头三句讲的是慈善家、元老、谈税的人，最后一句But 才把他按回\"投资者\"这个身份。这个身份，才是作者要你记住的那一个。"
+    },
+    {
+      "name": "Berkshire Hathaway",
+      "def": "简要介绍：原是一家新英格兰的纺织公司，巴菲特1965 年取得控制权，1985 年彻底关闭纺织业务——他后来把这笔收购称为\"我这辈子最糟糕的一次投资\"。今天它是一家控股集团：全资拥有Geico 保险、BNSF 铁路、See's Candies 等数十家企业，并持有苹果、美国银行等大额股票。总部在奥马哈，整层楼只有二十几个人，没有法务部、没有投资者关系部，也从不给华尔街做业绩指引。A 类股从未拆股，一股价格以数十万美元计。<br>本文中的意思：他是\"等得起\"的物质基础。第6 段的逻辑全靠它：这家公司有持续现金流、股东不能随时赎回、没有人能逼他交季度成绩。作者写Berkshire，其实是在给\"耐心\"找一个不靠人品的解释。"
+    },
+    {
+      "name": "Charlie Munger",
+      "def": "简要介绍：1924 年生，巴菲特一生的搭档，伯克希尔副董事长，2023 年11 月28 日去世，差一个月满一百岁。律师出身，也是巴菲特最重要的\"纠正者\"——正是他说服巴菲特放弃格雷厄姆式\"捡烟蒂\"，转向\"用合理价格买好生意\"。那句被反复引用的话出自他：\"以合理的价格买入一家伟大的公司，远胜过以便宜的价格买入一家普通的公司。\"<br>本文中的意思：文中只有一句his partner, Charlie Munger，但他其实是第3 段那四条标准的共同作者。没有他，巴菲特大概会一辈子买便宜货。作者把他写进来，是在提示：这套方法不是一个人的天才，是两个人的争论。"
+    },
+    {
+      "name": "Geico",
+      "def": "简要介绍：Government Employees Insurance Company，1936 年由利奥与莉莲·古德温夫妇创立，最初只卖给政府雇员——因为这群人事故率低。商业模式很单纯：不设代理人，直接寄信、打电话卖保险，省下的佣金让给客户。1951 年，21 岁的巴菲特在哥伦比亚大学读书，周六坐火车去华盛顿，找到公司总部，门锁着，他一直敲，最后值班的副总裁洛里默·戴维森出来，跟他聊了几个小时保险。1996 年，伯克希尔以约23 亿美元买下Geico 剩余股份，全资拥有。<br>本文中的意思：括号里那半句most notably, the insurance company Geico，是全段最值钱的一处轻描淡写。保险生意的秘密在于\"保费先收、理赔后付\"——中间那笔钱在账上，是别人的，而且没人催。这笔钱叫float（浮存金），是巴菲特真正的子弹库。21 岁敲开的那扇门，他65 岁买下了整栋楼。"
+    },
+    {
+      "name": "Omaha",
+      "def": "简要介绍：美国内布拉斯加州最大城市，人口约四十八万，位于密苏里河西岸，是农业与铁路枢纽，也是美国中部典型的\"不大不小的城市\"。巴菲特1956 年在这里的卧室里开始管别人的钱，至今没有把总部搬去纽约。<br>本文中的意思：一个地理上的反讽。全世界最会做投资的人，一辈子不住在华尔街，住在一个连早高峰都没有的城市。作者没点这一层，但\"离得远\"本身就是他能不被噪音干扰的一部分原因。"
+    },
+    {
+      "name": "shareholder letter",
+      "def": "简要介绍：巴菲特自1965 年起每年亲自写一封致伯克希尔股东的信，随年报发布，几十年没有中断。信里讲当年得失、讲错误、讲他对商业的判断，语言极口语，大量用比喻。它被投资界当成必读文本，也被收进过商学院案例。<br>本文中的意思：文章引用的那四条标准（能看懂、有好前景、人正派、价格合适）就出自这里。作者写As he put it in one of his many letters，是在交代出处——这套方法不是记者总结的，是他自己白纸黑字写了半辈子。"
+    },
+    {
+      "name": "S&P 500",
+      "def": "简要介绍：1957 年推出，覆盖美国约500 家大型上市公司，按市值加权，是全球被引用最多的股市基准。它不选股，只按规则把市场平均买下来。<br>本文中的意思：第7 段\"买指数基金\"那句话的默认宾语，也是那场十年赌局的裁判尺。理解它是什么（一个按规则自动持有的篮子），才能理解巴菲特的建议为什么这么朴素：他劝大多数人放弃选股，买的就是这个篮子。"
+    },
+    {
+      "name": "index fund",
+      "def": "简要介绍：不选股、只按指数成分复制持有的基金，费率极低。1975 年先锋集团（Vanguard）创始人约翰·博格推出第一只面向散户的指数基金（First IndexInvestment Trust，跟踪标普500），当时被同行嘲笑为\"博格的蠢事\"。今天全球被动型基金规模已超过主动型。<br>本文中的意思：文章结尾的落点。这个建议的分量在于说话的人：全世界最会选股的人，用一辈子证明选股能赢，最后劝你别选。这不是谦虚，是他算过概率之后的结论。"
+    },
+    {
+      "name": "Vanguard / John Bogle",
+      "def": "简要介绍：约翰·博格1974 年创立先锋集团，1976 年推出第一只面向散户的指数基金。他的核心主张是一句近乎挑衅的话：扣除费用之后，投资者作为一个整体，只能拿到市场的平均回报——所以别为\"超过平均\"付钱。<br>本文中的意思：文章没提他，但\"just buy index funds\"这句话背后的整套逻辑是他的。补这一层，是为了让听众明白：巴菲特的建议不是一句客套，它背后有一整个已经被验证过的行业。"
+    },
+    {
+      "name": "GameStop",
+      "def": "简要介绍：美国一家经营电子游戏零售的连锁店，随着游戏转向线上销售，业绩长期下滑，成为华尔街做空机构的热门目标。2021 年1 月，社交平台上的散户集体买入，股价在几周内从约20 美元冲到盘中最高近483 美元，做空机构损失惨重，券商一度限制交易。这件事成了\"meme stock\"（网红股）一词的起点。<br>本文中的意思：第7 段meme stocks 的具体所指。这个词只讲事实就够了，不评价、不引申——它说明的是\"买股票的理由可以跟公司完全无关\"这件事，而不是鼓励任何人参与。"
+    },
+    {
+      "name": "the internet bubble",
+      "def": "简要介绍：指1990 年代末至2000 年初美国科技股的狂热。当时的主流逻辑是\"先占地盘，盈利以后再说\"，用户增长快、亏损大反而说明投得狠。纳斯达克指数2000 年3 月冲到5048 点，2002 年10 月跌至1114 点，两年半跌掉约78%。许多公司靠融资续命：卖宠物用品的Pets.com 于2000 年2 月上市，同年11 月清盘，前后约九个月。<br>本文中的意思：作者括号里举的第一个例子，用来把\"长得快但烧钱\"这个抽象判断落到实处。它证明的不是\"泡沫很可怕\"，而是\"增长可以靠钱买出来\"——补贴一块钱来一个用户，那叫出血，不叫本事。"
+    },
+    {
+      "name": "Buffett Rule",
+      "def": "简要介绍：2011 年8 月，巴菲特在《大西洋月刊》发表专栏《Stop Coddling theSuper-Rich》，文中写：他去年的联邦税负约占应税收入的17.4%，而他办公室另外二十个人的平均税负是36%。他主张对年收入超过一百万美元的人设一个最低税率。奥巴马政府随后把这主张命名为\"巴菲特规则\"，2012 年在参议院表决，未获通过。"
+    },
+    {
+      "name": "See's Candies",
+      "def": "简要介绍：1921 年创立于洛杉矶的盒装巧克力品牌。1972 年，伯克希尔以2500 万美元买下它，当时它的税前利润约400 万美元——价格是税前利润的六倍多，按格雷厄姆的标准一点都不便宜。芒格力主这笔交易。此后五十多年，它累计产生的税前利润超过20 亿美元。<br>本文中的意思：第3 段sensible price 的最佳注脚。巴菲特早年专买\"股价低于清算价值\"的烂公司（他自称捡烟蒂），是这笔收购让他转向\"用合理的价格买好生意\"。一字之差（cheap → sensible），是他这辈子最大的一次转身。"
+    },
+    {
+      "name": "Benjamin Graham",
+      "def": "简要介绍：1894 年生于伦敦，成长于纽约，华尔街分析师、哥伦比亚大学教授，被誉为\"价值投资之父\"。1934 年与戴维·多德合著《证券分析》，1949 年出版《聪明的投资者》。巴菲特19 岁读到《聪明的投资者》，随后进入哥伦比亚大学成为他的学生，并在他公司工作过两年。巴菲特说过，这本书是\"有史以来最好的投资书\"。<br>本文中的意思：文章没提他，但第3 段那四条标准和\"合理价格\"的整个框架都来自他。补他一层，是为了说明巴菲特不是从天上掉下来的方法，他有一个老师，而老师的方法他后来还改了一半。"
+    },
+    {
+      "name": "Mr. Market",
+      "def": "简要介绍：格雷厄姆在《聪明的投资者》第8 章提出的寓言：假设你有一位合伙人叫\"市场先生\"，他每天准时来给你报一个价，愿意按这个价跟你买卖。他情绪极不稳定——有时兴高采烈报个高得离谱的价，有时沮丧到愿意贱卖。你可以跟他交易，也可以完全不理他。他没有别的用处，只负责报价。"
+    },
+    {
+      "name": "margin of safety",
+      "def": "简要介绍：格雷厄姆价值投资体系的核心概念：只在价格明显低于你估算的价值时才买，中间那段差额就是\"安全边际\"，用来吸收你算错的部分。巴菲特自称这四个字是投资中最重要的三个词。<br>本文中的意思：第3 段at a very attractive price 的理论依据。注意它跟\"便宜\"不同：安全边际是\"相对于价值而言便宜\"，而不是\"价格数字小\"。"
+    },
+    {
+      "name": "circle of competence",
+      "def": "简要介绍：巴菲特1996 年致股东信里的说法：投资者不需要什么都懂，只需要清楚自己懂哪一块，然后待在里面。他原话的意思大概是——圈有多大不重要，圈的边界在哪儿才重要。<br>本文中的意思：第3 段that we can understand 这一条的实际含义。这一条最容易被听众忽略（听起来像废话），但它是最硬的一条：它决定你能不能判断\"这生意十年后会怎样\"。"
+    },
+    {
+      "name": "Protégé Partners",
+      "def": "简要介绍：纽约一家投资于小型对冲基金母基金（fund of funds）的公司。2007 年，其创始人特德·塞德斯与巴菲特公开立下十年赌约：他挑选五只母基金，赌它们在十年内的收益能超过标普500 指数基金；赌注一百万。期限2008 年至2017 年。结果标普500 指数基金累计约125.8%，五只母基金平均约36%，且那十年还是牛市。巴菲特赢了，赌金捐给慈善机构。<br>本文中的意思：第7 段\"just buy index funds\"的实证支撑。这个赌局最有意思的地方在于：对手不是笨蛋，是对冲基金的专业挑选者；而那十年不是熊市。牛市、专业选手、十年时间，三个条件都占，还是输了将近九十个百分点。"
+    },
+    {
+      "name": "float",
+      "def": "简要介绍：保险业的商业结构决定的资金：保费先收进来，理赔往往几年后才付出去，中间这段时间，这笔钱留在保险公司账上，可以用来投资。它不属于公司，属于未来的索赔人，但公司在赔付之前可以自由支配。伯克希尔的浮存金规模以千亿美元计，且多年来的承保本身还能盈利——相当于有人付钱让你用他的钱。<br>本文中的意思：第6 段那句括号的全部含义。作者没有解释float，只写了Geico 的名字；但不补这一层，听众就无法理解\"他为什么等得起\"。这是全文唯一必须补的实质背景。"
+    },
+    {
+      "name": "13F filing",
+      "def": "简要介绍：美国证监会1975 年设立的披露制度：管理资产超过1 亿美元的机构投资者，必须在每个季度结束后45 天内公开其美股持仓（股票名称、数量、市值）。这份表格公开可查，财经媒体每季度都会逐条比对。<br>本文中的意思：第2 段\"他一买就涨\"的机制解释。别人不需要理解他的判断，只要看到13F 上出现他的名字，跟着买就行——他的买入行为本身成了信号。这不是他的本事，是他的名气。巴菲特用70年赚到1600亿美元：普通人能复制他的投资方法吗？"
+    }
+  ],
+  "sources_note": "依据《大西洋月刊》2026-12-05 报道。",
+  "practice": {
+    "intro": "",
+    "items": [],
+    "critical_en": "",
+    "critical_zh": "",
+    "answer": "",
+    "exercise_verbatim": "巴菲特用70年赚到1600亿美元：普通人能复制他的投资方法吗？请将以下中文句子翻译为英文（参考答案见后）<br><br>1. 七十年下来，他攒出了股市历史上最漂亮的成绩单之一；而他靠的，是把几条看着简单、其实极深的投资原则，一点点滚成了巨大的成功。2. 巴菲特之所以成功，很大程度上是因为他选股的路子跟今天这个疯狂投机、交易从不停歇的时代格格不入，还因为他的性情让他在市场涨跌所能勾起的恐惧与亢奋面前，几乎刀枪不入。3. 他没说目标是买一只“出色的股票”，他说的是买一家“出色的企业”。这看起来像是个很小的差别。其实不是。4. 巴菲特琢磨要不要买一家公司的股票时，他是把它当成“要把这家公司整个买下来”来想的。5. 他死死盯住一件事：这家公司每年能给股东带来多少现金——而不是盯着报表上的利润，也不是盯着它长得有多快。6. 这些规则再简单，我们谁也不是巴菲特——所以他才会一再建议，大多数人干脆就买指数基金。",
+    "answer_verbatim": "参考答案<br><br>1. Over the course of 70 years, he compiled one of the greatest track records in stock-market history, and did so by parlaying seemingly simple, but actually profound, investing principles into enormous success. 2. Buffett succeeded largely because he had an approach to picking stocks that was radically out of step with today's age of frenetic speculation and nonstop trading, and a temperament that allowed him to remain relatively impervious to the fear and euphoria that the market's swings can induce. 3. He did not say the goal was to buy an “outstanding stock,” but rather to buy an “outstanding business.” That may seem like a minor difference. It's not. 4. When Buffett was trying to figure out whether to buy a company's stock, he thought about it as if he were going to buy the company outright. 5. He focused relentlessly on how much cash a company was going to generate for its shareholders every year, rather than on things such as reported earnings and how fast a company was growing. 6. For all the simplicity of these rules, none of us is Warren Buffett, which is why he regularly recommended that most people should just buy index funds."
   },
-  {
-   "en_html": "Buffett succeeded largely because he had an approach to picking stocks that was radically out of step with today’s age of frenetic speculation and nonstop trading, and a temperament that allowed him to remain relatively impervious to the fear and euphoria that the market’s swings can induce. As he put it in one of his many letters to Berkshire shareholders, he and his partner, Charlie Munger, looked to invest in businesses “(a) that we can understand; (b) with favorable long-term prospects; (c) operated by honest and competent people; and (d) available at a very attractive price.” The ultimate goal of investing, as he saw it, was to buy “an outstanding business at a sensible price.”",
-   "zh": "",
-   "notes": []
+  "mindmap": {
+    "aria": "",
+    "alt": "",
+    "svg": "",
+    "img": ""
   },
-  {
-   "en_html": "Well, duh, you might say. That’s like saying if you want to be healthy, you should eat your vegetables and go to the gym. But Buffett’s language here is important. He did not say the goal was to buy an “outstanding stock,” but rather to buy an “outstanding business.” That may seem like a minor difference. It’s not. When Buffett was trying to figure out whether to buy a company’s stock, he thought about it as if he were going to buy the company outright. So he wasn’t interested in what the stock chart looked like, or the target price that Wall Street analysts had put on the stock, or whether the stock was popular with investors. Instead, he looked at how the company’s business would perform going forward.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "The way Buffett valued businesses was also key. He focused relentlessly on how much cash a company was going to generate for its shareholders every year, rather than on things such as reported earnings and how fast a company was growing. Again, that seems obvious. But investors often fall for companies that are growing fast, but are also consuming more cash than they’re generating with little prospect of that changing in the future. (Think: the internet bubble or many AI companies today.) Buffett wanted to invest in companies that were growing steadily and doing so profitably. He never succumbed to the cult of growth for growth’s sake.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "For similar reasons, Buffett also resisted the cult of the celebrity CEO. He cared about management, but he was skeptical of the idea that superhero chief executives were the key to great businesses. As he once put it, “With few exceptions, when a management with a reputation for brilliance tackles a business with a reputation for poor fundamental economics, it is the reputation of the business that remains intact.” He wanted CEOs who were concerned with the bottom line, not with utopian fantasies or imperial ambitions.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "That speaks to the final ingredient of Buffett’s success, which was that he had a near-infinite time horizon. This was partly thanks to that unflappable temperament, but also because he controlled Berkshire, which included various businesses that generated lots of investable cash (including, most notably, the insurance company Geico). So Berkshire’s steady cash flows insulated Buffett, unlike most mutual-fund managers, from the risk of panicked clients. Buffett described the stock market as a vehicle for moving money from active investors to patient ones, and his career was a testament to that fact: No one was more patient than he was, and no one was more successful.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "For all the simplicity of these rules, none of us is Warren Buffett, which is why he regularly recommended that most people should just buy index funds. And his approach may seem quaint in an age of sports betting, meme stocks, and crypto, when even the stock market seems dominated by algorithmic momentum trading and speculators looking for a quick fix. But Buffett’s core principles are as valid as ever. Buy outstanding businesses at sensible prices and be patient. It’s not much more complicated than that.",
-   "zh": "",
-   "notes": []
-  }
- ],
- "proper": [],
- "sources_note": "依据《大西洋月刊》2026-12-05 报道。",
- "practice": {},
- "mindmap": {
-  "aria": "",
-  "alt": "",
-  "svg": "",
-  "img": ""
- }
+  "audio": true
 }
