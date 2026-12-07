@@ -1,71 +1,678 @@
 {
- "date": "2026-12-06",
- "title_tag": "The Day Jensen Huang's Master of the Universe Image Crumbled on Capitol Hill —— 英国《华尔街日报》外刊讲解第1250天",
- "h1": "The Day Jensen Huang's Master of the Universe Image Crumbled on Capitol Hill",
- "source_label": "华尔街日报",
- "category": "英国《华尔街日报》外刊讲解 第1250天",
- "read_minutes": 12,
- "nav_hint": "3小时国会拷问！黄仁勋‘人设崩塌’，两党罕见联手围攻",
- "audio": false,
- "headline": {
-  "en_html": "",
-  "zh": "",
-  "notes": []
- },
- "paragraphs": [
-  {
-   "en_html": "Jensen Huang built an image as a singular leader who holds so much knowledge in his head that only he can run Nvidia. He personally reviews compensation for all 42,000 employees. He expects everyone at the company to email him weekly updates on their work. And, with engineering chops and encyclopedic knowledge of cutting-edge chips, he runs a flat organization with broad visibility into its dealings.",
-   "zh": "",
-   "notes": []
+  "date": "2026-12-06",
+  "title_tag": "The Day Jensen Huang's Master of the Universe Image Crumbled on Capitol Hill —— 英国《华尔街日报》外刊讲解第1250天",
+  "h1": "The Day Jensen Huang's Master of the Universe Image Crumbled on Capitol Hill",
+  "source_label": "华尔街日报",
+  "category": "英国《华尔街日报》外刊讲解 第1250天",
+  "read_minutes": 12,
+  "nav_hint": "亲自管4.2万人薪酬、60名高管，却在国会频频说“不知道”：老黄人设崩了",
+  "headline": {
+    "en_html": "<span>The Day Jensen Huang's <mark class=\"voc\">Master of the Universe</mark> Image <mark class=\"voc\">Crumbled</mark> on <mark class=\"voc\">Capitol Hill</mark></span><span class=\"headline-sub\">1.Jensen Huang built an image as a singular leader who holds so much knowledge in his head that only he can run Nvidia. He personally reviews compensation for all 42,000 employees. He expects everyone at the company to email him weekly updates on their work. And, with engineering chops and encyclopedic knowledge of cutting-edge chips, he runs a flat organization with broad visibility into its dealings.</span>",
+    "zh": "亲自管4.2万人薪酬、60名高管，却在国会频频说“不知道”：老黄人设崩了英文释义：Very unusual, remarkable, or different from anyone or anything else.中文释义：独特的；非凡的；不同寻常的；单数的。文中意：形容黄仁勋是一位具有非凡能力、似乎无人能够取代的领导者。例句一：Her singular ability to understand people's emotions made her an exceptionalwriter. 她理解他人情感的独特能力使她成为一位杰出的作家。例句二：The architect had a singular vision of what a modern city should look like. 这位建筑师对于现代城市应该是什么样子有着独特的构想。英文释义：Money and other benefits that someone receives for their work, or money中文释义：薪酬；报酬；补偿；赔偿金。文中意：指英伟达员工获得的工资、奖金、股票奖励及其他形式的薪酬待遇。例句一：Many employees are willing to accept lower compensation in exchange forgreater flexibility. 许多员工愿意接受较低的薪酬，以换取更大的工作灵活性。例句二：The passengers received compensation for the cancellation of their flight. 乘客们因航班取消而获得了赔偿。",
+    "notes": [
+      {
+        "w": "master of the universe",
+        "ipa": "/ˈmɑːstə əv ðə ˈjuːnɪvɜːs/",
+        "pos": "phr.",
+        "en": "A person who has enormous power, influence, and control, especially in business or finance.",
+        "zh": "拥有巨大权力和影响力的人；商业巨头；掌控一切的人。",
+        "ctx": "指黄仁勋长期以来塑造的无所不知、掌控全局的商业领袖形象，带有讽刺意味。",
+        "ex1": "After years of success on Wall Street, he began to see himself as a master of the universe. 在华尔街取得多年成功之后，他开始认为自己是一个能够掌控一切的人。",
+        "ex2": "The financial crisis reminded the masters of the universe that their power was not unlimited. 金融危机提醒那些叱咤风云的金融巨头，他们的权力并非没有边界。"
+      },
+      {
+        "w": "crumble",
+        "ipa": "/ˈkrʌmbl/",
+        "pos": "v.",
+        "en": "To break into small pieces or gradually lose strength, power, or stability.",
+        "zh": "破碎；崩塌；瓦解；逐渐衰败。",
+        "ctx": "指黄仁勋长期建立的商业领袖形象在国会质询中遭受严重冲击。",
+        "ex1": "Years of carefully built trust began to crumble after a single lie. 一个谎言让多年精心建立的信任开始瓦解。",
+        "ex2": "Her confidence began to crumble as she faced one failure after another. 随着一次又一次的失败，她的信心开始崩塌。"
+      },
+      {
+        "w": "Capitol Hill",
+        "ipa": "/ˌkæpɪtl ˈhɪl/",
+        "pos": "n.",
+        "en": "The area in Washington, D.C., where the United States Congress meets, often used to refer to Congress itself.",
+        "zh": "国会山；美国国会（借代）。",
+        "ctx": "指黄仁勋接受美国国会议员质询的政治场所，也象征美国国会的立法与监督权力。",
+        "ex1": "The proposed law has sparked heated debate on Capitol Hill. 这项拟议中的法律在美国国会引发了激烈争论。",
+        "ex2": "Several technology executives were invited to Capitol Hill to answer questions about data privacy. 多位科技公司高管受邀前往国会山，就数据隐私问题回答质询。"
+      }
+    ]
   },
-  {
-   "en_html": "On Thursday, that image crumbled during three hours of searing questioning by lawmakers. During a rare bipartisan display of aggression toward the leader of a private-sector company, one senator after another expressed flat disbelief that he couldn’ t answer their questions. Republicans and Democrats called Huang dishonest and said their scrutiny of his company is just beginning. Huang tried to convince lawmakers that he had little knowledge of the many issues they probed, including how Nvidia’s chips illegally ended up in China and even the status of his own security clearance.",
-   "zh": "",
-   "notes": []
+  "paragraphs": [
+    {
+      "en_html": "Jensen Huang built an image as a <mark class=\"voc\">singular</mark> leader who holds so much knowledge in his head that only he can run Nvidia. He personally reviews <mark class=\"voc\">compensation</mark> for all 42,000 employees. He expects everyone at the company to email him <mark class=\"voc\">weekly updates</mark> on their work. And, with <mark class=\"voc\">engineering chops</mark> and <mark class=\"voc\">encyclopedic</mark> knowledge of <mark class=\"voc\">cutting-edge</mark> chips, he runs a <mark class=\"voc\">flat organization</mark> with broad visibility into its dealings.",
+      "zh": "黄仁勋将自己塑造成一位独一无二的领导者，他脑中掌握着如此丰富的知识，以至于似乎只有他才能管理英伟达。他亲自审核公司全部42000名员工的薪酬。他要求公司的每一位员工每周都通过电子邮件向他汇报工作进展。此外，凭借出色的工程技术能力以及对尖端芯片近乎百科全书般的了解，他管理着一家采用扁平化组织架构的公司，并能够广泛掌握公司的各项业务活动。",
+      "notes": [
+        {
+          "w": "singular",
+          "ipa": "/ˈsɪŋɡjələ(r)/",
+          "pos": "adj.",
+          "en": "Very unusual, remarkable, or different from anyone or anything else.",
+          "zh": "独特的；非凡的；不同寻常的；单数的。",
+          "ctx": "形容黄仁勋是一位具有非凡能力、似乎无人能够取代的领导者。",
+          "ex1": "Her singular ability to understand people's emotions made her an exceptional writer. 她理解他人情感的独特能力使她成为一位杰出的作家。",
+          "ex2": "The architect had a singular vision of what a modern city should look like. 这位建筑师对于现代城市应该是什么样子有着独特的构想。"
+        },
+        {
+          "w": "compensation",
+          "ipa": "/ˌkɒmpenˈseɪʃn/",
+          "pos": "n.",
+          "en": "Money and other benefits that someone receives for their work, or money paid for loss or damage.",
+          "zh": "薪酬；报酬；补偿；赔偿金。",
+          "ctx": "指英伟达员工获得的工资、奖金、股票奖励及其他形式的薪酬待遇。",
+          "ex1": "Many employees are willing to accept lower compensation in exchange for greater flexibility. 许多员工愿意接受较低的薪酬，以换取更大的工作灵活性。",
+          "ex2": "The passengers received compensation for the cancellation of their flight. 乘客们因航班取消而获得了赔偿。"
+        },
+        {
+          "w": "weekly update",
+          "ipa": "/ˈwiːkli ˈʌpdeɪt/",
+          "pos": "phr.",
+          "en": "A report provided every week containing the latest information about a situation or activity.",
+          "zh": "每周进展汇报；每周最新情况通报。",
+          "ctx": "指英伟达员工每周通过电子邮件向黄仁勋汇报自己的工作进展。",
+          "ex1": "The project manager sends a weekly update to keep investors informed of the team's progress. 项目经理每周发送一份进展报告，让投资者了解团队的工作进度。",
+          "ex2": "Instead of holding long meetings, the company asks employees to provide weekly updates. 这家公司不再召开冗长的会议，而是要求员工每周提交工作进展报告。"
+        },
+        {
+          "w": "engineering chops",
+          "ipa": "/ˌendʒɪˈnɪərɪŋ tʃɒps/",
+          "pos": "phr.",
+          "en": "Strong practical skills and abilities in engineering.",
+          "zh": "出色的工程技术能力；扎实的工程技术功底。",
+          "ctx": "指黄仁勋在工程技术领域具备的专业知识和实际技术能力。chops在此为非正式表达，表示某方面的技能或本领。",
+          "ex1": "The founder's engineering chops helped the small company compete with established technology giants. 创始人出色的工程技术能力帮助这家小公司与老牌科技巨头展开竞争。",
+          "ex2": "She demonstrated her engineering chops by solving a problem that had troubled the team for months. 她解决了一个困扰团队数月的问题，展现了自己扎实的工程技术功底。"
+        },
+        {
+          "w": "encyclopedic",
+          "ipa": "/ɪnˌsaɪkləˈpiːdɪk/",
+          "pos": "adj.",
+          "en": "Containing or showing an extremely wide range of detailed knowledge.",
+          "zh": "百科全书般的；知识渊博的；包罗万象的。",
+          "ctx": "形容黄仁勋对尖端芯片拥有极其广泛而深入的专业知识。",
+          "ex1": "The professor has an encyclopedic knowledge of European history. 这位教授对欧洲历史拥有百科全书般的知识。",
+          "ex2": "His encyclopedic knowledge of cinema makes every conversation with him fascinating. 他对电影的渊博知识使得每一次与他的交谈都十分有趣。"
+        },
+        {
+          "w": "cutting-edge",
+          "ipa": "/ˌkʌtɪŋ ˈedʒ/",
+          "pos": "adj.",
+          "en": "Using or involving the most advanced and recently developed technology, ideas, or methods.",
+          "zh": "尖端的；最先进的；处于前沿的。",
+          "ctx": "指英伟达研发和生产的处于行业技术前沿的芯片。",
+          "ex1": "The hospital uses cutting-edge technology to detect diseases at an early stage. 这家医院利用尖端技术在早期发现疾病。",
+          "ex2": "Today's cutting-edge inventions may become ordinary household products in ten years. 今天的尖端发明可能在十年后成为普通的家用产品。"
+        },
+        {
+          "w": "flat organization",
+          "ipa": "/flæt ˌɔːɡənaɪˈzeɪʃn/",
+          "pos": "phr.",
+          "en": "An organization with few levels of management between senior leaders and ordinary employees.",
+          "zh": "扁平化组织；管理层级较少的组织架构。",
+          "ctx": "指英伟达采用管理层级较少的组织架构，使黄仁勋能够更加直接地了解公司内部的工作情况。",
+          "ex1": "A flat organization allows employees to communicate directly with senior leaders. 扁平化组织使员工能够直接与高级管理人员沟通。",
+          "ex2": "Although a flat organization can speed up decision-making, it may also place greater pressure on senior managers. 尽管扁平化组织能够加快决策速度，但它也可能给高级管理人员带来更大的压力。"
+        }
+      ]
+    },
+    {
+      "en_html": "On Thursday, that image crumbled during three hours of <mark class=\"voc\">searing</mark> questioning by lawmakers. During a rare <mark class=\"voc\">bipartisan</mark> display of <mark class=\"voc\">aggression</mark> toward the leader of a <mark class=\"voc\">private-sector</mark> company, one senator after another expressed <mark class=\"voc\">flat disbelief</mark> that he couldn’t answer their questions. Republicans and Democrats called Huang dishonest and said their scrutiny of his company is just beginning. Huang tried to convince lawmakers that he had little knowledge of the many issues they <mark class=\"voc\">probed</mark>, including how Nvidia’s chips illegally ended up in China and even the status of his own <mark class=\"voc\">security clearance</mark>.",
+      "zh": "周四，在国会议员长达三个小时的尖锐质询中，这一形象轰然崩塌。在一次罕见的两党共同向私营企业领导人发难的场面中，参议员们接连表示，他们完全无法相信黄仁勋竟然无法回答他们的问题。共和党和民主党议员都指责黄仁勋不诚实，并表示对其公司的审查才刚刚开始。黄仁勋试图让议员们相信，他对他们深入调查的许多问题知之甚少，包括英伟达的芯片是如何非法流入中国的，甚至包括他本人的安全许可状态。",
+      "notes": [
+        {
+          "w": "searing",
+          "ipa": "/ˈsɪərɪŋ/",
+          "pos": "adj.",
+          "en": "Extremely intense, severe, or critical, often causing emotional pain or discomfort.",
+          "zh": "灼热的；极其强烈的；尖锐的；严厉的。",
+          "ctx": "形容国会议员对黄仁勋展开的极其尖锐、严厉且充满压迫感的质询。",
+          "ex1": "The documentary offers a searing criticism of the country's education system. 这部纪录片对该国的教育体系提出了尖锐的批评。",
+          "ex2": "The minister faced searing questions from journalists after the government's failure to respond to the crisis. 在政府未能妥善应对危机之后，这位部长面临记者们的尖锐质问。"
+        },
+        {
+          "w": "bipartisan",
+          "ipa": "/ˌbaɪpɑːtɪˈzæn/",
+          "pos": "adj.",
+          "en": "Involving or supported by two political parties, especially parties that usually oppose each other.",
+          "zh": "两党的；由两党共同参与或支持的；跨党派的。",
+          "ctx": "指美国共和党和民主党在此次质询中罕见地表现出一致的强硬态度。",
+          "ex1": "The proposal received bipartisan support despite deep political divisions. 尽管存在严重的政治分歧，这项提案仍然获得了两党的共同支持。",
+          "ex2": "Protecting children's online privacy has become an issue of bipartisan concern. 保护儿童的网络隐私已经成为两党共同关注的问题。"
+        },
+        {
+          "w": "aggression",
+          "ipa": "/əˈɡreʃn/",
+          "pos": "n.",
+          "en": "Angry, hostile, or forceful behavior intended to attack, threaten, or confront someone.",
+          "zh": "攻击性；敌对行为；挑衅；侵略。",
+          "ctx": "指国会议员在质询过程中表现出的咄咄逼人和强硬态度，并非指实际的暴力行为。",
+          "ex1": "His inability to deal with criticism often resulted in unnecessary aggression. 他无法妥善面对批评，因此经常表现出不必要的攻击性。",
+          "ex2": "A good negotiator knows how to respond to aggression without losing control of the conversation. 一位优秀的谈判者知道如何应对敌对态度，同时不失去对谈话的掌控。"
+        },
+        {
+          "w": "private-sector",
+          "ipa": "/ˌpraɪvət ˈsektə(r)/",
+          "pos": "adj.",
+          "en": "Relating to businesses and organizations that are owned and operated by private individuals or companies rather than the government.",
+          "zh": "私营部门的；民营企业的；非政府经营的。",
+          "ctx": "指英伟达是一家私营部门企业，而非政府直接经营的机构。",
+          "ex1": "Many university graduates prefer private-sector jobs because of the potential for higher salaries. 许多大学毕业生更倾向于选择私营部门的工作，因为这类工作可能提供更高的薪资。",
+          "ex2": "The government hopes to attract more private-sector investment in renewable energy. 政府希望吸引更多私营部门资金投资可再生能源。"
+        },
+        {
+          "w": "flat disbelief",
+          "ipa": "/flæt ˌdɪsbɪˈliːf/",
+          "pos": "phr.",
+          "en": "A complete and definite refusal or inability to believe that something is true.",
+          "zh": "完全不相信；彻底的怀疑；难以置信。",
+          "ctx": "指参议员们完全无法相信，一向以掌握公司各项细节著称的黄仁勋竟然无法回答他们的问题。",
+          "ex1": "The investors reacted with flat disbelief when the CEO claimed to know nothing about the missing funds. 当首席执行官声称对失踪资金一无所知时，投资者们表示完全无法相信。",
+          "ex2": "She stared at the letter in flat disbelief, unable to accept that twenty years of hard work had ended this way. 她难以置信地盯着那封信，无法接受二十年的辛勤付出竟然以这种方式结束。"
+        },
+        {
+          "w": "probe",
+          "ipa": "/prəʊb/",
+          "pos": "v.",
+          "en": "To investigate or examine something closely in order to discover hidden facts or information.",
+          "zh": "深入调查；探究；追查；探查。",
+          "ctx": "指国会议员试图通过质询深入调查英伟达芯片流向及其他相关问题。",
+          "ex1": "Investigators are probing the circumstances surrounding the sudden collapse of the bank. 调查人员正在深入调查这家银行突然倒闭的相关情况。",
+          "ex2": "The journalist spent several months probing the relationship between wealth and political influence. 这名记者花费数月时间深入探究财富与政治影响力之间的关系。"
+        },
+        {
+          "w": "security clearance",
+          "ipa": "/sɪˈkjʊərəti ˈklɪərəns/",
+          "pos": "phr.",
+          "en": "Official permission granted to a person to access classified information or enter restricted areas after a security assessment.",
+          "zh": "安全许可；涉密资格；接触机密信息的授权。",
+          "ctx": "指黄仁勋是否拥有经过相关安全审查后获准接触特定机密信息的正式资格。",
+          "ex1": "Employees working on sensitive government projects must obtain the appropriate security clearance. 参与政府敏感项目的员工必须获得相应的安全许可。",
+          "ex2": "The engineer was unable to access certain documents because she did not have the required security clearance. 由于没有获得所需的安全许可，这位工程师无法查阅某些文件。"
+        }
+      ]
+    },
+    {
+      "en_html": "His performance now hangs over the company as it tries to move forward, <mark class=\"voc\">touting</mark> new <mark class=\"voc\">compliance guardrails</mark> and a renewed focus on the risks that come with building a technology key to national security. A <mark class=\"voc\">disclosure</mark> from General Counsel Tim Teter’s closed-door <mark class=\"voc\">testimony</mark> Wednesday—that Alice Huang, Jensen Huang’s former <mark class=\"voc\">paramour</mark>, had sought a job at the company earlier this year—provided one of the day’s biggest moments. It suggested how probes already <mark class=\"voc\">under way</mark> could <mark class=\"voc\">snowball</mark> as new information <mark class=\"voc\">comes to light</mark>. Huang’s disclosure during his testimony that he had <mark class=\"voc\">relayed</mark> her request to staff—months after Nvidia had put her former employer on a blacklist over smuggling concerns—drew further scrutiny.",
+      "zh": "如今，黄仁勋在听证会上的表现给公司蒙上了一层阴影。英伟达正试图继续向前发展，积极宣传新的合规保障措施，并重新关注研发对国家安全至关重要的技术所带来的风险。周三，英伟达总法律顾问蒂姆·泰特在闭门作证时披露，黄仁勋的昔日情人爱丽丝·黄曾于今年早些时候寻求在英伟达任职，这成为当天最引人关注的事件之一。这表明，随着新信息不断浮出水面，已经展开的调查可能会像滚雪球一样不断扩大。黄仁勋在作证时透露，他曾将她的求职请求转达给公司员工，而当时距离英伟达因走私疑虑将她的前雇主列入黑名单已经过去数月。这一披露引发了进一步的审查。",
+      "notes": [
+        {
+          "w": "tout",
+          "ipa": "/taʊt/",
+          "pos": "v.",
+          "en": "To publicly praise or promote something in order to attract attention or gain support.",
+          "zh": "大力宣传；积极推介；吹捧；标榜。",
+          "ctx": "指英伟达积极宣传公司新推出的合规保障措施，以展示其应对监管风险的努力。",
+          "ex1": "The company has been touting its new electric vehicle as a breakthrough in sustainable transportation. 这家公司一直在大力宣传其新款电动汽车，称其是可持续交通领域的一项突破。",
+          "ex2": "Politicians often tout their achievements while paying little attention to their failures. 政治人物经常大力宣传自己的成就，却很少关注自己的失败。"
+        },
+        {
+          "w": "compliance guardrails",
+          "ipa": "/kəmˈplaɪəns ˈɡɑːdreɪlz/",
+          "pos": "phr.",
+          "en": "Rules, procedures, or protective measures designed to ensure that an organization follows laws and regulations.",
+          "zh": "合规保障措施；合规约束机制；防止违规的制度性防护措施。",
+          "ctx": "指英伟达为确保公司业务遵守相关法律法规、防止违规行为而建立的新保障机制。 guardrail原指道路上的防护栏，此处为比喻用法。",
+          "ex1": "Financial institutions need strong compliance guardrails to prevent employees from engaging in illegal activities. 金融机构需要健全的合规保障机制，以防止员工从事违法活动。",
+          "ex2": "As artificial intelligence becomes more powerful, companies must establish clear compliance guardrails to reduce potential risks. 随着人工智能变得越来越强大，企业必须建立明确的合规保障机制，以降低潜在风险。"
+        },
+        {
+          "w": "disclosure",
+          "ipa": "/dɪsˈkləʊʒə(r)/",
+          "pos": "n.",
+          "en": "The act of making previously secret or unknown information available to others.",
+          "zh": "披露；公开；揭露；被公开的信息。",
+          "ctx": "指英伟达总法律顾问以及黄仁勋在作证过程中披露的此前未公开的信息。",
+          "ex1": "The disclosure of the company's financial problems caused its share price to fall sharply. 公司财务问题的披露导致其股价大幅下跌。",
+          "ex2": "The unexpected disclosure raised serious questions about the organization's leadership. 这一出人意料的信息披露引发了人们对该组织领导层的严重质疑。"
+        },
+        {
+          "w": "testimony",
+          "ipa": "/ˈtestɪməni/",
+          "pos": "n.",
+          "en": "A formal statement made by someone in a court, hearing, or official investigation.",
+          "zh": "证词；证言；正式作证。",
+          "ctx": "指蒂姆·泰特和黄仁勋在国会相关调查和听证过程中提供的正式陈述。",
+          "ex1": "The witness's testimony contradicted the company's official explanation of the incident. 这名证人的证词与公司对该事件的官方解释相矛盾。",
+          "ex2": "During her testimony, the former employee described how senior managers had ignored repeated warnings. 在作证过程中，这名前员工描述了高级管理人员是如何无视一再出现的警告的。"
+        },
+        {
+          "w": "paramour",
+          "ipa": "/ˈpærəmʊə(r)/",
+          "pos": "n.",
+          "en": "A person with whom someone has a romantic or sexual relationship, especially a secret or illicit one.",
+          "zh": "情人；秘密情人；婚外情对象。",
+          "ctx": "指文章所称黄仁勋过去的情人爱丽丝·黄。该词较为正式，常用于文学作品或涉及私人关系的新闻报道中。",
+          "ex1": "The novel tells the story of a wealthy businessman whose secret relationship with his paramour threatens to destroy his marriage. 这部小说讲述了一位富商与秘密情人的关系可能摧毁其婚姻的故事。",
+          "ex2": "The discovery of several letters to his paramour revealed a hidden chapter of his life. 几封写给情人的信被发现后，他人生中不为人知的一段经历随之曝光。"
+        },
+        {
+          "w": "under way",
+          "ipa": "/ˌʌndə ˈweɪ/",
+          "pos": "phr.",
+          "en": "Having already started and currently in progress.",
+          "zh": "已经开始的；正在进行中的；已经展开的。",
+          "ctx": "指针对相关问题的调查已经启动，并且仍在进行之中。",
+          "ex1": "An independent investigation is under way to determine what caused the accident. 一项旨在查明事故原因的独立调查正在进行。",
+          "ex2": "Preparations for the international conference are already well under way. 国际会议的筹备工作已经全面展开。"
+        },
+        {
+          "w": "snowball",
+          "ipa": "/ˈsnəʊbɔːl/",
+          "pos": "v.",
+          "en": "To grow or increase rapidly in size, importance, or seriousness as more things are added.",
+          "zh": "像滚雪球一样迅速扩大；不断积累；迅速加剧。",
+          "ctx": "指随着更多信息被披露，原本已经展开的调查可能不断扩大，涉及更多问题和人员。",
+          "ex1": "What began as a minor disagreement quickly snowballed into a serious conflict between the two families. 最初的一点小分歧很快演变成两个家庭之间的严重冲突。",
+          "ex2": "If you keep ignoring small financial problems, they can snowball into overwhelming debt. 如果你一直忽视小的财务问题，它们可能会像滚雪球一样发展成难以承受的债务。"
+        },
+        {
+          "w": "come to light",
+          "ipa": "/kʌm tə laɪt/",
+          "pos": "phr.",
+          "en": "To become known or discovered after previously being hidden or unknown.",
+          "zh": "曝光；被揭露；浮出水面；为人所知。",
+          "ctx": "指随着调查不断深入，此前未被公开的新信息逐渐浮出水面。",
+          "ex1": "Several disturbing facts came to light after journalists examined the company's internal documents. 记者查阅该公司的内部文件后，几个令人不安的事实浮出水面。",
+          "ex2": "It was not until years later that the truth about his disappearance finally came to light. 直到多年以后，有关他失踪的真相才终于浮出水面。"
+        },
+        {
+          "w": "relay",
+          "ipa": "/rɪˈleɪ/",
+          "pos": "v.",
+          "en": "To receive information or a message from one person and pass it on to another.",
+          "zh": "转达；传递；转述；转播。",
+          "ctx": "指黄仁勋将爱丽丝·黄希望在英伟达任职的请求转达给公司员工。",
+          "ex1": "The assistant promised to relay the customer's concerns to the management team. 助理承诺将顾客的担忧转达给管理团队。",
+          "ex2": "Doctors asked the interpreter to relay the information accurately to the patient's family. 医生要求翻译人员将相关信息准确地转达给患者家属。"
+        }
+      ]
+    },
+    {
+      "en_html": "Lawmakers struggled to understand the two realities Huang <mark class=\"voc\">was</mark> asking the world to believe and repeatedly questioned why the CEO wasn’t more suspicious of Alice Huang and her company. Employees send him a weekly “top 5 things” email, known as a “T5T,” <mark class=\"voc\">recapping</mark> what they’re working on. Huang has said he uses them as an <mark class=\"voc\">unmediated</mark> <mark class=\"voc\">random sample</mark> of what’s going on within his empire; he reads and responds to hundreds of them, often within minutes. His <mark class=\"voc\">reputation</mark> as a master of detail <mark class=\"voc\">came up</mark> frequently during the <mark class=\"voc\">hearing</mark>.",
+      "zh": "国会议员们难以理解黄仁勋试图让世人同时相信的两种现实，并反复质问这位首席执行官为何没有对爱丽丝·黄及其所在的公司保持更高的警惕。员工每周都会向他发送一封名为“最重要的五件事”的电子邮件，简称“T5T”，概述自己正在开展的工作。黄仁勋曾表示，他将这些邮件视为了解自己商业帝国内部运作情况的一种未经中间环节过滤的随机样本；他会阅读并回复数百封这样的邮件，而且通常在几分钟内就作出回应。在听证会上，他善于掌握各种细节的名声被频繁提及。",
+      "notes": [
+        {
+          "w": "be suspicious of",
+          "ipa": "/biː səˈspɪʃəs əv/",
+          "pos": "phr.",
+          "en": "To feel that someone or something may be dishonest, dangerous, or involved in wrongdoing.",
+          "zh": "对……持怀疑态度；怀疑……；对……保持警惕。",
+          "ctx": "指国会议员认为黄仁勋本应对爱丽丝·黄及其所在的公司保持更高程度的怀疑和警惕。",
+          "ex1": "Experienced investors tend to be suspicious of anyone who promises unusually high returns with no risk. 经验丰富的投资者往往会对那些承诺毫无风险却能获得异常高额回报的人保持警惕。",
+          "ex2": "She became suspicious of his intentions when he started asking detailed questions about her finances. 当他开始详细询问她的财务状况时，她开始怀疑他的真实意图。"
+        },
+        {
+          "w": "recap",
+          "ipa": "/ˈriːkæp/",
+          "pos": "v.",
+          "en": "To briefly repeat or summarize the main points of something that has happened or been discussed.",
+          "zh": "概述；简要回顾；总结要点。",
+          "ctx": "指英伟达员工通过每周发送的电子邮件，简要汇报自己正在开展的主要工作。",
+          "ex1": "At the end of each lesson, the teacher recaps the main points to help students remember what they have learned. 每节课结束时，老师都会回顾主要知识点，帮助学生记住所学内容。",
+          "ex2": "Before discussing the next stage of the project, the manager briefly recapped what the team had achieved so far. 在讨论项目的下一阶段之前，经理简要总结了团队迄今为止取得的成果。"
+        },
+        {
+          "w": "unmediated",
+          "ipa": "/ʌnˈmiːdieɪtɪd/",
+          "pos": "adj.",
+          "en": "Direct and not influenced, controlled, or filtered by another person or process.",
+          "zh": "直接的；未经中间环节处理的；未经他人干预或过滤的。",
+          "ctx": "指黄仁勋直接从员工的电子邮件中获取信息，而不是依赖经过中间管理层筛选、整理或转述的信息。",
+          "ex1": "The founder wanted unmediated access to customer feedback rather than relying entirely on reports from senior managers. 创始人希望直接获取顾客反馈，而不是完全依赖高级管理人员提供的报告。",
+          "ex2": "Travel offers people an opportunity to have unmediated experiences of cultures they previously knew only through books. 旅行让人们有机会直接体验那些此前只能通过书籍了解的文化。"
+        },
+        {
+          "w": "random sample",
+          "ipa": "/ˌrændəm ˈsɑːmpl/",
+          "pos": "phr.",
+          "en": "A group of people or things selected by chance from a larger group, often to obtain information about the whole group.",
+          "zh": "随机样本；随机抽取的样本。",
+          "ctx": "指黄仁勋将员工发来的邮件视为了解整个公司运营情况的随机信息样本。此处并不一定指严格统计学意义上的随机抽样。",
+          "ex1": "Researchers interviewed a random sample of university students to understand their attitudes toward artificial intelligence. 研究人员随机抽取了一部分大学生进行访谈，以了解他们对人工智能的态度。",
+          "ex2": "The company examined a random sample of customer complaints to identify common problems with its services. 这家公司随机抽取了一部分顾客投诉进行分析，以找出其服务中普遍存在的问题。"
+        },
+        {
+          "w": "reputation",
+          "ipa": "/ˌrepjuˈteɪʃn/",
+          "pos": "n.",
+          "en": "The general opinion that people have about someone or something, based on past behavior, achievements, or qualities.",
+          "zh": "名声；声誉；名望；公众评价。",
+          "ctx": "指黄仁勋长期以来因关注细节、深入了解公司事务而建立的声誉。",
+          "ex1": "It can take decades to build a good reputation, but only a few minutes to destroy it. 建立良好的声誉可能需要几十年，但毁掉它却可能只需要几分钟。",
+          "ex2": "The restaurant has earned a reputation for treating every customer with genuine warmth and respect. 这家餐厅因真诚、热情且尊重地对待每一位顾客而赢得了良好的声誉。"
+        },
+        {
+          "w": "come up",
+          "ipa": "/kʌm ʌp/",
+          "pos": "phr.",
+          "en": "To be mentioned, discussed, or brought to people's attention during a conversation or meeting.",
+          "zh": "被提及；被谈到；成为讨论的话题；出现。",
+          "ctx": "指黄仁勋善于掌控细节的名声在国会听证会上被反复提及。",
+          "ex1": "The question of whether money can buy happiness came up during our discussion about success. 在我们讨论成功时，金钱能否买来幸福的问题被提了出来。",
+          "ex2": "Her lack of management experience came up several times during the job interview. 在求职面试中，她缺乏管理经验的问题被多次提及。"
+        },
+        {
+          "w": "hearing",
+          "ipa": "/ˈhɪərɪŋ/",
+          "pos": "n.",
+          "en": "An official meeting at which people present evidence, answer questions, or discuss an issue before a court or committee.",
+          "zh": "听证会；审讯；正式听审；听力。",
+          "ctx": "指美国国会就英伟达相关问题举行的正式听证会，议员通过提问和质询要求黄仁勋作出解释。",
+          "ex1": "Several former employees were invited to testify at a public hearing on workplace safety. 多名前员工受邀在一场有关工作场所安全的公开听证会上作证。",
+          "ex2": "During the congressional hearing, the company's executives were asked to explain how they protected users' personal information. 在国会听证会上，该公司的高管被要求解释他们如何保护用户的个人信息。"
+        }
+      ]
+    },
+    {
+      "en_html": "“I don’t know honestly whether it is <mark class=\"voc\">willful blindness</mark> or just <mark class=\"voc\">plain</mark> <mark class=\"voc\">incompetence</mark> as you sit here today that you do not know what’s going on in your company,” said Sen. Catherine Cortez Masto (D., Nev.). Huang told Congress Nvidia’s complex supply chain makes it difficult to know where chips are going. The CEO has been deeply involved in <mark class=\"voc\">allocating</mark> Nvidia chips and making decisions about which end-users have access to them, according to people who have worked with him, and is fluent in highly technical topics across the business. “You make very clear you have a unique 60 direct reports because you wanted to know everything that was going on,” said Sen. Mark Warner (D., Va.). He said there were <mark class=\"voc\">indications</mark> that “<mark class=\"voc\">everything ends with</mark> you.”",
+      "zh": "内华达州民主党参议员凯瑟琳·科尔特斯·马斯托说：“今天你坐在这里，却不知道自己的公司正在发生什么，坦率地说，我不知道这究竟是故意视而不见，还是纯粹的无能。”黄仁勋告诉国会，英伟达复杂的供应链使公司很难掌握芯片的最终流向。然而，据曾与他共事的人士透露，这位首席执行官一直深度参与英伟达芯片的分配，并参与决定哪些终端用户能够获得这些芯片，同时对公司各个业务领域中高度专业的技术问题也十分熟悉。弗吉尼亚州民主党参议员马克·沃纳说：“你已经非常明确地表示，你拥有多达60名直接向你汇报的下属，这种管理方式十分罕见，因为你希望了解正在发生的一切。”他表示，有迹象表明，“所有事情最终都由你负责。”",
+      "notes": [
+        {
+          "w": "willful blindness",
+          "ipa": "/ˌwɪlfl ˈblaɪndnəs/",
+          "pos": "phr.",
+          "en": "The deliberate avoidance of information or facts that a person suspects may reveal something unpleasant, improper, or illegal.",
+          "zh": "故意视而不见；刻意回避真相；故意不知情。",
+          "ctx": "指参议员质疑黄仁勋是否有意回避可能揭示公司问题的信息，而非真正对此毫不知情。这是议员提出的质疑，并非已经证实的法律结论。",
+          "ex1": "Choosing not to ask difficult questions can sometimes be a form of willful blindness. 选择不去追问棘手的问题，有时也是一种故意视而不见。",
+          "ex2": "The manager's willful blindness to workplace discrimination allowed the problem to continue for years. 这位经理对职场歧视故意视而不见，导致这一问题持续了多年。"
+        },
+        {
+          "w": "plain",
+          "ipa": "/pleɪn/",
+          "pos": "adj.",
+          "en": "Used to emphasize that something is complete, obvious, or nothing more than what is stated.",
+          "zh": "纯粹的；十足的；明显的；简单的；朴素的。",
+          "ctx": "修饰incompetence，强调纯粹的无能，带有强烈的批评意味。",
+          "ex1": "Ignoring repeated safety warnings is not bad luck; it is plain stupidity. 无视一再发出的安全警告并不是运气不好，而是纯粹的愚蠢。",
+          "ex2": "What he described as a clever business strategy was, in fact, plain dishonesty. 他所描述的聪明商业策略，实际上就是赤裸裸的欺骗。"
+        },
+        {
+          "w": "incompetence",
+          "ipa": "/ɪnˈkɒmpɪtəns/",
+          "pos": "n.",
+          "en": "A lack of the ability, skill, or knowledge needed to do something successfully.",
+          "zh": "无能；能力不足；不称职。",
+          "ctx": "指参议员质疑黄仁勋是否缺乏作为首席执行官应有的管理能力，以至于无法掌握公司的重要业务情况。",
+          "ex1": "The company's collapse was blamed on years of financial mismanagement and managerial incompetence. 人们将这家公司的倒闭归咎于多年来的财务管理不善和管理层的无能。",
+          "ex2": "A lack of experience should not automatically be mistaken for incompetence. 缺乏经验不应该被简单地视为能力不足。"
+        },
+        {
+          "w": "allocate",
+          "ipa": "/ˈæləkeɪt/",
+          "pos": "v.",
+          "en": "To officially distribute money, time, resources, or other available things to particular people or purposes.",
+          "zh": "分配；划拨；调配；拨给。",
+          "ctx": "指黄仁勋参与决定如何将英伟达的芯片资源分配给不同客户或使用者。",
+          "ex1": "The government has allocated additional funds to improve healthcare services in rural areas. 政府已划拨额外资金，用于改善农村地区的医疗服务。",
+          "ex2": "Instead of trying to do everything at once, you should allocate more time to the tasks that truly matter. 与其试图同时完成所有事情，不如将更多时间分配给真正重要的任务。"
+        },
+        {
+          "w": "indication",
+          "ipa": "/ˌɪndɪˈkeɪʃn/",
+          "pos": "n.",
+          "en": "A sign, piece of information, or fact suggesting that something exists, is true, or is likely to happen.",
+          "zh": "迹象；征兆；表明；暗示。",
+          "ctx": "指参议员认为存在某些迹象，表明英伟达的重要事务最终都可能由黄仁勋负责或决定。",
+          "ex1": "There are early indications that consumer confidence is beginning to recover. 初步迹象表明，消费者信心正在开始恢复。",
+          "ex2": "Her silence was not necessarily an indication that she agreed with the decision. 她的沉默并不一定意味着她赞同这一决定。"
+        },
+        {
+          "w": "everything ends with sb.",
+          "ipa": "/ˈevriθɪŋ endz wɪð/",
+          "pos": "phr.",
+          "en": "All decisions, responsibilities, or matters ultimately reach or rest with a particular person.",
+          "zh": "所有事情最终都由某人负责；一切最终都归结到某人身上；所有决策最终都由某人拍板。",
+          "ctx": "指参议员认为黄仁勋在英伟达拥有高度集中的管理权力，因此公司的重要事务最终都可能归结到他本人身上。这里并非固定习语，而是结合企业管理语境理解的表达。",
+          "ex1": "In a company where everything ends with the founder, employees may struggle to make independent decisions. 在一家所有事情最终都由创始人拍板的公司里，员工可能很难独立作出决定。",
+          "ex2": "If everything ends with you, you cannot expect to enjoy complete authority without accepting responsibility. 如果所有事情最终都由你负责，那么你就不能指望只享有绝对的权力，却不承担相应的责任。"
+        }
+      ]
+    },
+    {
+      "en_html": "Huang’s preparation, which continued into Wednesday night, was led by lawyers including some from Paul Weiss, people familiar with the matter said. Some <mark class=\"voc\">with knowledge of</mark> the process felt it was dominated too much by lawyers, which resulted in answers lawmakers viewed as <mark class=\"voc\">uncooperative</mark>. Huang said repeatedly during his testimony that he had only recently realized that the company’s status as the dominant provider of chips powering artificial-intelligence models put it at the center of geopolitics after it spent decades as a maker of gaming chips.",
+      "zh": "据知情人士透露，黄仁勋为听证会所做的准备工作一直持续到周三晚上，由包括宝维斯律师事务所部分律师在内的法律团队主导。一些了解这一准备过程的人士认为，律师在其中发挥了过于主导的作用，导致黄仁勋给出的回答被国会议员视为不配合。黄仁勋在作证过程中反复表示，英伟达几十年来一直是一家游戏芯片制造商，而他直到最近才意识到，公司作为为人工智能模型提供算力支持的芯片的主要供应商，其行业主导地位已使英伟达处于地缘政治的中心。",
+      "notes": [
+        {
+          "w": "with knowledge of",
+          "ipa": "/wɪð ˈnɒlɪdʒ əv/",
+          "pos": "phr.",
+          "en": "Having information about or an understanding of a particular subject, event, or process.",
+          "zh": "了解……的；知晓……的；掌握……相关信息的。",
+          "ctx": "指了解黄仁勋听证会准备过程及律师参与情况的人士。",
+          "ex1": "Several employees with knowledge of the project expressed concerns about its long-term financial viability. 几名了解该项目的员工对其长期财务可行性表示担忧。",
+          "ex2": "Anyone with knowledge of the incident was encouraged to contact the investigators. 任何了解这一事件的人都被鼓励与调查人员取得联系。"
+        },
+        {
+          "w": "uncooperative",
+          "ipa": "/ˌʌnkəʊˈɒpərətɪv/",
+          "pos": "adj.",
+          "en": "Unwilling to help, work with others, or provide the information that is needed.",
+          "zh": "不合作的；不配合的；不愿协助的。",
+          "ctx": "指国会议员认为黄仁勋的部分回答未能充分配合他们的质询和调查。",
+          "ex1": "The investigation became increasingly difficult because several witnesses were uncooperative. 由于几名证人不愿配合，调查变得越来越困难。",
+          "ex2": "Employees may become uncooperative when they feel that their opinions are constantly ignored. 当员工觉得自己的意见不断遭到忽视时，他们可能会变得不愿合作。"
+        }
+      ]
+    },
+    {
+      "en_html": "“Jensen made clear Nvidia’s compliance with export control laws and its new measures to further strengthen our national security <mark class=\"voc\">safeguards</mark>,” an Nvidia spokesperson said. The two executives’ testimony showed “the company’s broad <mark class=\"voc\">commitment to</mark> partner with government to promote national security and American technology leadership.” Huang’s performance was closely watched by Nvidia employees at its Santa Clara, Calif., headquarters, with many posting <mark class=\"voc\">memes</mark> and emoji reactions on Slack supporting the CEO, according to a person who viewed internal communications.",
+      "zh": "英伟达的一位发言人表示：“黄仁勋明确说明了英伟达遵守出口管制法律的情况，以及公司为进一步加强国家安全保障而采取的新措施。”这两位高管的证词表明，“公司全面致力于与政府合作，以维护国家安全和推动美国在科技领域的领先地位。”据一位查看过公司内部通信的人士透露，黄仁勋在听证会上的表现受到了英伟达位于加利福尼亚州圣克拉拉市总部员工的密切关注，许多员工在Slack平台上发布网络表情包，并通过表情符号表达对这位首席执行官的支持。",
+      "notes": [
+        {
+          "w": "safeguard",
+          "ipa": "/ˈseɪfɡɑːd/",
+          "pos": "n.",
+          "en": "A rule, measure, or system designed to protect someone or something from harm, damage, or danger.",
+          "zh": "保障措施；保护机制；防护手段。",
+          "ctx": "指英伟达为防范可能涉及国家安全的风险而建立的保护机制和保障措施。",
+          "ex1": "Without proper safeguards, technological progress can create new forms of inequality. 如果缺乏适当的保障措施，技术进步可能会造成新的不平等。",
+          "ex2": "The new legislation introduces additional safeguards to protect consumers from financial fraud. 这项新法律引入了额外的保障措施，以保护消费者免受金融欺诈。"
+        },
+        {
+          "w": "commitment to do sth.",
+          "ipa": "/kəˈmɪtmənt tə duː/",
+          "pos": "phr.",
+          "en": "A firm promise or determination to do something or achieve a particular goal.",
+          "zh": "做某事的承诺；致力于做某事的决心。",
+          "ctx": "指英伟达在声明中强调，公司致力于与政府合作，维护国家安全并推动美国的科技领先地位。",
+          "ex1": "The university demonstrated its commitment to provide equal educational opportunities for students from different backgrounds. 这所大学展现了为不同背景的学生提供平等教育机会的决心。",
+          "ex2": "A company's commitment to reduce its environmental impact means little unless it is supported by concrete action. 如果没有具体行动作为支撑，一家公司减少环境影响的承诺就没有太大意义。"
+        },
+        {
+          "w": "meme",
+          "ipa": "/miːm/",
+          "pos": "n.",
+          "en": "An image, video, phrase, or idea that spreads widely on the internet, often in a humorous or modified form.",
+          "zh": "网络迷因；网络梗；网络表情包；广泛传播的幽默内容。",
+          "ctx": "指英伟达员工在Slack上发布的网络表情包或幽默图片，用来表达对黄仁勋的支持。",
+          "ex1": "A photograph of the exhausted student quickly became a popular meme about university life. 一张疲惫不堪的学生照片很快成为一个关于大学生活的热门网络梗。",
+          "ex2": "Internet memes often reveal how ordinary people feel about major social and cultural events. 网络迷因往往能够反映普通人对重大社会和文化事件的感受。"
+        }
+      ]
+    },
+    {
+      "en_html": "After a week in Washington, Huang and his <mark class=\"voc\">deputies</mark> will have to navigate a future <mark class=\"voc\">in the spotlight</mark>—and with added regulatory and compliance constraints. Nvidia has said it created a new piece of technology to help verify the location of chips around the world and established a board committee to oversee national security and export controls. The Commerce Department in November issued a long-awaited rule <mark class=\"voc\">cracking down on</mark> shipments of chips from U.S. companies to China. Nvidia in recent weeks has told manufacturing partners to pause shipments to four Southeast Asia countries—Malaysia, Singapore, Thailand and Indonesia, The Wall Street Journal reported.",
+      "zh": "在华盛顿度过一周之后，黄仁勋及其副手们将不得不面对一个备受公众关注、同时受到更多监管和合规限制的未来。英伟达表示，公司已经开发出一项新技术，以帮助核实芯片在全球各地的位置，并成立了一个董事会委员会，负责监督国家安全和出口管制相关事务。美国商务部于11月发布了一项期待已久的规定，旨在严厉限制美国企业向中国运送芯片。据《华尔街日报》报道，最近几周，英伟达已要求其制造合作伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚这四个东南亚国家发货。",
+      "notes": [
+        {
+          "w": "deputy",
+          "ipa": "/ˈdepjəti/",
+          "pos": "n.",
+          "en": "A person who is second in authority to a leader and can act on their behalf when necessary.",
+          "zh": "副手；副职；代理人；副主管。",
+          "ctx": "指协助黄仁勋管理英伟达、承担重要管理职责的高级管理人员。",
+          "ex1": "When the director retired unexpectedly, her deputy took responsibility for the entire department. 当主管突然退休时，她的副手承担起了整个部门的管理职责。",
+          "ex2": "An effective leader needs deputies who are willing to offer honest advice rather than simply follow orders. 一位高效的领导者需要愿意提供真实建议的副手，而不是只会服从命令的人。"
+        },
+        {
+          "w": "in the spotlight",
+          "ipa": "/ɪn ðə ˈspɒtlaɪt/",
+          "pos": "phr.",
+          "en": "Receiving a great deal of public attention, especially from the media.",
+          "zh": "处于聚光灯下；成为公众关注的焦点；备受瞩目。",
+          "ctx": "指黄仁勋及英伟达未来将持续受到媒体、公众、投资者和监管机构的高度关注。",
+          "ex1": "The young actress discovered that living in the spotlight came at the cost of her personal privacy. 这位年轻女演员发现，生活在聚光灯下是以牺牲个人隐私为代价的。",
+          "ex2": "The recent financial scandal has put corporate governance back in the spotlight. 最近的金融丑闻使企业治理问题再次成为公众关注的焦点。"
+        },
+        {
+          "w": "crack down on",
+          "ipa": "/kræk daʊn ɒn/",
+          "pos": "phr.",
+          "en": "To take strong and strict action to stop or control an illegal, harmful, or undesirable activity.",
+          "zh": "严厉打击；严格管制；采取强硬措施限制……。",
+          "ctx": "指美国商务部通过新的规定，对美国企业向中国运送芯片的行为实施更加严格的限制。",
+          "ex1": "The government has promised to crack down on companies that deliberately mislead consumers. 政府承诺严厉打击故意误导消费者的企业。",
+          "ex2": "Several cities have introduced new regulations to crack down on illegal short- term rentals. 多座城市出台了新规定，以严厉打击非法短期出租行为。"
+        }
+      ]
+    },
+    {
+      "en_html": "Nvidia shares fell more than 7% Friday <mark class=\"voc\">amid</mark> a broader technology stock-share <mark class=\"voc\">slide</mark>. Lawmakers signaled there are more tough sessions ahead for Nvidia officials as a Democratic majority takes over and Congress seeks more clarity. Sen. Tim Scott (R., S.C.) previewed an intention to <mark class=\"voc\">subpoena</mark> the entire Nvidia board. “There’s going to be more to come,” Scott said.",
+      "zh": "周五，在科技股普遍下跌的背景下，英伟达股价下跌超过7%。国会议员暗示，随着民主党取得多数席位并掌握主导权，以及国会寻求进一步厘清相关问题，英伟达高管未来还将面临更多严厉的质询。南卡罗来纳州共和党参议员蒂姆·斯科特提前透露，他有意传唤英伟达董事会的全体成员。斯科特表示：“接下来还会有更多事情发生。”",
+      "notes": [
+        {
+          "w": "amid",
+          "ipa": "/əˈmɪd/",
+          "pos": "prep.",
+          "en": "In the middle of or against the background of a particular situation or event.",
+          "zh": "在……之中；在……期间；在……的背景下。",
+          "ctx": "指英伟达股价下跌发生在整个科技股市场普遍下跌的背景下，并不意味着此次下跌完全由国会质询造成。",
+          "ex1": "Many young people are struggling to find stable employment amid growing economic uncertainty. 在经济不确定性日益增加的背景下，许多年轻人正努力寻找稳定的工作。",
+          "ex2": "The company announced a major restructuring plan amid concerns about its long-term profitability. 在外界对其长期盈利能力感到担忧的背景下，这家公司宣布了一项重大重组计划。"
+        },
+        {
+          "w": "slide",
+          "ipa": "/slaɪd/",
+          "pos": "n.",
+          "en": "A decline or downward movement in the value, level, or amount of something.",
+          "zh": "下跌；下滑；下降趋势；滑动。",
+          "ctx": "指科技股市场整体出现的价格下跌。此处slide作名词，表示金融市场中的下滑趋势。",
+          "ex1": "A sudden slide in housing prices left many homeowners worried about their financial future. 房价的突然下跌使许多房主开始担忧自己的财务前景。",
+          "ex2": "The company introduced a new marketing strategy in an attempt to reverse the slide in sales. 这家公司推出了一项新的营销策略，试图扭转销售额下滑的趋势。"
+        },
+        {
+          "w": "subpoena",
+          "ipa": "/səˈpiːnə/",
+          "pos": "v.",
+          "en": "To officially order someone through a legal process to appear before a court or legislative body or to provide evidence or documents.",
+          "zh": "依法传唤；发出传票要求某人出席作证或提供证据。",
+          "ctx": "指参议员表示有意通过正式程序要求英伟达董事会成员出席国会相关会议、接受质询或提供证据。该词也可作名词，表示传票。",
+          "ex1": "The court subpoenaed several former employees to testify about the company's financial practices. 法院依法传唤了几名前员工，要求他们就公司的财务操作作证。",
+          "ex2": "The congressional committee decided to subpoena internal documents after the organization refused to provide them voluntarily. 在该组织拒绝主动提供内部文件之后，国会委员会决定通过正式传票要求其提交这些文件。"
+        }
+      ]
+    }
+  ],
+  "proper": [
+    {
+      "name": "Jensen Huang and Nvidia / 黄仁勋与英伟达",
+      "def": "黄仁勋1963年出生于中国台湾台南，童年时期曾在泰国生活，后来前往美国求学，先后获得俄勒冈州立大学电气工程学士学位和斯坦福大学电气工程硕士学位。1993年，他与另外两位工程师共同创立英伟达。公司最初主要研发电子游戏所需的图形处理器（GPU），后来随着深度学习和生成式人工智能的发展，逐渐成为全球人工智能算力基础设施的重要供应商。黄仁勋兼具工程师、企业创始人和管理者三重身份，以深厚的技术背景和独特的管理方式而闻名。"
+    },
+    {
+      "name": "Master of the Universe / 宇宙主宰",
+      "def": "这一表达常被用来形容拥有巨大财富、权力和影响力，并且认为自己能够掌控一切的商业精英。美国作家汤姆·沃尔夫（Tom Wolfe）在1987年出版的小说《虚荣的篝火》（The Bonfire of the Vanities）中使用这一表达来描绘华尔街金融精英的优越感。后来，这一表达逐渐被媒体用于形容金融大亨和科技巨头，通常带有一定的讽刺意味。本文标题借用这一表达，突出了黄仁勋此前近乎无所不知的商业领袖形象与听证会上表现之间的巨大反差。"
+    },
+    {
+      "name": "Flat Organization and Span of Control / 扁平化组织与管理幅度",
+      "def": "传统大型企业通常采用金字塔式管理结构，普通员工与最高管理者之间存在多个管理层级。扁平化组织则尽可能减少中间管理层，使信息能够更加直接地传递给决策者。管理幅度（span of control）是指一位管理者直接负责的下属数量。本文提到黄仁勋拥有60名直属下属（direct reports），远多于许多采用传统管理结构的企业CEO。这种管理模式能够提高沟通效率、减少官僚主义，但也可能导致信息过载、权力过度集中和管理者精力不足。"
+    },
+    {
+      "name": "Capitol Hill and U.S. Congress / 国会山与美国国会",
+      "def": "国会山位于美国首都华盛顿哥伦比亚特区，是美国国会大厦所在地。在英文新闻报道中， Capitol Hill经常被用来代指美国国会及其政治活动，类似于White House代指美国总统及其行政团队。美国国会由参议院（Senate）和众议院（House of Representatives）组成。参议院共有100个席位，每个州拥有两名参议员，任期六年；众议院共有435个有投票权的席位，按照各州人口分配，议员任期两年。国会除了制定法律，还拥有调查和监督等权力。"
+    },
+    {
+      "name": "Congressional Hearing / 美国国会听证会",
+      "def": "国会听证会是美国国会委员会收集信息、调查事件及监督政策执行的重要方式。私人企业虽然不属于政府机构，但当其商业行为涉及国家安全、市场竞争、消费者权益或其他公共利益时，国会可以在合法权限范围内要求企业负责人接受质询。马克·扎克伯格、蒂姆·库克、杰夫·⻉索斯等科技企业领导者都曾接受国会质询。听证会可以分为公开听证会和闭门听证会（closed-door hearing），后者通常涉及商业机密、国家安全或其他敏感信息。国会听证会并不等同于法院审判，议员提出的质疑也不代表已经成立的法律结论。"
+    },
+    {
+      "name": "Democratic Party, Republican Party and Bipartisanship / 民主党、共和党与两党共识",
+      "def": "民主党和共和党是美国两大主要政党，通常在税收、社会福利、政府监管和外交政策等方面存在不同立场。然而，在国家安全、科技竞争及敏感技术监管等问题上，两党有时会形成共同立场，这种现象被称为bipartisanship，即跨党派合作或两党共识。美国国会中的多数党通常能够在议程安排、委员会领导职位及调查活动中发挥更大的主导作用。本文特别强调两党议员共同质疑黄仁勋，意在突出其所面临的政治压力并非单纯来自某一个政党。"
+    },
+    {
+      "name": "Security Clearance / 安全许可",
+      "def": "安全许可是美国政府授予符合条件的人员接触特定级别机密信息的资格。美国国家安全信息通常分为Confidential（机密）、Secret（秘密）和Top Secret（绝密）三个等级。申请者可能需要接受身份、财务状况、个人经历及其他安全风险方面的调查。除了政府工作人员，参与国防项目或敏感技术项目的私人企业人员也可能需要获得安全许可。不过，即使拥有安全许可，也必须满足工作上的知情必要性，才能接触相应的机密信息。"
+    },
+    {
+      "name": "Tim Teter and General Counsel / 蒂姆·泰特与总法律顾问",
+      "def": "蒂姆·泰特于2017年加入英伟达，担任总法律顾问及高级管理职务。在加入英伟达之前，他曾在美国律师事务所Cooley从事法律工作。总法律顾问（General Counsel）是企业内部负责法律事务的高级管理人员，其职责通常包括管理诉讼风险、监督企业合规、审查重大商业决策、处理知识产权问题以及协助董事会履行治理职责。对于业务遍及全球的科技企业而言，总法律顾问也是处理企业与政府监管机构之间关系的重要人物。"
+    },
+    {
+      "name": "Alice Huang and Conflict of Interest / 爱丽丝·黄与利益冲突",
+      "def": "根据本文叙述，Alice Huang是曾与黄仁勋存在私人关系、并曾向英伟达寻求工作机会的人物。这一情节涉及企业管理中的利益冲突（conflict of interest）问题，即管理者的私人关系、经济利益或其他个人因素可能影响其履行职业职责时的客观判断。例如，企业高管为亲属、朋友或私人关系密切的人提供商业机会，就可能产生利益冲突风险。现代企业通常要求管理者主动披露相关关系，并在必要时回避决策。利益冲突并不必然意味着违法，而本文涉及的个人关系及相关指控也需要进一步核实。"
+    },
+    {
+      "name": "Corporate Compliance and Blacklist / 企业合规与黑名单",
+      "def": "企业合规是指企业通过内部制度、员工培训、风险审查和监督机制，确保商业活动符合相关法律法规及内部管理要求。对于跨国科技企业而言，合规范围通常包括反商业贿赂、出口管制、数据保护、反垄断及利益冲突管理等。企业也可能建立内部黑名单（blacklist），限制与存在法律、商业信用或安全风险的客户开展合作。需要注意的是，企业自行建立的黑名单与美国政府发布的实体清单（Entity List）并不相同，后者属于正式的政府出口管制工具。"
+    },
+    {
+      "name": "T5T and Information Asymmetry / 五件重要事项汇报制度与信息不对称",
+      "def": "T5T是Top 5 Things的缩写，是黄仁勋曾公开介绍过的一种企业内部沟通方式。员工通过电子邮件汇报自己正在处理的重要事项、遇到的问题或观察到的变化，使最高管理者能够直接接触来自不同岗位的信息，而不是完全依赖经过层层筛选的管理报告。这种方式有助于缓解企业内部的信息不对称（information asymmetry），即不同管理层级掌握的信息存在差异。不过，即使管理者每天阅读大量员工邮件，也无法保证自己掌握一家大型跨国企业的所有业务细节。"
+    },
+    {
+      "name": "Catherine Cortez Masto and Mark Warner / 凯瑟琳·科尔特斯·马斯托与马克·沃纳",
+      "def": "凯瑟琳·科尔特斯·马斯托1964年出生于美国内华达州，曾担任内华达州总检察长，并于 2016年当选美国联邦参议员，成为美国历史上首位拉丁裔女性联邦参议员。马克·沃纳 1954年出生，曾担任弗吉尼亚州州长，并于2008年当选美国联邦参议员。在进入政界之前，他曾从事电信行业投资及商业活动，长期关注科技、情报和国家安全等议题。文章中的D., Nev.和D., Va.分别代表来自内华达州和弗吉尼亚州的民主党议员。"
+    },
+    {
+      "name": "Willful Blindness / 故意视而不见原则",
+      "def": "Willful blindness又被称为deliberate ignorance，即故意不知情，是英美法律体系中的一个重要概念。它通常指行为人主观上意识到某一事实极有可能存在，却故意避免确认这一事实。2011年，美国最高法院在Global-Tech Appliances, Inc. v. SEB S.A.一案中讨论了这一原则。在某些法律情境下，故意回避事实可能被用于证明行为人具备法律所要求的知情状态。但单纯的疏忽、能力不足或缺乏信息并不必然构成故意视而不见。本文中，议员正是通过这一概念质疑黄仁勋是否真正不知情。"
+    },
+    {
+      "name": "Semiconductor Supply Chain and Fabless Model / 半导体供应链与无晶圆厂商业模式",
+      "def": "全球半导体产业链主要包括芯片设计、晶圆制造、封装测试、设备与材料供应、产品分销以及终端应用等环节。英伟达采用Fabless商业模式，即主要负责芯片设计和研发，而将晶圆制造等生产环节交给专业代工企业，台积电（TSMC）便是其重要制造合作伙伴之一。芯片生产完成后，还可能经过服务器制造商、经销商、云计算企业等多个商业主体，最终到达实际使用者。由于产业链高度全球化，一块芯片可能涉及多个国家和地区的企业，这也增加了追踪产品最终流向的难度。"
+    },
+    {
+      "name": "Paul Weiss / 宝维斯律师事务所",
+      "def": "Paul, Weiss, Rifkind, Wharton & Garrison LLP是一家总部位于纽约的美国大型律师事务所，其历史可以追溯到1875年。该事务所的主要业务包括企业诉讼、并购交易、政府调查、白领犯罪辩护及企业合规等。大型企业及其高管在面对政府调查、国会听证会或重大诉讼时，通常会聘请专业律师协助准备证词、审查相关文件并评估法律风险。不过，律师倾向于帮助当事人降低法律风险，而议员往往希望获得直接、明确的回答，两者之间可能产生一定的矛盾。"
+    },
+    {
+      "name": "GPU, CPU and CUDA / 图形处理器、中央处理器与并行计算平台",
+      "def": "CPU即Central Processing Unit，主要负责执行计算机指令、逻辑判断及通用计算任务；GPU即Graphics Processing Unit，最初主要用于处理图像和电子游戏画面。由于 GPU特别适合同时执行大量计算任务，因此在人工智能模型训练中具有重要优势。 2006年，英伟达推出CUDA并行计算平台，使开发者能够利用GPU执行图形处理之外的通用计算任务。经过多年发展，CUDA形成了庞大的开发者生态系统。英伟达的竞争优势因此不仅来自芯片硬件，还来自软件工具、开发者社区及长期积累的技术生态。"
+    },
+    {
+      "name": "AI Chips and Geopolitics / 人工智能芯片与地缘政治",
+      "def": "随着人工智能技术的发展，先进芯片逐渐具有超越普通商业产品的战略价值。它们不仅能够支持人工智能模型的训练与运行，还可以应用于科学研究、医疗技术、工业生产、气象预测以及部分国防领域。各国政府因此越来越关注先进芯片的制造能力、供应链安全和跨境流动。科技主权（technological sovereignty）也成为国际政治中的重要概念，强调国家或地区对关键技术和产业链拥有一定程度的自主掌控能力。英伟达从游戏芯片制造商转变为人工智能基础设施供应商，也意味着其商业决策越来越容易受到国际政治环境的影响。"
+    },
+    {
+      "name": "Santa Clara, Silicon Valley and Slack / 圣克拉拉、硅谷与Slack",
+      "def": "圣克拉拉位于美国加利福尼亚州旧金山湾区南部，是硅谷的重要城市，也是英伟达总部所在地。硅谷并不是一个独立的行政城市，而是由圣何塞、圣克拉拉、库比蒂诺、山景城、帕洛阿尔托等城市及周边地区组成的科技产业聚集区域。Slack则是一款于2013年推出的企业即时通信与团队协作软件，2021年被Salesforce收购。员工可以通过不同频道进行工作交流、分享文件、发布表情包及表达个人观点。在许多硅谷科技企业中， Slack也是观察员工情绪和企业内部文化的重要窗口。"
+    },
+    {
+      "name": "U.S. Department of Commerce, BIS, ECRA and EAR / 美国商务部与出口管制法律体系",
+      "def": "美国商务部下属的工业与安全局（Bureau of Industry and Security，简称BIS）负责管理多项涉及国家安全及敏感技术的出口管制规定。《2018年出口管制改革法》（Export Control Reform Act，简称ECRA）是美国现代出口管制体系的重要法律基础之一，而《出口管理条例》（Export Administration Regulations，简称EAR）则规定了哪些商品、软件和技术受到管制，以及企业在何种情况下需要申请出口许可证。相关规定可能涉及产品性能、目的地、最终用户及最终用途，在满足特定条件时也可能适用于境外生产或再出口的部分产品。本文没有明确说明11月新规的正式名称，因此上述内容属于相关法律制度的背景介绍。"
+    },
+    {
+      "name": "Southeast Asia and Semiconductor Trade / 东南亚与半导体贸易",
+      "def": "文章提到的马来西亚、新加坡、泰国和印度尼西亚均位于东南亚，也是东南亚国家联盟（ASEAN）的成员国。新加坡是重要的国际贸易、金融、物流和数据中心枢纽；马来西亚在半导体封装测试及电子制造领域具有重要地位，尤其是槟城地区；泰国拥有较为发达的电子产品及汽车制造产业；印度尼西亚则是东南亚人口最多的国家，拥有庞大的国内市场和丰富的自然资源。随着全球科技产业链不断调整，东南亚在电子制造、人工智能基础设施建设及国际物流网络中的重要性不断提高。"
+    },
+    {
+      "name": "Corporate Governance and Board of Directors / 公司治理与董事会",
+      "def": "公司治理是指企业通过董事会、管理层、股东及内部监督机制，对企业权力、决策和责任进行分配与约束的一整套制度。CEO主要负责企业的日常经营和战略执行，董事会则承担监督管理层、任免高管及审查重大决策等职责。大型上市公司通常设有审计委员会、薪酬委员会和风险管理委员会等专门机构。本文从黄仁勋个人受到质疑，发展到董事会可能面临进一步调查，反映了文章关注的核心问题已经从个人管理能力延伸至整个企业的治理体系。"
+    },
+    {
+      "name": "Tim Scott and Congressional Subpoena / 蒂姆·斯科特与国会传票",
+      "def": "蒂姆·斯科特1965年出生于美国南卡罗来纳州，是共和党政治人物，曾担任美国联邦众议员，并于2013年进入联邦参议院，长期关注经济发展、金融监管、企业经营及就业等议题。国会传票（congressional subpoena）是美国国会在合法调查权限范围内发出的正式法律文件，可以要求相关人员出席作证、提交文件或提供其他证据。无正当理由拒绝遵守有效传票，可能引发藐视国会（contempt of Congress）等进一步法律程序。不过，收到传票并不意味着已经被认定违法，而议员表达传唤意向也不代表传票已经正式发出。早安英文 MORNING ENGLISH 20261127"
+    }
+  ],
+  "sources_note": "依据《华尔街日报》2026-12-06 报道。",
+  "practice": {
+    "intro": "",
+    "items": [],
+    "critical_en": "",
+    "critical_zh": "",
+    "answer": "",
+    "exercise_verbatim": "请根据今天学习的文章，用 80–100个英文单词复述文章内容。<br><br>1. 黄仁勋曾建立起一位无所不知的企业领导者形象，他不仅深入参与公司管理，还要求员工每周向他汇报工作。（build an image, singular leader, weekly updates, flat organization）<br><br>2. 然而，在国会听证会上，黄仁勋的这一形象受到严重冲击。国会议员对他声称不了解公司内部诸多问题表示难以置信。（crumble, searing questioning, flat disbelief, scrutiny）<br><br>3. 议员质疑黄仁勋究竟是故意视而不见，还是缺乏管理能力。黄仁勋则解释说，复杂的供应链使芯片的最终流向难以追踪。（willful blindness, incompetence, complex supply chain, allocate）<br><br>4. 随着英伟达成为人工智能芯片领域占据主导地位的供应商，公司也被推到了地缘政治的中心。为应对相关风险，英伟达采取了新的合规和安全保障措施。（dominant provider, geopolitics, compliance, safeguards）<br><br>请根据今天学习的文章，用 80–100个英文单词复述文章内容。<br><br>5. 尽管英伟达采取了新的应对措施，但黄仁勋及其管理团队仍将面临更加严格的监管限制和国会审查，未来充满不确定性。（in the spotlight, regulatory constraints, subpoena, more to come）<br><br>思考题<br><br>Should greater power always come with greater responsibility? Can a business leader claim to have complete control over a company while avoiding responsibility for its problems?<br><br>更大的权力是否应该始终伴随着更大的责任？一位企业领导者能否一边声称自己对公司拥有全面的掌控力，一边又不为公司出现的问题承担责任？",
+    "answer_verbatim": "参考答案：<br><br>Jensen Huang built an image as a powerful leader with detailed knowledge of Nvidia’s operations. However, his image crumbled during searing questioning by lawmakers, who expressed disbelief at his lack of knowledge. Some questioned whether this reflected willful blindness or incompetence. Huang blamed Nvidia’s complex supply chain for difficulties in tracking chips. As a dominant provider of AI chips, Nvidia has found itself at the center of geopolitics. Despite introducing new compliance measures and safeguards, the company remains in the spotlight and faces growing scrutiny and regulatory constraints.<br><br>黄仁勋曾建立起一位强大领导者的形象，对英伟达的运营情况了如指掌。然而，在国会议员严厉的质询下，他的这一形象崩塌了，议员们对他的不知情表示难以置信。一些议员质疑，这究竟反映了故意视而不见，还是能力不足。黄仁勋将芯片难以追踪归因于英伟达复杂的供应链。作为人工智能芯片领域占据主导地位的供应商，英伟达发现自己已经处于地缘政治的中心。尽管推出了新的合规措施和安全保障机制，公司仍然处于公众关注的焦点，并面临日益严格的审查和监管限制。<br><br>思考题参考答案（选做）<br><br>I believe that greater power should come with greater responsibility. Although no business leader can know every detail of a large company, those who insist on controlling major decisions must accept responsibility for their consequences. A successful leader should not only enjoy the benefits of power but also establish effective systems to prevent problems. True leadership is not about knowing everything, but about being willing to take responsibility when things go wrong.<br><br>我认为，更大的权力应该伴随着更大的责任。尽管没有任何企业领导者能够了解一家大型公司的每一个细节，但那些坚持掌控重大决策的人，必须为这些决策所产生的后果承担责任。一位成功的领导者不仅应该享受权力带来的好处，还应该建立有效的机制来预防问题。真正的领导力并不在于无所不知，而在于当事情出现问题时，愿意承担责任。"
   },
-  {
-   "en_html": "His performance now hangs over the company as it tries to move forward, touting new compliance guardrails and a renewed focus on the risks that come with building a technology key to national security. A disclosure from General Counsel Tim Teter ’ s closed-door testimony Wednesday —that Alice Huang, Jensen Huang’s former paramour, had sought a job at the company earlier this year—provided one of the day’s biggest moments. It suggested how probes already under way could snowball as new information comes to light. Huang’s disclosure during his testimony that he had relayed her request to staff — months after Nvidia had put her former employer on a blacklist over smuggling concerns—drew further scrutiny.",
-   "zh": "",
-   "notes": []
+  "mindmap": {
+    "aria": "",
+    "alt": "",
+    "svg": "",
+    "img": ""
   },
-  {
-   "en_html": "Lawmakers struggled to understand the two realities Huang was asking the world to believe and repeatedly questioned why the CEO wasn ’ t more suspicious of Alice Huang and her company. Employees send him a weekly “top 5 things” email, known as a “T5T,” recapping what they’re working on. Huang has said he uses them as an unmediated random sample of what’s going on within his empire; he reads and responds to hundreds of them, often within minutes. His reputation as a master of detail came up frequently during the hearing.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "“I don’t know honestly whether it is willful blindness or just plain incompetence as you sit here today that you do not know what’s going on in your company,” said Sen. Catherine Cortez Masto (D., Nev.). Huang told Congress Nvidia’s complex supply chain makes it difficult to know where chips are going. The CEO has been deeply involved in allocating Nvidia chips and making decisions about which end-users have access to them, according to people who have worked with him, and is fluent in highly technical topics across the business. “You make very clear you have a unique 60 direct reports because you wanted to know everything that was going on,” said Sen. Mark Warner (D., Va.). He said there were indications that “everything ends with you.”",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "Huang ’ s preparation, which continued into Wednesday night, was led by lawyers including some from Paul Weiss, people familiar with the matter said. Some with knowledge of the process felt it was dominated too much by lawyers, which resulted in answers lawmakers viewed as uncooperative. Huang said repeatedly during his testimony that he had only recently realized that the company ’ s status as the dominant provider of chips powering artificial-intelligence models put it at the center of geopolitics after it spent decades as a maker of gaming chips.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "“Jensen made clear Nvidia’s compliance with export control laws and its new measures to further strengthen our national security safeguards,” an Nvidia spokesperson said. The two executives’ testimony showed “the company’s broad commitment to partner with government to promote national security and American technology leadership.” Huang’s performance was closely watched by Nvidia employees at its Santa Clara, Calif., headquarters, with many posting memes and emoji reactions on Slack supporting the CEO, according to a person who viewed internal communications.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "After a week in Washington, Huang and his deputies will have to navigate a future in the spotlight—and with added regulatory and compliance constraints. Nvidia has said it created a new piece of technology to help verify the location of chips around the world and established a board committee to oversee national security and export controls. The Commerce Department in November issued a long-awaited rule cracking down on shipments of chips from U.S. companies to China. Nvidia in recent weeks has told manufacturing partners to pause shipments to four Southeast Asia countries — Malaysia, Singapore, Thailand and Indonesia, The Wall Street Journal reported.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "Nvidia shares fell more than 7% Friday amid a broader technology stock-share slide. Lawmakers signaled there are more tough sessions ahead for Nvidia officials as a Democratic majority takes over and Congress seeks more clarity. Sen. Tim Scott (R., S.C.) previewed an intention to subpoena the entire Nvidia board. “There’s going to be more to come,” Scott said.",
-   "zh": "",
-   "notes": []
-  }
- ],
- "proper": [],
- "sources_note": "依据《华尔街日报》2026-12-06 报道。",
- "practice": {},
- "mindmap": {
-  "aria": "",
-  "alt": "",
-  "svg": "",
-  "img": ""
- }
+  "audio": true
 }
