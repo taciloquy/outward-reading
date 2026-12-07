@@ -1,6 +1,13 @@
 // ===== 文章数据库（独立静态资源；正文全文见 search-index.js） =====
     const ARTICLES = [
       {
+        title: "Slopaganda? Never heard of it.",
+        publishDate: "2026-12-07",
+        fileKey: "2026-12-07_001",
+        readingPath: "/outward-reading/articles/2026/12/2026-12-07_001.reading.html",
+        source: "BBC"
+      },
+      {
         title: "The Day Jensen Huang's Master of the Universe Image Crumbled on Capitol Hill",
         publishDate: "2026-12-06",
         fileKey: "2026-12-06_001",

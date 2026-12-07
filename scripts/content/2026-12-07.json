@@ -1,0 +1,744 @@
+{
+  "date": "2026-12-07",
+  "title_tag": "Slopaganda? Never heard of it. —— 英国《BBC》外刊讲解第1251天",
+  "h1": "Slopaganda? Never heard of it.",
+  "source_label": "BBC",
+  "category": "英国《BBC》外刊讲解 第1251天",
+  "read_minutes": 12,
+  "nav_hint": "牛津年度词惹争议：一个很多人没听过的词，凭什么代表2026？",
+  "headline": {
+    "en_html": "<span><mark class=\"voc\">Slopaganda</mark>? Never heard of it.</span><span class=\"headline-sub\">How dictionaries choose their <mark class=\"voc\">words of the year</mark></span>",
+    "zh": "牛津年度词惹争议：一个很多人没听过的词，凭什么代表2026？词典的年度词汇是怎么选出来的牛津年度词惹争议：一个很多人没听过的词，凭什么代表2026？英国BBC外刊讲解第1251天",
+    "notes": [
+      {
+        "w": "slopaganda",
+        "ipa": "/ˌslɒpəˈɡændə/",
+        "pos": "n.",
+        "en": "slopaganda (n.) means low-quality propaganda produced by artificial intelligence and pushed out in bulk",
+        "zh": "\"泔水＋宣传\"（slop 喂猪的剩饭+ propaganda 有组织的宣传，各砍一段拼成的混成词，2026 年才进入主流视野），媒体与语言语境核心义为AI 批量生成的劣质宣传",
+        "ctx": "",
+        "ex1": "Within months, the feed was pure slopaganda — fluent, confident and completely hollow.几个月之内，信息流里全是泔水宣传——通顺，自信，空空如也。",
+        "ex2": "The word slopaganda was coined to name something that used to take five words to say.slopaganda 这个词被造出来，是为了给以前要说五个词才能说清的东西起一个名字。"
+      },
+      {
+        "w": "word of the year",
+        "ipa": "/wɜːd əv ðə jɪə/",
+        "pos": "n. phr.",
+        "en": "word of the year (n.) is an annual choice made by a dictionary or language society to highlight a term felt to reflect the year",
+        "zh": "\"年度之词\"（of the year 后置定语，限定范围），媒体与词典语境核心义为年度词汇",
+        "ctx": "注意复数——words of the year。因为不是一家之言：牛津选牛津的，剑桥选剑桥的，柯林斯选柯林斯的，一年下来光英国就好几个，还互相不一样。这个复数藏着全文的批判前提：年度词汇不是一份权威结论，而是几份各自为政的榜单",
+        "ex1": "Each dictionary announces its own word of the year in December. 每年十二月，各家词典各自公布自己的年度词汇。",
+        "ex2": "\"Human\" was Cambridge's word of the year. \"human\"是剑桥的年度词汇。"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "en_html": "<mark class=\"voc\">Microdrama</mark>, <mark class=\"voc\">post-literate</mark>, <mark class=\"voc\">hydration break</mark>, analogue, <mark class=\"voc\">P(doom)</mark>. What do all these words <mark class=\"voc\">have</mark> in common? They were all <mark class=\"voc\">contenders</mark> for 2026's word of the year. In the <mark class=\"voc\">run-up</mark> to Christmas, dictionaries and linguists around the world select words that they feel represent society and <mark class=\"voc\">the state of the world</mark>.",
+      "zh": "微短剧、后文字、补水休息、实体、P（末日）。这几个词有什么共同点？它们都曾角逐2026年的\"年度词汇\"。每逢圣诞将至，世界各地的词典与语言学家都会挑出若干词语，在他们看来，这些词足以映照社会，映照世道。",
+      "notes": [
+        {
+          "w": "microdrama",
+          "ipa": "/ˈmaɪkrəʊdrɑːmə/",
+          "pos": "n.",
+          "en": "microdrama (n.) means a very short drama series, usually shot vertically and watched on a phone",
+          "zh": "\"微型戏剧\"（micro- 微小+ drama 戏剧），流媒体语境核心义为微短剧",
+          "ctx": "",
+          "ex1": "Microdrama apps have turned two-minute episodes into a global business. 微短剧App 把两分钟一集做成了全球生意。",
+          "ex2": "She watched three microdramas on the subway and missed her stop. 她在地铁上刷了三部微短剧，坐过了站。"
+        },
+        {
+          "w": "post-literate",
+          "ipa": "/ˌpəʊst ˈlɪtərət/",
+          "pos": "adj.",
+          "en": "post-literate (adj.) means relating to a society where people can still read but no longer rely on reading",
+          "zh": "\"识字之后的\"（post- 之后+ literate 识字的），文化与教育语境核心义为后识字的、能读却不读的",
+          "ctx": "关键在post- 这个前缀——它不是\"超越\"，是\"过了那个阶段，回不去了\"。就像post-industrial 不是\"工业没了\"，是工业不再是主角。作者用它形容刷视频长大的一代：字认得，但不靠字了。而2015 年牛津把年度词给了一个 emoji，那就是这个词最早的一份预告",
+          "ex1": "We are drifting into a post-literate culture where images do the arguing. 我们正漂向一个后识字的文化：讲道理的是图像。",
+          "ex2": "A post-literate reader can read perfectly well — and simply chooses not to. 后识字的读者读得一点不差，只是选择不读。"
+        },
+        {
+          "w": "hydration break",
+          "ipa": "/haɪˈdreɪʃn breɪk/",
+          "pos": "n.",
+          "en": "hydration break (n.) means a scheduled pause during work or exercise for the purpose of drinking water",
+          "zh": "\"补水间歇\"（hydration 水合作用+ break 休息），职场健康语境核心义为补水时间",
+          "ctx": "",
+          "ex1": "The app nudges you to take a hydration break every ninety minutes. 这个应用每九十分钟提醒你补水一次。",
+          "ex2": "Wellness culture has turned even drinking water into a task with a timetable. 健康文化连喝水都变成了一件有日程表的任务。"
+        },
+        {
+          "w": "P(doom)",
+          "ipa": "/piː duːm/",
+          "pos": "n. phr.",
+          "en": "P(doom) (n.) means the estimated probability that artificial intelligence will bring about human extinction or collapse",
+          "zh": "\"末日的概率\"（probability of doom 的缩写，套用数学记号P(event)），AI 圈语境核心义为AI 毁灭人类的概率",
+          "ctx": "",
+          "ex1": "Ask ten researchers for their P(doom) and you will get ten different numbers. 问十个研究者末日概率是多少，你会得到十个不同的数字。",
+          "ex2": "He puts his P(doom) at about one in twenty. 他给自己的末日概率估在二十分之一左右。"
+        },
+        {
+          "w": "have sth in common",
+          "ipa": "/hæv ˈsʌmθɪŋ ɪn ˈkɒmən/",
+          "pos": "phrasal v.",
+          "en": "have something in common means to share a feature, interest or characteristic with someone or something",
+          "zh": "\"有共通之处\"（in common 共有、共用），语篇语境核心义为有共同点",
+          "ctx": "",
+          "ex1": "What do all these words have in common? 这些词有什么共同点？",
+          "ex2": "Oddly, the two rivals had more in common than either would admit. 说来奇怪，这两个对手的共同点比谁都不肯承认的要多。"
+        },
+        {
+          "w": "contender",
+          "ipa": "/kənˈtendə/",
+          "pos": "n.",
+          "en": "a contender (n.) means someone or something competing for a title, prize or position",
+          "zh": "\"一起往死里拉的人\"（con- 一起+ tendere 拉紧、伸展→ contend 相争），评选语境核心义为角逐者、竞争者",
+          "ctx": "不是candidate（候选）。候选是被动的，躺在名单上等人挑； contender 是主动的，是来抢座位的。作者说这五个词\"都曾是contender\"，等于说它们不是等着被选，是互相厮杀的。而were 这个过去时又提醒你：厮杀已经结束，结果已定",
+          "ex1": "Five words were contenders for the 2026 title. 五个词角逐2026 年的年度词汇。",
+          "ex2": "She is a serious contender for the top job.她是这个最高职位的强力竞争者。"
+        },
+        {
+          "w": "run-up",
+          "ipa": "/ˈrʌn ʌp/",
+          "pos": "n.",
+          "en": "the run-up (n.) means the period of time immediately before an important event",
+          "zh": "\"助跑\"（run 跑+ up 向上，指跳远运动员踏板上那一段加速），时间语境核心义为前夕、前奏",
+          "ctx": "",
+          "ex1": "In the run-up to Christmas, dictionaries pick their words of the year. 圣诞前夕，各家词典挑出自己的年度词汇。",
+          "ex2": "Bookshops fill up in the run-up to the holidays. 节日前夕，书店里堆得满满的。"
+        },
+        {
+          "w": "the state of the world",
+          "ipa": "/ðə steɪt əv ðə wɜːld/",
+          "pos": "n. phr.",
+          "en": "the state of the world (n. phr.) means the condition the world is in at a particular time",
+          "zh": "\"世界的状态\"（state 状态、状况，不是\"国家\"），时评语境核心义为世道、世相",
+          "ctx": "state 在这里极易读错——不是\"国家\"，是\"状况\"，如the state of the economy。而the state of the world 最好的中文对照不是\"世界\"，是\"世道\"：多了那一点凉意。作者用它，是因为年度词汇要照的不是地理，是人心",
+          "ex1": "They pick words that they feel capture the state of the world. 他们挑出自己觉得能抓住世道的词。",
+          "ex2": "Few people would call the current state of the world encouraging. 很少有人会说眼下的世道令人鼓舞。"
+        }
+      ]
+    },
+    {
+      "en_html": "\"The goal is not to <mark class=\"voc\">sum up</mark> the full meaning of the year, but to <mark class=\"voc\">capture</mark> a sense of some of the <mark class=\"voc\">prevailing</mark> <mark class=\"voc\">themes</mark>,\" says Emma Humphries, a <mark class=\"voc\">sociolinguistics</mark> researcher at Queen's University Belfast. This year, the UK dictionaries have <mark class=\"voc\">opted for</mark> slopaganda, a <mark class=\"voc\">portmanteau</mark> of slop and propaganda that refers to low-quality AI-generated propaganda; human, which has become more relevant in the age of AI; and <mark class=\"voc\">mogging</mark>, meaning to outshine, outperform or <mark class=\"voc\">upstage</mark>.",
+      "zh": "\"目的不是把这一年的全部意义总结出来，而是抓住其中一些主流议题的那点感觉，\"贝尔法斯特女王大学社会语言学研究者EmmaHumphries说。今年，英国几家词典选中的是slopaganda——由slop与propaganda拼成的混成词，指用AI生成的低质宣传；human（人），这个词在AI时代变得愈发切题；以及mogging，意思是压过、胜过、抢了别人的风头。",
+      "notes": [
+        {
+          "w": "sum up",
+          "ipa": "/sʌm ʌp/",
+          "pos": "phrasal v.",
+          "en": "sum up (phrasal v.) means to give a brief summary of something, or to add things up into a total",
+          "zh": "\"加起来\"（sum 总数+ up 聚拢），概括语境核心义为总结、概括",
+          "ctx": "",
+          "ex1": "The goal is not to sum up the full meaning of the year. 目的不是把这一年的全部意义总结出来。",
+          "ex2": "To sum up: the plan is expensive, slow and probably necessary. 总结一下：这计划很贵、很慢，而且大概非做不可。"
+        },
+        {
+          "w": "capture",
+          "ipa": "/ˈkæptʃə/",
+          "pos": "v.",
+          "en": "capture (v.) means to succeed in recording or representing something so that its character is preserved",
+          "zh": "\"抓住、俘获\"（拉丁语capere 抓取→ captive 俘虏、capture 捕获），表达语境核心义为捕捉、定格",
+          "ctx": "它用的是摄影的那个capture——按下快门，把一瞬间固定下来。所以capture a sense of 不是\"总结出一种感觉\"，是\"拍到一种感觉\"。照片不代表全部，但照片里那个瞬间是真的。年度词汇的全部合法性就在这儿：它不是统计结果，它是一段抓拍",
+          "ex1": "They want to capture a sense of some of the prevailing themes. 他们想抓住那些主流议题的一点感觉。",
+          "ex2": "The photograph captures something no report could. 这张照片拍到了任何报道都拍不到的东西。"
+        },
+        {
+          "w": "prevailing",
+          "ipa": "/prɪˈveɪlɪŋ/",
+          "pos": "adj.",
+          "en": "prevailing (adj.) means existing or most common at a particular time or place",
+          "zh": "\"强壮者站到前面去了\"（pre- 在前+ valere 强壮→ prevail 占上风），时代语境核心义为盛行的、占上风的",
+          "ctx": "",
+          "ex1": "He wanted to capture some of the prevailing themes. 他想抓住其中一些占上风的议题。",
+          "ex2": "The prevailing view among economists is that the tariffs will slow growth. 经济学界的主流看法是，这些关税会拖慢增长。"
+        },
+        {
+          "w": "theme",
+          "ipa": "/θiːm/",
+          "pos": "n.",
+          "en": "theme (n.) means the central idea that recurs in a work, an event or a period",
+          "zh": "\"放置下来的东西\"（希腊语tithenai 放置→ 立论、主题），语篇语境核心义为主题、母题",
+          "ctx": "与topic 的分界要掰清——topic 是话题，今天开会聊什么，聊完就完了，浮在表面；theme 是主题，一部电影里反复冒出来的那根线，沉在底下。所以 prevailing themes 不能译\"热门话题\"，得译\"主流议题\"或\"那几个母题\"",
+          "ex1": "The theme of this year's words is anxiety about machines. 今年这些词的母题是对机器的焦虑。",
+          "ex2": "Loss is the theme that runs through the whole novel. \"失去\"是贯穿整部小说的主题。"
+        },
+        {
+          "w": "sociolinguistics",
+          "ipa": "/ˌsəʊsiəʊlɪŋˈɡwɪstɪks/",
+          "pos": "n.",
+          "en": "sociolinguistics (n.) means the study of how language is used in society and how social factors shape it",
+          "zh": "\"社会＋语言学\"（socio- 社会+ linguistics 语言学），学科语境核心义为社会语言学",
+          "ctx": "",
+          "ex1": "She is a sociolinguistics researcher at Queen's University Belfast. 她是贝尔法斯特女王大学的社会语言学研究者。",
+          "ex2": "Sociolinguistics asks who is speaking, to whom, and where. 社会语言学要问的是：谁在说，对谁说，在哪儿说。"
+        },
+        {
+          "w": "opt for",
+          "ipa": "/ɒpt fɔː/",
+          "pos": "phrasal v.",
+          "en": "opt for (phrasal v.) means to choose one thing rather than another, usually after weighing the options",
+          "zh": "\"挑选\"（拉丁语optare 选择→ option 选项、adopt 采纳、opt out 退出），决策语境核心义为权衡后选定",
+          "ctx": "比choose 多一层——choose 是随便挑，opt for 是开过会、想过、权衡过之后决定。编辑关在屋里讨论几个月，最后定一个词，正配这个动词。而它后面接的分号，是在给读者打信号：注意，我要换下一项了",
+          "ex1": "This year the UK dictionaries have opted for slopaganda, human and mogging. 今年英国几家词典选中的是slopaganda、human 和mogging。",
+          "ex2": "Faced with rising rents, many young workers opt for smaller cities. 面对上涨的房租，许多年轻打工人选择去更小的城市。"
+        },
+        {
+          "w": "portmanteau",
+          "ipa": "/pɔːtˈmæntəʊ/",
+          "pos": "n.",
+          "en": "portmanteau (n.) means a word made by blending two other words; originally, a suitcase that opens into two halves",
+          "zh": "“两格式旅行箱”（来自法语porter 携带+ manteau 外套，指能对开、一劈两半的大箱子），构词法语境核心义为混成词",
+          "ctx": "",
+          "ex1": "",
+          "ex2": ""
+        },
+        {
+          "w": "mogging",
+          "ipa": "/ˈmɒɡɪŋ/",
+          "pos": "n.",
+          "en": "mogging (n.) means outdoing others, especially in looks or presence, so that they look worse by comparison",
+          "zh": "\"把别人比下去\"（源自PUA 论坛缩略语AMOG＝alpha male of the group，动词化后缩为mog，再加-ing），网络亚文化语境核心义为在长相和气场上压人一头",
+          "ctx": "路径很清楚：论坛缩略语AMOG → 动词mog → 在TikTok 上收窄为\"长相、气场压过别人\"，并长出一整套looksmaxxing。作者把它和human 并列，是全文最凉的一笔——human 说\"人正在被机器取代\"，mogging 说\"人正在互相取代\"。机器还没动手，人自己先动手了",
+          "ex1": "On those forums, \"mogging\" meant outdoing other men in looks and presence. 在那些论坛里，\"mogging\"指的是在长相和气场上压过别的男人。",
+          "ex2": "He spent the whole party worrying that he was being mogged. 整场聚会他都在担心自己被别人比下去。"
+        },
+        {
+          "w": "upstage",
+          "ipa": "/ˌʌpˈsteɪdʒ/",
+          "pos": "v.",
+          "en": "upstage (v.) means to draw attention away from someone, especially by outperforming them",
+          "zh": "\"站到舞台后边\"（up 向上+ stage 舞台；老式剧场台面后高前低，站后面位置更高），竞争语境核心义为抢戏、压过别人",
+          "ctx": "",
+          "ex1": "He managed to upstage the entire panel with one sentence. 他用一句话就把整场嘉宾都压了下去。",
+          "ex2": "The junior actor upstaged the star without saying much. 那位年轻演员没说什么话，就把主角的风头抢光了。"
+        }
+      ]
+    },
+    {
+      "en_html": "But how do dictionaries pick their words - and what do they tell us about 2026? For Fiona McPherson, new words editor at the Oxford English Dictionary (OED), the choice of the word of the year is always <mark class=\"voc\">at the back of</mark> her mind. Staff at the dictionary's printers Oxford University Press (OUP) make notes and discuss contenders throughout the year, but <mark class=\"voc\">the crunch</mark> really starts in September, when they begin looking for trends in the OED's massive database of words taken from news articles, blogs and other sites that, known as its <mark class=\"voc\">corpus</mark>. OUP also conducts a public vote. Contenders for the OUP word of the year do not have to be in the dictionary, McPherson says, and they do not need to be new either - what is important is that they have a big <mark class=\"voc\">spike</mark> in <mark class=\"voc\">usage</mark>.",
+      "zh": "可词典究竟怎么挑词？这些词又能告诉我们2026年的什么？对《牛津英语词典》新词编辑FionaMcPherson而言，年度词汇这件事始终搁在心上。牛津大学出版社的员工全年都在记笔记、讨论候选词，但真正进入攻坚，是从九月开始——那时他们开始在OED那个庞大的词库里寻找趋势。这个库里的词取材于新闻、博客及其他网站，人们称之为\"语料库\"。牛津大学出版社还办了一次公众投票。McPherson说，牛津年度词汇的候选词不必已收录在词典中，也不必是新词——关键在于，它的使用量要出现一次陡增。",
+      "notes": [
+        {
+          "w": "at the back of one's mind",
+          "ipa": "/ət ðə bæk əv wʌnz maɪnd/",
+          "pos": "phrase",
+          "en": "at the back of your mind means something you keep thinking about without focusing on it",
+          "zh": "\"在脑子后头\"（back 后面+ mind 心智），心理语境核心义为一直搁在心上、没放下过",
+          "ctx": "作者没写she is thinking about it，也没写she is working on it——正面是每天要干的活，后脑勺是这个。一个位置，就把这份工作的分量讲完了：全年都在忙别的，但这件事一直搁着。这是全文第一次让\"词典编辑\"从机构变成一个人",
+          "ex1": "The word of the year is always at the back of her mind. 年度词汇这件事始终搁在她心上。",
+          "ex2": "I had a nagging worry at the back of my mind all week. 整整一周，都有个担忧在我心里搁着。"
+        },
+        {
+          "w": "the crunch",
+          "ipa": "/ðə krʌntʃ/",
+          "pos": "n.",
+          "en": "the crunch (n.) means the critical moment when a decision must be made or a difficulty must be faced",
+          "zh": "\"咬碎的嘎吱声\"（crunch 拟声，嚼薯片那一下），时间语境核心义为紧要关头、咬牙的时候",
+          "ctx": "",
+          "ex1": "The crunch really starts in September. 真正咬牙的时候，是从九月开始。",
+          "ex2": "When it comes to the crunch, they always choose the safer option. 一到关键时刻，他们总是选更稳妥的那个。"
+        },
+        {
+          "w": "corpus",
+          "ipa": "/ˈkɔːpəs/",
+          "pos": "n.",
+          "en": "a corpus (n.) means a large collection of written or spoken texts used for studying how language works",
+          "zh": "\"身体\"（拉丁语corpus 身体；同族corporation 团体、corpse 尸体、corps 军团、corpulent 肥胖的），语言学语境核心义为语料库",
+          "ctx": "作者用这个词，等于把整个英语世界当成一具身体——库里所有句子就是这具身体的肉。而语料库跟词典的分别必须掰清：词典是规定（你该怎么说），语料库是记录（你实际上都说了什么）。年度词汇是从后者里捞出来的，也就是说，它是数出来的，不是想出来的",
+          "ex1": "They look for trends in the OED's massive corpus. 他们在牛津那个庞大的语料库里找趋势。",
+          "ex2": "The corpus contains billions of words taken from news, blogs and websites. 这个语料库装着取自新闻、博客和网站的数十亿词。"
+        },
+        {
+          "w": "spike",
+          "ipa": "/spaɪk/",
+          "pos": "n.",
+          "en": "a spike (n.) means a sudden sharp increase in a quantity, shown as a peak on a graph",
+          "zh": "\"尖刺、长钉\"（中古英语spile，尖头木钉），数据语境核心义为陡增、猛涨",
+          "ctx": "",
+          "ex1": "What matters is that they have a big spike in usage. 重要的是，它的使用量要出现一次猛涨。",
+          "ex2": "There was a spike in searches for the word after the announcement. 公布之后，这个词的搜索量出现了一次陡增。"
+        },
+        {
+          "w": "usage",
+          "ipa": "/ˈjuːsɪdʒ/",
+          "pos": "n.",
+          "en": "usage (n.) means the way in which a word is used, or how often it is used",
+          "zh": "\"被使用这件事\"（use 使用+ -age 名词后缀），语言统计语境核心义为使用量、用法",
+          "ctx": "不是\"使用\"，是\"用得有多频繁\"。这是可以被计量的东西——正因为 usage 能数，年度词汇才可能是\"数出来的\"。一个词的可数性，决定了这件事的性质：它是一场统计，不是一次评判",
+          "ex1": "A big spike in usage is what counts. 真正算数的是使用量陡增。",
+          "ex2": "The word has moved into common usage within two years. 这个词在两年内进入了日常使用。"
+        }
+      ]
+    },
+    {
+      "en_html": "This year's word from Oxford, slopaganda, is not in the dictionary and does not seem to be in <mark class=\"voc\">widespread</mark> use. Some linguists interviewed for this article had never heard of the word before it was announced as word of the year, although McPherson points out that this sometimes happens. In 2013 people wrote to the OED saying they had never heard of that year's word - which was selfie. But McPherson says slopaganda is a \"quick and easy\" <mark class=\"voc\">alternative</mark> for something you might have needed five words for before, and has had a huge jump in use this year - even though the word <mark class=\"voc\">dates back to</mark> the 1920s, when it referred to low-quality <mark class=\"voc\">promotional material</mark>.",
+      "zh": "牛津今年选出的slopaganda，词典里查不到，看上去也没多少人使用。本文采访的几位语言学家，在这个词被评为年度词汇之前，从未听说过它。不过McPherson指出，这种情况时有发生。2013年就有人写信给《牛津英语词典》，说自己从没听过那一年的年度词——那年的词是selfie。但McPherson说，slopaganda是个\"又快又省事\"的替代说法：放在从前，你得用五个词才能说清；而今年，它的使用量猛增——尽管这个词可以追溯到1920年代，那时它指的是劣质的宣传物料。",
+      "notes": [
+        {
+          "w": "widespread",
+          "ipa": "/ˈwaɪdspred/",
+          "pos": "adj.",
+          "en": "widespread (adj.) means existing or happening over a large area or among many people",
+          "zh": "\"铺得很开\"（wide 宽+ spread 铺开，过去分词作形容词），使用状况语境核心义为广泛的、普遍的",
+          "ctx": "记者用它，是在说\"大家都不太用它\"，而且说得极有分寸——不是is not widespread，是does not seem to be in widespread use。一个seem，把断言换成了观察。这句和上一段那句\"候选词不必在词典里\"接上，等于把词典自己的话坐实了",
+          "ex1": "The word does not seem to be in widespread use. 这个词看起来并没有被广泛使用。",
+          "ex2": "There was widespread agreement that the rule had failed. 人们普遍认为这条规则失败了。"
+        },
+        {
+          "w": "alternative",
+          "ipa": "/ɔːlˈtɜːnətɪv/",
+          "pos": "n.",
+          "en": "an alternative (n.) means something that can be used or chosen instead of another thing",
+          "zh": "\"另一个可选的\"（拉丁语alter 两者之一→ alternate 交替），表达语境核心义为替代品、替代说法",
+          "ctx": "",
+          "ex1": "It is a quick and easy alternative for something that used to take five words. 对以前要用五个词才能说清的东西来说，它是个又快又省事的替代说法。",
+          "ex2": "There is no realistic alternative to raising taxes. 除了加税，没有现实的替代方案。"
+        },
+        {
+          "w": "date back to",
+          "ipa": "/deɪt bæk tuː/",
+          "pos": "phrasal v.",
+          "en": "date back to (phrasal v.) means to have existed since a particular time in the past",
+          "zh": "\"往回追到某个日期\"（date 标注日期，作动词），溯源语境核心义为追溯到",
+          "ctx": "这句是全段的转折点。你以为这是个AI 时代刚出炉的新词，结果它一百岁了——1920 年代就有，当年也指\"劣质的宣传物料\"，跟今天一个意思。也就是说， slopaganda 不是被发明出来的，是被等出来的：它躺在语言的海底躺了一百年，直到世界又变回它当年骂的那个样子",
+          "ex1": "The word dates back to the 1920s.这个词可以追溯到1920 年代。",
+          "ex2": "The building dates back to the seventeenth century.这栋建筑可以追溯到十七世纪。"
+        },
+        {
+          "w": "promotional material",
+          "ipa": "/prəˈməʊʃənl məˈtɪəriəl/",
+          "pos": "n. phr.",
+          "en": "promotional material (n. phr.) means things produced to publicise or advertise a product",
+          "zh": "\"用来推的东西\"（promotion 推广+ material 材料），商业语境核心义为宣传物料",
+          "ctx": "1920 年代slopaganda 指的就是这个——劣质的宣传物料。一百年前，有人拿劣质的东西做宣传；一百年后，机器在批量生产劣质的东西，再拿去做宣传。一模一样，只是造劣质的从人换成了AI。这一句是全篇最凉的一处：世界绕回来了",
+          "ex1": "In the 1920s the word referred to low-quality promotional material. 1920 年代，这个词指的是劣质的宣传物料。",
+          "ex2": "The company sends out promotional material to thousands of addresses. 这家公司向成千上万个地址寄送宣传物料。"
+        }
+      ]
+    },
+    {
+      "en_html": "\"This year we found a few interesting spikes, including for '<mark class=\"voc\">analogue</mark>' and '<mark class=\"voc\">wholesome</mark>', but ultimately so much <mark class=\"voc\">came back to</mark> how AI was changing language, especially what it means to be human,\" says Colin McIntosh, chief editor of Cambridge Dictionary.",
+      "zh": "\"今年我们发现了几个有意思的陡增，其中就有analogue和wholesome，\"剑桥词典主编ColinMcIntosh说，\"但说到底，那么多东西最后都归结到同一件事上——AI正在如何改变语言，尤其是，做人到底意味着什么。\"",
+      "notes": [
+        {
+          "w": "analogue",
+          "ipa": "/ˈænəlɒɡ/",
+          "pos": "adj.",
+          "en": "analogue (adj.) means using continuously changing physical quantities to represent information, rather than discrete digits",
+          "zh": "\"按比例对应的\"（希腊语ana- 按照+ logos 比例、道理），技术与审美语境核心义为模拟的、非数字的",
+          "ctx": "",
+          "ex1": "Analogue things wear out, and that is exactly why people miss them. 模拟的东西会磨损，而这正是人们想念它们的原因。",
+          "ex2": "Vinyl is the most visible part of the analogue revival. 黑胶是这股\"回到模拟\"潮流里最显眼的一块。"
+        },
+        {
+          "w": "wholesome",
+          "ipa": "/ˈhəʊlsəm/",
+          "pos": "adj.",
+          "en": "wholesome (adj.) means good for your health or well-being, or morally good",
+          "zh": "\"能让你变得完整的\"（whole 完整+ -some 有……性质的），健康与内容语境核心义为养人的、治愈的、干净的",
+          "ctx": "它最早形容食物和气候（wholesome food 养人的饭），十九世纪才挪去形容\"养德行的娱乐\"，如今在平台上指\"干净、温暖、不阴阳怪气、看完觉得世界还行\"。中文最贴的不是\"健康\"，是\"治愈\"。它今年涨，不是人类变善良了，是人类看脏东西看累了——一个词上涨，有时不是因为它变重要，是它变成了一种需要",
+          "ex1": "Wholesome content rose sharply this year, alongside analogue. \"治愈系\"内容今年和analogue 一起猛涨。",
+          "ex2": "A video of a dog bringing a child's toy back is somehow deeply wholesome. 一条狗把小孩的玩具叼回来的视频，不知怎么就特别治愈。"
+        },
+        {
+          "w": "come back to",
+          "ipa": "/kʌm bæk tuː/",
+          "pos": "phrasal v.",
+          "en": "come back to (phrasal v.) means to return to a subject, or to be fundamentally about something",
+          "zh": "\"走回来\"（come 来+ back 回），论述语境核心义为归结到、绕回",
+          "ctx": "",
+          "ex1": "So much came back to what it means to be human. 那么多东西，最后都归结到\"做人意味着什么\"。",
+          "ex2": "It always comes back to money in the end. 说到底，总是绕回到钱上。"
+        }
+      ]
+    },
+    {
+      "en_html": "In the English language, the American Dialect Society announced its first word of the year, <mark class=\"voc\">bushlips</mark>, which it defines as \"<mark class=\"voc\">insincere</mark> political <mark class=\"voc\">rhetoric</mark>,\" in 1990. In the UK annual lists from OUP began in 2004, the Collins English Dictionary in 2013 and the Cambridge Dictionary from 2015.",
+      "zh": "在英语世界里，美国方言学会于1990年公布了它的第一个年度词汇——bushlips，它把这个词定义为\"不真诚的政治修辞\"。英国这边，牛津大学出版社的年度榜单始于2004年，柯林斯英语词典始于2013年，剑桥词典则始于2015年。",
+      "notes": [
+        {
+          "w": "bushlips",
+          "ipa": "/ˈbʊʃlɪps/",
+          "pos": "n.",
+          "en": "bushlips (n.) means insincere political rhetoric, especially a promise that the speaker does not intend to keep",
+          "zh": "\"布什的嘴唇\"（Bush 老布什的姓+ lips 嘴唇），政治语境核心义为政客那种听着特别真、其实一句都不算数的话",
+          "ctx": "它是人类历史上第一个年度词汇，1990 年美国方言学会选的。造词的由头是 1988 年老布什接受提名时那句\"Read my lips: no new taxes\"——看着我的嘴唇，不加新税；1990 年他签了加税法案。于是全国人民给他的嘴造了一个词。这门生意的第一单，是骂一个总统说话不算话",
+          "ex1": "The society's first word of the year, in 1990, was bushlips.该学会1990 年的第一个年度词汇是bushlips。",
+          "ex2": "His promise turned out to be pure bushlips.他的承诺到头来纯粹是政客的嘴。"
+        },
+        {
+          "w": "insincere",
+          "ipa": "/ˌɪnsɪnˈsɪə/",
+          "pos": "adj.",
+          "en": "insincere (adj.) means saying things you do not really mean, usually to please or deceive",
+          "zh": "\"不纯粹的\"（in- 否定+ sincere 真诚的；sincere 常被附会成拉丁语sine cera\"没补蜡\"，现代词源学家多认为那是文艺复兴时期编出来的漂亮故事），评价语境核心义为不真诚的、假惺惺的",
+          "ctx": "",
+          "ex1": "It defines bushlips as \"insincere political rhetoric\". 它把bushlips 定义为\"不真诚的政治修辞\"。",
+          "ex2": "His apology sounded insincere because it arrived with a press release. 他的道歉听着不真诚，因为它是跟着一份新闻稿一起来的。"
+        },
+        {
+          "w": "rhetoric",
+          "ipa": "/ˈretərɪk/",
+          "pos": "n.",
+          "en": "rhetoric (n.) means the art of persuasive speaking, or language that sounds impressive but is often empty",
+          "zh": "\"公开演说的技艺\"（希腊语rhetor 演说者；亚里士多德著有《修辞学》），论辩语境核心义为修辞、话术（英文常带贬义）",
+          "ctx": "",
+          "ex1": "In 1990 the society picked a phrase it called insincere political rhetoric. 1990 年，该学会选中了一个它称为\"不真诚的政治修辞\"的词。",
+          "ex2": "Behind the rhetoric there was no plan at all. 那些漂亮话背后，根本没有任何计划。"
+        }
+      ]
+    },
+    {
+      "en_html": "Having a word of the year was something publishers previously \"used to sell dictionaries, especially <mark class=\"voc\">hardback</mark> dictionaries,\" according to Marc Alexander, professor of English linguistics at the University of Glasgow. Prof Vaclav Brezina agrees \"there is a <mark class=\"voc\">marketing exercise</mark>\" <mark class=\"voc\">at play</mark> here, and it's a way dictionaries can \"<mark class=\"voc\">draw</mark> the general public's attention to language\" especially in the run-up to Christmas when people might have more time to think about words. \"This is the best time for a linguist,\" he adds, \"when people can read about it on all the major <mark class=\"voc\">news outlets</mark>.\" Alexander <mark class=\"voc\">likens</mark> dictionaries' word of the year choices to <mark class=\"voc\">time capsules</mark> or \"a more <mark class=\"voc\">old school</mark> version of something like Spotify Wrapped\".",
+      "zh": "据格拉斯哥大学英语语言学教授MarcAlexander说，评选年度词汇这件事，以前是出版社用来卖词典的——\"尤其是精装词典\"。VaclavBrezina教授也同意，这背后有一场营销在运作；而且这是词典把公众注意力引向语言的一种方式，尤其是在圣诞前夕——那时候人们或许更有空闲去琢磨词语。\"这是语言学家最好的时候，\"他补了一句，\"人们能在各大媒体上读到这件事。\"Alexander把词典的年度词汇评选比作时间胶囊，或者\"SpotifyWrapped那类东西的老派版本\"。",
+      "notes": [
+        {
+          "w": "hardback",
+          "ipa": "/ˈhɑːdbæk/",
+          "pos": "n.",
+          "en": "a hardback (n.) is a book with a stiff cover, usually more expensive than a paperback",
+          "zh": "\"硬壳书\"（hard 硬+ back 书脊），出版与礼品语境核心义为精装本",
+          "ctx": "为什么要专门点出hardback？因为精装本不是拿来读的，是拿来送的——厚、硬、体面、摆在书架上不丢人，送老师送长辈送同事都合适，而且贵。一本精装牛津词典几十上百英镑。它不是书，它是一件礼物。这一句解释了整段：年度词汇最早是礼品书的一个卖点",
+          "ex1": "It was something publishers used to sell dictionaries, especially hardback dictionaries.它曾是出版社用来卖词典的手段，尤其是精装词典。",
+          "ex2": "The novel sold far better in paperback than in hardback. 这部小说的平装本卖得比精装本好得多。"
+        },
+        {
+          "w": "marketing exercise",
+          "ipa": "/ˈmɑːkɪtɪŋ ˈeksəsaɪz/",
+          "pos": "n. phr.",
+          "en": "a marketing exercise (n. phr.) means an activity carried out mainly to promote something",
+          "zh": "\"一次营销活动\"（marketing 营销+ exercise 活动、做法，不是\"锻炼\"），商业语境核心义为一场营销操作",
+          "ctx": "",
+          "ex1": "There is a marketing exercise at play here. 这背后有一场营销在起作用。",
+          "ex2": "The whole campaign felt like a marketing exercise rather than a debate. 整场活动更像一场营销操作，而不是一场讨论。"
+        },
+        {
+          "w": "at play",
+          "ipa": "/ət pleɪ/",
+          "pos": "prep. phr.",
+          "en": "at play means operating or having an effect, often in a way you cannot see",
+          "zh": "\"正在那儿动着\"（play 活动、运作），分析语境核心义为在起作用",
+          "ctx": "它的画面特别好——不是\"存在\"，是\"正在动\"。它说的是那种你看不见、却一直转着的力量：好几个因素at play，还有别的东西at play。作者用它来形容营销，等于说这门生意不是某个人策划的，是一整套机制自己在转",
+          "ex1": "There is a marketing exercise at play here. 这里面有一场营销在运作。",
+          "ex2": "Several factors were at play in the decision. 这个决定背后有好几个因素在起作用。"
+        },
+        {
+          "w": "draw attention to",
+          "ipa": "/drɔː əˈtenʃn tuː/",
+          "pos": "phrasal v.",
+          "en": "draw attention to (phrasal v.) means to make people notice something",
+          "zh": "\"把注意力拉过来\"（draw 拉+ attention 注意），传播语境核心义为把注意力引向",
+          "ctx": "draw 在这里是\"拉\"，不是\"画\"——这个词组值得记一辈子，写作高频。而这一句是整段唯一给出版方留面子的一句：它确实是营销，但它也确实把公众的注意力拉到了语言上。一句真话夹在半句体面话里，这是外刊处理\"灰色地带\"的标准姿势",
+          "ex1": "It is a way dictionaries can draw the public's attention to language. 这是词典把公众注意力引向语言的一种方式。",
+          "ex2": "The report drew attention to a problem nobody wanted to discuss. 这份报告把注意力引向了一个没人愿意谈的问题。"
+        },
+        {
+          "w": "news outlet",
+          "ipa": "/njuːz ˈaʊtlet/",
+          "pos": "n.",
+          "en": "a news outlet (n.) is an organisation that publishes news, such as a newspaper, website or broadcaster",
+          "zh": "\"新闻的出口\"（news 新闻+ outlet 出口、渠道），媒体语境核心义为新闻媒体、新闻机构",
+          "ctx": "outlet 这个词选得妙——它把报纸、网站、电视台一视同仁，全叫\"渠道\"。而这一句是那位教授最坦白的一句：这是语言学家最好的时候，因为所有主流媒体都会来问他们。一年就火这一个月。一门冷学问，靠一个热点，一年活一次",
+          "ex1": "People can read about it on all the major news outlets. 人们能在所有主流媒体上读到这件事。",
+          "ex2": "Several news outlets reported the story differently. 几家新闻机构对这件事的报道各不相同。"
+        },
+        {
+          "w": "liken",
+          "ipa": "/ˈlaɪkən/",
+          "pos": "v.",
+          "en": "liken (v.) means to describe something as similar to something else",
+          "zh": "\"使相似\"（like 古义\"相似的\" + -en 动词化），修辞语境核心义为把……比作",
+          "ctx": "liken 来自like 的古老义项\"相似\"——不是\"喜欢\"。同族顺手带走：likeness 相似、肖像；likewise 同样地；like-minded 志同道合的。而用它比用compare 更主观： compare 是并置着看，liken 是我认为它们像。一个学者做比喻，用liken，是把自己的判断亮出来了",
+          "ex1": "Alexander likens the choices to time capsules. Alexander 把这些选择比作时间胶囊。",
+          "ex2": "The market has been likened to a casino.这个市场被比作一座赌场。"
+        },
+        {
+          "w": "time capsule",
+          "ipa": "/taɪm ˈkæpsjuːl/",
+          "pos": "n.",
+          "en": "a time capsule (n.) is a container filled with objects, buried so that people in the future can find it",
+          "zh": "\"时间的胶囊\"（time 时间+ capsule 密封小容器），文化语境核心义为时间胶囊",
+          "ctx": "1939 年纽约世博会，西屋公司真埋了一个，定在五千年后（6939 年）开启，里面放了麦种、字母积木、钢笔、香烟和一封爱因斯坦的信。埋的人知道自己看不到，挖的人也还没出生，中间隔着五千年代一百五十代人。所以这个比喻说的是：我们今年选这几个词，不是给你看的，是给以后的人看的",
+          "ex1": "He likens the word of the year to a time capsule. 他把年度词汇比作时间胶囊。",
+          "ex2": "The exhibition works as a time capsule of 1990s Britain. 这场展览就像一枚1990 年代英国的时间胶囊。"
+        },
+        {
+          "w": "old school",
+          "ipa": "/əʊld skuːl/",
+          "pos": "adj.",
+          "en": "old school (adj.) means traditional in style or method, often in a way that is respected",
+          "zh": "\"老派的\"（old 旧+ school 流派），风格语境核心义为老派的、旧式的",
+          "ctx": "",
+          "ex1": "It is a more old-school version of something like Spotify Wrapped. 它是Spotify Wrapped 那类东西的老派版本。",
+          "ex2": "He prefers old-school paper maps to navigation apps. 比起导航App，他更喜欢老派的纸质地图。"
+        }
+      ]
+    },
+    {
+      "en_html": "<mark class=\"voc\">Reflecting on</mark> this ye<mark class=\"voc\">a</mark>r's choices, Humphries says they suggest a \"sad state of affairs\". Slopaganda and human show people's concerns around AI, while mogging and maxxing, \"seem to reflect this growing <mark class=\"voc\">competitiveness</mark> in society and <mark class=\"voc\">optimisation</mark> culture that's being marketed to us all the time,\" she says. \"Nobody's deliberately trying to choose something negative in the same way that we wouldn't deliberately try to use something positive,\" she continues. \"All we can do is look at the language and analyse it.\"",
+      "zh": "回顾今年的这些选择，Humphries说，它们呈现出一种\"可悲的局面\"。slopaganda和human显示出人们对AI的忧虑；而mogging与maxxing，\"似乎在反映这个社会日益加剧的竞争，以及那种一直被推销给我们的'优化文化'，\"她说。\"没有人会有意去挑一个负面的词，正如我们也不会刻意去用一个正面的词，\"她接着说，\"我们能做的，只有看着语言，然后去分析它。\"",
+      "notes": [
+        {
+          "w": "reflect on",
+          "ipa": "/rɪˈflekt ɒn/",
+          "pos": "phrasal v.",
+          "en": "reflect on (phrasal v.) means to think carefully about something, often in order to understand it",
+          "zh": "\"反照回来\"（re- 回+ flectere 弯曲→ 光的反射），思考语境核心义为回顾、反省",
+          "ctx": "现在分词短语作状语——\"在回顾今年这些选择的时候\"。它把整段的重心从\"词\"挪到了\"人\"：不是这几个词怎么了，是有人在回头看它们。而reflection 这层\"反照\"的意思还在：语言是一面镜子，回头看词，其实是回头看这一年",
+          "ex1": "Reflecting on this year's choices, she says they suggest a sad state of affairs. 回顾今年的这些选择，她说它们呈现出一种可悲的局面。",
+          "ex2": "He paused to reflect on how much had changed. 他停下来，回想这一切变了多少。"
+        },
+        {
+          "w": "a sad state of affairs",
+          "ipa": "/ə sæd steɪt əv əˈfeəz/",
+          "pos": "n. phr.",
+          "en": "a sad state of affairs (n. phr.) means a situation that is bad and disappointing, often without an obvious fix",
+          "zh": "\"事情所处的状态\"（state of affairs 局面、事态；affairs 指\"情况\"，不是\"绯闻\"），评价语境核心义为局面难看、不像话",
+          "ctx": "",
+          "ex1": "She says they suggest a sad state of affairs. 她说，它们呈现出一种难看的局面。",
+          "ex2": "It is a sad state of affairs when a library has to close on weekdays. 一座图书馆工作日都得关门，这局面实在不像话。"
+        },
+        {
+          "w": "competitiveness",
+          "ipa": "/kəmˈpetətɪvnəs/",
+          "pos": "n.",
+          "en": "competitiveness (n.) means the quality of wanting very much to win or be more successful than others",
+          "zh": "\"一起追求同一个目标\"（com- 一起+ petere 追求→ compete 竞争），社会语境核心义为竞争性、好胜心",
+          "ctx": "",
+          "ex1": "It reflects this growing competitiveness in society.它反映了社会上日益加剧的竞争。",
+          "ex2": "His competitiveness made him a difficult colleague.他太好胜，当他的同事很累。"
+        },
+        {
+          "w": "optimisation",
+          "ipa": "/ˌɒptɪmaɪˈzeɪʃn/",
+          "pos": "n.",
+          "en": "optimisation (n.) means the process of making something as effective or perfect as possible",
+          "zh": "\"求最优\"（拉丁语optimus 最好的→ optimum 最优的；英式拼写，美式 optimization），管理与生活语境核心义为优化",
+          "ctx": "它与optimism 同根反向——乐观是\"相信事情会变成最好的样子\"，优化是\"要求事情必须变成最好的样子\"。一个是对未来的期待，一个是对现在的施压，中间差的那口气就是不肯松。而中文里\"优化\"还多一层：被优化掉。因为我们真把公司当机器、把人当零件，零件不好用了就\"优化\"掉——一个把人当系统来调优的词，最后真把人调没了",
+          "ex1": "She calls it optimisation culture, marketed to us all the time. 她称之为\"优化文化\"，一直被推销给我们。",
+          "ex2": "The word \"optimisation\" now sounds less like improvement than like pressure. \"优化\"这个词现在听起来不像改进，更像施压。"
+        }
+      ]
+    },
+    {
+      "en_html": "But linguists say there is some optimism behind this year's choices, too. McPherson says of the OUP's recent choices that \"maybe there is a <mark class=\"voc\">glimmer</mark> of hope in them, <mark class=\"voc\">in the sense that</mark> we are recognising what these things are.\" \"When we're seeing slopaganda, it's showing a certain amount of awareness that people recognise it for what it is,\" she continues, adding that it was the same with <mark class=\"voc\">rage bait</mark> and <mark class=\"voc\">brain rot</mark>.",
+      "zh": "但语言学家说，今年这些选择的背后，也藏着一点乐观。McPherson谈到牛津大学出版社近几年的选择时说：\"也许它们当中还有一线希望——从这个意义上说：我们开始认出这些东西究竟是什么了。\"她接着说：\"当我们看到slopaganda这个词的时候，它显示出某种程度的自觉：人们认得出它到底是什么。ragebait和brainrot也是一样的。\"",
+      "notes": [
+        {
+          "w": "glimmer",
+          "ipa": "/ˈɡlɪmə/",
+          "pos": "n.",
+          "en": "a glimmer (n.) means a faint, unsteady light, or a slight sign of something",
+          "zh": "\"忽明忽暗的一点光\"（与gleam 一道光、glimpse 瞥见、glitter 闪烁同族，都是\"不完整的光\"），情绪语境核心义为微光、一线",
+          "ctx": "",
+          "ex1": "Maybe there is a glimmer of hope in them. 也许它们里面还有一线希望。",
+          "ex2": "There was the first glimmer of recognition in his eyes. 他眼里第一次有了一点认出来的光。"
+        },
+        {
+          "w": "in the sense that",
+          "ipa": "/ɪn ðə sens ðæt/",
+          "pos": "conj. phr.",
+          "en": "in the sense that means in the particular way or respect that is being specified",
+          "zh": "\"在……这个意义上\"（sense 意义+ that 引导同位语从句），限定语境核心义为在……意义上、具体说是",
+          "ctx": "这句话是在给自己划圈——我说的\"希望\"，是在这个特定意义上说的，你别扩大解释。有了它，她就既给了光，又不用为这道光担保。这是学术表述里最实用的一个限定语，口头也常用：它让你既能说一句大胆的话，又随时能退回自己划的圈里",
+          "ex1": "There is hope, in the sense that we are recognising what these things are. 有希望——具体说，是我们开始认出这些东西是什么了。",
+          "ex2": "He is a conservative, in the sense that he distrusts rapid change. 他是保守派，具体说，是他不信任剧烈的变化。"
+        },
+        {
+          "w": "rage bait",
+          "ipa": "/reɪdʒ beɪt/",
+          "pos": "n.",
+          "en": "rage bait (n.) means content deliberately designed to make people angry so that they comment and share it",
+          "zh": "\"愤怒的饵\"（rage 暴怒+ bait 鱼饵），平台语境核心义为愤怒诱饵",
+          "ctx": "它被牛津选为2025 年的年度词汇。逻辑很简单：平台算法奖励\"互动\"，而在所有互动里，生气是最便宜的一种——点个赞要一秒，打一段骂人的话要三分钟，平台赚的就是你那三分钟。所以它不是想让你看，是想让你骂；你骂了，它就赢了。而你知道这名字之后，下一次刷到，你会停半秒",
+          "ex1": "Rage bait works because anger is the cheapest reaction to harvest. 愤怒诱饵管用，因为愤怒是最便宜的一种可收割反应。",
+          "ex2": "The post was pure rage bait and the comments proved it. 那条帖子纯粹是愤怒诱饵，评论区就是证据。"
+        },
+        {
+          "w": "brain rot",
+          "ipa": "/breɪn rɒt/",
+          "pos": "n.",
+          "en": "brain rot (n.) means the supposed decline in mental or intellectual capacity caused by consuming trivial online content",
+          "zh": "\"脑子烂掉\"（brain 大脑+ rot 腐烂），网络文化语境核心义为脑腐（本文特指：牛津2024 年的年度词汇，前一年是它，后一年是rage bait，再后一年是 slopaganda——三年一条流水线：脑子坏了→ 你被钓住→ 喂给你的是泔水。这三个词摆一排，就是一部微型的互联网病史。而它们有个共同点：全是给坏东西起名字） ・It was the same with rage bait and brain rot. rage bait 和brain rot 也是一样的道理。 ・Scrolling short videos for six hours straight is what people now call brain rot. 连着刷六个小时短视频，就是现在人们说的\"脑腐\"",
+          "ctx": "",
+          "ex1": "It was the same with rage bait and brain rot. rage bait 和brain rot 也是一样的道理。",
+          "ex2": "Scrolling short videos for six hours straight is what people now call brain rot. 连着刷六个小时短视频，就是现在人们说的\"脑腐\"。"
+        }
+      ]
+    },
+    {
+      "en_html": "Cambridge says its choice of human shows that despite the increasing <mark class=\"voc\">prevalence</mark> of AI, we perhaps have a <mark class=\"voc\">renewed</mark> <mark class=\"voc\">appreciation</mark> of <mark class=\"voc\">human contributions</mark> and creativity. \"It's part of a <mark class=\"voc\">bleak</mark> picture,\" linguist Humphries says, \"but it's a positive <mark class=\"voc\">take</mark> on that.\"",
+      "zh": "剑桥说，它选择human这个词，说明尽管AI日益普及，我们或许重新珍视起人的贡献与创造力了。\"这只是那幅灰暗图景的一部分，\"语言学家Humphries说，\"但它是对这幅图景的一种积极解读。\"",
+      "notes": [
+        {
+          "w": "prevalence",
+          "ipa": "/ˈprevələns/",
+          "pos": "n.",
+          "en": "prevalence (n.) means the fact of something being common or widespread in a particular place or time",
+          "zh": "\"占上风的状态\"（prevail 的名词，pre- 在前+ valere 强壮），状况语境核心义为普遍、盛行",
+          "ctx": "",
+          "ex1": "Despite the increasing prevalence of AI, we may value human work more. 尽管AI 越来越普遍，我们也许更看重人的工作了。",
+          "ex2": "The prevalence of short video has changed how people read. 短视频的普及改变了人们的阅读方式。"
+        },
+        {
+          "w": "renewed",
+          "ipa": "/rɪˈnjuːd/",
+          "pos": "adj.",
+          "en": "renewed (adj.) means starting again after a pause, with fresh energy or interest",
+          "zh": "\"重新变新的\"（re- 再一次+ new 新），情绪语境核心义为重新焕发的、再度出现的",
+          "ctx": "为什么是\"重新\"？因为这个珍视本来就有，后来丢了，现在捡回来了——不是\"第一次认识到人有多重要\"，是\"又想起来了\"。跟上一段的recognise 是同一个动作：re- cognise 重新认出，re-new 重新变新。全文最重的两个动词都带一个re-，它们说的都不是\"获得\"，是\"找回\"",
+          "ex1": "We perhaps have a renewed appreciation of human creativity. 我们也许重新开始珍视人的创造力了。",
+          "ex2": "The scandal led to renewed calls for reform. 这桩丑闻引发了新一轮的改革呼声。"
+        },
+        {
+          "w": "appreciation",
+          "ipa": "/əˌpriːʃiˈeɪʃn/",
+          "pos": "n.",
+          "en": "appreciation (n.) means recognition of the value or quality of something; also an increase in value",
+          "zh": "\"给它定价\"（拉丁语ad- 向+ pretium 价格→ price 同源），评价与经济语境核心义为珍视、赏识（亦指\"升值\"）",
+          "ctx": "",
+          "ex1": "We may have a renewed appreciation of human contributions. 我们也许重新珍视起人的贡献了。",
+          "ex2": "He wrote to express his appreciation of their help. 他写信对他们的大力相助表示感谢。"
+        },
+        {
+          "w": "human contributions",
+          "ipa": "/ˈhjuːmən ˌkɒntrɪˈbjuːʃnz/",
+          "pos": "n. phr.",
+          "en": "human contributions (n. phr.) means the things people add through their own effort, thought or creativity",
+          "zh": "\"人拿出来的那一份\"（contribution 贡献，来自con- 一起+ tribuere 分配），价值语境核心义为人的贡献",
+          "ctx": "注意它是复数，而且是\"贡献和创造力\"并列——不是笼统的\"人性\"，是具体的\"人做出来的东西\"。这个搭配把抽象的哲学问题拽回了地面：不是\"人还有没有灵魂\"，是\"这些活儿，人干的跟机器干的，还一样吗\"。剑桥选human 这个词，理由就落在这半句上",
+          "ex1": "Cambridge says the choice shows a renewed appreciation of human contributions.剑桥说，这个选择说明人们重新珍视起人的贡献了。",
+          "ex2": "The report underestimates the human contribution to productivity. 这份报告低估了人对生产率的贡献。"
+        },
+        {
+          "w": "bleak",
+          "ipa": "/bliːk/",
+          "pos": "adj.",
+          "en": "bleak (adj.) means without hope, or cold and empty in a way that feels depressing",
+          "zh": "\"苍白的、褪了色的\"（古北欧语bleikr；同族bleach 漂白），氛围语境核心义为灰暗的、荒凉的",
+          "ctx": "它不是\"黑\"。黑是浓的，bleak 是\"掉色\"——一幅褪了色的画：颜色一点点掉光，剩下灰白、剩下轮廓、剩下一个空的样子。所以这一年不是黑的，是褪色的。这跟第5 段的analogue 正好接上：我们回头买那些会黄、会卷边、会有噪点的东西，因为这一年本身就是一幅在褪色的画",
+          "ex1": "It is part of a bleak picture. 它是一幅灰暗图景的一部分。",
+          "ex2": "The economic outlook for the region remains bleak. 该地区的经济前景依然黯淡。"
+        },
+        {
+          "w": "take",
+          "ipa": "/teɪk/",
+          "pos": "n.",
+          "en": "a take (n.) means a particular way of understanding or interpreting something",
+          "zh": "\"取、拿\"（古北欧语taka 抓住），观点语境核心义为看法、解读（画面是\"取景\"）",
+          "ctx": "",
+          "ex1": "It is a positive take on that. 那是对它的一种积极解读。",
+          "ex2": "What's your take on the new policy? 你对这项新政策怎么看？"
+        }
+      ]
+    }
+  ],
+  "proper": [
+    {
+      "name": "Oxford English Dictionary",
+      "def": "简要介绍：简称OED，1884 年起分册出版，1928 年出齐第一版，全书主词条约三十万、附例句两百余万条，是英语世界规模最大、考据最严的历史性词典。它的编法很特别：不规定\"这个词该怎么用\"，而是记录\"这个词从哪来、历史上都被怎么用过\"，每一条义项后面都挂着一串按年份排列的例句。也正因为要等例句攒够，一个词往往得观察好几年才敢收录。<br>本文中的意思：全文最荒诞的一处矛盾的载体——它既是全世界收录最慢的词典之一，又是\"年度词汇\"这个最快榜单的发布者。作者把这两件事摆在一起，一个字没评：同一家机构，一边干着最慢的活，一边评着最快的榜。"
+    },
+    {
+      "name": "Oxford University Press",
+      "def": "简要介绍：简称OUP，牛津大学的下属出版机构，成立于1586 年，是世界上历史最悠久的大学出版社之一，也是目前规模最大的学术与教育出版方之一。除了词典，它还出版学术专著、教材与参考书，业务遍及全球。<br>本文中的意思：年度词汇的实际操盘方——OED 的编辑在它旗下，\"公众投票\"也是它办的。原文里用了一个不准确的词printers（印厂）来指它，严格说它是出版社，不是印刷厂。"
+    },
+    {
+      "name": "Cambridge Dictionary",
+      "def": "简要介绍：剑桥大学出版社出版的英语词典品牌，其在线版是全球访问量最大的学习者词典之一，释义用词控制得比较浅，专为非母语学习者设计。它从2015 年起开始评选自己的年度词汇。<br>本文中的意思：今年把年度词给了human 的那一家。它的主编Colin McIntosh说了两句话：今年也有analogue 和wholesome 的小高峰，但最后都绕回\"AI 怎么改变语言\"。这两句话是全篇的转折点。"
+    },
+    {
+      "name": "Collins English Dictionary",
+      "def": "简要介绍：英国柯林斯出版公司出版的英语词典，以\"语料库驱动\"著称——它的释义直接依据自家语料库里的真实频率生成，而不是由编者凭语感撰写。它的年度词汇评选始于2013年。<br>本文中的意思：英国三家词典里起步最晚的中间那一家。作者列举2004、2013、2015 三个年份，是在划一条时间线：美国1990 年就开始了，英国晚了十四年才跟上，然后一家接一家入场。"
+    },
+    {
+      "name": "American Dialect Society",
+      "def": "简要介绍：简称ADS，成立于十九世纪末的美国学术团体，成员多为语言学家、词典编纂者与教书先生，研究北美英语的方言与用法。它每年在年会上投票选出一个\"年度词汇\"，1990 年12 月选出了人类历史上第一个：bushlips。这一做法后来被各家词典学了去。<br>本文中的意思：这门生意的出生地。作者把它写进来，是为了说明一件容易被忽略的事：年度词汇不是自古就有的传统，是某一年一群人在一间屋子里临时决定的规矩——而这条规矩活了三十多年。"
+    },
+    {
+      "name": "bushlips（政客的假话（1990 年首个年度词））",
+      "def": "简要介绍：由Bush（老布什）加lips（嘴唇）拼成。1988 年8 月，老布什在新奥尔良接受共和党提名时承诺：\"Read my lips: no new taxes.\"（看着我的嘴唇：不加新税）。1990 年，他签署了包含增税内容的法案。于是有人造出bushlips，指\"听着特别真、其实一句都不算数的话\"。美国方言学会给它的定义是insincere political rhetoric。<br>本文中的意思：全篇唯一的大笑点，也是全篇最凉的一处伏笔——这个词现在已经死了，不在主流词典里，日常英语里说它没人听得懂。年度词汇是快照，不是词条；拍完就过期。第一个年度词，已经过期了。"
+    },
+    {
+      "name": "selfie（自拍（2013 年牛津年度词））",
+      "def": "简要介绍：self 加-ie 后缀构成。这个-ie 是澳大利亚英语的拿手好戏：barbie 烧烤、aussie 澳洲人、footy 足球——把词尾巴剪短再加-ie，听起来就像在跟朋友说话，所以selfie 从出生就带着一股\"随手一拍\"的松弛感。2013 年它被牛津选为年度词汇，当年被无数人骂\"这也算英语\"。<br>本文中的意思：为slopaganda 辩护的证据。2013 年也有人写信给OED 说自己从没听过那一年的年度词，结果selfie 不但进了词典，还成了全世界都在用的词。同一个罪名（没人听过），告过一次，输了。所以\"没人听过\"这个理由本身是有前科的。"
+    },
+    {
+      "name": "Queen's University Belfast",
+      "def": "简要介绍：位于北爱尔兰首府贝尔法斯特的公立研究型大学，1845 年建校，是英国历史较久的大学之一。它在社会语言学、冲突转化研究等方向有较强积累。<br>本文中的意思：一个有意思的错位——讲英语年度词汇，采访的却是一位北爱尔兰的学者，不是牛津剑桥的人。这个错位是好的：它提醒读者，英语世界不止伦敦那一处，而\"这一年语言发生了什么\"，最敏锐的观察往往来自边缘而非中心。"
+    },
+    {
+      "name": "Emma Humphries（艾玛·汉弗莱斯（社会语言学研究者））",
+      "def": "简要介绍：贝尔法斯特女王大学社会语言学研究者，研究语言如何反映与塑造社会态度。她在本文中三次出场，分别给出方法论、年度判决和那句关键的\"一线微光\"。<br>本文中的意思：全文的\"判决者\"。她说今年的词呈现a sad state of affairs（局面难看），又说没人会故意挑负面的词——\"我们也不会刻意去用一个正面的词\"。最后她把语言学家的立场说得很清楚：我们能做的，只有看着语言，然后分析它。"
+    },
+    {
+      "name": "Fiona McPherson（菲奥娜·麦克弗森（OED 新词编辑））",
+      "def": "简要介绍：《牛津英语词典》的新词编辑，负责追踪、评估新出现的词语，判断哪些够格进入词典。这类岗位的日常，就是长期监测语料库里冒出来的新用法。<br>本文中的意思：为slopaganda 辩护的人，也是提出\"一线微光\"的人。她给了两个关键判断：一是这个词\"又快又省事\"，以前要用五个词才能说清；二是看到slopaganda 这个词本身，说明人们认得出它是泔水——\"能认出它是什么\"，就是希望的所在。"
+    },
+    {
+      "name": "Colin McIntosh（科林·麦金托什（剑桥词典主编））",
+      "def": "简要介绍：剑桥词典主编，长期负责学习者词典的编纂与更新。他所在的剑桥团队从2015年起评选自己的年度词汇。<br>本文中的意思：全篇的转折点。他用一句话把两个\"好消息\"收了回去——今年analogue 和wholesome 都涨得有意思，但\"那么多东西，最后都绕回AI 在怎么改变语言\"。这句话之后，文章从\"揭流程\"转向\"判这一年\"。"
+    },
+    {
+      "name": "Marc Alexander（马克·亚历山大（格拉斯哥大学教授））",
+      "def": "简要介绍：格拉斯哥大学英语语言学教授，研究方向包括历史语言学与语料库语言学，也长期参与词典与数字人文项目。<br>本文中的意思：全篇最不留情的一句真话的出处——评选年度词汇这件事，以前是出版社\"用来卖词典的\"，尤其是精装词典。另一个贡献是那个漂亮的比喻：年度词汇像时间胶囊，或者\"Spotify Wrapped 那类东西的老派版本\"。"
+    },
+    {
+      "name": "Vaclav Brezina（瓦茨拉夫·布雷齐纳（兰卡斯特大学教授））",
+      "def": "简要介绍：兰卡斯特大学语言学教授，专长是语料库语言学与统计方法，长期研究如何用大规模语料测量语言的变化。<br>本文中的意思：他只说了一句，但这句话定了全篇的调子——\"这背后有一场营销在起作用\"（there is a marketing exercise at play）。注意这是一位教授自己说的，不是记者挖出来的：在学界，这件事已经是可以公开说的常识，不是丑闻。"
+    },
+    {
+      "name": "microdrama（微短剧（ReelShort 与内容出海））",
+      "def": "简要介绍：指单集一两分钟、竖屏拍摄、靠强钩子连播的剧集形态。中文在线旗下的ReelShort 是它在海外最成功的产品：2024 年8 月冲到美国App Store 免费应用总榜第一，当月应用内购约1300 万美元，全年两个应用商店合计流水超过8000 万美元。北美观众直接叫它microdrama。<br>本文中的意思：导语五个候选词的第一个，也是最能让中国听众\"对号入座\"的一个。它能进英文年度词候选，说明它早已不是中国的土特产——我们输出的是霸道总裁，人家回赠我们一个年度词候选。"
+    },
+    {
+      "name": "P(doom)",
+      "def": "简要介绍：probability of doom 的缩写，AI 安全圈的黑话，指\"AI 导致人类灭绝或文明崩溃\"的估计概率。写法套用数学记号P(event)，就像P(rain) 是下雨的概率。圈内人报数从百分之一到一半都有，也有人干脆报零；报哪个数，基本就等于表明你站哪一派。<br>本文中的意思：导语里最怪的一个词，也是全篇最锋利的一处冷幽默——同一个括号，装下雨是日常，装人类灭绝是笑话。这种写法不是不害怕，是害怕到只能用玩笑的方式说。"
+    },
+    {
+      "name": "looksmaxxing / mewing",
+      "def": "简要介绍：looksmaxxing 由looks 加maxxing 构成，后者取自游戏术语min-maxing（把有用属性拉满、把没用的直接砍掉）。它指通过护肤、健身、下颌线训练乃至正颌手术把外貌\"拉满\"。mewing 是其中一项：舌头贴住上颚、闭嘴、用鼻呼吸，得名于英国正畸医生John Mew，在短视频平台上播放量以亿计。<br>本文中的意思：mogging 那一整套亚文化的配套产品，也是\"优化文化\"最具体的落地证据——它不再说\"我要变得更好\"，它说的是\"我是一个角色，我要配点\"。人变成了一个build。"
+    },
+    {
+      "name": "Spotify Wrapped（年度歌单（流媒体年度报告））",
+      "def": "简要介绍：Spotify 自2016 年起每年底推出的个人收听年度总结，用数据可视化呈现你这一年最常听的歌手、歌曲与时长，并做成便于分享的图片。此后各家平台纷纷效仿，成为十二月的一种固定内容形态。<br>本文中的意思：全篇最好用的类比，也是年度词汇的\"晚辈\"。Alexander 说年度词汇是\"这类东西的老派版本\"——不是客气，是实话：年度词汇1990 年就有了，比Wrapped 早二十六年。而两者的机制一模一样：把一整年的乱七八糟，压成一张能发朋友圈的图。"
+    },
+    {
+      "name": "time capsule（时间胶囊（1939 年西屋胶囊））",
+      "def": "简要介绍：1938 至1939 年间，为纪念纽约世界博览会，西屋电气公司制作了一枚金属胶囊，埋入纽约法拉盛草地的地下，定于6939 年开启——整整五千年后。里面放了麦种、字母积木、钢笔、香烟、微缩胶片，以及爱因斯坦写的一封信。埋的人知道自己看不到，挖的人还没出生。<br>本文中的意思：用来解释\"年度词汇为什么值得做\"的最美的一个比喻：我们今年选这几个词，不是给你看的，是给以后的人看的。以后的人挖出来，看到2026 年这一格，就知道那年发生了什么。"
+    },
+    {
+      "name": "brain rot（脑腐（2024 年牛津年度词））",
+      "def": "简要介绍：指因大量消费琐碎的网络内容而导致的精神或智力衰退。它最早出现在网络社群的自嘲里，2024 年被牛津选为年度词汇——一个形容\"脑子被刷坏了\"的词，当上了年度词，这件事本身就带着自嘲。<br>本文中的意思：与rage bait、slopaganda 构成一条三年的流水线：2024 脑子坏了，2025 你被愤怒钓住，2026 喂给你的是泔水。三个词摆一排，就是一部微型的互联网病史——而且它们有个共同点：全是给坏东西起名字。"
+    },
+    {
+      "name": "rage bait（愤怒诱饵（2025 年牛津年度词））",
+      "def": "简要介绍：指故意做出让人生气的内容，以换取评论与转发。它成立的逻辑是平台算法奖励\"互动\"，而在所有互动里愤怒是最便宜的一种：点个赞要一秒，打一段骂人的话要三分钟。2025 年被牛津选为年度词汇。<br>本文中的意思：与slopaganda、brain rot 并列，作为\"我们一直在给同一种东西起名字\"的证据。而名字的全部力量，就在于那半秒——你以为你在看，其实你在被钓；知道这名字之后，下一次你会停半秒。半秒不够你走开，但够你认出它。"
+    },
+    {
+      "name": "chav",
+      "def": "简要介绍：英国俚语，指那种穿运动套装、戴金链子、举止粗鲁的底层年轻人，带有强烈的阶级歧视色彩。2004 年，牛津把它的第一个年度词汇给了chav——英国年度词汇评选的第一票，投给了一个骂人的词。<br>本文中的意思：与美国的bushlips 构成一对：这门生意在两个国家的第一单，都是骂人。作者不评论，只是把两个\"第一\"摆在一起，读者自己就能看出这门生意的脾气。"
+    },
+    {
+      "name": "emoji",
+      "def": "简要介绍：2015 年，牛津把年度词汇给了一个emoji——\"笑哭\"（face with tears ofjoy）。这是年度词汇史上第一次颁给一个不是词的东西，当年被骂得很惨：报纸写社论说牛津堕落了，学者上电视说这是语言的死亡。<br>本文中的意思：全篇埋伏最深的一条回收线。导语里的post-literate（人还识字，但不靠字了），其实在2015 年就已经有一个emoji 站在那儿了。当年被当成笑话，十年后成了诊断书——年度词汇是不聪明，但它诚实：它是几亿人那一年真正在用的东西，被数出来的。牛津年度词惹争议：一个很多人没听过的词，凭什么代表2026？"
+    }
+  ],
+  "sources_note": "依据《BBC》2026-12-07 报道。",
+  "practice": {
+    "intro": "",
+    "items": [],
+    "critical_en": "",
+    "critical_zh": "",
+    "answer": "",
+    "exercise_verbatim": "牛津年度词惹争议：一个很多人没听过的词，凭什么代表2026？请将以下中文句子翻译为英文（参考答案见后）1.每逢圣诞将至，世界各地的词典与语言学家都会挑出一些词——在他们看来，这些词代表了社会，代表了世道。2.目的不是把这一年的全部意义都总结出来，而是抓住这一年几个主流议题的那点感觉。3.麦克弗森说，牛津年度词汇的候选词不必已经收进词典，也不必是新词——真正要紧的是，它的使用量要出现一次猛涨。4.但麦克弗森说，slopaganda 是个“又快又省事”的替代说法——放在从前，同一个意思你得用五个词才说得清；而今年它的使用量猛增，尽管这个词可以追溯到上世纪二十年代，当时它指的是劣质的宣传物料。5.slopaganda 和human 显示出人们对AI 的种种忧虑；而mogging 和maxxing 似乎在反映这个社会愈演愈烈的竞争，以及那套无时无刻不在向我们推销的“优化文化”，她说。6.麦克弗森谈到牛津大学出版社近几年的选择时说，也许这些词里还留着一线希望——因为从某种意义上说，我们开始认出这些东西究竟是什么了。",
+    "answer_verbatim": "参考答案<br><br>1. In the run-up to Christmas, dictionaries and linguists around the world select words that they feel represent society and the state of the world. 2. The goal is not to sum up the full meaning of the year, but to capture a sense of some of the prevailing themes. 3. Contenders for the OUP word of the year do not have to be in the dictionary, McPherson says, and they do not need to be new either — what is important is that they have a big spike in usage. 4. But McPherson says slopaganda is a “quick and easy” alternative for something you might have needed five words for before, and has had a huge jump in use this year — even though the word dates back to the 1920s, when it referred to low-quality promotional material. 5. Slopaganda and human show people’s concerns around AI, while mogging and maxxing, “seem to reflect this growing competitiveness in society and optimisation culture that’s being marketed to us all the time,” she says. 6. McPherson says of the OUP’s recent choices that “maybe there is a glimmer of hope in them, in the sense that we are recognising what these things are.”"
+  },
+  "mindmap": {
+    "aria": "",
+    "alt": "",
+    "svg": "",
+    "img": ""
+  },
+  "audio": true
+}
