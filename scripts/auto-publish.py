@@ -230,6 +230,9 @@ def token_variants(tok):
     elif low.endswith("y") and len(low) > 2:
         vs |= {low[:-1] + "ies", low[:-1] + "ied", low[:-1] + "ying", low + "s",
                low[:-1] + "ier", low[:-1] + "iest"}
+        # 元音+y（relay/display/delay/enjoy）直接加 -ed/-ing：relayed、relaying；
+        # 辅音+y 的 carrying 也靠 low+"ing" 命中（low[:-1]+"ying" 会误拼成 carryying）。
+        vs |= {low + "ed", low + "d", low + "ing"}
     else:
         vs |= {low + "s", low + "es", low + "ed", low + "d", low + "ing",
                low + "er", low + "est"}
@@ -628,10 +631,10 @@ def make_common(date, source_label, title_en, title_zh, day):
 
 
 def next_day(date):
-    r = py(ROOT / "scripts/daily-check.py", check=False)
+    # 只从已落盘的 content JSON 取上一期天数。批量发布时待办日期里的前一期
+    # 可能还在 /tmp 暂存、尚未写入仓库（12-08 取 12-07 就会 FileNotFoundError），
+    # 所以不能把 daily-check 待办日期混进来。
     days = []
-    for d, _ in parse_todo(r.stdout or ""):
-        days.append(d)
     for f in (ROOT / "scripts/content").glob("*.json"):
         m = re.fullmatch(r"(\d{4}-\d{2}-\d{2})(?:_\d+)?\.json", f.name)
         if m:
@@ -652,6 +655,23 @@ def stage_notes(date, pdf, stage):
     dump = stage / "dump.txt"
     py(ROOT / "scripts/parse-notes-pdf.py", pdf, "--out", parsed, "--dump-text", dump)
     p = json.load(open(parsed, encoding="utf-8"))
+    # PDF 双栏/重复印刷会让同一词卡在一段内出现两次（如 20261207 的
+    # hydration break / P(doom)）。auto_mark 用顺序游标，重复卡会倒退而定位失败。
+    # 按词形去重，保留首次出现。
+    def dedup_cards(cards):
+        seen, out = set(), []
+        for c in cards:
+            key = str(c.get("w", "")).strip().lower()
+            if key and key in seen:
+                continue
+            seen.add(key)
+            out.append(c)
+        return out
+    p["headline_cards"] = dedup_cards(p.get("headline_cards") or [])
+    p["para_cards"] = {k: dedup_cards(v) for k, v in (p.get("para_cards") or {}).items()}
+    # make-content-json 从磁盘 parsed 读卡片，必须把去重结果写回，
+    # 否则它仍见到重复卡、与 issue 里去重后的 marks 条数对不上。
+    json.dump(p, open(parsed, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     title_en, title_zh, deck_en, deck_zh, day = extract_headline(pdf)
     m = re.search(r"【来源：([^】]+)】", pdf.name)
     source_label = m.group(1) if m else "经济学人"

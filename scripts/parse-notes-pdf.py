@@ -300,6 +300,25 @@ def run_new_edition(clean, practice_mark):
         PROPER_LINE.match(s) or (CARD_HEAD.match(s) and s.count('/') >= 2)
         or CARD_HEAD_NOP.match(s) or PARA_HEAD.match(s)))
 
+    # 背景信息专名「英文名（中文名）」的右括号可能折到下一行
+    # （如「14. Semiconductor...（半导体供应链与⽆晶圆⼚商」+「业模式）」）；
+    # PROPER_LINE 要求同行闭合，先把这类折行拼回一行，避免被误当正文段。
+    j = 0
+    while j < len(clean) - 1:
+        s = clean[j].strip()
+        if (PARA_HEAD.match(s) and '（' in s and '）' not in s
+                and CJK.search(s.split('（', 1)[1])):
+            k = j + 1
+            while k < len(clean) - 1 and not clean[k].strip():
+                k += 1
+            if k < len(clean) and '）' in clean[k].strip():
+                clean[j] = s + clean[k].strip()
+                del clean[k]
+                if k < para_end:
+                    para_end -= 1
+                continue
+        j += 1
+
     paras, pool, proper = [], {'headline': [], 'p0': []}, []
     lede_head = ''
     if lede:
