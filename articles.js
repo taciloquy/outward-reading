@@ -1,6 +1,13 @@
 // ===== 文章数据库（独立静态资源；正文全文见 search-index.js） =====
     const ARTICLES = [
       {
+        title: "What America owes its grieving Asian American community",
+        publishDate: "2026-12-09",
+        fileKey: "2026-12-09_001",
+        readingPath: "/outward-reading/articles/2026/12/2026-12-09_001.reading.html",
+        source: "斯坦福日报"
+      },
+      {
         title: "Fatal Beating of Chef on Subway Platform Rekindles Passengers’ Fears Thousands crossed the Brooklyn Bridge on Saturday chanting the name of Liang Jiecai, 42, who was killed at a Brooklyn subway station. Asian Americans said they felt especially vulnerable.",
         publishDate: "2026-12-08",
         fileKey: "2026-12-08_001",
