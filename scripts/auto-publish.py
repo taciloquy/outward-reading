@@ -298,6 +298,19 @@ def generate_marks(cards, text):
     return pairs
 
 
+def sort_cards_by_position(cards, text):
+    """按卡片在原文中的首次出现位置排序。标题 auto_mark 用顺序游标，
+    PDF 标题词卡顺序与正文语序不一致时（12-08 fatal/rekindle/platform）
+    游标倒退会让后卡定位失败，必须在生成 marks 前排好。"""
+    hits = []
+    for c in cards:
+        s = find_card_surface(c["w"], text)
+        hits.append(text.lower().find(s.lower()) if s else -1)
+    found = [i for i, h in enumerate(hits) if h >= 0]
+    missing = [i for i, h in enumerate(hits) if h < 0]
+    return [cards[i] for i in sorted(found, key=lambda i: hits[i])] + [cards[i] for i in missing]
+
+
 # ---------------- PDF 文本抽取 ----------------
 
 def extract_headline(pdf_path, preview=False):
@@ -679,6 +692,9 @@ def stage_notes(date, pdf, stage):
     common = make_common(date, source_label, title_en, title_zh, day)
     headline_en = title_en + ("|" + deck_en if deck_en else "")
     headline_zh = title_zh + deck_zh
+    p["headline_cards"] = sort_cards_by_position(p["headline_cards"], headline_en)
+    # 排序结果同步落盘，装配器才能用同序卡片与 marks 配对。
+    json.dump(p, open(parsed, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     config = {
         "date": date, "title_tag": common["title_tag"], "h1": common["h1"],
         "source_label": source_label, "category": common["category"],
