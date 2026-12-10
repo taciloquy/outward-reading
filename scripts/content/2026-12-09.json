@@ -5,67 +5,658 @@
  "source_label": "斯坦福日报",
  "category": "英国《斯坦福日报》外刊讲解 第1253天",
  "read_minutes": 12,
- "nav_hint": "被赞美的勤劳，被忽视的苦难：美国亚裔的百年困境",
- "audio": false,
+ "nav_hint": "梁杰才遇害案后续：美国欠亚裔的，不只是一个公道，还有平安回家的权利",
  "headline": {
-  "en_html": "",
-  "zh": "",
-  "notes": []
+  "en_html": "<span>What America owes its <mark class=\"voc\">grieving</mark> Asian American community</span><span class=\"headline-sub\">1.“If it ever gets hard, you can always come home,” my mother tells me in Mandarin. “And we can take the N train to Macy’s at Herald Square and window-shop, or walk around Little Island and watch the water stretch toward New Jersey while nibbling on curry fish balls. For an afternoon, the things that hurt will have to wait.” My mother says that, for Chinese immigrants like her, the first half of their lives belongs to their children, and that they only begin living for themselves once their children are all grown up. After three decades of telling me to come home whenever life gets hard, however, I still cannot promise her a home where she feels completely safe.</span>",
+  "zh": "梁杰才遇害案后续：美国欠亚裔的，不只是一个公道，还有平安回家的权利英文释义：The standard form of Chinese spoken in China and by many Chinese中文释义：普通话；汉语官话。文中意：指作者的母亲用普通话与作者交流。例句一：Although she grew up abroad, she speaks fluent Mandarin with hergrandparents. 尽管她在国外长大，但她能用流利的普通话与祖父母交流。例句二：Learning Mandarin has helped him develop a deeper understanding of Chineseculture. 学习普通话帮助他更加深入地了解了中国文化。英文释义：To look at goods in shop windows or stores without necessarily buying中文释义：逛橱窗；只逛不买；浏览商品。文中意：指母亲和作者一起去梅西百货闲逛，享受轻松的相处时光。例句一：My sister and I often window-shop on weekends without spending any money.我和姐姐经常在周末逛街，却一分钱也不花。例句二：We spent the afternoon window-shopping and talking about our plans for thefuture. 我们花了一个下午逛街，聊着对未来的规划。",
+  "notes": [
+   {
+    "w": "grieving",
+    "ipa": "/ˈɡriːvɪŋ/",
+    "pos": "adj.",
+    "en": "Feeling deep sadness, especially after the death of someone.",
+    "zh": "悲痛的；哀伤的；正在经历丧失之痛的。",
+    "ctx": "指因暴力事件以及长期遭受歧视而陷入悲痛的亚裔美国人群体。",
+    "ex1": "The entire community came together to support the grieving family. 整个社区团结起来，共同帮助这个悲痛中的家庭。",
+    "ex2": "There is no single right way for a grieving person to deal with loss. 对于一个正在经历悲痛的人来说，面对失去并没有唯一正确的方式。"
+   }
+  ]
  },
  "paragraphs": [
   {
-   "en_html": "“ If it ever gets hard, you can always come home, ” my mother tells me in Mandarin. “ And we can take the N train to Macy ’ s at Herald Square and window-shop, or walk around Little Island and watch the water stretch toward New Jersey while nibbling on curry fish balls. For an afternoon, the things that hurt will have to wait.” My mother says that, for Chinese immigrants like her, the first half of their lives belongs to their children, and that they only begin living for themselves once their children are all grown up. After three decades of telling me to come home whenever life gets hard, however, I still cannot promise her a home where she feels completely safe.",
-   "zh": "",
-   "notes": []
+   "en_html": "“If it ever gets hard, you can always come home,” my mother tells me in <mark class=\"voc\">Mandarin</mark>. “And we can take the N train to Macy’s at Herald Square and <mark class=\"voc\">window-shop</mark>, or walk around Little Island and watch the water stretch toward New Jersey while <mark class=\"voc\">nibbling on</mark> curry fish balls. For an afternoon, the things that hurt will have to wait.” My mother says that, for Chinese immigrants like her, the first half of their lives belongs to their children, and that they only begin living for themselves once their children are all grown up. After three decades of telling me to come home whenever life gets hard, however, I still cannot promise her a home where she feels completely safe.",
+   "zh": "“如果有一天生活变得艰难，你随时都可以回家，”母亲用普通话对我说。“我们可以乘坐N线地铁去先驱广场的梅西百货逛逛橱窗，也可以在小岛公园散步，一边小口吃着咖喱⻥丸，一边看着水面向新泽西州延伸。至少在这一个下午，那些令人痛苦的事情都得暂时等等。”母亲说，对于像她这样的中国移民而言，人生的前半段属于孩子，只有等到孩子们都长大成人，她们才真正开始为自己而活。然而，三十年来，每当生活变得艰难，母亲总是告诉我可以回家，可我至今仍无法向她承诺一个能让她感到完全安全的家。",
+   "notes": [
+    {
+     "w": "Mandarin",
+     "ipa": "/ˈmændərɪn/",
+     "pos": "n.",
+     "en": "The standard form of Chinese spoken in China and by many Chinese communities around the world.",
+     "zh": "普通话；汉语官话。",
+     "ctx": "指作者的母亲用普通话与作者交流。",
+     "ex1": "Although she grew up abroad, she speaks fluent Mandarin with her grandparents. 尽管她在国外长大，但她能用流利的普通话与祖父母交流。",
+     "ex2": "Learning Mandarin has helped him develop a deeper understanding of Chinese culture. 学习普通话帮助他更加深入地了解了中国文化。"
+    },
+    {
+     "w": "window-shop",
+     "ipa": "/ˈwɪndəʊ ʃɒp/",
+     "pos": "v.",
+     "en": "To look at goods in shop windows or stores without necessarily buying anything.",
+     "zh": "逛橱窗；只逛不买；浏览商品。",
+     "ctx": "指母亲和作者一起去梅西百货闲逛，享受轻松的相处时光。",
+     "ex1": "My sister and I often window-shop on weekends without spending any money. 我和姐姐经常在周末逛街，却一分钱也不花。",
+     "ex2": "We spent the afternoon window-shopping and talking about our plans for the future. 我们花了一个下午逛街，聊着对未来的规划。"
+    },
+    {
+     "w": "nibble on",
+     "ipa": "/ˈnɪbl ɒn/",
+     "pos": "phr.",
+     "en": "To eat something slowly by taking small bites.",
+     "zh": "小口地吃；慢慢地啃食。",
+     "ctx": "指作者和母亲一边散步，一边小口吃着咖喱⻥丸。",
+     "ex1": "She sat by the window, nibbling on a piece of chocolate as she read her book. 她坐在窗边，一边看书，一边小口吃着巧克力。",
+     "ex2": "The children nibbled on some biscuits while waiting for dinner. 孩子们一边等着吃晚饭，一边小口吃着饼干。"
+    }
+   ]
   },
   {
-   "en_html": "On Dec. 4, Jacky Jie Cai Liang, a 42-year-old Chinese immigrant chef, was declared brain dead, his family said, following a Thanksgiving Eve subway attack in Brooklyn, my hometown. Working six days a week, he supported his chronically ill wife and, in China, his 11-year-old son and 75-year-old mother. Prosecutors presently cite insufficient evidence for hate crime charges, but uncertainty about motive cannot justify dismissing Asian Americans’ grief, or our country’s grotesque and patterned failure to recognize us as its own people, worthy of protection and deserving of dignity.",
-   "zh": "",
-   "notes": []
+   "en_html": "On Dec. 4, Jacky Jie Cai Liang, a 42-year-old Chinese immigrant chef, was declared brain dead, his family said, following a Thanksgiving Eve subway attack in Brooklyn, my hometown. Working six days a week, he supported his <mark class=\"voc\">chronically ill</mark> wife and, in China, his 11-year-old son and 75-year-old mother. <mark class=\"voc\">Prosecutors</mark> presently cite insufficient evidence for <mark class=\"voc\">hate crime</mark> charges, but uncertainty about motive cannot justify <mark class=\"voc\">dismissing</mark> Asian Americans’ grief, or our country’s <mark class=\"voc\">grotesque</mark> and <mark class=\"voc\">patterned</mark> <mark class=\"voc\">failure to</mark> recognize us as its own people, worthy of protection and deserving of <mark class=\"voc\">dignity</mark>.",
+   "zh": "据家人透露，12月4日，42岁的中国移民厨师JackyJieCaiLiang被宣布脑死亡。此前，他在感恩节前夕于我的家乡布鲁克林遭遇了一起地铁袭击事件。他每周工作六天，供养着长期患病的妻子，以及远在中国的11岁儿子和75岁母亲。目前，检察官表示，以仇恨犯罪罪名提起指控的证据不足，但对犯罪动机的不确定，不能成为忽视亚裔美国人悲痛的正当理由，也不能成为替我们国家这种荒谬而反复出现的失职行为开脱的理由——这个国家始终未能将我们视为自己的人民，未能认识到我们同样值得受到保护，也理应享有尊严。",
+   "notes": [
+    {
+     "w": "chronically ill",
+     "ipa": "/ˈkrɒnɪkli ɪl/",
+     "pos": "phr.",
+     "en": "Suffering from an illness or medical condition that lasts for a long time.",
+     "zh": "长期患病的；患有慢性疾病的。",
+     "ctx": "指这名厨师的妻子长期受到疾病的困扰。",
+     "ex1": "Caring for a chronically ill family member can be both physically and emotionally demanding. 照顾一位长期患病的家庭成员，可能会给身体和情感带来双重负担。",
+     "ex2": "Chronically ill patients often require continuous medical care and financial support. 慢性病患者通常需要持续的医疗护理和经济支持。"
+    },
+    {
+     "w": "prosecutor",
+     "ipa": "/ˈprɒsɪkjuːtə/",
+     "pos": "n.",
+     "en": "A lawyer whose job is to present the case against someone accused of a crime in court.",
+     "zh": "检察官；公诉人。",
+     "ctx": "指负责调查和处理这起地铁袭击案件，并决定是否提出相关刑事指控的检察官。",
+     "ex1": "The prosecutor argued that the available evidence was sufficient to bring criminal charges. 检察官认为，现有证据足以提出刑事指控。",
+     "ex2": "Prosecutors must establish the facts rather than rely on public opinion. 检察官必须查明事实，而不能依赖公众舆论。"
+    },
+    {
+     "w": "hate crime",
+     "ipa": "/ˈheɪt kraɪm/",
+     "pos": "n.",
+     "en": "A crime motivated wholly or partly by prejudice against someone because of characteristics such as race, religion or sexual orientation.",
+     "zh": "仇恨犯罪；出于针对特定群体的偏见而实施的犯罪。",
+     "ctx": "指检察官尚未认定这起地铁袭击符合相关仇恨犯罪指控的法律要求。",
+     "ex1": "Local authorities have introduced new measures to encourage victims to report hate crimes. 当地政府推出了新的措施，鼓励受害者举报仇恨犯罪。",
+     "ex2": "Not every violent attack qualifies as a hate crime under the law. 根据法律，并非每一起暴力袭击都构成仇恨犯罪。"
+    },
+    {
+     "w": "dismiss",
+     "ipa": "/dɪsˈmɪs/",
+     "pos": "v.",
+     "en": "To refuse to consider something seriously because you believe it is unimportant or not worth attention.",
+     "zh": "不予理会；轻视；认为……不值得认真考虑。",
+     "ctx": "指忽视或轻视亚裔美国人因暴力事件而产生的悲痛。",
+     "ex1": "Never dismiss someone's feelings simply because you have not experienced the same pain. 不要仅仅因为自己没有经历过同样的痛苦，就轻视他人的感受。",
+     "ex2": "Her concerns were initially dismissed as unnecessary worries. 起初，她的担忧被当作没有必要的顾虑而遭到忽视。"
+    },
+    {
+     "w": "grotesque",
+     "ipa": "/ɡrəʊˈtesk/",
+     "pos": "adj.",
+     "en": "Extremely unpleasant, shocking, ugly or unreasonable.",
+     "zh": "怪诞的；荒谬的；令人震惊或厌恶的。",
+     "ctx": "指作者认为美国社会未能充分承认和保护亚裔美国人的做法荒谬且令人愤慨。",
+     "ex1": "There is something grotesque about wasting enormous amounts of food while millions of people go hungry. 当数百万人忍饥挨饿时，却有大量食物被浪费，这实在令人难以接受。",
+     "ex2": "The documentary revealed a grotesque abuse of power within the institution. 这部纪录片揭露了该机构内部令人震惊的权力滥用现象。"
+    },
+    {
+     "w": "patterned",
+     "ipa": "/ˈpætənd/",
+     "pos": "adj.",
+     "en": "Following a recognizable or repeated pattern of behavior or events.",
+     "zh": "呈现固定模式的；具有规律性的；反复出现的。",
+     "ctx": "指作者认为美国社会对亚裔群体的忽视并非孤立现象，而是长期反复出现的问题。",
+     "ex1": "Researchers identified patterned differences in the way patients were treated. 研究人员发现，患者受到的待遇存在反复出现的规律性差异。",
+     "ex2": "What appeared to be isolated incidents turned out to be part of a patterned form of discrimination. 那些看似孤立的事件，最终被发现是一种反复出现的歧视模式的一部分。"
+    },
+    {
+     "w": "failure to do sth.",
+     "ipa": "/ˈfeɪljə tə duː/",
+     "pos": "phr.",
+     "en": "The fact of not doing something that is necessary, expected or required.",
+     "zh": "未能做某事；没有履行应尽的责任。",
+     "ctx": "指美国社会未能将亚裔美国人真正视为自己的人民，并给予他们应有的保护和尊重。",
+     "ex1": "A failure to listen can damage even the strongest relationships. 未能认真倾听，甚至可能损害最牢固的人际关系。",
+     "ex2": "The company's failure to address safety concerns put its employees at risk. 该公司未能解决安全隐患，使员工面临风险。"
+    },
+    {
+     "w": "dignity",
+     "ipa": "/ˈdɪɡnəti/",
+     "pos": "n.",
+     "en": "The quality of being worthy of respect and being treated as a person of value.",
+     "zh": "尊严；人格尊重；体面。",
+     "ctx": "指亚裔美国人作为平等的社会成员理应享有的人格尊严和尊重。",
+     "ex1": "Poverty should never deprive a person of their dignity. 贫困永远不应该剥夺一个人的尊严。",
+     "ex2": "The true measure of a society is how it protects the dignity of its most vulnerable members. 衡量一个社会的真正标准，在于它如何保护最弱势群体的尊严。"
+    }
+   ]
   },
   {
-   "en_html": "workers facing deadly conditions and unequal pay in the 1860s, to the Chinese Exclusion Act of 1882, to Japanese American families incarcerated in camps beginning in 1942, the dehumanization is exhausting. More recently, during COVID-19, Asian Americans once again bore targets. FBI data recorded 279 anti-Asian hate-crime incidents in 2020, a 77% increase from 2019, amid a surge in harmful anti-Asian rhetoric. Liang’s killing reopens wounds that have never healed. A failure to hold those responsible fully accountable for his death, or a failure by politicians to speak boldly about this violence and take crimes against Asian Americans seriously, would send another message that we do not matter.",
-   "zh": "",
-   "notes": []
+   "en_html": "I am <mark class=\"voc\">devastated</mark>, and I am <mark class=\"voc\">furious</mark>. From the <mark class=\"voc\">exploitation</mark> of Chinese railroad workers facing deadly conditions and unequal pay in the 1860s, to the Chinese Exclusion Act of 1882, to Japanese American families <mark class=\"voc\">incarcerated</mark> in camps beginning in 1942, the dehumanization is exhausting. More recently, during COVID-19, Asian Americans once again <mark class=\"voc\">bore</mark> targets. FBI data recorded 279 anti-Asian hate-crime incidents in 2020, a 77% increase from 2019, amid a surge in harmful anti-Asian <mark class=\"voc\">rhetoric</mark>. Liang’s killing reopens wounds that have never healed. A failure to <mark class=\"voc\">hold</mark> those responsible fully accountable for his death, or a failure by politicians to speak boldly about this violence and take crimes against Asian Americans seriously, would send another message that we do not matter.",
+   "zh": "我悲痛欲绝，也愤怒不已。从19世纪60年代中国铁路工人在致命的工作环境和不平等的薪酬待遇下遭受剥削，到1882年的《排华法案》，再到1942年开始被关押在拘禁营中的日裔美国家庭，这种长期剥夺人性尊严的对待令人身心俱疲。再近一些，在新冠疫情期间，亚裔美国人再次成为攻击的目标。美国联邦调查局的数据显示，在有害的反亚裔言论激增的背景下，2020年共记录了279起针对亚裔的仇恨犯罪事件，较2019年增加了77%。梁先生的遇害再次揭开了那些从未愈合的伤口。如果不能让相关责任人为他的死亡承担全部责任，或者政治人物不能勇敢地就这种暴力发声，认真对待针对亚裔美国人的犯罪，那么这将再次传递出一个信息：我们无关紧要。",
+   "notes": [
+    {
+     "w": "devastated",
+     "ipa": "/ˈdevəsteɪtɪd/",
+     "pos": "adj.",
+     "en": "Extremely shocked, upset or saddened by something terrible that has happened.",
+     "zh": "极度悲痛的；深受打击的；悲痛欲绝的。",
+     "ctx": "指作者因华裔厨师遇害及亚裔群体长期遭受的不公而感到极度悲痛。",
+     "ex1": "She was devastated when she learned that the business she had built over ten years was about to close. 当得知自己经营了十年的企业即将倒闭时，她深受打击。",
+     "ex2": "He was devastated by the loss of his father, but found comfort in the memories they had shared. 父亲的离世令他悲痛欲绝，但他们共同拥有的回忆给了他一些慰藉。"
+    },
+    {
+     "w": "furious",
+     "ipa": "/ˈfjʊəriəs/",
+     "pos": "adj.",
+     "en": "Extremely angry about something.",
+     "zh": "极其愤怒的；暴怒的；怒不可遏的。",
+     "ctx": "指作者对亚裔群体长期遭受暴力和歧视的现象感到无比愤怒。",
+     "ex1": "She was furious that her concerns had been ignored for so long. 她对自己的担忧长期遭到忽视感到极其愤怒。",
+     "ex2": "Residents were furious about the government's decision to close the local hospital. 居民们对政府关闭当地医院的决定感到愤怒不已。"
+    },
+    {
+     "w": "exploitation",
+     "ipa": "/ˌeksplɔɪˈteɪʃn/",
+     "pos": "n.",
+     "en": "The act of treating someone unfairly in order to benefit from their work or situation.",
+     "zh": "剥削；压榨；不公平地利用。",
+     "ctx": "指19世纪60年代中国铁路工人在美国遭受的不公平劳动待遇和经济剥削。",
+     "ex1": "Weak labor laws can leave vulnerable workers exposed to exploitation. 不完善的劳动法律可能使弱势劳动者面临被剥削的风险。",
+     "ex2": "Economic growth should never come at the cost of human exploitation. 经济增长绝不应该以剥削人为代价。"
+    },
+    {
+     "w": "incarcerate",
+     "ipa": "/ɪnˈkɑːsəreɪt/",
+     "pos": "v.",
+     "en": "To put someone in prison or another place where they are not allowed to leave.",
+     "zh": "监禁；关押；拘禁。",
+     "ctx": "指第二次世界大战期间，日裔美国人家庭被强制关押在拘禁营中。",
+     "ex1": "Some individuals have been wrongfully incarcerated because of errors in the justice system. 一些人因司法系统的错误而遭到不当监禁。",
+     "ex2": "The documentary examines the long-term impact of incarcerating people for nonviolent offenses. 这部纪录片探讨了因非暴力犯罪而监禁人员所产生的长期影响。"
+    },
+    {
+     "w": "bear",
+     "ipa": "/beə/",
+     "pos": "v.",
+     "en": "To carry, endure or experience something, especially something unpleasant or difficult.",
+     "zh": "承受；忍受；承担；带有。",
+     "ctx": "bore 是 bear 的过去式，bore targets 在此以比喻方式表达亚裔美国人再次成为攻击的目标。",
+     "ex1": "Ordinary families often bear the greatest burden during an economic crisis. 在经济危机期间，普通家庭往往承担着最沉重的负担。",
+     "ex2": "No child should have to bear the consequences of decisions made by adults. 任何孩子都不应该被迫承担成年人所作决定带来的后果。"
+    },
+    {
+     "w": "rhetoric",
+     "ipa": "/ˈretərɪk/",
+     "pos": "n.",
+     "en": "Language used to persuade or influence people, especially in political or public discussions.",
+     "zh": "修辞；说辞；具有煽动性或说服性的言论。",
+     "ctx": "指新冠疫情期间可能加剧针对亚裔群体的偏见和敌意的公共言论。",
+     "ex1": "Political rhetoric can shape the way people perceive unfamiliar communities. 政治言论能够影响人们看待陌生群体的方式。",
+     "ex2": "The public is growing tired of empty rhetoric and wants to see meaningful action. 公众越来越厌倦空洞的说辞，希望看到切实的行动。"
+    },
+    {
+     "w": "hold sb. accountable for",
+     "ipa": "/həʊld ˈsʌmbədi əˈkaʊntəbl fɔː/",
+     "pos": "phr.",
+     "en": "To require someone to accept responsibility for their actions, decisions or mistakes.",
+     "zh": "要求某人为……承担责任；就……追究某人的责任。",
+     "ctx": "指作者呼吁让应对梁先生死亡负责的人承担全部责任。",
+     "ex1": "Leaders must be held accountable for the decisions they make. 领导者必须为自己作出的决定承担责任。",
+     "ex2": "Forgiving someone does not mean that we should stop holding them accountable for the harm they have caused. 原谅一个人，并不意味着我们不应该再追究其造成伤害的责任。"
+    }
+   ]
   },
   {
-   "en_html": "These losses deepen the cruelty of being praised for keeping our heads down and then having our pain or leadership potential overlooked because we have not made enough noise. This oxymoron has shaped nearly every facet of growing up in our society, from education to the workplace to entertainment and health. In healthcare, the field I am training to enter, a 2019 Oregon emergency medical services study found that Asian trauma patients were less likely than white patients to have their pain assessed. Patience, endurance and forgiveness are ingrained in many Asian cultures, but meeting the world with kindness should never give it permission to hurt us.",
-   "zh": "",
-   "notes": []
+   "en_html": "These losses deepen the cruelty of being praised for <mark class=\"voc\">keeping</mark> our heads down and then having our pain or leadership potential overlooked because we have not <mark class=\"voc\">made</mark> enough noise. This <mark class=\"voc\">oxymoron</mark> has shaped nearly every <mark class=\"voc\">facet</mark> of growing up in our society, from education to the workplace to entertainment and health. In healthcare, the field I am training to enter, a 2019 Oregon emergency medical services study found that Asian <mark class=\"voc\">trauma patients</mark> were less likely than white patients to have their pain assessed. Patience, <mark class=\"voc\">endurance</mark> and forgiveness <mark class=\"voc\">are ingrained in</mark> many Asian cultures, but meeting the world with kindness should never give it permission to hurt us.",
+   "zh": "这些悲剧让一种残酷的处境变得更加令人痛心：我们因为低调行事、埋头苦干而受到赞扬，却又因为没有发出足够大的声音，导致我们的痛苦或领导潜力被忽视。这种自相矛盾的现象几乎塑造了我们在这个社会中成长的方方面面，从教育到职场，再到娱乐和医疗健康领域。在医疗保健领域，也就是我正在接受专业训练、准备进入的行业，一项2019年在俄勒冈州开展的紧急医疗服务研究发现，与白人创伤患者相比，亚裔创伤患者接受疼痛评估的可能性更低。耐心、坚忍和宽容深深植根于许多亚洲文化之中，但我们以善意对待这个世界，绝不意味着这个世界就有权伤害我们。",
+   "notes": [
+    {
+     "w": "keep one's head down",
+     "ipa": "/kiːp wʌnz hed daʊn/",
+     "pos": "phr.",
+     "en": "To avoid attracting attention or causing trouble, often by quietly continuing one's work.",
+     "zh": "保持低调；埋头做事；避免引人注意或惹麻烦。",
+     "ctx": "指亚裔群体往往选择低调行事、勤奋工作，避免公开表达不满或引发冲突。",
+     "ex1": "For years, she kept her head down and worked hard, hoping that her efforts would eventually be recognized. 多年来，她一直低调行事、努力工作，希望自己的付出最终能够得到认可。",
+     "ex2": "Keeping your head down may help you avoid conflict, but it will not always protect your interests. 保持低调或许能够帮助你避免冲突，但并不总能保护你的利益。"
+    },
+    {
+     "w": "make noise",
+     "ipa": "/meɪk nɔɪz/",
+     "pos": "phr.",
+     "en": "To attract attention to an issue by expressing opinions, complaints or demands publicly.",
+     "zh": "制造声响；公开发声；通过表达诉求引起关注。",
+     "ctx": "并非指真正制造噪音，而是指亚裔群体没有足够积极地公开表达自己的诉求、争取自身权益。",
+     "ex1": "Sometimes you have to make noise before people realize that a problem exists. 有时候，你必须公开发声，人们才会意识到问题的存在。",
+     "ex2": "The residents began making noise about the lack of affordable housing in their city. 居民们开始公开发声，反映城市中经济适用住房不足的问题。"
+    },
+    {
+     "w": "oxymoron",
+     "ipa": "/ˌɒksɪˈmɔːrɒn/",
+     "pos": "n.",
+     "en": "An expression that combines two words or ideas that seem to contradict each other.",
+     "zh": "矛盾修辞法；矛盾语；自相矛盾的表达。",
+     "ctx": "作者借用该词形容一种社会评价上的矛盾，即亚裔群体因为沉默和低调而受到赞扬，却又因为沉默和低调而遭到忽视。",
+     "ex1": "The expression \"deafening silence\" is a classic example of an oxymoron. “震耳欲聋的沉默”是矛盾修辞法的经典例子。",
+     "ex2": "The phrase \"bittersweet memories\" is an oxymoron that captures the complexity of human emotions. “苦乐交织的回忆”是一种矛盾修辞表达，体现了人类情感的复杂性。"
+    },
+    {
+     "w": "facet",
+     "ipa": "/ˈfæsɪt/",
+     "pos": "n.",
+     "en": "One particular aspect or feature of a complex subject, situation or person.",
+     "zh": "方面；层面；某事物的一个侧面。",
+     "ctx": "指亚裔美国人在社会中成长所涉及的各个方面，包括教育、职场、娱乐和医疗等。",
+     "ex1": "Technology has transformed almost every facet of modern life. 科技几乎改变了现代生活的方方面面。",
+     "ex2": "No single achievement can represent every facet of a person's identity. 任何一项成就都无法代表一个人身份的所有层面。"
+    },
+    {
+     "w": "trauma patient",
+     "ipa": "/ˈtrɔːmə ˈpeɪʃnt/",
+     "pos": "phr.",
+     "en": "A patient who has suffered a physical injury, especially a serious one caused by an accident or violence.",
+     "zh": "创伤患者；因事故或暴力等原因遭受身体损伤的患者。",
+     "ctx": "指研究中因身体创伤而需要接受紧急医疗救助的亚裔和白人患者。",
+     "ex1": "Medical teams must quickly identify the most urgent needs of trauma patients. 医疗团队必须迅速确定创伤患者最紧迫的医疗需求。",
+     "ex2": "Effective pain management is an important part of caring for trauma patients. 有效的疼痛管理是照护创伤患者的重要组成部分。"
+    },
+    {
+     "w": "endurance",
+     "ipa": "/ɪnˈdjʊərəns/",
+     "pos": "n.",
+     "en": "The ability to continue doing something difficult or painful for a long period of time.",
+     "zh": "忍耐力；耐力；坚忍；承受困难的能力。",
+     "ctx": "指许多亚洲文化所推崇的面对困难、压力和痛苦时坚持与忍耐的品质。",
+     "ex1": "Building a successful business requires not only creativity but also emotional endurance. 建立一家成功的企业不仅需要创造力，还需要情感上的坚韧。",
+     "ex2": "Endurance is valuable, but it should never become an excuse for accepting unfair treatment. 坚忍是一种宝贵的品质，但它绝不应该成为接受不公平待遇的借口。"
+    },
+    {
+     "w": "be ingrained in",
+     "ipa": "/bi ɪnˈɡreɪnd ɪn/",
+     "pos": "phr.",
+     "en": "To be so deeply established in a person's beliefs, habits or culture that it is difficult to change.",
+     "zh": "深深植根于……；根深蒂固于……；深刻融入……之中。",
+     "ctx": "指耐心、坚忍和宽容等价值观已经深深融入许多亚洲文化之中。",
+     "ex1": "The belief that hard work leads to success is deeply ingrained in many families. 努力工作能够带来成功这一观念，在许多家庭中根深蒂固。",
+     "ex2": "Some habits are so deeply ingrained in our daily lives that we rarely question them. 有些习惯已经深深植根于我们的日常生活，以至于我们很少对它们提出质疑。"
+    }
+   ]
   },
   {
-   "en_html": "We deserve safety without qualification. And as we demand it, we must be wary of those who would weaponize our grief to cast entire communities as threats, feeding the very prejudices we ask others to abandon. The test of our conscience is whether another family’s suffering can still move us when our own grief gives us every reason to look inward. As much as I will call for accountability today, I therefore also believe that the only way forward is solidarity. Anti-Indigenous, anti-Black, anti-Muslim and anti-Jewish hatred have distinct histories and challenges, but pitting minoritized groups against one another only strengthens the systems that teach us to see each other as threats while leaving the injustices we face intact.",
-   "zh": "",
-   "notes": []
+   "en_html": "We deserve safety without qualification. And as we demand it, we must <mark class=\"voc\">be wary of</mark> those who would weaponize our grief to <mark class=\"voc\">cast</mark> entire communities as threats, feeding the very <mark class=\"voc\">prejudices</mark> we ask others to abandon. The test of our <mark class=\"voc\">conscience</mark> is whether another family’s suffering can still <mark class=\"voc\">move</mark> us when our own grief <mark class=\"voc\">gives</mark> us every reason to <mark class=\"voc\">look inward</mark>. As much as I will call for accountability today, I therefore also believe that the only way forward is <mark class=\"voc\">solidarity</mark>. Anti-<mark class=\"voc\">Indigenous</mark>, anti-Black, anti-Muslim and anti-Jewish <mark class=\"voc\">hatred</mark> have distinct histories and challenges, but <mark class=\"voc\">pitting</mark> <mark class=\"voc\">minoritized</mark> groups against one another only strengthens the systems that teach us to see each other as threats while <mark class=\"voc\">leaving</mark> the injustices we face intact.",
+   "zh": "我们理应无条件地享有安全保障。而在我们争取这一权利的同时，也必须警惕那些试图将我们的悲痛变成武器、把整个群体描绘成威胁的人，因为这种做法只会助长那些我们要求他人摒弃的偏见。对我们良知的真正考验在于，当自身的悲痛让我们完全有理由只关注自己的伤痛时，另一个家庭所遭受的苦难是否仍然能够触动我们。尽管今天我会呼吁追究责任，但我也因此相信，团结才是唯一的出路。针对原住民、黑人、穆斯林和犹太人的仇恨，各自有着不同的历史背景和挑战，但让被边缘化的少数群体彼此对立，只会强化那些教导我们将彼此视为威胁的社会体系，而我们所面临的不公却依然原封不动地存在着。",
+   "notes": [
+    {
+     "w": "be wary of",
+     "ipa": "/bi ˈweəri əv/",
+     "pos": "phr.",
+     "en": "To be careful about someone or something because they may cause harm or create problems.",
+     "zh": "警惕……；提防……；对……保持谨慎。",
+     "ctx": "指作者提醒亚裔群体警惕那些试图利用他们的悲痛来煽动族裔对立的人。",
+     "ex1": "Be wary of people who promise you immediate success without requiring any effort. 要警惕那些承诺你不需要付出任何努力就能立即获得成功的人。",
+     "ex2": "We should be wary of information that appeals to our emotions but provides little evidence. 我们应该警惕那些能够煽动情绪却几乎没有提供任何证据的信息。"
+    },
+    {
+     "w": "cast sb. as",
+     "ipa": "/kɑːst ˈsʌmbədi æz/",
+     "pos": "phr.",
+     "en": "To describe or present someone as having a particular character, identity or role.",
+     "zh": "将某人描绘成……；把某人塑造成……；将某人视为……。",
+     "ctx": "指将整个族裔或社会群体描绘成具有危险性的威胁。",
+     "ex1": "The media sometimes casts successful women as either perfect role models or deeply flawed individuals. 媒体有时会将成功女性塑造成完美的榜样，或者缺点重重的人。",
+     "ex2": "He was unfairly cast as the villain in a situation that was far more complicated than it appeared. 在一个远比表面看起来复杂的事件中，他被不公平地塑造成了反派。"
+    },
+    {
+     "w": "prejudice",
+     "ipa": "/ˈpredʒədɪs/",
+     "pos": "n.",
+     "en": "An unfair and unreasonable opinion or feeling about someone, often formed without sufficient knowledge or experience.",
+     "zh": "偏见；成见；先入为主的不公平看法。",
+     "ctx": "指针对不同族裔或社会群体的刻板印象、敌意及不公平的判断。",
+     "ex1": "Traveling and meeting people from different backgrounds can help us challenge our own prejudices. 旅行以及结识来自不同背景的人，可以帮助我们重新审视自己的偏见。",
+     "ex2": "Prejudice often begins when we assume that we understand people without ever listening to their stories. 偏见往往始于我们从未倾听他人的故事，却自以为了解他们。"
+    },
+    {
+     "w": "conscience",
+     "ipa": "/ˈkɒnʃəns/",
+     "pos": "n.",
+     "en": "The inner sense that helps a person judge whether their actions are morally right or wrong.",
+     "zh": "良知；良心；道德意识。",
+     "ctx": "指人们在自身遭受伤害时，是否仍然能够保持对他人苦难的同情与道德判断。",
+     "ex1": "Her conscience would not allow her to remain silent when she witnessed unfair treatment. 当她目睹不公平待遇时，她的良知不允许她保持沉默。",
+     "ex2": "A clear conscience is often more valuable than the approval of others. 问心无愧往往比获得他人的认可更加珍贵。"
+    },
+    {
+     "w": "move",
+     "ipa": "/muːv/",
+     "pos": "v.",
+     "en": "To cause someone to experience a strong feeling, especially sadness, sympathy or admiration.",
+     "zh": "感动；触动；使产生强烈的情感。",
+     "ctx": "指其他家庭所遭受的苦难是否仍然能够触动我们的内心，引起我们的同情。",
+     "ex1": "I was deeply moved by the kindness of people who had nothing to gain from helping me. 那些帮助我却不求任何回报的人，他们的善意深深地感动了我。",
+     "ex2": "The film moves its audience not through dramatic events, but through ordinary moments of human connection. 这部电影并非通过戏剧性的事件打动观众，而是通过人与人之间平凡的情感联结。"
+    },
+    {
+     "w": "give sb. every reason to do sth.",
+     "ipa": "/ɡɪv ˈsʌmbədi ˈevri ˈriːzn tə duː/",
+     "pos": "phr.",
+     "en": "To provide someone with very strong or sufficient reasons to do or believe something.",
+     "zh": "让某人完全有理由做某事；给予某人充分的理由做某事。",
+     "ctx": "指自身所遭受的悲痛，让人们完全有理由将注意力集中在自己的伤痛上。",
+     "ex1": "Her past experiences gave her every reason to be cautious about trusting strangers. 她过去的经历让她完全有理由谨慎地对待陌生人的信任问题。",
+     "ex2": "The progress you have made gives you every reason to feel confident about your future. 你已经取得的进步，让你完全有理由对未来充满信心。"
+    },
+    {
+     "w": "look inward",
+     "ipa": "/lʊk ˈɪnwəd/",
+     "pos": "phr.",
+     "en": "To direct one's attention toward one's own thoughts, feelings, experiences or concerns.",
+     "zh": "向内审视；关注自身；将注意力转向内心或自身处境。",
+     "ctx": "指亚裔群体在经历悲痛时，可能自然地将注意力集中在自身的苦难和诉求上。",
+     "ex1": "During periods of uncertainty, it can be helpful to look inward and reconsider what truly matters to you. 在充满不确定性的时期，向内审视并重新思考什么对自己真正重要，可能会有所帮助。",
+     "ex2": "When communities experience a crisis, they may look inward rather than reach out to others. 当群体经历危机时，他们可能会更多地关注自身，而不是主动与外界建立联系。"
+    },
+    {
+     "w": "solidarity",
+     "ipa": "/ˌsɒlɪˈdærəti/",
+     "pos": "n.",
+     "en": "Unity and mutual support among people who share common interests, goals or difficulties.",
+     "zh": "团结；团结一致；相互支持。",
+     "ctx": "指不同族裔和少数群体之间相互理解、支持，并共同争取公平与尊严。",
+     "ex1": "Thousands of workers gathered to express solidarity with their colleagues. 数千名工人聚集在一起，表达对同事们的团结与支持。",
+     "ex2": "True solidarity means standing beside others even when their struggles are different from our own. 真正的团结意味着，即使他人所面临的困境与我们不同，我们也愿意站在他们身边。"
+    },
+    {
+     "w": "Indigenous",
+     "ipa": "/ɪnˈdɪdʒənəs/",
+     "pos": "adj.",
+     "en": "Relating to the original inhabitants of a particular region or country.",
+     "zh": "原住民的；土著居民的；本土的。",
+     "ctx": "Anti-Indigenous 指针对原住民群体的仇恨、偏见或歧视。",
+     "ex1": "Indigenous communities possess valuable knowledge about their natural environments. 原住民群体拥有关于当地自然环境的宝贵知识。",
+     "ex2": "Many Indigenous languages are at risk of disappearing as younger generations adopt other languages. 随着年轻一代开始使用其他语言，许多原住民语言正面临消失的风险。"
+    },
+    {
+     "w": "hatred",
+     "ipa": "/ˈheɪtrɪd/",
+     "pos": "n.",
+     "en": "An extremely strong feeling of dislike or hostility toward someone or something.",
+     "zh": "仇恨；憎恨；强烈的敌意。",
+     "ctx": "指针对原住民、黑人、穆斯林和犹太人等不同群体的仇恨与敌意。",
+     "ex1": "Hatred rarely solves the problems that originally gave rise to it. 仇恨很少能够解决最初导致仇恨产生的问题。",
+     "ex2": "A society cannot build lasting peace by replacing one form of hatred with another. 一个社会无法通过用一种仇恨取代另一种仇恨来建立持久的和平。"
+    },
+    {
+     "w": "pit sb. against sb.",
+     "ipa": "/pɪt ˈsʌmbədi əˈɡenst ˈsʌmbədi/",
+     "pos": "phr.",
+     "en": "To cause two people or groups to compete, fight or oppose each other.",
+     "zh": "使……与……对立；挑起双方之间的竞争或冲突。",
+     "ctx": "指人为制造不同少数群体之间的矛盾，使他们彼此敌视，而不是共同解决社会不公。",
+     "ex1": "An unhealthy workplace culture can pit employees against one another instead of encouraging cooperation. 不健康的职场文化可能会使员工彼此对立，而不是鼓励合作。",
+     "ex2": "Social media algorithms sometimes pit people with different opinions against each other to increase engagement. 社交媒体算法有时会让持有不同观点的人彼此对立，以提高用户参与度。"
+    },
+    {
+     "w": "minoritized",
+     "ipa": "/maɪˈnɒrətaɪzd/",
+     "pos": "adj.",
+     "en": "Made socially or politically less powerful through processes of exclusion, discrimination or unequal treatment.",
+     "zh": "被少数化的；被边缘化的；因社会结构而处于弱势地位的。",
+     "ctx": "指由于历史、社会制度或歧视而处于相对弱势地位的族裔及社会群体，强调这种地位是由社会过程造成的，而不仅仅是人数较少。",
+     "ex1": "Students from minoritized backgrounds may face barriers that are invisible to their classmates. 来自被边缘化群体的学生，可能面临其他同学难以察觉的障碍。",
+     "ex2": "Researchers use the term \"minoritized\" to emphasize the social processes that create inequality. 研究人员使用“被少数化”这一术语，是为了强调造成不平等的社会过程。"
+    },
+    {
+     "w": "leave sth. intact",
+     "ipa": "/liːv ˈsʌmθɪŋ ɪnˈtækt/",
+     "pos": "phr.",
+     "en": "To allow something to remain unchanged, undamaged or unaffected.",
+     "zh": "使某事物保持原状；使……完好无损；未对……造成改变。",
+     "ctx": "指不同少数群体之间的相互对立，并没有真正解决他们所面临的社会不公，反而使这些问题继续存在。",
+     "ex1": "The new policy changed several administrative procedures but left the underlying problems intact. 新政策改变了几项行政程序，却没有解决深层次的问题。",
+     "ex2": "Years of disagreement had changed their relationship, but their respect for each other remained intact. 多年的分歧改变了他们的关系，但他们对彼此的尊重依然未变。"
+    }
+   ]
   },
   {
-   "en_html": "Instead, beautiful things can happen when we stand together, even if there are no immediate solutions to the pain. Filipino and Mexican farmworkers joined forces in the 1965 Delano grape strike to help win historic union contracts. We are united by unconditional love for our families and a hunger for a fair, dignified chance at achieving the American dream.",
-   "zh": "",
-   "notes": []
+   "en_html": "Instead, beautiful things can happen when we <mark class=\"voc\">stand together</mark>, even if there are no immediate solutions to the pain. Filipino and Mexican farmworkers joined forces in the 1965 Delano grape strike to help win historic union contracts. We are united by unconditional love for our families and a hunger for a fair, <mark class=\"voc\">dignified</mark> chance at achieving the American dream.",
+   "zh": "相反，当我们团结在一起时，美好的事情就有可能发生，即使眼下还没有能够消除痛苦的办法。在1965年的德拉诺葡萄罢工中，菲律宾裔和墨西哥裔农业工人联合起来，帮助争取到了具有历史意义的工会合同。将我们紧紧联系在一起的，是对家人无条件的爱，以及对拥有一个公平而有尊严的机会去实现美国梦的渴望。",
+   "notes": [
+    {
+     "w": "stand together",
+     "ipa": "/stænd təˈɡeðə/",
+     "pos": "phr.",
+     "en": "To support one another and remain united, especially when facing difficulties or opposition.",
+     "zh": "团结一致；并肩而立；相互支持。",
+     "ctx": "指不同族裔和社会群体在面对歧视与不公时相互支持、共同努力。",
+     "ex1": "A family becomes stronger when its members choose to stand together in difficult times. 当家庭成员选择在艰难时期团结一致时，这个家庭就会变得更加强大。",
+     "ex2": "We do not have to agree on everything to stand together against injustice. 我们不必在所有事情上都达成一致，也可以团结起来反对不公。"
+    },
+    {
+     "w": "dignified",
+     "ipa": "/ˈdɪɡnɪfaɪd/",
+     "pos": "adj.",
+     "en": "Showing or allowing a sense of self-respect, honor and personal worth.",
+     "zh": "有尊严的；体面的；庄重的。",
+     "ctx": "指人们希望能够在自身尊严受到尊重和保障的情况下追求更好的生活。",
+     "ex1": "Every elderly person deserves a safe and dignified life. 每一位老年人都理应拥有安全而有尊严的生活。",
+     "ex2": "A decent income allows people to lead a more independent and dignified life. 一份体面的收入能够让人们过上更加独立、更有尊严的生活。"
+    }
+   ]
   },
   {
-   "en_html": "To young people: know that your ability to write, speak, debate, and use social media is a privilege. Continue to speak out and draw attention to issues personal to you. To teachers and professors: know that the coming weeks will be a challenging time for your Asian-identifying students. Afford them opportunities in the classroom to acknowledge this issue and discuss it, if they are interested. And to politicians everywhere, whom we have elected and entrusted with our cities: think of creative, culturally competent ways to make transit safety a lasting priority beyond the unrelenting news cycle, with language access and public accountability. Show families what you are doing to keep them safe.",
-   "zh": "",
-   "notes": []
+   "en_html": "To young people: know that your ability to write, speak, debate, and use social media is a <mark class=\"voc\">privilege</mark>. Continue to speak out and draw attention to issues personal to you. To teachers and professors: know that the coming weeks will be a challenging time for your Asian-identifying students. Afford them opportunities in the classroom to acknowledge this issue and discuss it, if they are interested. And to politicians everywhere, whom we have elected and <mark class=\"voc\">entrusted with</mark> our cities: think of creative, <mark class=\"voc\">culturally competent</mark> ways to make transit safety a lasting priority beyond the <mark class=\"voc\">unrelenting</mark> news cycle, with language access and public accountability. Show families what you are doing to keep them safe.",
+   "zh": "对于年轻人：请认识到，你们能够写作、发言、辩论和使用社交媒体，本身就是一种难得的权利。请继续勇敢发声，让更多人关注那些与你们自身息息相关的问题。对于教师和教授：请意识到，接下来的几周对于那些认同自己亚裔身份的学生而言，将是一段艰难的时期。如果他们愿意，请在课堂上给予他们正视和讨论这一问题的机会。对于各地的政治人物，也就是那些由我们选举产生、受我们委托管理城市的人：请想出富有创造性、能够理解并适应不同文化背景的办法，让公共交通安全成为一项长期的优先事项，而不是随着永不停歇的新闻周期而被遗忘，同时确保不同语言群体能够获得相关信息和服务，并建立面向公众的问责机制。请让各个家庭看到，你们正在采取哪些行动来保障他们的安全。",
+   "notes": [
+    {
+     "w": "privilege",
+     "ipa": "/ˈprɪvəlɪdʒ/",
+     "pos": "n.",
+     "en": "A special right, advantage or opportunity that is not available to everyone.",
+     "zh": "特权；特殊权利；并非人人都能享有的机会或优势。",
+     "ctx": "指年轻人能够自由写作、表达观点、参与辩论和使用社交媒体，是一种值得珍惜且并非人人都能享有的权利。",
+     "ex1": "The freedom to express your opinions is a privilege that should never be taken for granted. 自由表达观点是一项绝不应该被视为理所当然的权利。",
+     "ex2": "Having the opportunity to pursue a career you genuinely love is a privilege that many people do not enjoy. 有机会从事自己真正热爱的职业，是许多人无法享有的幸运。"
+    },
+    {
+     "w": "entrust sb. with sth.",
+     "ipa": "/ɪnˈtrʌst ˈsʌmbədi wɪð ˈsʌmθɪŋ/",
+     "pos": "phr.",
+     "en": "To give someone responsibility for taking care of or managing something important.",
+     "zh": "委托某人负责某事；将重要事务托付给某人；信任某人并赋予其责任。",
+     "ctx": "指公众通过选举将城市的管理和居民安全等重要事务托付给政治人物。",
+     "ex1": "Parents entrust teachers with the education and development of their children. 父母将孩子的教育与成长托付给教师。",
+     "ex2": "When people entrust you with their confidence, you have a responsibility not to betray it. 当别人将信任托付给你时，你就有责任不辜负这份信任。"
+    },
+    {
+     "w": "culturally competent",
+     "ipa": "/ˈkʌltʃərəli ˈkɒmpɪtənt/",
+     "pos": "phr.",
+     "en": "Having the knowledge, understanding and skills needed to interact effectively and respectfully with people from different cultural backgrounds.",
+     "zh": "具备跨文化胜任力的；能够理解、尊重并有效适应不同文化背景的。",
+     "ctx": "指公共交通安全措施应当充分考虑不同族裔群体的文化背景、语言需求和实际生活处境。",
+     "ex1": "Culturally competent healthcare professionals are better equipped to communicate with patients from diverse backgrounds. 具备跨文化胜任力的医疗专业人员，更有能力与来自不同背景的患者进行沟通。",
+     "ex2": "A culturally competent education system recognizes that students may experience the same classroom in very different ways. 一个具备跨文化胜任力的教育体系，会认识到不同学生可能对同一个课堂有着截然不同的体验。"
+    },
+    {
+     "w": "unrelenting",
+     "ipa": "/ˌʌnrɪˈlentɪŋ/",
+     "pos": "adj.",
+     "en": "Continuing with great intensity without becoming weaker, less severe or less demanding.",
+     "zh": "持续不断的；毫不减弱的；永不停歇的；不间断的。",
+     "ctx": "形容新闻不断更新、新事件不断取代旧事件的媒体环境。",
+     "ex1": "The unrelenting pressure to succeed can leave young people feeling emotionally exhausted. 持续不断的成功压力可能让年轻人在情感上感到筋疲力尽。",
+     "ex2": "Despite the unrelenting demands of her career, she made time for the people she loved. 尽管职业生涯不断对她提出各种要求，她依然抽出时间陪伴自己所爱的人。"
+    }
+   ]
   },
   {
-   "en_html": "One of my dearest memories from Stuyvesant High School was napping on my commute, headphones on, coffee in hand, the last two questions of my geometry worksheet unfinished. That is the promise of New York City, and of every great American city: that there is room for every child to grow up and for any person to begin again regardless of their age or starting point or mishaps. I would hope the same for everyone who rides the subway — that no one has to think twice about closing their eyes on the way home, and that the freedom to move through a city without fear is not a privilege reserved for the lucky, but a fundamental right.",
-   "zh": "",
-   "notes": []
+   "en_html": "One of my <mark class=\"voc\">dearest</mark> memories from Stuyvesant High School <mark class=\"voc\">was</mark> napping on my commute, headphones on, coffee in hand, the last two questions of my geometry worksheet unfinished. That is the promise of New York City, and of every great American city: that there is room for every child to grow up and for any person to begin again regardless of their age or starting point or <mark class=\"voc\">mishaps</mark>. I would hope the same for everyone who rides the subway — that no one has to think twice about closing their eyes on the way home, and that the freedom to move through a city without fear is not a privilege reserved for the lucky, but a fundamental right.",
+   "zh": "我在史岱文森高中就读时最珍贵的回忆之一，就是在通勤途中打个盹儿，戴着耳机，手里拿着咖啡，几何练习纸上的最后两道题还没有做完。这就是纽约市，也是每一座美国伟大城市所给予人们的承诺：这里有足够的空间让每一个孩子成长，也让每一个人都有机会重新开始，无论他们的年龄、人生起点如何，也无论他们曾经遭遇过怎样的不幸。我希望每一个乘坐地铁的人都能享有同样的生活——没有人需要在回家的路上闭上眼睛之前再三考虑，而能够毫无恐惧地穿行于一座城市的自由，不应是只有幸运儿才能享有的特权，而应是一项基本权利。",
+   "notes": [
+    {
+     "w": "dear",
+     "ipa": "/dɪə/",
+     "pos": "adj.",
+     "en": "Loved, valued or emotionally important to someone.",
+     "zh": "亲爱的；珍贵的；深受珍视的。",
+     "ctx": "dearest 是 dear 的最高级，指作者高中时期最珍贵、最值得怀念的回忆。",
+     "ex1": "Some of my dearest memories are of ordinary evenings spent with my grandparents. 我最珍贵的一些回忆，是与祖父母一起度过的那些平凡的夜晚。",
+     "ex2": "As we grow older, we begin to realize that the things we hold most dear are rarely things that money can buy. 随着年龄增长，我们逐渐意识到，自己最珍视的东西很少是金钱能够买到的。"
+    },
+    {
+     "w": "be reserved for",
+     "ipa": "/bi rɪˈzɜːvd fɔː/",
+     "pos": "phr.",
+     "en": "To be kept, intended or made available only for a particular person, group or purpose.",
+     "zh": "专门留给……；仅供……使用；为……所独享。",
+     "ctx": "指安全出行的自由不应该只是少数幸运者才能享有的特殊待遇。",
+     "ex1": "Access to excellent healthcare should not be reserved for those who can afford expensive private services. 优质医疗服务不应该只为那些负担得起昂贵私人医疗服务的人所享有。",
+     "ex2": "Happiness should not be reserved for some distant future when everything in your life is finally perfect. 幸福不应该被留到某个遥远的未来，等到你生活中的一切终于变得完美时才去享受。"
+    },
+    {
+     "w": "mishap",
+     "ipa": "/ˈmɪshæp/",
+     "pos": "n.",
+     "en": "An unfortunate or unlucky event, especially one that happens unexpectedly.",
+     "zh": "不幸的遭遇；意外事故；倒霉的事情；小挫折。",
+     "ctx": "指人们在人生道路上曾经遭遇的意外、不幸或挫折。",
+     "ex1": "Despite a few unexpected mishaps, the journey turned out to be one of the most memorable experiences of her life. 尽管途中发生了几次意外，这趟旅行最终还是成为她人生中最难忘的经历之一。",
+     "ex2": "A minor mishap at work should not make you question your entire professional ability. 工作中的一次小失误，不应该让你怀疑自己全部的职业能力。"
+    }
+   ]
   },
   {
-   "en_html": "So to Mom, I know I can always come home when it gets hard, because you have spent your 52 years on this Earth making sure of it. I want you to have that same ordinary freedom: to come home safely, to know that someone is looking out for you. That is a promise I owe you, and one our generation owes to everyone who raised us. One day, our children and grandchildren will carry this work forward, too. Today, while we have the strength and the chance, that responsibility is ours. The things that hurt — they can wait no longer.",
-   "zh": "",
-   "notes": []
+   "en_html": "So to Mom, I know I can always come home when it gets hard, because you have spent your 52 years on this Earth making sure of it. I want you to have that same ordinary freedom: to come home safely, to know that someone is looking out for you. That is a promise I owe you, and one our generation owes to everyone who raised us. One day, our children and grandchildren will <mark class=\"voc\">carry</mark> this work forward, too. Today, while we have the strength and the chance, that responsibility is ours. The things that hurt — they can wait no longer.",
+   "zh": "所以，妈妈，我知道，每当生活变得艰难时，我总能回家，因为你用自己在这个世界上的52年人生，努力确保我始终拥有这样的归宿。我希望你也能够拥有同样平凡的自由：能够平安回家，知道有人在关心你、守护你。这是我欠你的一个承诺，也是我们这一代人欠所有养育我们长大的人的一个承诺。终有一天，我们的孩子和孙辈也会将这项事业继续下去。而今天，趁我们还有力量，还有机会，这份责任属于我们。那些令人痛苦的事情——再也不能等下去了。",
+   "notes": [
+    {
+     "w": "carry sth. forward",
+     "ipa": "/ˈkæri ˈsʌmθɪŋ ˈfɔːwəd/",
+     "pos": "phr.",
+     "en": "To continue, develop or advance work, ideas or efforts that have already been started.",
+     "zh": "继续推进某事；将某项事业延续下去；继承并发扬。",
+     "ctx": "指未来的孩子和孙辈将继续推进争取社会公平、安全与尊严的事业，使这份责任代代相传。",
+     "ex1": "Our responsibility is not only to honor the achievements of previous generations but also to carry their work forward. 我们的责任不仅是尊重前几代人取得的成就，还要将他们的事业继续推进下去。",
+     "ex2": "A good leader creates something meaningful and inspires others to carry it forward. 一位优秀的领导者会创造有意义的事物，并激励其他人将其延续下去。"
+    }
+   ]
   }
  ],
- "proper": [],
+ "proper": [
+  {
+   "name": "N Train / 纽约地铁N线",
+   "def": "纽约地铁N线是纽约市公共交通系统中的一条线路，连接皇后区、曼哈顿和布鲁克林。纽约地铁于1904年正式开通，是世界上历史悠久、规模庞大的城市轨道交通系统之一，其许多线路提供全天候服务。对于纽约的普通工薪阶层和移民家庭而言，地铁不仅是日常通勤的重要交通工具，也是城市生活的重要组成部分。文章开头母亲提议与女儿一起乘坐N线地铁逛街，体现了纽约普通移民家庭的日常生活，也为后文关于地铁安全的讨论埋下伏笔。"
+  },
+  {
+   "name": "Macy’s at Herald Square / 先驱广场梅西百货",
+   "def": "梅西百货是美国著名的连锁百货公司，创立于1858年，其位于纽约曼哈顿先驱广场的旗舰店于1902年开业，是纽约具有代表性的商业地标之一。梅西百货还以每年举办的感恩节大游行而闻名。文章中的 window-shop 指只逛商店、欣赏商品而不一定购买。作者借这一生活细节表现母女之间的亲密关系：幸福并不一定来自物质消费，也可以来自平凡的陪伴。"
+  },
+  {
+   "name": "Little Island / 小岛公园",
+   "def": "Little Island 是位于纽约曼哈顿西侧哈德逊河上的一座人工岛公园，于2021年5月正式向公众开放。公园由英国设计师托马斯·赫斯维克及其团队参与设计，以独特的郁金香形混凝土支柱而闻名。这里设有步行道、草坪、观景平台和露天表演场地，游客可以隔着哈德逊河眺望新泽西州。文章通过这一真实地点营造出温暖、宁静的生活氛围，与后文的悲剧形成鲜明对比。"
+  },
+  {
+   "name": "First-generation and Second-generation Immigrants / 第一代与第二代移民",
+   "def": "第一代移民通常指在国外出生、后来迁居至另一个国家的人；第二代移民通常指在移民目的国出生、父母至少一方为移民的人。第一代移民往往需要面对语言障碍、文化适应、经济压力和身份认同等问题，并可能将大量资源投入子女的教育与成长。第二代移民则可能在家庭原有文化与成长环境中的主流文化之间寻找自己的身份认同。文章中母亲关于移民前半生属于孩子的说法，体现了部分移民家庭所具有的代际牺牲与家庭责任观念，但并不代表所有移民家庭的经历。"
+  },
+  {
+   "name": "Jacky Jie Cai Liang / 文章中的华裔厨师",
+   "def": "根据文章所述，Jacky Jie Cai Liang 是一名42岁的华裔移民厨师，每周工作六天，承担着照顾长期患病的妻子以及生活在中国的11岁儿子和75岁母亲的经济责任。文章称，他在纽约布鲁克林发生的一起地铁袭击事件后被宣布脑死亡。作者借这一人物的家庭经历，将一则公共安全新闻转化为一个关于普通劳动者、移民家庭与家庭责任的故事。文章同时指出，检方当时认为将案件认定为仇恨犯罪的证据不足，因此不能直接认定袭击者具有种族仇恨动机。"
+  },
+  {
+   "name": "Brain Death / 脑死亡",
+   "def": "脑死亡是指包括脑干在内的全脑功能永久性丧失。在美国，按照适用的法律及医学标准，被正式判定为脑死亡的人在法律和医学意义上已经死亡，即使呼吸机等医疗设备仍然能够暂时维持其心跳和血液循环。脑死亡不同于昏迷（coma）和植物状态（vegetative state），后两者并不等同于死亡，患者仍可能保留部分脑功能。文章使用 declared brain dead，意味着这一事件已经造成极其严重且不可逆转的后果。"
+  },
+  {
+   "name": "Hate Crime / 仇恨犯罪",
+   "def": "仇恨犯罪是指行为人实施刑事犯罪时，全部或部分受到针对受害者种族、肤色、宗教、民族来源、性别、性取向或残疾等身份特征的偏见驱动的犯罪行为。美国联邦法律和各州法律对于仇恨犯罪的具体认定范围有所不同。司法机关通常需要通过言论、行为、证人证词及其他证据判断犯罪动机，而不能仅仅根据受害者的族裔身份认定案件属于仇恨犯罪。2009年，美国通过《马修·谢泼德和小詹姆斯·伯德仇恨犯罪预防法》，进一步扩大了联邦仇恨犯罪法律的保护范围。"
+  },
+  {
+   "name": "Chinese Railroad Workers and the Transcontinental Railroad / 华工与美国横贯大陆铁路",
+   "def": "19世纪60年代，美国开始大规模建设横贯大陆铁路，中央太平洋铁路公司雇用了大量来自中国的劳工。华工承担了开凿隧道、铺设铁轨、穿越内华达山脉等艰苦工作，并面临危险的劳动环境和不平等的薪酬待遇。1867年，数千名华工曾举行罢工，要求提高工资、缩短工作时间和改善待遇。1869年，美国第一条横贯大陆铁路正式贯通，极大地促进了东西部之间的交通与经济发展。华工为这一历史性工程作出了重要贡献，但他们的经历长期未能得到与其贡献相称的关注。"
+  },
+  {
+   "name": "Chinese Exclusion Act of 1882 / 1882年《排华法案》",
+   "def": "《排华法案》是美国国会于1882年通过的一项联邦法律，由时任总统切斯特·艾伦·阿瑟签署。该法案最初规定暂停中国劳工移民美国十年，并进一步限制华人的入籍及相关权利，是美国移民史上具有代表性的、针对特定民族来源群体的排斥性立法。此后，美国又通过其他法律延长并强化相关限制。直到1943年，美国才通过《马格努森法案》废除《排华法案》，但当时仍保留极低的华人移民配额。1965年美国移民法改革后，以民族来源为基础的旧配额制度才被进一步废除。"
+  },
+  {
+   "name": "Japanese American Internment / 第二次世界大战期间日裔美国人拘禁事件",
+   "def": "1941年珍珠港事件发生后，美国社会出现强烈的反日情绪。1942年2月，美国总统富兰克林·罗斯福签署第9066号行政命令，为军事当局实施强制迁移提供了依据。随后，约 12万名日裔居民被迫离开家园并遭到拘禁，其中约三分之二是美国公民。许多人因此失去了住房、财产和工作。1988年，美国通过《公民自由法案》，正式向受到拘禁的日裔美国人道歉，并向符合条件的幸存者提供每人2万美元的赔偿。这一事件后来成为美国历史上关于国家安全、公民权利与种族偏见的重要反思案例。"
+  },
+  {
+   "name": "FBI and Hate Crime Statistics / 美国联邦调查局与仇恨犯罪统计",
+   "def": "FBI 是 Federal Bureau of Investigation 的缩写，即美国联邦调查局，成立于1908年，隶属于美国司法部，负责调查联邦犯罪、维护国家安全及开展相关执法工作。FBI通过统一犯罪报告体系收集各地执法机构上报的仇恨犯罪数据。文章引用的数据称，2020年美国记录了279起反亚裔仇恨犯罪事件，比2019年增加77%。需要注意的是，官方统计主要反映被举报、记录和上报的案件，并不一定涵盖所有实际发生的歧视、骚扰或暴力事件。"
+  },
+  {
+   "name": "Anti-Asian Hate during COVID-19 / 新冠疫情期间的反亚裔仇恨现象",
+   "def": "2020年新冠疫情在全球蔓延后，美国及其他一些国家出现了针对亚裔群体的歧视、骚扰和暴力事件。部分亚裔人士因为外貌或被推定的族裔身份而受到攻击。2020年，美国多个民间组织联合成立 Stop AAPI Hate，收集针对亚裔美国人及太平洋岛民的仇恨与歧视事件报告。2021年，美国通过《新冠疫情仇恨犯罪法》，旨在改善相关案件的审查、举报及执法协调机制。这一时期的社会经历，是理解文章中“重新揭开从未愈合的伤口”这一表达的重要背景。"
+  },
+  {
+   "name": "Model Minority Stereotype / 模范少数族裔刻板印象",
+   "def": "“模范少数族裔”是美国社会中一种常见的刻板印象，通常将亚裔描述为勤奋、成绩优异、经济表现良好、遵守规则且较少公开表达不满的群体。这一概念在20世纪60年代的美国公共讨论中逐渐流行。虽然这些描述表面上具有积极色彩，但也可能掩盖不同亚裔群体之间的经济、教育和社会处境差异，并使部分人的贫困、心理压力、职场困境及社会诉求得不到充分关注。文章所说的“一方面因为保持低调而受到赞扬，另一方面又因为没有发声而被忽视”，正体现了这种刻板印象可能造成的矛盾。"
+  },
+  {
+   "name": "Bamboo Ceiling / 竹子天花板",
+   "def": "“竹子天花板”是一个用于描述亚裔人士在职场晋升过程中可能遭遇的隐形障碍的概念，与描述女性职业晋升障碍的 glass ceiling（玻璃天花板）类似。该术语由职业发展专家 Jane Hyun 在2005年出版的《Breaking the Bamboo Ceiling》一书中推广。它关注的问题包括文化刻板印象、领导力评价标准、沟通方式差异以及组织内部的晋升机制等。文章提到亚裔人士的 leadership potential（领导潜力）可能因为不够主动发声而受到忽视，与这一概念密切相关。"
+  },
+  {
+   "name": "Emergency Medical Services and Pain Assessment / 紧急医疗服务与疼痛评估",
+   "def": "Emergency Medical Services，简称 EMS，即紧急医疗服务，主要负责院前急救、紧急医疗处理及患者转运。疼痛评估（pain assessment）是医疗人员了解患者疼痛程度、性质和位置的重要过程，常见方法包括让患者使用0至10分的数字量表描述疼痛程度。文章引用了一项2019年俄勒冈州紧急医疗服务研究，指出亚裔创伤患者接受疼痛评估的可能性低于白人患者。这类研究涉及 healthcare disparities（医疗服务差异），但观察到的统计差异并不自动证明其背后存在某一种特定的歧视动机。"
+  },
+  {
+   "name": "Minoritized Groups and Solidarity / 被边缘化的群体与跨群体团结",
+   "def": "Minoritized groups 与 minority groups 虽然都可以用于讨论少数群体，但前者更加强调社会制度、权力关系和历史过程如何使某些群体处于相对弱势的地位，而不仅仅关注人口数量上的多少。Solidarity 则指不同个人或群体基于共同利益、价值观或目标而形成的相互支持关系。文章提到原住民、黑人、穆斯林和犹太人所面对的仇恨具有各自不同的历史背景，作者认为，不同群体之间的相互敌视并不能解决自身遭遇的不公，反而可能使原有的不平等问题继续存在。"
+  },
+  {
+   "name": "Delano Grape Strike of 1965 / 1965年德拉诺葡萄罢工",
+   "def": "1965年9月，美国加利福尼亚州德拉诺地区的菲律宾裔葡萄工人发起罢工，要求提高工资并改善劳动条件。菲律宾裔劳工领袖拉里·伊特利翁（Larry Itliong）等人随后寻求墨西哥裔劳工组织的支持，由塞萨尔·查韦斯（César Chávez）和多洛雷斯·韦尔塔（Dolores Huerta）等人领导的全国农业工人协会决定加入罢工。此后，运动通过跨族裔合作、非暴力抗议及消费者抵制葡萄等方式不断扩大影响。1966年，相关劳工组织合并，后来发展为美国联合农业工人工会（United Farm Workers）。1970年，多家葡萄种植企业与工会签署劳动合同。这场持续约五年的运动成为美国劳工权益史上的重要事件，也是文章用来说明跨族裔团结能够推动社会改变的历史案例。"
+  },
+  {
+   "name": "The American Dream / 美国梦",
+   "def": "“美国梦”是美国社会中具有代表性的文化理念，通常指无论个人的家庭背景、社会阶层或出身如何，都能够通过努力获得向上发展的机会，并追求更加美好、有尊严的生活。美国历史学家詹姆斯·特鲁斯洛·亚当斯（James Truslow Adams）在1931年出版的《The Epic of America》中推广了这一概念。美国梦并不仅仅意味着拥有房屋、财富或获得事业成功，也包含机会平等、个人自由和社会流动等理想。文章强调，不同族裔的移民家庭虽然拥有不同的文化背景，却可能共同追求实现美国梦的公平机会。"
+  },
+  {
+   "name": "Language Access and Public Accountability / 语言可及性与公共问责",
+   "def": "Language access 指公共机构通过口译、笔译、多语言标识及其他服务，使英语能力有限的人能够平等地获取公共信息和服务。美国1964年《民权法案》第六章及相关规定，为接受联邦财政资助的机构提供语言服务建立了重要的法律基础。对于移民家庭而言，语言障碍可能影响其报警、就医、获取交通安全信息以及使用公共服务的能力。Public accountability 则强调政府及公共机构应当向公众解释其决策、公开相关信息并接受监督。文章将两者结合，旨在说明公共交通安全不能只停留在口头承诺上，还需要具体、可及且能够接受公众监督的措施。"
+  },
+  {
+   "name": "Stuyvesant High School / 史岱文森高中",
+   "def": "史岱文森高中成立于1904年，位于纽约曼哈顿，是纽约市著名的公立特殊高中（specialized high school）之一，以数学、科学、工程等学科教育及较高的学术要求而闻名。学校主要通过纽约市特殊高中入学考试（Specialized High Schools Admissions Test，简称 SHSAT）选拔学生，拥有较多亚裔学生。文章作者回忆自己高中时期戴着耳机、拿着咖啡、带着尚未完成的几何作业在地铁上打盹的经历，借这一普通的学生生活场景表达对纽约城市生活的怀念，并进一步提出：能够在公共场所不受恐惧地生活，不应只是少数幸运者的特权，而应该是每个人都能够享有的基本权利。"
+  }
+ ],
  "sources_note": "依据《斯坦福日报》2026-12-09 报道。",
- "practice": {},
+ "practice": {
+  "intro": "",
+  "items": [],
+  "critical_en": "",
+  "critical_zh": "",
+  "answer": "",
+  "exercise_verbatim": "请根据今天学习的文章，用 80–100个英文单词复述文章内容。<br><br>1. 作者的母亲如何理解家庭与爱？为什么作者无法向母亲承诺一个完全安全的家？关键词：immigrant, belong to, promise<br><br>2. 一位华裔厨师遭遇了怎样的悲剧？为什么这起事件引发了亚裔群体的悲痛？关键词：declare, grief, dignity<br><br>3. 亚裔美国人在历史上经历过哪些不公平的待遇？为什么这些历史伤痛至今仍然存在？关键词：exploitation, exclusion, discrimination, reopen wounds<br><br>4. 作者为什么反对利用自身的悲痛来攻击其他族裔群体？她认为真正的解决之道是什么？关键词：weaponize, prejudice, accountability, solidarity<br><br>5. 作者希望为母亲争取怎样的生活？她认为年轻一代应该承担怎样的责任？关键词：fundamental right, look out for, generation, responsibility<br><br>20261206 梁杰才遇害案后续：美国欠亚裔的，不只是一个公道，还有平安回家的权利<br><br>思考题<br><br>How can we remain kind and compassionate without allowing others to take advantage of our kindness?<br><br>我们如何在保持善良与同理心的同时，不让自己的善良被他人利用？",
+  "answer_verbatim": "参考答案：<br><br>The author begins with her mother's unconditional love but worries that she cannot promise her a safe home. The death of a Chinese immigrant chef reopens historical wounds within the Asian American community. For generations, Asian Americans have experienced exploitation, exclusion and discrimination. However, the author warns against weaponizing grief to feed prejudice against other communities. She calls for accountability and solidarity, arguing that safety is a fundamental right rather than a privilege. Finally, she emphasizes her generation's responsibility to protect the people who raised them and carry this work forward.<br><br>作者从母亲无条件的爱讲起，却担忧自己无法向母亲承诺一个安全的家。一位华裔移民厨师的死亡重新揭开了亚裔美国人群体的历史伤口。几代以来，亚裔美国人经历了剥削、排斥与歧视。然而，作者警告人们不要将悲痛武器化，从而助长针对其他群体的偏见。她呼吁问责与团结，并认为安全是一项基本权利，而不是一种特权。最后，她强调自己这一代人有责任保护那些养育他们长大的人，并将这项事业继续推进下去。<br><br>思考题参考答案（选做）<br><br>I believe kindness should go hand in hand with self-respect. We can understand other people's difficulties without accepting unfair treatment. Being patient does not mean remaining silent when someone hurts us. We should learn to set boundaries, speak out against injustice and protect our dignity. At the same time, our own suffering should never become an excuse to hurt others. True kindness requires both compassion and courage.<br><br>我认为善良应该与自尊并存。我们可以理解他人的困难，但不必接受不公平的待遇。保持耐心并不意味着在别人伤害我们时保持沉默。我们应该学会设立边界，勇敢地为不公发声，并保护自己的尊严。与此同时，我们自身所遭受的痛苦也绝不应该成为伤害他人的借口。真正的善良既需要同理心，也需要勇气。"
+ },
  "mindmap": {
   "aria": "",
   "alt": "",
   "svg": "",
   "img": ""
- }
+ },
+ "audio": true,
+ "print_compact": true,
+ "print_compact_dense": true
 }
