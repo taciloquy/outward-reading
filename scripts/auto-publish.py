@@ -69,6 +69,8 @@ IRREGULAR = {
     "meet": ["met", "meeting"], "hold": ["held", "holding"],
     "bring": ["brought", "bringing"], "buy": ["bought", "buying"],
     "catch": ["caught", "catching"], "deal": ["dealt", "dealing"],
+    # bear 的过去式/过去分词/现在分词都不规则（bear targets / borne / bearing）
+    "bear": ["bore", "borne", "bearing"],
     "drive": ["drove", "driven", "driving"],
     "find": ["found", "finding"], "get": ["got", "gotten", "getting"],
     "give": ["gave", "given", "giving"], "grow": ["grew", "grown", "growing"],
