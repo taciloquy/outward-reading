@@ -177,9 +177,11 @@ CARD_FIELD_RE = re.compile(r'^(英文释义|中文释义|文中含义|文中意|
 # 「N. 英文名 / 中文名」（20261112 起）与「N. 英文名 — 中文名」（20261113 起）。
 # 括号版式必须先匹配：否则 "U.S.–China Technology Rivalry（中美科技竞争）" 里的
 # 连接号会被当成英文名与中文名之间的分隔符，把名字劈成 "U.S. / China…"。
+# 英文名长度上限 90：20261211 的「U.S. Attorney's Office for the Northern District of
+# California（美国加利福尼亚州北区联邦检察官办公室）」英文名 62 字，原本超 60 被当成正文段。
 PROPER_LINE = re.compile(
-    r'^(\d{1,2})\.\s+([A-Z][^（\u4e00-\u9fff]{0,60}?)（([^）]{1,50})）\s*$'
-    r'|^(\d{1,2})\.\s+([A-Z][^/—–]{1,60}?)\s*[/—–]\s*(.*[\u4e00-\u9fff].*)$')
+    r'^(\d{1,2})\.\s+([A-Z][^（\u4e00-\u9fff]{0,90}?)（([^）]{1,50})）\s*$'
+    r'|^(\d{1,2})\.\s+([A-Z][^/—–]{1,90}?)\s*[/—–]\s*(.*[\u4e00-\u9fff].*)$')
 # 20261125 起编号与正文之间带空格（「1. Comebacks are…」），放宽为可选空白
 PARA_HEAD = re.compile(r'^(\d{1,2})\.\s*(?=\S)(.+)$')
 CARD_FIELDS = [('英文释义', 'en'), ('中文释义', 'zh'), ('文中意', 'ctx'),
@@ -527,6 +529,21 @@ def run_new_edition(clean, practice_mark):
             'answers': answers}
 
 
+def _para_head_legacy(l):
+    """旧版式（带【背景信息】标记）的段落头识别。
+
+    PDF 偶尔把编号与正文之间的空格抽没（20261212 第 4 段「4.Now the products…」），
+    故空白改为可选；同时排除整行是「英文名（中文名）」的专名条目，后者另有解析。
+    """
+    m = re.match(r'^(\d+)\.\s*(.+)$', l)
+    if not m:
+        return None
+    tail = m.group(2)
+    if re.fullmatch(r'[^（]{1,90}（[^）]{1,60}）', tail) and CJK.search(tail):
+        return None
+    return m
+
+
 def run(pdf, proper_mark, practice_mark, drop):
     pages = extract(pdf, dump=None)
     clean = flatten(pages, proper_mark, practice_mark, drop)
@@ -544,7 +561,7 @@ def run(pdf, proper_mark, practice_mark, drop):
     i = 0
     while i < para_end:
         l = clean[i]
-        m = re.match(r'^(\d+)\.\s+(.+)$', l)
+        m = _para_head_legacy(l)
         mn = re.match(r'^(\d+)\.$', l)          # 编号单独占一行（PDF 折行）
         if mn and not m:
             j = i + 1
@@ -554,7 +571,7 @@ def run(pdf, proper_mark, practice_mark, drop):
                 l = f'{mn.group(1)}. ' + clean[j].strip()
                 clean[i] = l
                 clean[j] = ''                   # 已并入，勿重复计入
-                m = re.match(r'^(\d+)\.\s+(.+)$', l)
+                m = _para_head_legacy(l)
         mcard = re.match(r'^【(.+?)】\s*(/[^/]+/)?\s*(.*)$', l)
         if l == '@@PAGE@@' or not l.strip():
             i += 1
@@ -634,7 +651,7 @@ def run(pdf, proper_mark, practice_mark, drop):
             body = []
             while (i < para_end and clean[i] != '@@PAGE@@'
                    and not re.match(r'^【.+?】\s*/', clean[i])
-                   and not re.match(r'^\d+\.\s+[A-Z“]', clean[i])):
+                   and not re.match(r'^\d+\.\s*[A-Z“]', clean[i])):
                 if clean[i].strip():
                     body.append(clean[i].strip())
                 i += 1

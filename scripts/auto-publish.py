@@ -71,6 +71,8 @@ IRREGULAR = {
     "catch": ["caught", "catching"], "deal": ["dealt", "dealing"],
     # bear 的过去式/过去分词/现在分词都不规则（bear targets / borne / bearing）
     "bear": ["bore", "borne", "bearing"],
+    # lay 过去式/过去分词同形（lay out → laid out，20261212 案例）
+    "lay": ["laid", "laying", "lays"],
     "drive": ["drove", "driven", "driving"],
     "find": ["found", "finding"], "get": ["got", "gotten", "getting"],
     "give": ["gave", "given", "giving"], "grow": ["grew", "grown", "growing"],
