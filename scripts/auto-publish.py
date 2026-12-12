@@ -49,13 +49,21 @@ SOURCE_EN = {
     "经济学人": "The Economist", "卫报": "The Guardian", "彭博社": "Bloomberg",
     "华盛顿邮报": "The Washington Post", "纽约时报": "The New York Times",
     "CNN": "CNN", "QUARTZ": "Quartz", "金融时报": "The Financial Times",
-    "国家报": "EL PAÍS",
+    "国家报": "EL PAÍS", "华尔街日报": "The Wall Street Journal",
+    "时代周刊": "TIME", "大西洋月刊": "The Atlantic",
+    "斯坦福日报": "The Stanford Daily", "美联社": "AP", "路透社": "Reuters",
+    "世界报": "Le Monde", "南华早报": "South China Morning Post",
+    "边缘": "The Verge",
 }
 UI_WORDS = ["朗读", "连播", "译文", "翻译练习", "生词", "导图", "返回日历", "下一篇"]
+# 媒体所属国家/地区。之前只有 7 条，其余一律落到默认值「英国」，把《华尔街日报》
+# 《时代周刊》《斯坦福日报》《大西洋月刊》全标成了英国（2026-12-12 全部订正）。
 COUNTRY = {
     "CNN": "美国", "纽约时报": "美国", "华盛顿邮报": "美国",
     "经济学人": "英国", "卫报": "英国", "金融时报": "英国", "彭博社": "美国", "QUARTZ": "美国",
-    "国家报": "西班牙",
+    "国家报": "西班牙", "华尔街日报": "美国", "时代周刊": "美国",
+    "大西洋月刊": "美国", "斯坦福日报": "美国", "美联社": "美国", "边缘": "美国",
+    "路透社": "英国", "BBC": "英国", "世界报": "法国", "南华早报": "中国香港",
 }
 
 # 不规则动词/名词变形；用于把词卡自动定位到正文里的实际写法。
@@ -632,7 +640,10 @@ def verify_verbatim(content, pdf_path):
 
 def make_common(date, source_label, title_en, title_zh, day):
     source_en = SOURCE_EN.get(source_label, source_label)
-    country = COUNTRY.get(source_label, "英国")
+    if source_label not in COUNTRY:
+        # 未登记媒体不再默默按英国出片：宁可报错，等人补一条映射
+        raise PublishError(f"未登记的媒体国家：{source_label}（请在 auto-publish.py 的 COUNTRY 里补一条）")
+    country = COUNTRY[source_label]
     category = f"{country}《{source_label}》外刊讲解 第{day}天"
     return {
         "date": date,
