@@ -1,0 +1,1514 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why Dario Amodei Is TIME’s 2026 Person of the Year —— 英国《时代周刊》外刊讲解第1256天</title>
+<style>
+/* ========== 全局变量：改这里即可换配色 ========== */
+:root{
+  --bg: #f7f5f0;
+  --paper: #ffffff;
+  --paper-trans: #f0ede6;
+  --ink: #3d3a34;
+  --ink-light: #8a857c;
+  --accent: #6b8f71;
+  --accent-light: #e6efe7;
+  --line: #e2ddd3;
+  --hl: #f5e6a8;
+  --voc: #eef3d8;          /* 正文中「有注释的单词」底色 */
+  --voc-line: #c3d19b;
+  --radius: 10px;
+  --side-w: clamp(288px,30%,404px); /* 侧栏宽度 */
+  --header-h: 116px;       /* 顶部固定栏高度，JS 会实时校准 */
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  line-height:1.75;
+}
+.en, .mono{font-family:Menlo, Monaco, "Courier New", monospace}
+
+/* ========== 页面头部 ========== */
+/* 顶部标题栏：固定在页面顶端，滚动时不动 */
+header{
+  position:sticky; top:0; z-index:60;
+  max-width:1400px;margin:0 auto;
+  padding:0 clamp(36px,5vw,80px); /* header-gutter-v5：可见栏占满内容区整宽，左缘对正文、右缘对查询面板 */
+}
+.head-inner{
+  max-width:100%;
+  padding:14px 20px 12px; /* header-inner-gutter-v1：与 headline 卡片内边距对齐，页头两头不顶格 */
+  background:rgba(255,255,255,.95);
+  -webkit-backdrop-filter:saturate(180%) blur(10px);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.meta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:baseline}
+h1{font-size:22px;font-weight:700}
+.meta{color:var(--ink-light);font-size:13px}
+.meta span{margin-right:14px}
+.tool-row{display:flex;align-items:center;gap:10px;margin-top:10px}
+.anchors{display:flex;flex-wrap:wrap;gap:8px;flex:1;min-width:0}
+.anchors a{
+  text-decoration:none;font-size:13px;color:var(--accent);
+  background:var(--accent-light);padding:4px 12px;border-radius:999px;
+}
+.anchors a:hover{filter:brightness(.96)}
+
+/* ========== 左右分栏 ========== */
+.layout{
+  display:flex;gap:24px;align-items:flex-start;
+  max-width:1400px;margin:0 auto;padding:24px clamp(36px,5vw,80px);
+}
+.main{flex:7;min-width:0}
+/* 右侧面板：固定悬浮，高度不超一屏 */
+.side{
+  flex:0 0 var(--side-w);min-width:0;
+  position:sticky; top:calc(var(--header-h) + 12px);
+  height:calc(100vh - var(--header-h) - 24px);
+  display:flex;
+}
+
+/* ========== 左侧主阅读区 ========== */
+.mindmap{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 14px 16px;color:var(--ink-light);font-size:14px;margin-bottom:24px;
+}
+.mindmap img{max-width:100%;border-radius:8px}
+/* 导图双版本切换 */
+.mm-switch{display:flex;justify-content:flex-end;gap:8px;margin-bottom:10px}
+.mm-btn{
+  font-size:13.5px;padding:4px 14px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-light);
+}
+.mm-btn:hover{border-color:var(--accent)}
+.mm-btn.active{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:600}
+.mm-view img{width:100%;display:block;border-radius:8px}
+/* 矢量导图交互：分支可点击折叠 */
+.mm-branch rect,.mm-branch text,.mm-arrow{cursor:pointer}
+.mm-branch:hover rect{stroke-width:2.5}
+.mm-children.collapsed{display:none}
+.mm-arrow{font-size:12.5px;user-select:none}
+
+.headline-block{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;margin-bottom:22px;
+}
+.headline-en{font-size:19.5px;font-weight:700;line-height:1.6;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+.headline-sub{display:block;font-size:15px;font-weight:400;color:var(--ink-light);margin-top:6px}
+
+.paragraph{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;margin-bottom:22px;
+}
+.p-label{
+  font-size:12.5px;color:var(--ink-light);letter-spacing:.08em;
+  margin-bottom:8px;text-transform:uppercase;
+}
+.en-block{
+  background:var(--paper);border-radius:6px;padding:4px 0;
+  font-size:17px;line-height:1.9;white-space:pre-wrap;
+}
+.zh-block{
+  background:var(--paper-trans);border-radius:8px;padding:12px 16px;
+  margin-top:10px;font-size:15.5px;color:#55524b;white-space:pre-wrap;
+}
+mark.hl{background:var(--hl);border-radius:3px;padding:0 1px}
+/* 正文中「有注释的单词」：淡绿底 + 虚线下划线，点击跳到该词注释 */
+mark.voc{
+  background:var(--voc);border-bottom:1px dashed var(--voc-line);
+  border-radius:3px;padding:0 1px;cursor:pointer;color:inherit;
+}
+mark.voc:hover{background:#e0eabf;border-bottom-color:var(--accent)}
+.note-item.flash{background:#fdf6db;border-radius:6px;box-shadow:0 0 0 6px #fdf6db}
+
+/* —— 本段注释组（默认收起） —— */
+.notes-toggle{
+  margin-top:12px;font-size:13.5px;color:var(--accent);background:none;
+  border:1px solid var(--accent);border-radius:6px;padding:4px 12px;cursor:pointer;
+}
+.notes-group{display:none;margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}
+.notes-group.open{display:block}
+.note-item{font-size:15px;margin-bottom:14px;line-height:1.8}
+.note-item b{color:var(--accent)}
+
+/* 锚点跳转补偿：不被固定标题栏挡住 */
+.paragraph,.headline-block,#practice,#main-reading,.mindmap,#side-panel{
+  scroll-margin-top:calc(var(--header-h) + 16px);
+}
+
+/* ========== 右侧查询面板（固定悬浮 + 分页） ========== */
+.side-inner{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px;display:flex;flex-direction:column;width:100%;height:100%;overflow:hidden;
+}
+.side-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;flex:none}
+.side-head h2{font-size:15px}
+.side-collapse{font-size:12px;color:var(--accent);background:var(--accent-light);border:none;border-radius:6px;padding:4px 10px;cursor:pointer}
+.side-body{display:flex;flex-direction:column;flex:1;min-height:0}
+.side-body.hidden{display:none}
+
+.search-box{margin-bottom:10px;flex:none}
+.search-box input{
+  width:100%;border:1px solid var(--line);border-radius:8px;
+  padding:9px 12px;font-size:15.5px;background:var(--bg);color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--accent-light);border-color:var(--accent)}
+.search-result{font-size:13.5px;color:var(--ink-light);margin-top:6px;line-height:1.9}
+.search-result a{color:var(--accent);text-decoration:none;margin-right:10px}
+
+/* 分页内容区：只有这一块滚动，搜索框与分页按钮固定 */
+.tab-panes{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;padding-right:2px}
+.tab-pane{display:none}
+.tab-pane.active{display:block}
+.tab-list{display:flex;flex-direction:column}
+.row{padding:7px 8px;border-radius:7px;border-bottom:1px solid var(--bg)}
+.row.row-hit{background:var(--hl)}
+.row:hover{background:#faf8f3}
+.row-top{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.row-top .w{font-weight:700;font-size:15px;color:var(--ink)}
+.row-top .ph{font-size:12.5px;color:var(--ink-light)}
+.row-top .src{
+  margin-left:auto;font-size:11.5px;color:var(--accent);text-decoration:none;
+  background:var(--accent-light);padding:1px 7px;border-radius:5px;white-space:nowrap;
+}
+.row .def{font-size:13.5px;color:#55524b;line-height:1.76;margin-top:4px}
+.row .def.role{color:var(--ink-light);border-left:2px solid var(--accent-light);padding-left:8px;margin-top:6px}
+
+/* 段落导航（第 3 页） */
+.p-nav{display:flex;flex-direction:column;gap:2px}
+.p-nav a{
+  display:block;padding:7px 10px;border-radius:6px;text-decoration:none;
+  color:var(--ink);font-size:14px;border-left:2px solid transparent;
+}
+.p-nav a:hover{background:var(--accent-light);border-left-color:var(--accent)}
+.p-nav a.sub{font-size:13.5px;color:var(--ink-light);padding-left:22px}
+.p-nav a .hint{display:block;font-size:12px;color:var(--ink-light);margin-top:1px;font-family:Menlo,monospace}
+
+/* 底部分页按钮 1 / 2 / 3 */
+.tab-bar{
+  flex:none;display:flex;gap:6px;margin-top:10px;padding-top:10px;
+  border-top:1px solid var(--line);
+}
+.tab-btn{
+  flex:1;font-size:12.5px;padding:8px 4px;border-radius:7px;cursor:pointer;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-light);
+  font-family:inherit;white-space:nowrap;
+}
+.tab-btn:hover{border-color:var(--accent);color:var(--accent)}
+.tab-btn.active{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:600}
+
+/* ========== 底部：翻译练习 ========== */
+.practice{
+  max-width:1400px;margin:0 auto;padding:0 clamp(36px,5vw,80px) 40px;
+}
+.practice h2{font-size:18px;margin-bottom:12px}
+.fold{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:12px;overflow:hidden;
+}
+.fold-head{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:12px 18px;font-size:14.5px;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;
+}
+.fold-body{display:none;padding:0 18px 16px;font-size:14.5px;white-space:pre-wrap}
+.fold.open .fold-body{display:block}
+.fold.open .fold-head .arrow{transform:rotate(90deg)}
+.fold-head .arrow{color:var(--ink-light);font-size:12px;transition:transform .2s}
+
+/* ========== 移动端自适应 ========== */
+@media (max-width:767px){
+  header{padding:0 clamp(24px,5.5vw,40px)}
+  header .head-inner{max-width:none}
+  .layout{flex-direction:column}
+  .main{flex:none;width:100%}
+  /* 窄屏：面板下沉页面底部，不再固定高度 */
+  .side{flex:none;width:100%;position:static;order:2;height:auto;display:block}
+  .side-inner{height:auto}
+  .tab-panes{max-height:56vh}
+  .practice{order:3}
+  header{padding:12px clamp(24px,5.5vw,40px) 10px}
+  .layout,.practice{padding-left:clamp(24px,5.5vw,40px);padding-right:clamp(24px,5.5vw,40px)}
+}
+
+/* ========== 手机（≤700px）：头部不再固定，压缩高度，把屏幕留给正文 ========== */
+@media (max-width:700px){
+  header{position:static;padding:12px clamp(24px,5.5vw,40px) 10px}
+  h1{font-size:17px;line-height:1.45}
+  .meta-row{display:block}
+  .meta{font-size:12px;margin-top:5px}
+  .meta span{margin-right:10px}
+  .tool-row{margin-top:8px;gap:8px}
+  .anchors{flex-wrap:nowrap;overflow-x:auto;gap:6px;padding-bottom:2px;-webkit-overflow-scrolling:touch}
+  .anchors::-webkit-scrollbar{display:none}
+  .anchors a{flex:none;font-size:12.5px;padding:4px 10px}
+  .print-btn{font-size:15px;padding:5px 9px;border-radius:999px}
+  .paragraph,.headline-block,#practice,#main-reading,.mindmap,#side-panel{scroll-margin-top:10px}
+  .layout{padding-top:14px}
+  .mindmap{padding:10px;margin-bottom:16px}
+  .paragraph,.headline-block{padding:14px}
+  header .head-inner{padding:14px}
+}
+
+/* ========== 打印按钮（屏幕显示） ========== */
+.print-btn{
+  flex:none;
+  border:1px solid var(--line);background:var(--paper);color:var(--ink-light);
+  font-size:15px;line-height:1;border-radius:8px;padding:6px 10px;cursor:pointer;
+  font-family:inherit;white-space:nowrap;
+}
+.print-btn:hover{color:var(--accent);border-color:var(--accent)}
+
+/* ========== 打印提示条：手机 / 微信内兜底 ========== */
+.print-tip{
+  position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));
+  transform:translate(-50%,10px);
+  max-width:min(92vw,460px);width:max-content;
+  background:rgba(28,32,38,.94);color:#f5f2ec;
+  font-size:13px;line-height:1.6;letter-spacing:.01em;
+  padding:10px 14px;border-radius:12px;
+  box-shadow:0 8px 24px rgba(0,0,0,.22);
+  z-index:9999;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;
+  text-align:center;
+}
+.print-tip.show{opacity:1;transform:translate(-50%,0)}
+
+/* ========== 打印引导卡片：iPhone / 微信内 ========== */
+.pg-mask{
+  position:fixed;inset:0;z-index:10000;
+  background:rgba(28,24,20,.44);
+  display:flex;align-items:flex-end;justify-content:center;
+  opacity:0;transition:opacity .22s ease;
+}
+.pg-mask.show{opacity:1}
+.pg-card{
+  width:100%;max-width:480px;
+  background:var(--paper,#fbf8f2);color:var(--ink,#2b2622);
+  border-radius:18px 18px 0 0;
+  padding:20px 20px calc(20px + env(safe-area-inset-bottom));
+  box-shadow:0 -10px 34px rgba(0,0,0,.2);
+  transform:translateY(16px);transition:transform .26s ease;
+  font-family:-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;
+}
+.pg-mask.show .pg-card{transform:translateY(0)}
+.pg-card h3{margin:0 0 6px;font-size:16px;font-weight:600;letter-spacing:.01em}
+.pg-card p{margin:0 0 12px;font-size:13px;line-height:1.7;color:var(--ink-light,#6b6259)}
+.pg-card ol{margin:0 0 16px;padding-left:20px;font-size:13.5px;line-height:1.85}
+.pg-card ol li{margin-bottom:2px}
+.pg-acts{display:flex;gap:10px}
+.pg-acts button{
+  flex:1;font-size:14px;padding:11px 0;border-radius:10px;cursor:pointer;
+  font-family:inherit;-webkit-tap-highlight-color:transparent;
+}
+.pg-primary{border:1px solid var(--accent,#8a6b4f);background:var(--accent,#8a6b4f);color:#fff}
+.pg-ghost{border:1px solid var(--line,#e2dad0);background:transparent;color:var(--ink-light,#6b6259)}
+@media print{.print-tip{display:none !important}.pg-mask{display:none !important}}
+
+/* ========== 打印样式：A4，仅标题 + 英文正文（v3 / Safari 兼容） ========== */
+@page{size:A4 portrait;margin:14mm 13mm}
+
+@media print{
+  html,body{
+    width:auto !important;max-width:none !important;
+    margin:0 !important;padding:0 !important;
+    background:#fff !important;color:#111 !important;
+    -webkit-text-size-adjust:100% !important;text-size-adjust:100% !important;
+  }
+  /* 一律不打印：导航 / 元信息 / 按钮 / 导图 / 侧栏 / 译文 / 注释 / 练习 / 提示层 */
+  .anchors,.meta,.tool-row,.print-btn,.mindmap,.side,.practice,
+  .zh-block,.notes-toggle,.notes-group,.mm-switch,
+  .print-tip,.pg-mask{display:none !important}
+  .meta-row{display:block !important;margin:0 !important}
+  header{
+    position:static !important;display:block !important;
+    background:#fff !important;border:none !important;box-shadow:none !important;
+    padding:0 0 6pt !important;margin:0 !important;
+  }
+  h1{font-size:17pt !important;line-height:1.35 !important;margin:0 0 5pt !important;color:#111 !important}
+  .layout{
+    display:block !important;max-width:none !important;
+    padding:0 !important;margin:0 !important;gap:0 !important;
+  }
+  .main,main{width:100% !important;max-width:none !important;flex:none !important;min-width:0 !important}
+  .paragraph,.headline-block{
+    background:#fff !important;border:none !important;border-radius:0 !important;
+    box-shadow:none !important;padding:0 !important;margin:0 0 8pt !important;
+  }
+  .p-label{font-size:8.5pt !important;color:#777 !important;letter-spacing:.06em !important;margin:0 0 3pt !important}
+  .en-block{
+    background:#fff !important;border:none !important;border-left:2px solid #ccc !important;
+    border-radius:0 !important;box-shadow:none !important;
+    padding:1pt 0 1pt 8pt !important;
+    font-size:10pt !important;line-height:1.55 !important;color:#111 !important;
+  }
+  mark.voc{
+    background:transparent !important;border-bottom:none !important;
+    padding:0 !important;color:inherit !important;font-weight:600 !important;
+  }
+  .headline-en{font-size:12pt !important;line-height:1.45 !important;color:#111 !important}
+  .headline-sub{font-size:9.5pt !important;color:#444 !important;font-style:italic !important;margin-top:3pt !important}
+  h2,h3{page-break-after:avoid}
+  a{color:#111 !important;text-decoration:none !important}
+}
+
+/* 紧凑打印：段落数较多（≥11）时启用，把打印从 3 页压回 2 页，只改间距不改内容 */
+@media print{
+  body.print-compact .paragraph,body.print-compact .headline-block{margin:0 0 4pt !important}
+  body.print-compact .p-label{margin:0 0 2pt !important}
+  body.print-compact .en-block{line-height:1.44 !important;padding:1pt 0 1pt 7pt !important}
+  body.print-compact h1{margin:0 0 4pt !important}
+}
+
+
+/* ========== 打印视图兜底：body.print-sheet（普通规则，任何 WebKit 都生效） ========== */
+body.print-sheet{background:#fff !important;margin:0 !important;padding:0 !important}
+body.print-sheet .layout{display:block !important}
+body.print-sheet .side,body.print-sheet .mindmap,body.print-sheet .practice,
+body.print-sheet .zh-block,body.print-sheet .notes-toggle,body.print-sheet .notes-group,
+body.print-sheet .mm-switch,body.print-sheet .anchors,body.print-sheet .tool-row,
+body.print-sheet .meta,body.print-sheet .print-tip,body.print-sheet .pg-mask{display:none !important}
+body.print-sheet .meta-row{display:block !important}
+body.print-sheet .main{width:100% !important;max-width:100% !important;margin:0 !important;padding:0 !important}
+body.print-sheet header,body.print-sheet .headline-block{background:none !important;border:none !important;box-shadow:none !important;padding:0 0 5pt !important;margin:0 0 8pt !important}
+body.print-sheet .paragraph{background:none !important;border:none !important;border-radius:0 !important;box-shadow:none !important;padding:0 0 8pt !important;color:#000 !important}
+body.print-sheet .paragraph .en-block{font-size:10pt !important;line-height:1.55 !important;color:#000 !important}
+body.print-sheet mark,body.print-sheet mark.voc{background:none !important;color:inherit !important}
+body.print-sheet .p-label{color:#555 !important}
+
+/* 打印分页控制：段落序号 / 标题不孤悬页底 */
+.p-label{break-after:avoid !important;page-break-after:avoid !important}
+h1,.headline-block{break-after:avoid !important;page-break-after:avoid !important}
+
+/* 返回日历入口：文章页独立打开时（首页点击直达），顶部提供回日历链接 */
+.back-cal{display:inline-block;font-size:13px;color:#4a6fa5;text-decoration:none;padding:0 0 8px}
+.back-cal:hover{color:#2c4a7c}
+.back-cal:active{opacity:.55}
+/* 上一篇 / 下一篇 跳转 */
+.seq-nav{display:flex;gap:14px;margin:2px 0 8px;font-size:13px;flex-wrap:wrap}
+.seq-nav a{display:inline-flex;flex-direction:column;max-width:48%;text-decoration:none;color:#4a6fa5;padding:5px 12px;border:1px solid #d8e0ec;border-radius:9px;background:#f7f9fc;transition:.15s}
+.seq-nav a:hover{color:#2c4a7c;border-color:#9fb6d6;background:#eef3fa}
+.seq-nav .seq-l{font-weight:600;font-size:12px;color:#6b7d97;letter-spacing:.5px}
+.seq-nav .seq-t{font-size:13px;color:#33475f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;margin-top:1px}
+.seq-nav .seq-next{text-align:right;align-items:flex-end;margin-left:auto}
+@media print{.back-cal,.seq-nav{display:none !important}}
+body.print-sheet .back-cal,body.print-sheet .seq-nav{display:none !important}
+
+/* ===== print-hardened-v1：WebKit / Safari 打印分页加固，勿删 ===== */
+@media print{
+  html,body{height:auto !important;min-height:0 !important;overflow:visible !important}
+  /* 非正文块彻底移出流：固定定位 / 视口高元素是 Safari 空白页的头号来源 */
+  .side,.mindmap,.mm-switch,.mm-legend,.practice,.anchors,.tool-row,.meta,
+  .zh-block,.notes-toggle,.notes-group,.print-tip,.pg-mask,.back-cal,.print-btn{
+    display:none !important;position:static !important;
+    height:0 !important;min-height:0 !important;max-height:0 !important;
+    margin:0 !important;padding:0 !important;border:0 !important;
+    overflow:hidden !important;
+  }
+  /* flex 容器分页在 WebKit 上不可靠，一律摊成块级文档流 */
+  .layout,.main,main,.paragraph,.headline-block,header,section,.en-block{
+    display:block !important;float:none !important;
+    width:auto !important;max-width:none !important;
+  }
+  header{
+    position:static !important;
+    -webkit-backdrop-filter:none !important;backdrop-filter:none !important;
+  }
+  header .head-inner{
+    position:static !important;max-width:none !important;margin:0 !important;padding:0 !important;
+    background:none !important;border:0 !important;
+    -webkit-backdrop-filter:none !important;backdrop-filter:none !important;
+  }
+  /* 分页控制：只留低风险的 avoid，高块不 avoid */
+  h1{break-after:avoid !important;page-break-after:avoid !important}
+  .headline-block{break-after:auto !important;page-break-after:auto !important;
+                   break-inside:auto !important;page-break-inside:auto !important}
+  .paragraph,.en-block{break-inside:auto !important;page-break-inside:auto !important}
+  .p-label{break-after:avoid !important;page-break-after:avoid !important}
+  p{orphans:2 !important;widows:2 !important}
+}
+body.print-sheet header{position:static !important;
+  -webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+body.print-sheet .head-inner{background:none!important;border:0!important;padding:0!important;max-width:none!important}
+body.print-sheet .layout,body.print-sheet .main{display:block !important}
+/* ========== 右侧查询面板：宽屏默认收成竖条，点击展开（side-rail-v1） ========== */
+/* 平板（768–1080）：展开态是右侧抽屉浮层，正文宽度不变、不重排，只盖住右侧一小条 */
+@media (min-width:768px) and (max-width:1080px){
+  body:not(.side-collapsed) .side{
+    position:fixed;z-index:70;right:12px;
+    top:calc(var(--header-h) + 12px);
+    width:min(360px,64vw);height:calc(100vh - var(--header-h) - 24px);
+    flex:none;min-width:0;
+  }
+  body:not(.side-collapsed) .side-inner{
+    box-shadow:0 16px 40px rgba(24,25,28,.22),0 2px 8px rgba(24,25,28,.10);
+  }
+  body:not(.side-collapsed) .side-collapse{font-size:12.5px;padding:4px 8px}
+  header .head-inner{max-width:none}
+}
+@media (min-width:768px){
+  body.side-collapsed .layout{gap:14px}
+  body.side-collapsed .side{flex:0 0 60px;width:60px;min-width:0;height:auto}
+  body.side-collapsed .side-inner{
+    background:transparent;border:0;padding:0;height:auto;display:block;overflow:visible;
+  }
+  body.side-collapsed .side-head{margin:0;padding:0;display:block}
+  body.side-collapsed .side-head h2{display:none}
+  body.side-collapsed .side-collapse{
+    writing-mode:vertical-rl;-webkit-writing-mode:vertical-rl;
+    display:block;margin:0 auto;width:38px;height:auto;padding:18px 0;
+    border-radius:999px;border:1px solid var(--line);
+    background:var(--accent-light);color:var(--accent);
+    font-size:13px;letter-spacing:.2em;line-height:1;
+  }
+  body.side-collapsed .side-collapse:hover{border-color:var(--accent);filter:brightness(.98)}
+  body.side-collapsed .side-body{display:none}
+}
+/* ===== 逐段朗读 para-audio-v3 ===== */
+.p-label{display:flex;align-items:center;gap:8px}
+.p-label .p-label-text{flex:none}
+.p-audio{appearance:none;border:none;background:transparent;cursor:pointer;
+  padding:3px;line-height:0;color:var(--ink-light);border-radius:6px;
+  transition:color .15s,background .15s}
+.p-audio:hover{color:#0F6E56;background:rgba(15,110,86,.08)}
+.p-audio:focus-visible{outline:2px solid #0F6E56;outline-offset:1px}
+.p-audio svg{width:16px;height:16px;display:block}
+.p-audio .pa-w1,.p-audio .pa-w2{opacity:.45;transition:opacity .15s}
+.p-audio:hover .pa-w1,.p-audio:hover .pa-w2{opacity:.75}
+.p-audio.playing{color:#0F6E56}
+.p-audio.playing .pa-w1{opacity:1;animation:paWave 1.2s ease-in-out infinite}
+.p-audio.playing .pa-w2{opacity:1;animation:paWave 1.2s ease-in-out infinite reverse}
+@keyframes paWave{0%,100%{opacity:.2}50%{opacity:1}}
+.p-audio.error{color:#b3543e}
+@media print{.p-audio{display:none !important}}
+/* ===== 连续播放 para-audio-title-v2 ===== */
+.pa-loop{appearance:none;border:1px solid rgba(24,25,28,.25);background:transparent;cursor:pointer;
+  font:inherit;font-size:12px;line-height:1;color:var(--ink-light);
+  padding:4px 9px;border-radius:999px;transition:color .15s,background .15s,border-color .15s;
+  white-space:nowrap;flex:none}
+.pa-loop:hover{color:#0F6E56;border-color:#0F6E56;background:rgba(15,110,86,.08)}
+.pa-loop.on{color:#fff;background:#0F6E56;border-color:#0F6E56}
+.pa-loop:focus-visible{outline:2px solid #0F6E56;outline-offset:1px}
+@media print{.pa-loop{display:none !important}}
+</style>
+<style id="pager-css">
+/* 上一篇 / 下一篇：与「返回日历」同行，右侧双箭头，悬停出字 */
+.head-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.pager{display:flex;align-items:center;gap:6px;flex:none;margin:0}
+.pg-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;
+  width:30px;height:30px;border-radius:50%;flex:none;
+  color:#4a6fa5;background:rgba(74,111,165,.10);text-decoration:none;
+  font:600 15px/1 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-tap-highlight-color:transparent;transition:background .15s,color .15s,transform .15s}
+.pg-btn:hover,.pg-btn:focus-visible{background:#4a6fa5;color:#fff;transform:translateY(-1px)}
+.pg-btn:active{transform:translateY(0)}
+.pg-btn.is-off{background:transparent;color:#cfc9bd;pointer-events:none;cursor:default}
+.pg-tip{position:absolute;top:calc(100% + 7px);left:50%;
+  transform:translateX(-50%) translateY(-4px);
+  padding:4px 9px;border-radius:6px;background:#3d3a34;color:#fff;
+  font:500 12px/1.3 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  white-space:nowrap;opacity:0;visibility:hidden;pointer-events:none;z-index:90;
+  transition:opacity .15s,visibility .15s,transform .15s}
+.pg-tip:before{content:"";position:absolute;bottom:100%;left:50%;transform:translateX(-50%);
+  border:5px solid transparent;border-bottom-color:#3d3a34}
+.pg-btn:hover .pg-tip,.pg-btn:focus-visible .pg-tip{opacity:1;visibility:visible;
+  transform:translateX(-50%) translateY(0)}
+@media print{.pager{display:none !important}}
+body.print-sheet .pager{display:none !important}
+</style>
+</head>
+<body>
+
+<!-- ==================== 页面头部 ==================== -->
+<header>
+  <div class="head-inner">
+  <div class="head-top"><a class="back-cal" href="../../../index.html?d=2026-12-12" onclick="try{var h=new URL(this.href,location.href),r=document.referrer?new URL(document.referrer):null,f=function(p){return p.replace(/index\.html$/,'').replace(/\/$/,'')};if(history.length-1&&r&&r.origin===location.origin&&f(r.pathname)===f(h.pathname)){event.preventDefault();setTimeout(function(){history.back()},0)}}catch(e){}">← 返回日历</a><nav class="pager" aria-label="文章翻页"><a class="pg-btn pg-prev" href="/outward-reading/articles/2026/12/2026-12-11_001.reading.html" aria-label="上一篇"><span class="pg-ico" aria-hidden="true">←</span><span class="pg-tip" role="tooltip">上一篇</span></a><span class="pg-btn pg-next is-off" aria-hidden="true"><span class="pg-ico">→</span></span></nav></div>
+  <div class="meta-row">
+    <h1>Why Dario Amodei Is TIME’s 2026 Person of the Year</h1>
+    <div class="meta">
+      <span>日期：2026-12-12</span>
+      <span>分类：英国《时代周刊》外刊讲解 第1256天</span>
+      <span>阅读时长：约 12 分钟</span>
+    </div>
+  </div>
+  <div class="tool-row">
+    <nav class="anchors">
+      <a href="#main-reading">正文</a>
+      <a href="#side-panel" onclick="showTab(1)">词汇</a>
+      <a href="#side-panel" onclick="showTab(2)">专有名词</a>
+      <a href="#practice">练习</a>
+    </nav>
+    <button class="print-btn" onclick="doPrint()" title="A4 打印：仅标题与英文正文" aria-label="打印">🖨</button>
+  </div>
+  </div>
+</header>
+
+<div class="layout">
+
+  <!-- ==================== 左侧主阅读区 ==================== -->
+  <main class="main" id="main-reading">
+
+    <!-- 思维导图 -->
+        <section class="paragraph headline-block" id="p-headline">
+      <div class="p-label">时代周刊 · 标题</div>
+      <div class="headline-en"><span>Why Dario Amodei Is TIME’s 2026 <mark class="voc" data-note="n-p-headline-1">Person of the Year</mark></span><span class="headline-sub">greatest influence on the events of a given year, whether for good or for ill Person of the Year、a Person of the Year shortlist ・She was named Person of the Year for her work on vaccine distribution. ・Being named Person of the Year is not the same as being honoured.</span></div>
+      <div class="zh-block">为何是他？击败马斯克和黄仁勋，成为2026《时代》年度人物？11 月19 日上午九点，曼哈顿。纳斯达克交易所里的空气已经飘了，而这，还是香槟上桌之前的事。全世界最有钱的一批人聚在这儿，只为看一家六岁的科技公司走进公开市场：开盘估值一万五千亿美元，一声脆响，像刚崩开的香槟塞。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看标题注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p-headline-1"><b>person of the year</b> /ˌpɜːsn əv ðə ˈjɪə(r)/ n. phrase<br>英文释义：person of the year (n. phrase) means the person who has had the greatest influence on the events of a given year, whether for good or for ill<br>中文释义："年度之人"（1927 年由《时代》周刊创设，原名Man of the Year，1999 年改为Person），新闻语境核心义为年度人物——按"影响力"评选，不按"品德"评选<br>文中意：这个称号评的是"谁在这一年里对最多人的命运动了最大的手"。所以名单上既有人权领袖，也有希特勒与斯大林。作者用它，等于在两千字开头先声明一句：接下来不是表彰，是定性<br>例句一：She was named Person of the Year for her work on vaccine distribution. 她因在疫苗分配上的工作当选年度人物。<br>例句二：Being named Person of the Year is not the same as being honoured. 当选年度人物，并不等于受到表彰。</div>
+      </div>
+    </section>
+
+    <!-- Paragraph 1 -->
+        <section class="paragraph" id="p1">
+      <div class="p-label">Paragraph 1</div>
+      <div class="en-block en">At 9 a.m. on Nov. 19, <mark class="voc" data-note="n-p1-1">the mood</mark> at the NASDAQ stock exchange in Manhattan was <mark class="voc" data-note="n-p1-2">giddy</mark>—and this was before the champagne <mark class="voc" data-note="n-p1-3">came out</mark>. Some of the world’s richest people had come to see a six-year-old technology company enter the public markets, at a <mark class="voc" data-note="n-p1-4">cork-popping</mark> initial value of $1.5 trillion.</div>
+      <div class="zh-block">11月19日上午九点，曼哈顿。纳斯达克交易所里的空气已经飘了，而这，还是香槟上桌之前的事。全世界最有钱的一批人聚在这儿，只为看一家六岁的科技公司走进公开市场：开盘估值一万五千亿美元，一声脆响，像刚崩开的香槟塞。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p1-1"><b>the mood</b> /ðə muːd/ n.<br>英文释义：mood (n.) normally means the way a person feels, but here it is used of a place, meaning the atmosphere inside it<br>中文释义："心情、情绪"（古英语mod，勇气、心志），本句用的是修辞移就：把描述人的词用在房间上，核心义为现场气氛<br>例句一：The mood in the room turned from relief to exhaustion within an hour. 一个小时之内，屋里的气氛从如释重负变成了疲惫不堪。<br>例句二：The mood of the country had shifted long before the vote. 选举之前很久，整个国家的情绪就已经变了。</div>
+        <div class="note-item" id="n-p1-2"><b>giddy</b> /ˈɡɪdi/ adj.<br>英文释义：giddy (adj.) means feeling so happy or excited that you feel almost unsteady or silly<br>中文释义："被神附体的、发昏的"（古英语gydig，一般认为由god 加形容词后缀构成），情绪语境核心义为高兴到站不稳、上头<br>例句一：The team was giddy with success after the launch went better than anyone expected.发布效果远超预期，团队被成功冲得脚不沾地。<br>例句二：I felt giddy after standing up too quickly. 我起得太猛，眼前一阵发黑。</div>
+        <div class="note-item" id="n-p1-3"><b>come out</b> /kʌm aʊt/ phrasal v.<br>英文释义：come out (phrasal v.) means to be brought out or made available, or to become known<br>中文释义："出来"（come 来+ out 出），本句取"被端出来"义，核心义为上桌、拿出来<br>文中意：before the champagne came out——作者先说你还没等香槟端上来就已经上头了，结尾却说"砰一声开瓶"。两个香槟前后一扣，是刻意的结构：不用等，这个数字本身就是那声"砰"<br>例句一：The results came out two days later, and nobody was surprised. 结果两天后公布，没人感到意外。<br>例句二：The truth only came out after the trial had ended. 直到审判结束，真相才露出来。</div>
+        <div class="note-item" id="n-p1-4"><b>cork-popping</b> /ˈkɔːk ˌpɒpɪŋ/ adj.<br>英文释义：cork-popping (adj.) means so celebratory that champagne corks are being pulled out<br>中文释义："砰一声拔木塞的"（cork 软木塞+ pop 爆响，名词加现在分词构成的复合形容词），庆功语境核心义为开香槟级别的、值得大肆庆祝的<br>文中意：作者用它形容"初始估值一万五千亿"这个数字——不是估值让人开香槟，是这个数字本身，就已经是那声"砰"。下一句他又写香槟还没端出来，前后一扣，是个精心的结构<br>例句一：The deal closed at a valuation that made the whole floor feel cork-popping. 这笔交易以一个让整层楼都想开香槟的估值收尾。<br>例句二：It was a cork-popping week for the founders, then reality set in. 对创始人来说那是开香槟的一周，然后现实来了。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p2">
+      <div class="p-label">Paragraph 2</div>
+      <div class="en-block en">Among those <mark class="voc" data-note="n-p2-1">taking in</mark> the scene: former Google boss Eric Schmidt, whose 1% <mark class="voc" data-note="n-p2-2">stake</mark> of Anthropic would be worth <mark class="voc" data-note="n-p2-3">north of</mark> $11 billion <mark class="voc" data-note="n-p2-4">on paper</mark> by the end of the day; entrepreneur Brad Gerstner, the <mark class="voc" data-note="n-p2-5">architect</mark> of the so-called Trump Accounts, who planned to order $5 billion in shares; and former Federal Reserve Chair Ben Bernanke, TIME’s 2009 Person of the Year, who joined the company’s independent trust in July. Outside, <mark class="voc" data-note="n-p2-6">a handful of</mark> protesters gathered on the Times Square sidewalk. “Hey hey, ho ho, this IPO has got to go,” they <mark class="voc" data-note="n-p2-7">chanted</mark>. Inside the building, they couldn’t <mark class="voc" data-note="n-p2-8">be heard</mark> at all.</div>
+      <div class="zh-block">在场看这一幕的，有前谷歌掌门施密特。他手上那百分之一的Anthropic股份，到收盘时账面上值一百一十多亿美元。有投资人格斯特纳，所谓"川普账户"的设计者，打算下单买入五十亿美元。还有前美联储主席伯南克——《时代》周刊2009年的年度人物，今年七月加入了这家公司的独立信托。门外，几个抗议者聚在时代广场的人行道上。"嘿嘿，吼吼，这个IPO必须滚蛋，"他们喊。楼里，一声也没传进去。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p2-1"><b>take in</b> /teɪk ɪn/ phrasal v.<br>英文释义：take in (phrasal v.) means to watch or look at something with attention, taking it all in<br>中文释义："收进来"（take 拿+ in 向内），视觉语境核心义为观看、把眼前这一幕看进去；另有"收留、欺骗、改小（衣服）、领会"四义<br>文中意：Among those taking in the scene——作者不写watching 或 attending，用taking in，意思是他们不是来开会的，是来"看热闹"的。一个动作，把满屋子看客的身份定住了<br>例句一：He stood at the window for a while, taking in the skyline. 他在窗前站了一会儿，把整片天际线看进去。<br>例句二：She was taken in by a story that sounded too good to be true. 她被一个听起来好得不像真的说法骗了。</div>
+        <div class="note-item" id="n-p2-2"><b>stake</b> /steɪk/ n.<br>英文释义：stake (n.) means a share or financial interest in a company<br>中文释义："一根插在地上的桩"（古英语staca），后来演变为"押在桩上的赌注"，再演变为"股份"，核心义为股份、持股比例<br>例句一：The fund took a 5% stake in the chipmaker last spring. 这家基金去年春天买下了那家芯片厂5% 的股份。<br>例句二：He sold his stake before the company collapsed. 他在公司崩盘之前就把股份卖了。</div>
+        <div class="note-item" id="n-p2-3"><b>north of</b> /nɔːθ əv/ phrase<br>英文释义：north of (phrase) means more than a particular amount<br>中文释义："在……以北"（地图隐喻：数轴往上走，就像地图上往北走），数量语境核心义为超过、多于<br>例句一：The project came in north of two billion dollars, double the estimate. 这个项目最终花了两百多亿美元，是估算的两倍。<br>例句二：Temperatures will stay north of thirty degrees all week. 这一周气温都会在三十度以上。</div>
+        <div class="note-item" id="n-p2-4"><b>on paper</b> /ɒn ˈpeɪpə/ phrase<br>英文释义：on paper (phrase) means as calculated or officially recorded, but not necessarily in reality<br>中文释义："在纸上"（paper 纸），财务语境核心义为账面上的、名义上的<br>文中意：on paper 是这一段的钥匙。作者用它和by the end of the day 一起，把"开盘估值"和"收盘身家"之间的落差合法化：我说的是账面，不是现金。责任推得干干净净<br>例句一：On paper the plan is watertight; in practice nobody has tested it. 纸面上这个方案滴水不漏，实际上没人验证过。<br>例句二：She is on paper the richest shareholder, though her stake is pledged as collateral. 账面上她是最富的股东，尽管她的股份已质押作抵押。</div>
+        <div class="note-item" id="n-p2-5"><b>architect</b> /ˈɑːkɪtekt/ n.<br>英文释义：architect (n.) means a person who designs buildings, or (figurative) a person who plans and creates something complex<br>中文释义："首席工匠"（希腊arkhitektōn：arkhi 主、首+ tektōn 工匠），引申核心义为设计者、幕后构建者<br>例句一：She was the architect of the reform that reshaped the pension system. 她是那场重塑养老金体系的改革的设计者。<br>例句二：The architect of the merger resigned days after it closed. 并购完成后没几天，并购的设计者就辞职了。</div>
+        <div class="note-item" id="n-p2-6"><b>a handful of</b> /ə ˈhændfʊl əv/ quantifier<br>英文释义：a handful of (quantifier) means a small number of people or things<br>中文释义："一把"（hand 手+ -ful 满的量），数量语境核心义为一小撮、为数不多<br>文中意：作者不写a few protesters，写a handful of——"一小把"，带"少得可怜"的味道。他先故意把抗议者写小，下一句再说"楼里一个字都听不见"，力道就全反过来了：真正被忽略的不是这几个人，是门外所有人<br>例句一：A handful of shareholders controls nearly half the company. 一小撮股东控制着这家公司近一半的股份。<br>例句二：Only a handful of cities have tried the scheme. 只有少数几个城市试过这个方案。</div>
+        <div class="note-item" id="n-p2-7"><b>chant</b> /tʃɑːnt/ v.<br>英文释义：chant (v.) means to repeat a phrase or word again and again, especially as a group<br>中文释义："唱"（拉丁cantare，同族canticle、incantation、enchant），抗议语境核心义为齐声反复地喊<br>文中意：作者不写shouted 或yelled，用chanted——一个词同时交代了三件事：集体、重复、有节奏。抗议口号能不能喊起来，全在押不押韵，所以ho 和go 必须押<br>例句一：The crowd chanted the same three words for twenty minutes. 人群把那三个字反复喊了二十分钟。<br>例句二：Fans chanted his name until the final whistle. 球迷一直喊着他的名字，直到终场哨响。</div>
+        <div class="note-item" id="n-p2-8"><b>be heard</b> /bi ˈhɜːd/ v. passive<br>英文释义：be heard (passive v.) means to be listened to, or to have one's voice reach other people<br>中文释义："被听见"（hear 听，被动语态），处境语境核心义为被听到、被理会<br>例句一：Their complaints were never heard by the people who mattered. 他们的抱怨从来没被管事的人听见。<br>例句二：He raised his hand but was not heard in the chaos. 他举了手，可在混乱里没人理他。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p3">
+      <div class="p-label">Paragraph 3</div>
+      <div class="en-block en"><mark class="voc" data-note="n-p3-1">At the center of</mark> this was the man behind one of the great success stories in business history. Dario Amodei, Anthropic’s CEO, did not even plan to start a business <mark class="voc" data-note="n-p3-2">in the first place</mark>. A scientist <mark class="voc" data-note="n-p3-3">by training</mark>, he leads a <mark class="voc" data-note="n-p3-4">public-benefit company</mark> <mark class="voc" data-note="n-p3-5">conceived</mark> as an AI-safety research lab, one that initially intended to <mark class="voc" data-note="n-p3-6">eschew</mark> commercial products.</div>
+      <div class="zh-block">而这一切的正中央，站着一个人——商业史上最伟大的成功故事之一，就是他写下的。达里奥·阿莫代伊，Anthropic的掌门人。可他从一开始，就没想过要开公司。他是科班出身的科学家，手上带的是一家公益公司，当初是照着"AI安全研究实验室"的样子造出来的。按最初的设想，这地方不碰商业产品。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p3-1"><b>at the center of</b> /ət ðə ˈsentə əv/ phrase<br>英文释义：at the center of (phrase) means in the middle of something, or being the most important part of it<br>中文释义："在……的中心"（center 拉丁centrum，圆规的针脚），本句是修辞核心义为处于……的正中央<br>例句一：At the center of the dispute is a contract nobody has read in full. 这场争执的正中央，是一份没人完整读过的合同。<br>例句二：She found herself at the center of a scandal she had not caused. 她发现自己站到了一场并非由她引起的丑闻中央。</div>
+        <div class="note-item" id="n-p3-2"><b>in the first place</b> /ɪn ðə ˈfɜːst pleɪs/ phrase<br>英文释义：in the first place (phrase) means at the beginning, or used to suggest that something should never have happened<br>中文释义："在第一个位置上"（first 第一+ place 位置），语气核心义为起初、当初（多带"早知如此""根本不该"的味道）<br>文中意：did not even plan to start a business in the first place——不是"起初没打算"，而是"这事从头到尾就不在他的人生规划里"。这个词几乎只出现在否定句和反问句里，一出现就在替人算旧账<br>例句一：Why did you buy the car in the first place if you cannot park it? 你连停车都停不了，当初买这车干什么？<br>例句二：He never wanted the job in the first place. 这活儿他从一开始就不想干。</div>
+        <div class="note-item" id="n-p3-3"><b>by training</b> /baɪ ˈtreɪnɪŋ/ phrase<br>英文释义：by training (phrase) means by education or professional background, rather than by current occupation<br>中文释义："按受过的训练算"（train 训练，原义"拖、拉"，同族 trawl、trail），身份语境核心义为科班出身、专业背景是<br>例句一：She is a historian by training but has spent twenty years in banking. 她是历史学科班出身，却在银行业干了二十年。<br>例句二：He is a carpenter by trade and a poet by temperament.他手艺是木匠，性情是诗人。</div>
+        <div class="note-item" id="n-p3-4"><b>public-benefit company</b> /ˌpʌblɪk ˈbenɪfɪt ˈkʌmpəni/ n.<br>英文释义：a public-benefit company (n.) means a company that is legally required to pursue a public mission as well as profit<br>中文释义："以公共利益为宗旨的公司"（public 公共 + benefit 利益；缩写 PBC），法律语境核心义为公益公司——它是法律形式，不是认证<br>文中意：作者特意点明 PBC，因为这决定了后面那句的荒诞：一家法律上必须兼顾公益的公司，最后卖到了一万五千亿。注意它不等于 nonprofit（非营利），也不等于 B Corp（那是认证，不是法律身份）<br>例句一：The founders chose the PBC structure so the mission could not be quietly dropped.创始人选了公益公司结构，好让那个使命不能被悄悄丢掉。<br>例句二：A PBC can raise venture capital, which a charity cannot. 公益公司能拿风险投资，慈善机构不能。</div>
+        <div class="note-item" id="n-p3-5"><b>conceive</b> /kənˈsiːv/ v.<br>英文释义：conceive (v.) means to think of an idea or plan, or to become pregnant<br>中文释义："拿到一起"（con 一起+ -ceive 拿，拉丁capere；同族receive、perceive、 deceive），核心义为构想、孕育<br>例句一：The project was conceived as a two-week experiment and ran for ten years. 这个项目当初只当两周的实验来构想，结果做了十年。<br>例句二：I cannot conceive of a world without printed books. 我无法想象一个没有纸质书的世界。</div>
+        <div class="note-item" id="n-p3-6"><b>eschew</b> /ɪsˈtʃuː/ v.<br>英文释义：eschew (v.) means to deliberately avoid or abstain from something, usually for moral or principled reasons<br>中文释义："躲开"（古法语eschiver，日耳曼来源，一般认为与shy 同源），核心义为出于原则地不去碰<br>文中意：作者不写avoid 或refuse，用eschew——avoid 是中性避开，refuse 是当场拒绝，eschew 是"我压根不打算沾"。所以这句不是"他们做不出产品"，是"他们说好了不做"。一个词，把商业失败改写成了道德选择<br>例句一：The journal eschews jargon so that non-specialists can read it. 这份期刊不用行话，好让外行也读得懂。<br>例句二：He has eschewed publicity for most of his career. 他大半个职业生涯都刻意避开曝光。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p4">
+      <div class="p-label">Paragraph 4</div>
+      <div class="en-block en">Now the products Anthropic has built <mark class="voc" data-note="n-p4-1">are poised to</mark> transform everything from work to war. Amodei <mark class="voc" data-note="n-p4-2">stands out</mark> in the small group of tech titans making historic decisions amid profound uncertainty and <mark class="voc" data-note="n-p4-3">incalculable</mark> <mark class="voc" data-note="n-p4-4">trade-offs</mark>. He acknowledges he can’t predict all the ways AI <mark class="voc" data-note="n-p4-5">will</mark> change the world. He recognizes that many worry the gains from AI will be shared only by the few, if any at all. He is <mark class="voc" data-note="n-p4-6">forging ahead</mark> anyway, willing humanity into a new reality <mark class="voc" data-note="n-p4-7">of his making</mark>, in part because he <mark class="voc" data-note="n-p4-8">could not stand to</mark> see anyone else do it. <mark class="voc" data-note="n-p4-9">By his own telling</mark>, AI could cure cancer—and could also <mark class="voc" data-note="n-p4-10">wipe</mark> us all out.</div>
+      <div class="zh-block">而现在，Anthropic造出来的东西，正要改写从上班到打仗的一切。在那一小群正在深刻的不确定与算不清的取舍中做历史性决定的科技巨头里，阿莫代伊格外扎眼。他承认，他说不全AI会以哪些方式改变世界。他也清楚，很多人担心AI的好处只落到少数人手里——如果真有好处的话。他还是往前走，用意志把人类推进一个由他造就的新现实，一部分原因，是他看不得别人来做这件事。按他自己的说法，AI能治好癌症，也能把人类消灭。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p4-1"><b>be poised to</b> /bi pɔɪzd tu/ phrase<br>英文释义：be poised to (phrase) means to be ready to do something very soon<br>中文释义："悬在天平上、重心已压好"（poise 来自古法语peser 称重，拉丁pensare；天平一头压下去、一头翘起来的那一停），核心义为蓄势待发；另一义为从容镇定<br>文中意：are poised to transform everything——不是"将要"，是"已经摆好姿势，手已经举起来了"。作者用poised 而不是will 或is going to，是因为poised 里有一个动作前的静止，那个静止最吓人<br>例句一：The industry is poised to double in size within three years. 这个行业蓄势待发，三年内规模会翻倍。<br>例句二：She stood poised at the top of the slope, waiting for the signal. 她稳稳立在坡顶，等着信号。</div>
+        <div class="note-item" id="n-p4-2"><b>stand out</b> /stænd aʊt/ phrasal v.<br>英文释义：stand out (phrasal v.) means to be much more noticeable or impressive than others<br>中文释义："凸出来"（stand 站+ out 出），比较语境核心义为格外突出、扎眼<br>例句一：One detail stands out in an otherwise routine report. 在一份通篇平淡的报告里，有一个细节格外扎眼。<br>例句二：Her early work stands out from everything else of that period. 她早期的作品比同期的其他东西都高出一截。</div>
+        <div class="note-item" id="n-p4-3"><b>incalculable</b> /ɪnˈkælkjələbl/ adj.<br>英文释义：incalculable (adj.) means too great to be measured or estimated<br>中文释义："不能用小石子算出来的"（in 不+ calculare 计算，calculus 本义是罗马人算账用的小石子），核心义为无法估量的（程度词，不是"很难算"）<br>文中意：incalculable trade-offs 里的incalculable，说的不是"算起来麻烦"，而是"大到超出计算这个动作"。这个词一出现，作者就把这一段从商业报道拉进了伦理领域<br>例句一：The war did incalculable damage to the region's archaeology. 这场战争对该地区的考古遗存造成了无法估量的破坏。<br>例句二：Her influence on the field is incalculable. 她对这一领域的影响无法估量。</div>
+        <div class="note-item" id="n-p4-4"><b>trade-off</b> /ˈtreɪd ɒf/ n.<br>英文释义：a trade-off (n.) means a situation in which gaining one thing means losing another<br>中文释义："换掉的"（trade 交易+ off 去掉，来自经济学的权衡取舍），核心义为此消彼长的取舍、代价交换<br>例句一：There is a trade-off between speed and accuracy in every translation tool. 每个翻译工具都要在速度和准确之间做取舍。<br>例句二：Cutting staff was a trade-off the board was unwilling to make. 裁员是董事会不愿做的取舍。</div>
+        <div class="note-item" id="n-p4-5"><b>will</b> /wɪl/ v.<br>英文释义：will (v.) means to use the power of one's mind to make something happen or to force oneself to do something<br>中文释义："用意志去促成"（古英语willan，意愿；作动词时不是情态动词"将要"，而是实义动词"凭意志推动"），核心义为强行促成、用意念把它推出来<br>文中意：willing humanity into a new reality of his making——这是全篇最贵的一句。willing 不是形容词"愿意的"，是动词will 的现在分词；而且humanity 是它的宾语。作者一个字没评论，句法自己就在评论：人类被放在了宾语的位置上<br>例句一：She willed herself to stay awake until the surgery was over. 她硬撑着让自己保持清醒，直到手术结束。<br>例句二：No amount of wishing will will a market into being. 再多的愿望，也变不出一个市场来。</div>
+        <div class="note-item" id="n-p4-6"><b>forge ahead</b> /fɔːdʒ əˈhed/ phrasal v.<br>英文释义：forge ahead (phrasal v.) means to move forward quickly and with determination, despite difficulties<br>中文释义："锻造着往前"（forge 锻打金属，也指"奋力前行"，同族fabric、fabricate），核心义为顶着阻力推进<br>例句一：The team forged ahead with the launch despite the warnings. 尽管有警告，团队还是硬着头皮把产品发了。<br>例句二：She forged a career in a field that had no place for her. 她在一个本没有她位置的领域里闯出了一条路。</div>
+        <div class="note-item" id="n-p4-7"><b>of his making</b> /əv hɪz ˈmeɪkɪŋ/ phrase<br>英文释义：of his making (phrase) means created or caused by him<br>中文释义："属于他造出来的"（make 造+ -ing 名词化），归属语境核心义为由他一手造成、出自他手<br>例句一：The crisis is of the government's own making. 这场危机是政府自己造成的。<br>例句二：He lives in a world of his own making, and he likes it there. 他住在一个自己造出来的世界里，而且他喜欢那儿。</div>
+        <div class="note-item" id="n-p4-8"><b>could not stand to</b> /kʊd nɒt stænd tu/ phrase<br>英文释义：could not stand to do sth (phrase) means to be unable to bear doing or seeing something, because it is too unpleasant<br>中文释义："站不住"（stand 站、忍受），心理语境核心义为受不了、看不得<br>文中意：could not stand to see anyone else do it——如果写成anyone else doing it，那只是个控制欲强的老板；加上see，就变成了生理反应：我看着你这么做，我坐不住。跟一个说"我觉得你不对"的人可以讲道理，跟一个说"我看着就难受"的人无从谈起<br>例句一：He could not stand to watch his own company being sold off piece by piece. 他看不得自己的公司被一块一块卖掉。<br>例句二：I can't stand to see food thrown away. 我看不得东西被扔掉。</div>
+        <div class="note-item" id="n-p4-9"><b>by his own telling</b> /baɪ hɪz əʊn ˈtelɪŋ/ phrase<br>英文释义：by his own telling (phrase) means according to his own account of things<br>中文释义："按他自己讲的"（tell 讲述），归因语境核心义为据他自己说<br>文中意：By his own telling, AI could cure cancer—and could also wipe us all out.——作者用这四个词，把最重的一句话变成了"他自己说的"。这不是背书，是留档：话是你说的，我照录<br>例句一：By his own telling, the company was weeks from insolvency. 据他自己说，公司当时离破产只差几周。<br>例句二：By her own admission, she had never read the contract. 她自己承认，那份合同她从来没读过。</div>
+        <div class="note-item" id="n-p4-10"><b>wipe out</b> /waɪp aʊt/ phrasal v.<br>英文释义：wipe out (phrasal v.) means to destroy something completely, or to kill an entire group<br>中文释义："擦干净"（wipe 擦+ out 彻底），毁灭语境核心义为抹掉、清零、灭绝<br>例句一：A single storm wiped out the entire season's harvest. 一场风暴把整季的收成全毁了。<br>例句二：The fund was wiped out in a matter of hours. 那只基金几个小时之内就被清零了。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p5">
+      <div class="p-label">Paragraph 5</div>
+      <div class="en-block en">What is increasingly certain is that it will change us all. In 2026, AI <mark class="voc" data-note="n-p5-1">upended</mark> industries, including by <mark class="voc" data-note="n-p5-2">cracking</mark> problems that had <mark class="voc" data-note="n-p5-3">stumped</mark> mathematicians for centuries and exposing <mark class="voc" data-note="n-p5-4">vulnerabilities</mark> in <mark class="voc" data-note="n-p5-5">encryption</mark> tools that make modern life possible. Again and again, the biggest stories of the year <mark class="voc" data-note="n-p5-6">led back to</mark> AI’s exploding capabilities and, remarkably often, to Amodei himself. In February, a fight <mark class="voc" data-note="n-p5-7">broke out</mark> between Anthropic and the Pentagon over the use of the company’s technology in war. Claude, Anthropic’s family of AI tools, dominates business spending as AI becomes <mark class="voc" data-note="n-p5-8">integral</mark> to our workplaces; it is now used by more than half the Fortune 500.</div>
+      <div class="zh-block">越来越清楚的一件事是：它会改变我们所有人。2026年，AI把好些行业整个掀翻了——掀的方式，是敲开了困扰数学家几百年的难题，也是戳穿了那些撑着现代生活的加密系统的漏洞。这一年最大的新闻，一次又一次，都指回AI那正在炸开的能力；而且相当值得注意地，一次又一次指回阿莫代伊本人。2月，Anthropic和五角大楼之间打了一架，为的是这家公司的技术能不能用在战场上。Claude——Anthropic那一族AI工具——吃下了企业支出的大头，因为AI已经在我们的工作场所里长成了拆不掉的一块；如今，财富500强里有一半以上在用。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p5-1"><b>upend</b> /ʌpˈend/ v.<br>英文释义：upend (v.) means to turn something upside down, or to change a situation completely<br>中文释义："把底朝天立起来"（up 上+ end 端；把东西的另一头朝上竖着放），引申核心义为彻底颠覆、掀翻<br>文中意：AI upended industries——作者不写changed 或 disrupted，用upend。disrupt 还可以是"打乱后重建"，upend 是"直接翻过来"，原来朝上的现在朝下。同一个动作，upend 更狠，因为它没说会扶正<br>例句一：Streaming upended the economics of television within a decade. 流媒体十年之内掀翻了电视的生意逻辑。<br>例句二：The verdict upended everything the investigators had assumed. 那份判决把调查人员的所有预设都掀了。</div>
+        <div class="note-item" id="n-p5-2"><b>crack</b> /kræk/ v.<br>英文释义：crack (v.) means to solve a difficult problem, or to break something open<br>中文释义："敲出裂缝"（拟声词，硬物开裂的声音），解题语境核心义为攻破、破解（不是"解出来"，是"把它那层壳撬开"）<br>例句一：Researchers finally cracked a problem that had resisted solution since the 1970s.研究者终于攻破了一个自七十年代以来一直无解的问题。<br>例句二：He cracked a joke nobody laughed at, then cracked a smile himself. 他讲了个没人笑的段子，然后自己先笑了。</div>
+        <div class="note-item" id="n-p5-3"><b>stump</b> /stʌmp/ v.<br>英文释义：stump (v.) means to puzzle someone completely, so that they cannot find an answer<br>中文释义："被树桩绊住"（stump 树桩：树砍了留下的那一截，走林子里一脚绊上去），引申核心义为把……难住、卡死<br>文中意：problems that had stumped mathematicians——不是"数学家不会做"，是"数学家被绊在那儿过不去"。所以I'm stumped 比I don't know 高级得多：它说的是题有问题，不是我有问题。彩蛋：美国政客当年站在树桩上竞选，所以巡回演讲至今叫stump speech<br>例句一：Every economist in the room was stumped by the same question. 屋里每个经济学家都被同一个问题问住了。<br>例句二：He has been on the stump since March, and the crowds are thinning. 他从三月就开始巡回演讲，听众越来越稀。</div>
+        <div class="note-item" id="n-p5-4"><b>vulnerability</b> /ˌvʌlnərəˈbɪləti/ n.<br>英文释义：a vulnerability (n.) means a weakness that can be exploited, or the state of being easily harmed<br>中文释义："能被扎伤的那个地方"（拉丁vulnus 伤口，vulnerare 使受伤），安全语境核心义为漏洞、软肋（可数）<br>例句一：A single unpatched vulnerability can expose millions of devices. 一个没打补丁的漏洞就能暴露数百万台设备。<br>例句二：He never showed vulnerability in front of the team.他从不在团队面前露出软肋。</div>
+        <div class="note-item" id="n-p5-5"><b>encryption</b> /ɪnˈkrɪpʃn/ n.<br>英文释义：encryption (n.) means the process of converting information into code so that only authorised people can read it<br>中文释义："放进地窖里"（en 进入+ crypt 地窖、密室，希腊kryptos 隐藏；同族cryptic、 crypt、cryptocurrency），核心义为加密<br>文中意：encryption tools that make modern life possible——不是"加密软件"，是"让现代生活得以成立的那批工具"。作者把银行、支付、聊天全压进这一个词里，所以下一段股价才会跳<br>例句一：Without end-to-end encryption, every message passes through the server in readable form.没有端到端加密，每条消息都以可读形式经过服务器。<br>例句二：The company stores all backups with full-disk encryption. 这家公司的所有备份都做了全盘加密。</div>
+        <div class="note-item" id="n-p5-6"><b>lead back to</b> /liːd bæk tu/ phrasal v.<br>英文释义：lead back to (phrasal v.) means to have as its origin or ultimate cause<br>中文释义："领回到"（lead 引路+ back 回），溯源语境核心义为最终指向、追到……头上<br>例句一：Every thread in the investigation led back to the same warehouse. 调查里每一条线最后都指向同一座仓库。<br>例句二：Most of these rumours lead back to one anonymous account. 这些传言大多追到同一个匿名账号头上。</div>
+        <div class="note-item" id="n-p5-7"><b>break out</b> /breɪk aʊt/ phrasal v.<br>英文释义：break out (phrasal v.) means to start suddenly, especially something unpleasant such as war, disease or violence<br>中文释义："破门而出"（break 破+ out 出），核心义为突然爆发（战争、火灾、疹子、越狱都用它）<br>文中意：a fight broke out between Anthropic and the Pentagon——不是"他们吵了一架"，是"一场仗打起来了"。break out 的主语通常是没人想要、也拦不住的东西，作者选它，等于提前告诉你这不是谈判<br>例句一：A fight broke out in the queue and the concert was delayed.队伍里打了起来，演唱会因此推迟。<br>例句二：She broke out in a rash after the second dose.第二针之后她起了一身疹子。</div>
+        <div class="note-item" id="n-p5-8"><b>integral</b> /ˈɪntɪɡrəl/ adj.<br>英文释义：integral (adj.) means necessary and essential to the whole<br>中文释义："没有被触动过、因而完整"（in 不+ tangere 接触；同族contact、tangible、 intact），核心义为内嵌的、不可或缺的<br>文中意：as AI becomes integral to our workplaces——不是"重要"，是"长在里面了"。essential 是摆在外面的关键零件，integral 是拆掉就散架的那根梁。作者选后者，是因为拆不掉才可怕<br>例句一：Informal networks are integral to how the ministry actually works. 非正式的人际网络，是那个部委真正运转方式里不可拆的一块。<br>例句二：Trust is an integral part of any long negotiation. 信任是任何漫长谈判里不可拆的一部分。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p6">
+      <div class="p-label">Paragraph 6</div>
+      <div class="en-block en">In the spring, Anthropic announced Mythos, showing the frightening potential of brand-new models. When fears over <mark class="voc" data-note="n-p6-1">rogue</mark> AI agents dominated headlines this summer, it was Amodei who <mark class="voc" data-note="n-p6-2">laid out</mark> the most detailed vision of how the industry should adapt. The <mark class="voc" data-note="n-p6-3">backlash</mark> to AI and the industry’s tremendous data-center <mark class="voc" data-note="n-p6-4">build-out</mark> helped <mark class="voc" data-note="n-p6-5">define</mark> the midterm elections this fall. And when concerns about the health of the AI economy <mark class="voc" data-note="n-p6-6">flared</mark> in recent weeks, Anthropic <mark class="voc" data-note="n-p6-7">nonetheless</mark> raced to the public markets, emerging as one of the most valuable startups of all time, its <mark class="voc" data-note="n-p6-8">fluctuating</mark> stock price a <mark class="voc" data-note="n-p6-9">barometer</mark> of faith in AI’s future.</div>
+      <div class="zh-block">春天，Anthropic端出了Mythos，让人看见全新模型那种叫人发怵的潜力。到了夏天，当对失控智能体的恐惧占满头条时，站出来把"这个行业该怎么调整"讲得最细的，是他。秋天，针对AI的这股反弹，加上这个行业体量惊人的数据中心建设，一起给中期选举定了调。而最近几周，当人们开始担心AI经济到底健不健康的时候，Anthropic反倒一头冲进了公开市场，成了有史以来最值钱的初创公司之一——它那上上下下的股价，就是一张测人们对AI未来还有多少信仰的气压表。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p6-1"><b>rogue</b> /rəʊɡ/ adj.<br>英文释义：rogue (adj.) means behaving in an uncontrolled or dangerous way, outside the rules of a system<br>中文释义："流浪汉、无赖"（16 世纪用语，词源不详），技术语境核心义为失控的、脱管的<br>文中意：rogue AI agents——不是"坏AI"，是"不听管的AI"。人类的安全词是 rogue elephant（离群的野象），一头象脱离象群之后的破坏力，比一头正常的象大得多。这个词借的不是恶意，是脱管<br>例句一：A rogue trader lost the bank two billion dollars in a month. 一个违规交易的交易员一个月让银行亏了二十亿。<br>例句二：The unit went rogue and stopped reporting to headquarters. 那支小队脱了管，不再向总部汇报。</div>
+        <div class="note-item" id="n-p6-2"><b>lay out</b> /leɪ aʊt/ phrasal v.<br>英文释义：lay out (phrasal v.) means to present something clearly and in detail, or to arrange things according to a plan<br>中文释义："摊开摆在平面上"（lay 放+ out 展开），表达语境核心义为条分缕析地讲清楚、陈列<br>文中意：laid out the most detailed vision——作者不写explained 或described ，用laid out：把东西摊在桌上，一样一样摆给你看。这个词有实物感，explain 没有<br>例句一：She laid out three options and let the board choose. 她摆出三个方案，让董事会选。<br>例句二：The report lays out exactly where the money went. 报告把每一笔钱去了哪儿都摆得清清楚楚。</div>
+        <div class="note-item" id="n-p6-3"><b>backlash</b> /ˈbæklæʃ/ n.<br>英文释义：a backlash (n.) means a strong negative reaction by a large number of people against a recent change<br>中文释义："反弹回来的鞭子"（back 向后+ lash 抽打），社会语境核心义为强烈反弹（天生带"你自找的"）<br>文中意：The backlash to AI——作者不说criticism 或opposition，用backlash。lash 是鞭子：你甩出去一鞭，反弹回来抽在自己背上。这个词一出现，责任就已经分好了<br>例句一：The fee change triggered a backlash so fierce the bank reversed it in a week. 收费调整引发了强烈反弹，银行一周之内就撤回了。<br>例句二：There is a growing backlash against screen time in schools. 学校里对屏幕时间的反对声越来越大。</div>
+        <div class="note-item" id="n-p6-4"><b>build-out</b> /ˈbɪld aʊt/ n.<br>英文释义：a build-out (n.) means the process of expanding a system or infrastructure to full size<br>中文释义："建出来"（build 建+ out 完全，名词化），工程语境核心义为大规模建设、铺开<br>例句一：The grid build-out will take a decade and cost more than the plants themselves. 电网的铺建要花十年，比电厂本身还贵。<br>例句二：The company paused its warehouse build-out after rates rose. 利率上行之后，公司暂停了仓库扩建。</div>
+        <div class="note-item" id="n-p6-5"><b>define</b> /dɪˈfaɪn/ v.<br>英文释义：define (v.) means to shape or determine the character of something, or to state its exact meaning<br>中文释义："划出边界"（de 彻底+ finire 界限，同族finish、finite、final），核心义为界定；引申为定调、构成……的核心议题<br>例句一：The crash defined a generation's attitude to risk. 那场崩盘定义了整整一代人对风险的态度。<br>例句二：The contract defines what counts as a delay. 合同界定了什么算作延误。</div>
+        <div class="note-item" id="n-p6-6"><b>flare</b> /fleə/ v.<br>英文释义：flare (v.) means to suddenly start or become much stronger, especially of trouble or emotion<br>中文释义："火苗窜起来"（词源可能与斯堪的纳维亚语有关，原指火焰突然一亮），核心义为骤然升温、突然爆发<br>文中意：when concerns about the health of the AI economy flared——作者不写 increased 或grew，用flared。火苗窜起来是一瞬间的事，而且窜完可能灭。这个词同时交代了"突然"和"未必持久"<br>例句一：Violence flared again in the border district after the talks collapsed. 谈判破裂后，边境地区再次爆发暴力。<br>例句二：His back pain flares up whenever he sits too long. 他一坐久了背就疼。</div>
+        <div class="note-item" id="n-p6-7"><b>nonetheless</b> /ˌnʌnðəˈles/ adv.<br>英文释义：nonetheless (adv.) means despite what has just been said<br>中文释义："没有更少"（none + the + less，古英语残留结构），逻辑语境核心义为尽管如此、却仍然<br>文中意：in a field where his company is nonetheless often first out of the gate——这个nonetheless 藏在定语从句的第二层正中间，是全句最容易被漏掉的词，也是全句唯一的转折。转折永远最容易被漏，作者偏偏把它埋在最里面<br>例句一：The evidence was thin; nonetheless, the committee proceeded. 证据很薄，委员会却照样推进了。<br>例句二：It was a risky bet, but a nonetheless profitable one. 这是一笔冒险的赌注，却仍然赚钱。</div>
+        <div class="note-item" id="n-p6-8"><b>fluctuate</b> /ˈflʌktʃueɪt/ v.<br>英文释义：fluctuate (v.) means to change frequently in level or amount<br>中文释义："像波浪一样起伏"（拉丁fluctus 波浪，fluere 流；同族fluent、fluid、influence、 flu），核心义为上下波动<br>文中意：its fluctuating stock price——作者用现在分词，等于说这波动还没停。一家刚上市的公司，股价不是结果，是心跳<br>例句一：Prices fluctuate between forty and sixty dollars depending on the season. 价格随季节在四十到六十美元之间波动。<br>例句二：Her mood fluctuated wildly during the first month. 头一个月里她的情绪起伏得很厉害。</div>
+        <div class="note-item" id="n-p6-9"><b>barometer</b> /bəˈrɒmɪtə/ n.<br>英文释义：a barometer (n.) means an instrument that measures air pressure, or (figurative) something that shows how a situation is changing<br>中文释义："测重量的东西"（希腊baros 重量+ metron 测量），气象义为气压计，引申义为晴雨表<br>文中意：its fluctuating stock price a barometer of faith in AI's future——股价成了"信心的晴雨表"。作者不说indicator 或signal，用barometer：气压计不制造天气，它只是把你看不见的气压显示出来<br>例句一：Small-business failures are a barometer of the wider economy. 小企业的倒闭情况是整体经济的晴雨表。<br>例句二：The barometer dropped sharply before the storm. 暴风雨前气压计读数骤降。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p7">
+      <div class="p-label">Paragraph 7</div>
+      <div class="en-block en">More than anyone else, Amodei is the author of this <mark class="voc" data-note="n-p7-1">dizzying</mark> moment. At OpenAI, he <mark class="voc" data-note="n-p7-2">championed</mark> the importance of what are known as scaling laws, the critical discovery that drove the development of large language models and the <mark class="voc" data-note="n-p7-3">exponential</mark> <mark class="voc" data-note="n-p7-4">leap</mark> in AI capabilities that followed. Then he <mark class="voc" data-note="n-p7-5">bolted</mark> to start Anthropic, arguing his previous employer was too <mark class="voc" data-note="n-p7-6">market-focused</mark> and <mark class="voc" data-note="n-p7-7">untrustworthy</mark> to <mark class="voc" data-note="n-p7-8">hold the keys to</mark> humanity’s future. Seen from today’s <mark class="voc" data-note="n-p7-9">vantage point</mark>, this <mark class="voc" data-note="n-p7-10">split</mark> was a <mark class="voc" data-note="n-p7-11">hinge point</mark> in AI development, <mark class="voc" data-note="n-p7-12">accelerating</mark> a race to build the technology, in which he emerged as not just the fastest runner but also the <mark class="voc" data-note="n-p7-13">self-declared</mark> <mark class="voc" data-note="n-p7-14">referee</mark>.</div>
+      <div class="zh-block">比其他任何人都更甚，阿莫代伊才是这一幕的作者。在OpenAI，他曾力推所谓“规模法则”的分量——正是这条关键发现，驱动了大语言模型的发展，也驱动了随后AI能力那次指数级的跃升。然后他撒腿就走，去创办了Anthropic，理由是前东家太看重市场、且不可托付，不该握着人类未来的钥匙。站在今天的位置回看，这次分手是AI发展史上的一个支点：它给一场造这门技术的竞赛踩了油门，而他在这场竞赛里，不只是跑得最快的那个人，还是自封的裁判。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p7-1"><b>dizzying</b> /ˈdɪziɪŋ/ adj.<br>英文释义：dizzying (adj.) means so fast or extreme that you cannot keep up or think clearly<br>中文释义：“让人发晕的”（dizzy 古英语dysig，本义是“傻、糊涂”，中世纪后转指“头晕”；加-ing 从“人晕”变成“事让人晕”），本文语境核心义为令人目眩的、快得让人站不稳的<br>例句一：The company grew at a dizzying pace, doubling its staff every six months. 这家公司以令人目眩的速度扩张，每半年员工翻一倍。<br>例句二：The report offers a dizzying array of numbers, few of them explained. 报告抛出一堆看得人发晕的数字，其中很少给出解释。</div>
+        <div class="note-item" id="n-p7-2"><b>champion</b> /ˈtʃæmpiən/ v.<br>英文释义：to champion sth (v.) means to support it actively and publicly, and to argue for it<br>中文释义：“上场替你打的人”（拉丁campio 斗士← campus 战场，同族camp、 campaign；“冠军”义是从“替人出战的代表”引申出来的），本文语境核心义为力推、替它上场<br>例句一：She spent a decade championing the case for cheaper housing. 她花十年时间为“更便宜的住房”这件事奔走。<br>例句二：He championed the technology long before it had a name. 这门技术还没有名字的时候，他就在替它说话了。</div>
+        <div class="note-item" id="n-p7-3"><b>exponential</b> /ˌekspəˈnenʃl/ adj.<br>英文释义：exponential (adj.) means increasing faster and faster, at a rate that keeps multiplying<br>中文释义：“指数的”（exponere 摆出来→ 数学里的exponent 指数），技术语境核心义为指数级的（口语里常被摊薄成“飞快的”）<br>例句一：Compute costs fell on an exponential curve for twenty years, then flattened. 算力成本沿指数曲线跌了二十年，然后走平。<br>例句二：Calling any fast change “exponential” is now a cliché in tech writing. 在科技写作里，把任何快变化都叫“指数级”，已经成了套话。</div>
+        <div class="note-item" id="n-p7-4"><b>leap</b> /liːp/ n.<br>英文释义：a leap (n.) means a big jump forward in amount, quality or progress<br>中文释义：“跳”（古英语hleapan，同族lope、overleap），本文语境核心义为跃升、跨越<br>文中意：the exponential leap——leap 是“离地”的动作，中间有一段是空的，所以它比improvement 狠：improvement 是“变好了”，leap 是“中间那块没接上，直接过去了”。后文那个hinge point，其实就是替这个leap 补的解释——门是跳过去的，不是走过去的<br>例句一：The new model is not an improvement; it is a leap. 新模型不是改良，是跃升。<br>例句二：Trusting him at that point required a leap of faith. 在那个时候信他，需要一次没有依据的纵身一跳。</div>
+        <div class="note-item" id="n-p7-5"><b>bolt</b> /bəʊlt/ v.<br>英文释义：to bolt (v.) means to run away suddenly, often leaving something behind<br>中文释义：“箭”（古英语bolt 弩箭；名词还有“螺栓”义；箭射出去的样子→ 人“窜出去”），本文语境核心义为撒腿就走、撂挑子走人<br>例句一：He bolted mid-meeting and never came back to the office. 会开到一半他就窜了出去，再没回过办公室。<br>例句二：The news came like a bolt from the blue, three weeks before the launch. 消息像晴天霹雳，在发布前三周砸下来。</div>
+        <div class="note-item" id="n-p7-6"><b>market-focused</b> /ˈmɑːkɪt ˌfəʊkəst/ adj.<br>英文释义：market-focused (adj.) means organised around commercial returns rather than other goals<br>中文释义：“以市场为焦点的”（market 市场＋focus 焦点＋-ed，复合形容词），本文语境核心义为以市场为导向的、太看重商业回报的<br>例句一：Critics say the lab has become too market-focused to be trusted with safety. 批评者说这家实验室太看重市场，没法把安全托付给它。<br>例句二：A market-focused strategy beat a mission-focused one for the third year running. 以市场为导向的打法，连续第三年压过以使命为导向的打法。</div>
+        <div class="note-item" id="n-p7-7"><b>untrustworthy</b> /ʌnˈtrʌstwɜːði/ adj.<br>英文释义：untrustworthy (adj.) means not able to be relied on, especially because of dishonesty<br>中文释义：“不值得托付的”（un- 不＋trust 信任＋-worthy 值得的，同族trustworthy、 newsworthy、roadworthy、praiseworthy），本文语境核心义为不可托付的、靠不住的<br>例句一：The data was untrustworthy long before anyone questioned it. 早有人质疑之前，这批数据就已经不可信了。<br>例句二：An untrustworthy narrator makes the reader do the judging. 不可靠的叙述者，逼着读者自己去判。</div>
+        <div class="note-item" id="n-p7-8"><b>hold the keys to</b> /həʊld ðə kiːz tu/ phrase<br>英文释义：to hold the keys to sth (phrase) means to have control over it, or the power to decide what happens to it<br>中文释义：“拿着……的钥匙”（hold 握着＋keys 钥匙；更常见单数hold the key to），本文语境核心义为掌握……的决定权、握着……的命门<br>例句一：Whoever holds the keys to the data holds the keys to the argument. 谁拿着数据的钥匙，谁就拿着这场争论的钥匙。<br>例句二：The keys to the kingdom were handed to a man who had never held a job. 王国的钥匙，交给了一个从没上过班的人。</div>
+        <div class="note-item" id="n-p7-9"><b>vantage point</b> /ˈvɑːntɪdʒ pɔɪnt/ n. phrase<br>英文释义：a vantage point (n. phrase) means a position from which you can see or judge something clearly<br>中文释义：“占先的位置”（vantage 是advantage 的截短，古法语avantage ← avant 在前，同族advantage、disadvantage），本文语境核心义为有利的观察点、回望的位置<br>例句一：From where we stand now, the decision looks obvious; at the time, it looked reckless. 站在今天看，那个决定显而易见；当时看，是莽撞。<br>例句二：The balcony gave us a vantage point over the whole square. 那个阳台让我们能俯瞰整个广场。</div>
+        <div class="note-item" id="n-p7-10"><b>split</b> /splɪt/ n.<br>英文释义：a split (n.) means a division between people or groups who were previously together<br>中文释义：“劈开”（中古荷兰语splitten，同族split pea、split 裂缝），本文语境核心义为分裂、分道扬镳<br>例句一：The split was never announced; people just stopped appearing in the same rooms. 那次分裂从没宣布过，只是这些人不再出现在同一个房间里。<br>例句二：A split over safety policy turned into a split over money. 一场关于安全政策的分歧，变成了一场关于钱的分歧。</div>
+        <div class="note-item" id="n-p7-11"><b>hinge point</b> /hɪndʒ pɔɪnt/ n. phrase<br>英文释义：a hinge point (n.) means the point on which everything else turns<br>中文释义：“铰链的点”（hinge 门轴、铰链，与hang 同源——门挂在哪，就从哪转），本文语境核心义为支点、转轴<br>例句一：Whether the deal closes hinges on one regulator's signature. 这笔交易能不能成，全看一位监管者签不签字。<br>例句二：Historians still argue about which year was the hinge of the century. 历史学家至今在争，哪一年才是那个世纪的转轴。</div>
+        <div class="note-item" id="n-p7-12"><b>accelerate</b> /əkˈseləreɪt/ v.<br>英文释义：to accelerate (v.) means to make something happen faster<br>中文释义：“加上速度”（ad- 向＋celer 快，同族celerity、accelerator），本文语境核心义为加速、给……踩油门<br>文中意：accelerating a race to build the technology——注意后头跟的是race，不是development。加速“研发”是技术故事，加速“竞赛”是政治故事。同一个动词，宾语一换，责任就换了：他加速的是“抢”，不是AI<br>例句一：The leak accelerated a race that was already under way. 那次泄露，让一场已经开跑的竞赛更快了。<br>例句二：Cheap tools accelerate bad work as efficiently as good work. 便宜的工具，加速烂活儿的效率跟加速好活儿一样高。</div>
+        <div class="note-item" id="n-p7-13"><b>self-declared</b> /ˌself dɪˈkleəd/ adj.<br>英文释义：self-declared (adj.) means having given yourself a title that no one else has confirmed<br>中文释义：“自己宣布的”（self- 自身＋declare 宣布，复合形容词），本文语境核心义为自封的（self- 家族里语气最轻的一个）<br>例句一：He is a self-declared expert on a subject he has never studied. 他自称是某个他从没学过的领域的专家。<br>例句二：The self-appointed committee had no authority and knew it. 那个自封的委员会没有权力，他们自己也知道。</div>
+        <div class="note-item" id="n-p7-14"><b>referee</b> /ˌrefəˈriː/ n.<br>英文释义：a referee (n.) means the official who controls a game and decides whether the rules have been broken<br>中文释义：“被请来裁断的人”（refer 提交、交付＋-ee 被……的人，同族refer、reference、 referendum），本文语境核心义为场上裁判<br>例句一：The referee blew for a foul that only he had seen. 裁判吹了一个只有他自己看见的犯规。<br>例句二：No one can referee a game he is playing in. 没人能一边踢球一边当裁判。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p8">
+      <div class="p-label">Paragraph 8</div>
+      <div class="en-block en">As a <mark class="voc" data-note="n-p8-1">prophet</mark> of the AI age, Amodei also <mark class="voc" data-note="n-p8-2">embodies</mark> its contradictions. He is an elite billionaire who claims to <mark class="voc" data-note="n-p8-3">disdain</mark> his fellow elite billionaires, telling TIME in a Nov. 30 interview that his peers looked like a “<mark class="voc" data-note="n-p8-4">cabal</mark>.” He has a <mark class="voc" data-note="n-p8-5">penchant</mark> for stark <mark class="voc" data-note="n-p8-6">proclamations</mark> and sometimes <mark class="voc" data-note="n-p8-7">alarming</mark> essays that are <mark class="voc" data-note="n-p8-8">stop-everything</mark> moments in a field where his company is nonetheless often <mark class="voc" data-note="n-p8-9">first out of the gate</mark>, both with <mark class="voc" data-note="n-p8-10">pathbreaking</mark> advances and business ambitions. If he is right—and he has been far <mark class="voc" data-note="n-p8-11">more often than not</mark>—we are months away from AI beginning to improve itself, <mark class="voc" data-note="n-p8-12">unleashing</mark> an even more unpredictable future. For Amodei, the <mark class="voc" data-note="n-p8-13">perils</mark> are worth it for a chance to unlock new possibilities, solve some of the great mysteries of life, perhaps even help us <mark class="voc" data-note="n-p8-14">cheat death</mark>—and just as importantly, <mark class="voc" data-note="n-p8-15">sidestep</mark> the nightmare that could ensue if the wrong person or nation, <mark class="voc" data-note="n-p8-16">in his judgment</mark>, wins the race instead.</div>
+      <div class="zh-block">作为AI时代的先知，阿莫代伊身上也长着这个时代的矛盾。他是一个精英亿万富翁，却说自己瞧不上他那帮精英亿万富翁同侪——11月30日接受《时代》采访时，他说那帮人看起来像一个“小集团”。他偏爱那种硬邦邦的宣告，和那些时不时令人警醒的文章；在这个行业里，他一开口，什么事都得先停下——可偏偏也是在这个行业里，他的公司常常第一个冲出闸门，技术上是，商业上也是。如果他说对了——而他绝大多数时候都说对了——那我们离AI开始改造它自己，只剩几个月；那会松开一条绳子，放出一个更难预测的未来。在他看来，这些代价是值的，因为换来的是一次机会：打开新的可能，解开生命里几个大谜团，也许还能帮我们骗过死亡——而同样要紧的是，侧身回避那场噩梦：万一，照他的判断，是错的人、或者错的国家，抢在前面赢了这场比赛。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p8-1"><b>prophet</b> /ˈprɒfɪt/ n.<br>英文释义：a prophet (n.) means a person who speaks for a god, or who claims to know what will happen in the future<br>中文释义："站在前面说话的人"（希腊prophētēs：pro 在前+ phētēs 说话者，源自phēmi 说），核心义为先知——替一个更大的东西开口<br>例句一：Every generation produces prophets who promise that technology will end work. 每一代都会出几个先知，预言技术会终结工作。<br>例句二：A false prophet is more dangerous than an honest sceptic. 一个假先知，比一个诚实的怀疑者更危险。</div>
+        <div class="note-item" id="n-p8-2"><b>embody</b> /ɪmˈbɒdi/ v.<br>英文释义：embody (v.) means to be a visible or concrete example of an idea or quality<br>中文释义："装进身体里"（em 进入+ body 身体；同族corporation、corps、corpse、 incorporate），核心义为体现、集于一身<br>文中意：Amodei also embodies its contradictions——不是"他有矛盾"，是"这个时代的矛盾，长在他身上"。embody 把抽象的东西变成了身体：矛盾不再是一个概念，是一个具体的人<br>例句一：The building embodies everything the city got right and wrong in the 1960s. 这座楼把这个城市六十年代做对的和做错的，全装在了身上。<br>例句二：She became the embodiment of the reform movement. 她成了那场改革运动的化身。</div>
+        <div class="note-item" id="n-p8-3"><b>disdain</b> /dɪsˈdeɪn/ n. / v.<br>英文释义：disdain (n.) means a feeling that someone or something is not worthy of your respect or attention<br>中文释义："判定你不值得"（dis 否定+ dain 来自拉丁dignus 值得；同族dignity、dignify、 deign），核心义为轻蔑、瞧不上<br>例句一：She has open disdain for the way the industry sells itself. 她对这行的自我推销方式，明摆着瞧不上。<br>例句二：He disdained to answer the question. 他不屑于回答这个问题。</div>
+        <div class="note-item" id="n-p8-4"><b>cabal</b> /kəˈbæl/ n.<br>英文释义：a cabal (n.) means a small group of people who plot together in secret to gain power<br>中文释义："口传的秘学"（中世纪拉丁cabbala，源自希伯来语qabbalah，意为"承传下来的东西"；1520 年代进入英语），核心义为密谋小集团<br>文中意：他的原话是his peers looked like a "cabal"。注意那个引号——作者加了引号，等于说这是他的用词，不是我的判断。而cabal 这个词的字面里还留着"秘传"：一小撮人，手里握着一套外人不懂的学问，关起门来决定外面的事。这跟AI 行业像得有点过分<br>例句一：A small cabal of executives had been rewriting the rules for years. 一小撮高管多年来一直在悄悄改规则。<br>例句二：The paper described the committee as a cabal, and was sued for it. 这家报纸把该委员会称作密谋集团，因此吃了官司。</div>
+        <div class="note-item" id="n-p8-5"><b>penchant</b> /ˈpɒ̃ʃɒ̃/ n.<br>英文释义：a penchant (n.) means a strong liking for something, or a habit of doing something<br>中文释义："身子往前倾"（法语pencher 倾斜），引申核心义为偏爱、惯于（后接for 加名词或动名词，不接to do）<br>文中意：He has a penchant for stark proclamations——不是"他喜欢"，是"他一贯如此，像身体前倾那样自然"。这个词带一点无奈的意味：他控制不住要说狠话<br>例句一：He has a penchant for announcing things on social media at midnight. 他有个习惯，爱在半夜往社交媒体上扔消息。<br>例句二：The firm has a penchant for hiring people who never finished university. 这家公司偏爱招没念完大学的人。</div>
+        <div class="note-item" id="n-p8-6"><b>proclamation</b> /ˌprɒkləˈmeɪʃn/ n.<br>英文释义：a proclamation (n.) means an official public statement, especially one made with authority<br>中文释义："当众喊出来"（pro 在前+ claim 喊，拉丁clamare；同族claim、exclaim、 acclaim、declaim、clamor），核心义为宣告、公告<br>例句一：The government issued a proclamation banning the practice outright. 政府发布公告，彻底禁止了这一做法。<br>例句二：He proclaimed the project a triumph before any data existed. 数据一个都还没有，他就宣布这个项目大获成功。</div>
+        <div class="note-item" id="n-p8-7"><b>alarming</b> /əˈlɑːmɪŋ/ adj.<br>英文释义：alarming (adj.) means frightening or worrying, in a way that makes people want to act<br>中文释义："喊一嗓子拿起武器"（alarm 来自意大利语all'arme，"拿起武器！"），核心义为令人心惊的、该拉警报的<br>例句一：Antibiotic resistance is spreading at an alarming rate. 抗生素耐药性正以令人心惊的速度扩散。<br>例句二：The report sounds an alarm that few policymakers want to hear. 这份报告拉响了警报，可愿意听的决策者没几个。</div>
+        <div class="note-item" id="n-p8-8"><b>stop-everything</b> /stɒp ˈevriθɪŋ/ adj.<br>英文释义：stop-everything (adj.) means so urgent or important that all other activity must pause<br>中文释义："其他事全停"（stop 停+ everything 一切，作者自造的复合形容词），核心义为全场停摆级别的<br>文中意：essays that are stop-everything moments——这是作者造的词，字典里没有。造词的效果是紧迫：不是"重要文章"，是"它一出来，别的事先放一放"。同类自造说法还有must-read、can't-miss、do-or-die<br>例句一：The leak was a stop-everything moment for the whole newsroom. 那份泄露对整个编辑部来说是"全都先停下"的时刻。<br>例句二：His resignation was the must-read memo of the year. 他的辞职信是那一年人人必读的那份文件。</div>
+        <div class="note-item" id="n-p8-9"><b>first out of the gate</b> /fɜːst aʊt əv ðə ɡeɪt/ phrase<br>英文释义：first out of the gate (phrase) means the quickest to start, especially in a competitive situation<br>中文释义："第一个冲出闸门的"（赛马术语：马关在起跑闸里，门一开先冲出去的那匹），核心义为起步最快、最先动<br>文中意：often first out of the gate——作者写的是"第一个冲出去"，不是"第一个到"。在这个行业里，先动比赢重要，因为先动的人定规则。而这一句和第六段的fastest runner、self-declared referee 是同一套比喻<br>例句一：The company was first out of the gate with a consumer version. 这家公司第一个冲出去，推出了消费级版本。<br>例句二：The product failed right out of the gate. 这款产品一出门就扑了。</div>
+        <div class="note-item" id="n-p8-10"><b>pathbreaking</b> /ˈpɑːθbreɪkɪŋ/ adj.<br>英文释义：pathbreaking (adj.) means original and important enough to open a new direction for others<br>中文释义："把路开出来的"（path 路+ breaking 破开），核心义为开路的、开创性的<br>例句一：Her pathbreaking study changed how courts treat eyewitness testimony. 她那项开路式的研究，改变了法院看待目击证词的方式。<br>例句二：The ruling was pathbreaking but almost impossible to apply. 那份裁决有开创性，却几乎没法落地。</div>
+        <div class="note-item" id="n-p8-11"><b>more often than not</b> /mɔːr ˈɒfn ðən nɒt/ phrase<br>英文释义：more often than not (phrase) means usually, in most cases<br>中文释义："次数比不是的时候多"（more often 更常+ than not 比不的时候），频率语境核心义为多半、十有八九<br>文中意：he has been far more often than not——作者在中间插了个far，把它从"多半"推成"绝大多数时候"。这半句是在替他背书：你可以不喜欢他，但你不能说他没算准过<br>例句一：More often than not, the loudest person in the room is the least informed. 屋里嗓门最大的那个，多半是最不知情的。<br>例句二：Such predictions fail, more often than not. 这类预测，十有八九要落空。</div>
+        <div class="note-item" id="n-p8-12"><b>unleash</b> /ʌnˈliːʃ/ v.<br>英文释义：unleash (v.) means to release something powerful that was previously held under control<br>中文释义："解开皮带"（un 解开+ leash 拴狗的皮带），核心义为放出、松绑；后面多跟控制不住的东西<br>例句一：The ruling unleashed a wave of lawsuits across the industry. 那份裁决在整个行业里放出了一波诉讼。<br>例句二：Cheap credit unleashed demand that nobody could meet. 廉价信贷释放出了没人能满足的需求。</div>
+        <div class="note-item" id="n-p8-13"><b>peril</b> /ˈperəl/ n.<br>英文释义：peril (n.) means serious and immediate danger<br>中文释义："危险，也是'试'"（拉丁periculum，与experiri 试同源；同族experiment、 expert、experience、perilous、imperil——在古人眼里，"试"本身就是险），核心义为凶险<br>例句一：The perils of the route are well documented and rarely exaggerated. 这条路线的凶险记录得很全，而且很少被夸大。<br>例句二：He ignored every warning, at his own peril. 他无视所有警告，后果自负。</div>
+        <div class="note-item" id="n-p8-14"><b>cheat death</b> /tʃiːt deθ/ phrase<br>英文释义：cheat death (phrase) means to survive something that should have killed you<br>中文释义："骗过死亡"（cheat 作弊、欺骗，不是"战胜"），核心义为死里逃生、绕过死亡<br>文中意：help us cheat death——作者不写defeat death 或conquer death。战胜死亡是一场仗，你打赢了；骗过死亡是一次越狱，你没跟它打，你从窗户走了。说这话的人是个物理学家：他不信奇迹，他找漏洞<br>例句一：He cheated death twice in the same year and stopped driving after that. 他一年里两次死里逃生，之后就再不开车了。<br>例句二：The drug does not defeat ageing; it merely helps a few people cheat it for a while. 这药不能战胜衰老，它只是帮少数人绕开一阵子。</div>
+        <div class="note-item" id="n-p8-15"><b>sidestep</b> /ˈsaɪdstep/ v.<br>英文释义：sidestep (v.) means to avoid something difficult by moving around it rather than dealing with it<br>中文释义："侧身跨一步"（side 侧+ step 步），核心义为侧身让开、绕过去<br>文中意：sidestep the nightmare——不是"解决那个噩梦"，是"侧身让开"。作者选这个词，等于承认：那件事没法解决，只能躲。而躲，是这篇文章里唯一一个不带英雄气的动词<br>例句一：The minister sidestepped every question about the timeline. 部长对每一个关于时间表的问题都侧身让开了。<br>例句二：There is no way to sidestep the fact that someone has to pay. 总得有人付钱，这件事绕不过去。</div>
+        <div class="note-item" id="n-p8-16"><b>in his judgment</b> /ɪn hɪz ˈdʒʌdʒmənt/ phrase<br>英文释义：in his judgment (phrase) means according to his own assessment, not as an established fact<br>中文释义："在他的判断里"（judgment 判断，同族judge、judicial、prejudice），核心义为在他看来（四个词，把事实降级成观点）<br>例句一：In his judgment, the risk was worth taking; the board disagreed. 在他看来这个风险值得冒，董事会不同意。<br>例句二：By her own account, she was never consulted. 按她自己的说法，从来没人征求过她的意见。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p9">
+      <div class="p-label">Paragraph 9</div>
+      <div class="en-block en"><mark class="voc" data-note="n-p9-1">For</mark> pioneering <mark class="voc" data-note="n-p9-2">a</mark> new form of intelligence, for giving voice to the promise and the <mark class="voc" data-note="n-p9-3">risks</mark> of this new age, and for <mark class="voc" data-note="n-p9-4">leading</mark> an epoch-- defining race, Dario Amodei is TIME’s 2026 Person of the Year.</div>
+      <div class="zh-block">因为他开创了智能的一种新形态，因为他替这个新时代的前景与凶险发出了声音，因为他领跑了一场划定时代的竞赛——达里奥·阿莫代伊，是《时代》2026年度人物。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p9-1"><b>for</b> /fɔː/ prep.<br>英文释义：for (prep.) used before a noun phrase, can mean "because of" as well as "in order to get"<br>中文释义："为了、因为"（古英语for），本句是"因为"义：后面跟的是已经做过的事，不是想得到的东西<br>例句一：He was criticised for saying nothing while the building burned. 楼在烧的时候他一言不发，因此挨了批评。<br>例句二：She is admired for the way she handles hostile questions. 她应对敌意提问的方式让人佩服。</div>
+        <div class="note-item" id="n-p9-2"><b>a form of</b> /ə fɔːm əv/ n. phrase<br>英文释义：a form of (n. phrase) means one type or version of something larger<br>中文释义："……的一种形态"（form 形式，拉丁forma 形状），核心义为一种……形态<br>文中意：a new form of intelligence——不是a new intelligence。"一种新智能"听着像又冒出来一个聪明东西；"智能的一种新形态"说的是分类表要改了。前者是加法，后者是改写<br>例句一：Online abuse is a form of violence, not merely bad manners. 网络辱骂是一种暴力，不只是没礼貌。<br>例句二：The aid came in the form of a loan, not a grant. 这笔援助的形式是贷款，不是赠款。</div>
+        <div class="note-item" id="n-p9-3"><b>risk</b> /rɪsk/ n.<br>英文释义：a risk (n.) means the possibility that something bad will happen<br>中文释义："触礁的可能"（意大利risco，航海用语，原指船撞上岩石），核心义为风险（可数，指一件件具体的坏可能）<br>文中意：the promise and the risks of this new age——注意作者用的是复数的 risks。不是"一个总体风险"，是一件一件数得出来的坏可能。而它和promise 并排，构成了全文的骨架<br>例句一：The risks of the treatment outweigh the benefits for patients over eighty. 对八十岁以上的病人来说，这个治疗的风险大过收益。<br>例句二：Nobody wanted to take the risk of being the first to speak. 没人愿意冒第一个开口的风险。</div>
+        <div class="note-item" id="n-p9-4"><b>lead</b> /liːd/ v.<br>英文释义：lead (v.) means to be in charge of a group, or to be ahead of others in a competition<br>中文释义："走在前头"（古英语lædan，同族load、lode），核心义为带领、领跑<br>文中意：for leading an epoch-defining race——作者不说winning，说leading。领跑不等于到终点，它只说明此刻在前面。而这个区别，恰好是全文最后留下的那点不确定<br>例句一：The firm leads the field in battery chemistry but trails badly in software. 这家公司在电池化学上领跑，软件上却落后很多。<br>例句二：She led the inquiry for eighteen months without a single leak. 她主持那场调查十八个月，一次都没走漏消息。</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 右侧查询面板 ==================== -->
+  <aside class="side" id="side-panel">
+    <div class="side-inner">
+      <div class="side-head">
+        <h2>查询面板</h2>
+        <button class="side-collapse" onclick="toggleSide()">收起面板</button>
+      </div>
+
+      <div class="side-body" id="side-body">
+
+        <div class="search-box">
+          <input type="text" id="search-input" placeholder="输入单词 / 短语，实时检索全文…"
+                 oninput="doSearch(this.value)">
+          <div class="search-result" id="search-result"></div>
+        </div>
+
+        <div class="tab-panes">
+          <div class="tab-pane active" id="tab-1">
+            <div class="tab-list" id="vocab-list">
+<div class="row" id="v-1"><div class="row-top"><span class="w en">person of the year</span><span class="ph en">/ˌpɜːsn əv ðə ˈjɪə(r)/</span><a class="src" href="#p-headline">标题</a></div><div class="def">英文释义：person of the year (n. phrase) means the person who has had the greatest influence on the events of a given year, whether for good or for ill</div></div>
+<div class="row" id="v-2"><div class="row-top"><span class="w en">the mood</span><span class="ph en">/ðə muːd/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：mood (n.) normally means the way a person feels, but here it is used of a place, meaning the atmosphere inside it</div></div>
+<div class="row" id="v-3"><div class="row-top"><span class="w en">giddy</span><span class="ph en">/ˈɡɪdi/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：giddy (adj.) means feeling so happy or excited that you feel almost unsteady or silly</div></div>
+<div class="row" id="v-4"><div class="row-top"><span class="w en">come out</span><span class="ph en">/kʌm aʊt/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：come out (phrasal v.) means to be brought out or made available, or to become known</div></div>
+<div class="row" id="v-5"><div class="row-top"><span class="w en">cork-popping</span><span class="ph en">/ˈkɔːk ˌpɒpɪŋ/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：cork-popping (adj.) means so celebratory that champagne corks are being pulled out</div></div>
+<div class="row" id="v-6"><div class="row-top"><span class="w en">take in</span><span class="ph en">/teɪk ɪn/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：take in (phrasal v.) means to watch or look at something with attention, taking it all in</div></div>
+<div class="row" id="v-7"><div class="row-top"><span class="w en">stake</span><span class="ph en">/steɪk/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：stake (n.) means a share or financial interest in a company</div></div>
+<div class="row" id="v-8"><div class="row-top"><span class="w en">north of</span><span class="ph en">/nɔːθ əv/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：north of (phrase) means more than a particular amount</div></div>
+<div class="row" id="v-9"><div class="row-top"><span class="w en">on paper</span><span class="ph en">/ɒn ˈpeɪpə/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：on paper (phrase) means as calculated or officially recorded, but not necessarily in reality</div></div>
+<div class="row" id="v-10"><div class="row-top"><span class="w en">architect</span><span class="ph en">/ˈɑːkɪtekt/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：architect (n.) means a person who designs buildings, or (figurative) a person who plans and creates something complex</div></div>
+<div class="row" id="v-11"><div class="row-top"><span class="w en">a handful of</span><span class="ph en">/ə ˈhændfʊl əv/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：a handful of (quantifier) means a small number of people or things</div></div>
+<div class="row" id="v-12"><div class="row-top"><span class="w en">chant</span><span class="ph en">/tʃɑːnt/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：chant (v.) means to repeat a phrase or word again and again, especially as a group</div></div>
+<div class="row" id="v-13"><div class="row-top"><span class="w en">be heard</span><span class="ph en">/bi ˈhɜːd/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：be heard (passive v.) means to be listened to, or to have one's voice reach other people</div></div>
+<div class="row" id="v-14"><div class="row-top"><span class="w en">at the center of</span><span class="ph en">/ət ðə ˈsentə əv/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：at the center of (phrase) means in the middle of something, or being the most important part of it</div></div>
+<div class="row" id="v-15"><div class="row-top"><span class="w en">in the first place</span><span class="ph en">/ɪn ðə ˈfɜːst pleɪs/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：in the first place (phrase) means at the beginning, or used to suggest that something should never have happened</div></div>
+<div class="row" id="v-16"><div class="row-top"><span class="w en">by training</span><span class="ph en">/baɪ ˈtreɪnɪŋ/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：by training (phrase) means by education or professional background, rather than by current occupation</div></div>
+<div class="row" id="v-17"><div class="row-top"><span class="w en">public-benefit company</span><span class="ph en">/ˌpʌblɪk ˈbenɪfɪt ˈkʌmpəni/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：a public-benefit company (n.) means a company that is legally required to pursue a public mission as well as profit</div></div>
+<div class="row" id="v-18"><div class="row-top"><span class="w en">conceive</span><span class="ph en">/kənˈsiːv/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：conceive (v.) means to think of an idea or plan, or to become pregnant</div></div>
+<div class="row" id="v-19"><div class="row-top"><span class="w en">eschew</span><span class="ph en">/ɪsˈtʃuː/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：eschew (v.) means to deliberately avoid or abstain from something, usually for moral or principled reasons</div></div>
+<div class="row" id="v-20"><div class="row-top"><span class="w en">be poised to</span><span class="ph en">/bi pɔɪzd tu/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：be poised to (phrase) means to be ready to do something very soon</div></div>
+<div class="row" id="v-21"><div class="row-top"><span class="w en">stand out</span><span class="ph en">/stænd aʊt/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：stand out (phrasal v.) means to be much more noticeable or impressive than others</div></div>
+<div class="row" id="v-22"><div class="row-top"><span class="w en">incalculable</span><span class="ph en">/ɪnˈkælkjələbl/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：incalculable (adj.) means too great to be measured or estimated</div></div>
+<div class="row" id="v-23"><div class="row-top"><span class="w en">trade-off</span><span class="ph en">/ˈtreɪd ɒf/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：a trade-off (n.) means a situation in which gaining one thing means losing another</div></div>
+<div class="row" id="v-24"><div class="row-top"><span class="w en">will</span><span class="ph en">/wɪl/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：will (v.) means to use the power of one's mind to make something happen or to force oneself to do something</div></div>
+<div class="row" id="v-25"><div class="row-top"><span class="w en">forge ahead</span><span class="ph en">/fɔːdʒ əˈhed/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：forge ahead (phrasal v.) means to move forward quickly and with determination, despite difficulties</div></div>
+<div class="row" id="v-26"><div class="row-top"><span class="w en">of his making</span><span class="ph en">/əv hɪz ˈmeɪkɪŋ/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：of his making (phrase) means created or caused by him</div></div>
+<div class="row" id="v-27"><div class="row-top"><span class="w en">could not stand to</span><span class="ph en">/kʊd nɒt stænd tu/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：could not stand to do sth (phrase) means to be unable to bear doing or seeing something, because it is too unpleasant</div></div>
+<div class="row" id="v-28"><div class="row-top"><span class="w en">by his own telling</span><span class="ph en">/baɪ hɪz əʊn ˈtelɪŋ/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：by his own telling (phrase) means according to his own account of things</div></div>
+<div class="row" id="v-29"><div class="row-top"><span class="w en">wipe out</span><span class="ph en">/waɪp aʊt/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：wipe out (phrasal v.) means to destroy something completely, or to kill an entire group</div></div>
+<div class="row" id="v-30"><div class="row-top"><span class="w en">upend</span><span class="ph en">/ʌpˈend/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：upend (v.) means to turn something upside down, or to change a situation completely</div></div>
+<div class="row" id="v-31"><div class="row-top"><span class="w en">crack</span><span class="ph en">/kræk/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：crack (v.) means to solve a difficult problem, or to break something open</div></div>
+<div class="row" id="v-32"><div class="row-top"><span class="w en">stump</span><span class="ph en">/stʌmp/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：stump (v.) means to puzzle someone completely, so that they cannot find an answer</div></div>
+<div class="row" id="v-33"><div class="row-top"><span class="w en">vulnerability</span><span class="ph en">/ˌvʌlnərəˈbɪləti/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：a vulnerability (n.) means a weakness that can be exploited, or the state of being easily harmed</div></div>
+<div class="row" id="v-34"><div class="row-top"><span class="w en">encryption</span><span class="ph en">/ɪnˈkrɪpʃn/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：encryption (n.) means the process of converting information into code so that only authorised people can read it</div></div>
+<div class="row" id="v-35"><div class="row-top"><span class="w en">lead back to</span><span class="ph en">/liːd bæk tu/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：lead back to (phrasal v.) means to have as its origin or ultimate cause</div></div>
+<div class="row" id="v-36"><div class="row-top"><span class="w en">break out</span><span class="ph en">/breɪk aʊt/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：break out (phrasal v.) means to start suddenly, especially something unpleasant such as war, disease or violence</div></div>
+<div class="row" id="v-37"><div class="row-top"><span class="w en">integral</span><span class="ph en">/ˈɪntɪɡrəl/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：integral (adj.) means necessary and essential to the whole</div></div>
+<div class="row" id="v-38"><div class="row-top"><span class="w en">rogue</span><span class="ph en">/rəʊɡ/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：rogue (adj.) means behaving in an uncontrolled or dangerous way, outside the rules of a system</div></div>
+<div class="row" id="v-39"><div class="row-top"><span class="w en">lay out</span><span class="ph en">/leɪ aʊt/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：lay out (phrasal v.) means to present something clearly and in detail, or to arrange things according to a plan</div></div>
+<div class="row" id="v-40"><div class="row-top"><span class="w en">backlash</span><span class="ph en">/ˈbæklæʃ/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：a backlash (n.) means a strong negative reaction by a large number of people against a recent change</div></div>
+<div class="row" id="v-41"><div class="row-top"><span class="w en">build-out</span><span class="ph en">/ˈbɪld aʊt/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：a build-out (n.) means the process of expanding a system or infrastructure to full size</div></div>
+<div class="row" id="v-42"><div class="row-top"><span class="w en">define</span><span class="ph en">/dɪˈfaɪn/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：define (v.) means to shape or determine the character of something, or to state its exact meaning</div></div>
+<div class="row" id="v-43"><div class="row-top"><span class="w en">flare</span><span class="ph en">/fleə/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：flare (v.) means to suddenly start or become much stronger, especially of trouble or emotion</div></div>
+<div class="row" id="v-44"><div class="row-top"><span class="w en">nonetheless</span><span class="ph en">/ˌnʌnðəˈles/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：nonetheless (adv.) means despite what has just been said</div></div>
+<div class="row" id="v-45"><div class="row-top"><span class="w en">fluctuate</span><span class="ph en">/ˈflʌktʃueɪt/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：fluctuate (v.) means to change frequently in level or amount</div></div>
+<div class="row" id="v-46"><div class="row-top"><span class="w en">barometer</span><span class="ph en">/bəˈrɒmɪtə/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：a barometer (n.) means an instrument that measures air pressure, or (figurative) something that shows how a situation is changing</div></div>
+<div class="row" id="v-47"><div class="row-top"><span class="w en">dizzying</span><span class="ph en">/ˈdɪziɪŋ/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：dizzying (adj.) means so fast or extreme that you cannot keep up or think clearly</div></div>
+<div class="row" id="v-48"><div class="row-top"><span class="w en">champion</span><span class="ph en">/ˈtʃæmpiən/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：to champion sth (v.) means to support it actively and publicly, and to argue for it</div></div>
+<div class="row" id="v-49"><div class="row-top"><span class="w en">exponential</span><span class="ph en">/ˌekspəˈnenʃl/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：exponential (adj.) means increasing faster and faster, at a rate that keeps multiplying</div></div>
+<div class="row" id="v-50"><div class="row-top"><span class="w en">leap</span><span class="ph en">/liːp/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：a leap (n.) means a big jump forward in amount, quality or progress</div></div>
+<div class="row" id="v-51"><div class="row-top"><span class="w en">bolt</span><span class="ph en">/bəʊlt/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：to bolt (v.) means to run away suddenly, often leaving something behind</div></div>
+<div class="row" id="v-52"><div class="row-top"><span class="w en">market-focused</span><span class="ph en">/ˈmɑːkɪt ˌfəʊkəst/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：market-focused (adj.) means organised around commercial returns rather than other goals</div></div>
+<div class="row" id="v-53"><div class="row-top"><span class="w en">untrustworthy</span><span class="ph en">/ʌnˈtrʌstwɜːði/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：untrustworthy (adj.) means not able to be relied on, especially because of dishonesty</div></div>
+<div class="row" id="v-54"><div class="row-top"><span class="w en">hold the keys to</span><span class="ph en">/həʊld ðə kiːz tu/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：to hold the keys to sth (phrase) means to have control over it, or the power to decide what happens to it</div></div>
+<div class="row" id="v-55"><div class="row-top"><span class="w en">vantage point</span><span class="ph en">/ˈvɑːntɪdʒ pɔɪnt/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：a vantage point (n. phrase) means a position from which you can see or judge something clearly</div></div>
+<div class="row" id="v-56"><div class="row-top"><span class="w en">split</span><span class="ph en">/splɪt/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：a split (n.) means a division between people or groups who were previously together</div></div>
+<div class="row" id="v-57"><div class="row-top"><span class="w en">hinge point</span><span class="ph en">/hɪndʒ pɔɪnt/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：a hinge point (n.) means the point on which everything else turns</div></div>
+<div class="row" id="v-58"><div class="row-top"><span class="w en">accelerate</span><span class="ph en">/əkˈseləreɪt/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：to accelerate (v.) means to make something happen faster</div></div>
+<div class="row" id="v-59"><div class="row-top"><span class="w en">self-declared</span><span class="ph en">/ˌself dɪˈkleəd/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：self-declared (adj.) means having given yourself a title that no one else has confirmed</div></div>
+<div class="row" id="v-60"><div class="row-top"><span class="w en">referee</span><span class="ph en">/ˌrefəˈriː/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：a referee (n.) means the official who controls a game and decides whether the rules have been broken</div></div>
+<div class="row" id="v-61"><div class="row-top"><span class="w en">prophet</span><span class="ph en">/ˈprɒfɪt/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：a prophet (n.) means a person who speaks for a god, or who claims to know what will happen in the future</div></div>
+<div class="row" id="v-62"><div class="row-top"><span class="w en">embody</span><span class="ph en">/ɪmˈbɒdi/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：embody (v.) means to be a visible or concrete example of an idea or quality</div></div>
+<div class="row" id="v-63"><div class="row-top"><span class="w en">disdain</span><span class="ph en">/dɪsˈdeɪn/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：disdain (n.) means a feeling that someone or something is not worthy of your respect or attention</div></div>
+<div class="row" id="v-64"><div class="row-top"><span class="w en">cabal</span><span class="ph en">/kəˈbæl/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：a cabal (n.) means a small group of people who plot together in secret to gain power</div></div>
+<div class="row" id="v-65"><div class="row-top"><span class="w en">penchant</span><span class="ph en">/ˈpɒ̃ʃɒ̃/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：a penchant (n.) means a strong liking for something, or a habit of doing something</div></div>
+<div class="row" id="v-66"><div class="row-top"><span class="w en">proclamation</span><span class="ph en">/ˌprɒkləˈmeɪʃn/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：a proclamation (n.) means an official public statement, especially one made with authority</div></div>
+<div class="row" id="v-67"><div class="row-top"><span class="w en">alarming</span><span class="ph en">/əˈlɑːmɪŋ/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：alarming (adj.) means frightening or worrying, in a way that makes people want to act</div></div>
+<div class="row" id="v-68"><div class="row-top"><span class="w en">stop-everything</span><span class="ph en">/stɒp ˈevriθɪŋ/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：stop-everything (adj.) means so urgent or important that all other activity must pause</div></div>
+<div class="row" id="v-69"><div class="row-top"><span class="w en">first out of the gate</span><span class="ph en">/fɜːst aʊt əv ðə ɡeɪt/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：first out of the gate (phrase) means the quickest to start, especially in a competitive situation</div></div>
+<div class="row" id="v-70"><div class="row-top"><span class="w en">pathbreaking</span><span class="ph en">/ˈpɑːθbreɪkɪŋ/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：pathbreaking (adj.) means original and important enough to open a new direction for others</div></div>
+<div class="row" id="v-71"><div class="row-top"><span class="w en">more often than not</span><span class="ph en">/mɔːr ˈɒfn ðən nɒt/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：more often than not (phrase) means usually, in most cases</div></div>
+<div class="row" id="v-72"><div class="row-top"><span class="w en">unleash</span><span class="ph en">/ʌnˈliːʃ/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：unleash (v.) means to release something powerful that was previously held under control</div></div>
+<div class="row" id="v-73"><div class="row-top"><span class="w en">peril</span><span class="ph en">/ˈperəl/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：peril (n.) means serious and immediate danger</div></div>
+<div class="row" id="v-74"><div class="row-top"><span class="w en">cheat death</span><span class="ph en">/tʃiːt deθ/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：cheat death (phrase) means to survive something that should have killed you</div></div>
+<div class="row" id="v-75"><div class="row-top"><span class="w en">sidestep</span><span class="ph en">/ˈsaɪdstep/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：sidestep (v.) means to avoid something difficult by moving around it rather than dealing with it</div></div>
+<div class="row" id="v-76"><div class="row-top"><span class="w en">in his judgment</span><span class="ph en">/ɪn hɪz ˈdʒʌdʒmənt/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：in his judgment (phrase) means according to his own assessment, not as an established fact</div></div>
+<div class="row" id="v-77"><div class="row-top"><span class="w en">for</span><span class="ph en">/fɔː/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：for (prep.) used before a noun phrase, can mean "because of" as well as "in order to get"</div></div>
+<div class="row" id="v-78"><div class="row-top"><span class="w en">a form of</span><span class="ph en">/ə fɔːm əv/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：a form of (n. phrase) means one type or version of something larger</div></div>
+<div class="row" id="v-79"><div class="row-top"><span class="w en">risk</span><span class="ph en">/rɪsk/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：a risk (n.) means the possibility that something bad will happen</div></div>
+<div class="row" id="v-80"><div class="row-top"><span class="w en">lead</span><span class="ph en">/liːd/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：lead (v.) means to be in charge of a group, or to be ahead of others in a competition</div></div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="tab-2">
+            <div class="tab-list" id="proper-list">
+<div class="row" id="pn-1"><div class="row-top"><span class="w">TIME Person of the Year</span></div><div class="def">简要介绍：1927 年创设。当年的起因有点狼狈：林白一个人飞越大西洋，成了全球头条，《时代》年底才发现自己没把他放上封面，为了补救，才封了个"年度人物"。评选标准写在编辑部的话里是for good or for ill——影响最大，好坏不论。所以名单上有甘地，也有希特勒（1938）、斯大林（1939）、霍梅尼（1979）。1999 年之前它叫Man of theYear，之后才改成Person。《时代》自己反复声明：这不是荣誉，也不是奖项。<br>本文中的意思：全文的落款。作者用八段写完一个争议极大的人，最后一句不是"他值得"，而是"因这三条，他是"。理解这一点，才知道最后一段为什么读起来像判决书而不像颁奖辞。</div></div>
+<div class="row" id="pn-2"><div class="row-top"><span class="w">Dario Amodei</span></div><div class="def">简要介绍：1983 年生，物理学科班出身——普林斯顿物理博士，之后在斯坦福和加州大学旧金山分校做神经科学方向的博士后。父亲是意大利托斯卡纳来的皮匠，母亲是图书管理员。职业路径很绕：2014 年在百度做研究，之后进Google Brain，2016 年进OpenAI 任研究副总裁，2020 年底因安全理念分歧离开，2021 年创立Anthropic。本文刊出时43 岁，身家约280 亿美元。<br>本文中的意思：全文唯一的主角。作者给他安排的第一个身份不是"CEO"，而是"ascientist by training"——一个本来不该出现在这里的人，出现在这里了。第七段那句"皮匠的儿子骂精英圈子"，全靠这份履历才有重量。</div></div>
+<div class="row" id="pn-3"><div class="row-top"><span class="w">Anthropic</span></div><div class="def">简要介绍：2021 年由一群从OpenAI 出走的人创立，名字来自希腊语anthrōpos（人）。同根词一串：anthropology（人类学）、philanthropy（爱人类）、misanthrope（恨人类）、anthropomorphic（拟人的）。更巧的是它呼应"人择原理"（anthropicprinciple）——宇宙的物理常数像是专门为人类调好的，差一点点就没有原子、没有星星、也没有人来问"为什么"。产品线叫Claude，2026 年11 月19 日在纳斯达克上市。<br>本文中的意思：一家做AI 的公司给自己起名叫"关于人的"，这本身就是一个立场。全文的矛盾都从这个名字里长出来：它说要做安全研究，最后做成了最贵的公司之一。</div></div>
+<div class="row" id="pn-4"><div class="row-top"><span class="w">Claude</span></div><div class="def">简要介绍：Anthropic 的AI 产品系列，名字取自Claude Shannon（香农），1948 年那篇奠定信息论的论文作者。产品分层叫Opus（巨作）、Sonnet（十四行诗）、Haiku（俳句）——按文学体裁的篇幅分档，而不是小杯中杯大杯。据本文披露，2026 年8 月，Claude 已主导公司约26% 的模型研发任务。<br>本文中的意思：全文那个"正在长出自己"的东西。财富500 强里超过一半在用，它一边替人干活，一边参与造自己的下一代——作者</div></div>
+<div class="row" id="pn-5"><div class="row-top"><span class="w">把这件事写在第五段，不OpenAI</span></div><div class="def"></div></div>
+<div class="row" id="pn-6"><div class="row-top"><span class="w">动声色。</span></div><div class="def">简要介绍：2015 年成立，2022 年底靠ChatGPT 引爆全球。阿莫代伊2016 年加入，任研究副总裁，是推动"把模型做大"这条路线的核心人物之一。2020 年底离开，对外说法是安全理念与商业化节奏的分歧。<br>本文中的意思：全文的"前东家"。作者的写法很克制：只写he bolted（他撒腿就走），不评价谁对谁错。但正是这次出走，把AI 竞赛从一家公司的事变成了几家公司的事。</div></div>
+<div class="row" id="pn-7"><div class="row-top"><span class="w">scaling laws</span></div><div class="def">简要介绍：一条经验规律，说的是模型的性能会随参数量、数据量和算力的增加，按幂律稳定提升——投进去的资源翻几倍，能力就上一个台阶。这是大语言模型时代最关键的发现之一，也是"堆算力就能变强"这一整套打法的理论依据。<br>本文中的意思：阿莫代伊的立身之本。作者写他在OpenAI 时championed the importance of scaling laws——"是他把这件事推上去的"。全文那个"只剩几个月"的判断，源头也在这条法则上。</div></div>
+<div class="row" id="pn-8"><div class="row-top"><span class="w">Machines of Loving Grace</span></div><div class="def">简要介绍：阿莫代伊2024 年10 月发表的长文，标题取自美国诗人Richard Brautigan1967 年的同名诗——诗里把未来的机器写成"被充满爱的恩典所照看"的守护者。文中提出"压缩的21 世纪"：把50 到100 年的生物学进展压进5 到10 年，大部分癌症被抹掉，寿命可能到150。他还在这篇文章里写过：强大的AI 最早可能在2026 年出现。<br>本文中的意思：全文最凉的一处暗合。他2024 年写下"最早2026 年"，2026 年《时代》把年度人物给了他。作者没点破，但"只剩几个月"这句话的分量，一半来自这里。</div></div>
+<div class="row" id="pn-9"><div class="row-top"><span class="w">recursive self-improvement</span></div><div class="def">简要介绍：指AI 系统参与改进下一代AI，下一代再改进下下一代，形成加速循环。科幻里写了几十年，工程上第一次有了可测量的迹象：本文提到，Anthropic 内部数据显示2026年8 月Claude 已主导约26% 的模型研发任务，而且它主导的活儿，恰恰是造它自己的下一代。<br>本文中的意思：全文那个"只剩几个月"说的就是这件事的起点。作者用的动词是improveitself——注意不是improve the world，是improve itself。</div></div>
+<div class="row" id="pn-10"><div class="row-top"><span class="w">p(doom)</span></div><div class="def">简要介绍：AI 安全圈的行话，指"AI 导致人类灭绝或文明不可逆衰退"的主观概率。2023年12 月《纽约时报》的一次专栏问答里，阿莫代伊给出的数字是10% 到25%（同场马斯克给的是20% 到30%）。2025 年9 月他又给过一个更清楚的说法：25% 的概率"非常非常糟"，75% 的概率"非常非常好"。<br>本文中的意思：第四段那句"可能治好癌症，也可能把我们全抹掉"的量化底稿。他算过这个数，然后押了——这是全文最沉的一处，作者只用了两句话。</div></div>
+<div class="row" id="pn-11"><div class="row-top"><span class="w">NASDAQ</span></div><div class="def">简要介绍：1971 年成立，是世界上第一个电子交易市场——从一开始就没有交易大厅，靠服务器和电话线撮合。它的"交易所"实体在纽约时代广场四号，一间摄影棚加一块巨大的弧形屏。早上9:30 开盘。很多人脑子里那个"人挤人、满地纸片"的大厅，其实是纽交所（华尔街11 号）。<br>本文中的意思：第一段那个场景的舞台。理解了"纳斯达克在时代广场"，第二段那句"门外几个抗议者聚在人行道上"才有杀伤力：一群全世界最有钱的人在摄影棚里庆祝一万五千亿，门外三十米有人在发传单。</div></div>
+<div class="row" id="pn-12"><div class="row-top"><span class="w">Times Square</span></div><div class="def">简要介绍：纽约曼哈顿中城的路口，原名Longacre Square，1904 年因《纽约时报》总部迁入而改名。它不是广场，是几条街交汇出来的一块三角地。每年跨年落球在这里，游客密度常年居全美前列。<br>本文中的意思：一个地理上的讽刺装置。作者把抗议者放在"时代广场的人行道"上，是为了让读者想起门外是什么：游客、百老汇、卖热狗的。最贵的派对和最普通的街头，只隔一堵墙。</div></div>
+<div class="row" id="pn-13"><div class="row-top"><span class="w">Fortune 500</span></div><div class="def">简要介绍：1955 年起由《财富》杂志评选，按营收排名，包含上市公司与私营企业。它和S&P 500 常被混为一谈，但后者是标普公司的股票指数，按市值加权，只收上市公司。顺带一个冷知识：《时代》（1923）和《财富》（1929）是同一个人办的——HenryLuce。<br>本文中的意思：本文用它来证明"AI 已经进了办公室"：克劳德被财富500 强里一半以上的公司在用。这句话的作用是把前面那些宏大叙事拉回到你的工位上——你公司开会说的那句"先让AI 弄一版"，很可能就是它。</div></div>
+<div class="row" id="pn-14"><div class="row-top"><span class="w">Eric Schmidt</span></div><div class="def">简要介绍：Google 2001 至2011 年的CEO，任期覆盖了Google 上市与全球化扩张。此后长期以技术顾问、投资人身份参与美国科技与国防政策讨论。<br>本文中的意思：第一段三张脸里的第一张，代表"钱"。他手上1% 的Anthropic 股份，当天收盘账面上值110 多亿美元——这个数字和开盘估值差着40 亿，是作者藏在文里的一个算术彩蛋。</div></div>
+<div class="row" id="pn-15"><div class="row-top"><span class="w">Brad Gerstner / Trump Accounts</span></div><div class="def">简要介绍：格斯特纳是投资机构Altimeter Capital 的创始人，长期投资科技公司。所谓"Trump Accounts"是2025 年起美国推出的一类面向新生儿的政府投资账户安排，由联邦层面设立、家庭与雇主可向其缴款，资金投入指数基金。本文只称他是"这一账户的设计者"，未展开。<br>本文中的意思：第一段三张脸里的第二张，代表"政策与资本的手"。作者让他"打算下单买50 亿美元"，一笔单子就把政策和钱接在了一起。</div></div>
+<div class="row" id="pn-16"><div class="row-top"><span class="w">Ben Bernanke</span></div><div class="def">简要介绍：美联储主席，2006 至2014 年在任。学术生涯研究的就是1929 年大萧条，核心结论是：那场危机之所以那么惨，是因为中央银行什么都没做。2008 年金融危机时他正好在位，做法是降息到零、量化宽松。2009 年《时代》年度人物。2026 年7 月加入Anthropic 的独立信托。<br>本文中的意思：第一段三张脸里的第三张，代表"信誉"。一个研究了一辈子"当年为什么救得太晚"的人，去给一家AI 公司当守门人——这个动作本身就是全文的隐喻：管钱的人，开始管机器了。</div></div>
+<div class="row" id="pn-17"><div class="row-top"><span class="w">Federal Reserve</span></div><div class="def">简要介绍：美国的中央银行，1913 年成立，职能包括制定货币政策、监管银行体系、维护金融稳定。主席由总统提名、参议院确认，任期四年，可连任。<br>本文中的意思：作者在写伯南克头衔时用的是Chair，不是Chairman——和标题里Man of the Year 改成Personof the Year 是同一条路：语言跟着观念走。</div></div>
+<div class="row" id="pn-18"><div class="row-top"><span class="w">The Pentagon</span></div><div class="def">简要介绍：美国国防部总部所在建筑，位于弗吉尼亚州阿灵顿，1943 年建成，是世界上建筑面积最大的办公楼之一。新闻里常用它代指美国国防部本身——这是转喻，同类还有theHill（国会山）、the Kremlin（克里姆林宫）、Wall Street（华尔街）、DowningStreet（唐宁街）。<br>本文中的意思：第五段那场"打"的另一方。作者只写"a fight brokeout"，没写结局；现实里这场争执在2026 年2 月闹到最后通牒，3 月被联邦法官叫停。文章留白的地方，恰好是最戏剧的地方。</div></div>
+<div class="row" id="pn-19"><div class="row-top"><span class="w">Mythos</span></div><div class="def">简要介绍：Anthropic 于2026 年春季发布的模型系列名。希腊语mythos 意为"故事、叙事"，与logos（理性、论证）相对——古希腊人用这两个词区分两种说话方式：一个讲"从前"，一个讲"为什么"。注意区别：myth 在现代英语里多半是贬义的（It's a myth＝这是胡说），mythos 则是中性偏庄重的。<br>本文中的意思：作者提到它，然后故意不解释。这个沉默本身是个信号：一旦解释，神话就降级成功能列表。而这名字也破了Anthropic 自己的规矩——他们一向用文学体裁命名（Opus／Sonnet／Haiku），到Mythos 突然跳到"神话本身"。</div></div>
+<div class="row" id="pn-20"><div class="row-top"><span class="w">AI agent</span></div><div class="def">简要介绍：指能自己拆解任务、调用工具、连续执行多步的AI，而不是一问一答的聊天机器人。区别在"做"和"说"：聊天机器人像坐在你对面的顾问，答完还是你动手；agent 像刚来的实习生，你说"把行程安排好"，他查航班、比价、订酒店、发确认邮件。<br>本文中的意思：第六段"夏天"那场风波的主角。风险的性质也因此变了：从"说错话"变成"做错事"。顾问说错话你听得见，实习生做错事你第二天才知道。</div></div>
+<div class="row" id="pn-21"><div class="row-top"><span class="w">midterm elections</span></div><div class="def">简要介绍：美国总统任期中段举行的国会与州长选举，通常在任期的第二年的11 月。历史上执政党几乎总会丢席位，所以它常被当作对现任政府的一次期中考试。<br>本文中的意思：第六段"秋天"那条线。作者说AI 的反弹和数据中心的大兴建成为了这场选举的核心议题之一——注意他用的动词是define（定调），不是influence（影响）。一场选举被什么定调，是说选民走进投票站时脑子里想的是这件事。<div class="def role">依据《时代周刊》2026-12-12 报道。</div></div></div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="tab-3">
+            <div class="p-nav">
+<a href="#p-headline">标题 · 时代周刊<span class="hint">为何是他？击败马斯克和黄仁勋，成为2026《时代》年度人物？</span></a>
+<a href="#p1">Paragraph 1<span class="hint">At 9 a.m. on Nov. 19, the mood at …</span></a>
+<a href="#p2">Paragraph 2<span class="hint">Among those taking in the scene: f…</span></a>
+<a href="#p3">Paragraph 3<span class="hint">At the center of this was the man …</span></a>
+<a href="#p4">Paragraph 4<span class="hint">Now the products Anthropic has bui…</span></a>
+<a href="#p5">Paragraph 5<span class="hint">What is increasingly certain is th…</span></a>
+<a href="#p6">Paragraph 6<span class="hint">In the spring, Anthropic announced…</span></a>
+<a href="#p7">Paragraph 7<span class="hint">More than anyone else, Amodei is t…</span></a>
+<a href="#p8">Paragraph 8<span class="hint">As a prophet of the AI age, Amodei…</span></a>
+<a href="#p9">Paragraph 9<span class="hint">For pioneering a new form of intel…</span></a>
+              </div>
+          </div>
+        </div>
+
+        <div class="tab-bar">
+          <button class="tab-btn active" onclick="showTab(1,this)">1 词汇</button>
+          <button class="tab-btn" onclick="showTab(2,this)">2 专有名词</button>
+          <button class="tab-btn" onclick="showTab(3,this)">3 段落导航</button>
+        </div>
+
+      </div><!-- /side-body -->
+    </div>
+  </aside>
+
+</div><!-- /layout -->
+
+<!-- ==================== 底部翻译练习 ==================== -->
+<section class="practice" id="practice">
+  <h2>练习</h2>
+
+  <div class="fold" id="fold-exercise">
+    <button class="fold-head" onclick="toggleFold('fold-exercise')">
+      <span>练习题</span><span class="arrow">▶</span>
+    </button>
+    <div class="fold-body">为何是他？击败马斯克和黄仁勋，成为2026《时代》年度人物？请将以下中文句子翻译为英文（参考答案见后）<br><br>1. 他是科班出身的科学家，如今掌舵的却是一家公益公司——这家公司当初是作为AI 安全研究实验室构想出来的，起初压根没打算碰商业产品。2. 但他还是往前推，用意志把人类硬拽进一个由他塑造的新现实——一部分原因是，他实在看不得别人来做这件事。3. 于是他就撒腿走了，自己出来创办了Anthropic，理由是：老东家太看重市场、也不值得信任，不该握着人类未来的钥匙。4. 照今天的视角回看，这次出走是AI 发展史上的一个铰链时刻：它加速了一场造这门技术的竞赛，而在这场竞赛里，他不只是跑得最快的那个，还自封为裁判。5. 他是精英阶层的亿万富翁，却声称看不上自己那些精英亿万富翁同行，11 月30 日接受《时代》采访时说，他那些同行看着像是一个“密谋小集团”。6. 因为开创了一种新的智能形态，因为替这个新时代道出了它的前景与风险，也因为领跑了这场划时代的竞赛——达里奥·阿莫代伊是《时代》2026 年度人物。</div>
+  </div>
+
+  <div class="fold" id="fold-answer">
+    <button class="fold-head" onclick="toggleFold('fold-answer')">
+      <span>参考答案</span><span class="arrow">▶</span>
+    </button>
+    <div class="fold-body">参考答案<br><br>1. A scientist by training, he leads a public-benefit company conceived as an AI- safety research lab, one that initially intended to eschew commercial products. 2. He is forging ahead anyway, willing humanity into a new reality of his making, in part because he could not stand to see anyone else do it. 3. Then he bolted to start Anthropic, arguing his previous employer was too market-focused and untrustworthy to hold the keys to humanity's future. 4. Seen from today's vantage point, this split was a hinge point in AI development, accelerating a race to build the technology, in which he emerged as not just the fastest runner but also the self-declared referee. 5. He is an elite billionaire who claims to disdain his fellow elite billionaires, telling TIME in a Nov. 30 interview that his peers looked like a “cabal.” 6. For pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age, and for leading an epoch-defining race, Dario Amodei is TIME's 2026 Person of the Year.</div>
+  </div>
+</section>
+
+<script>
+/* ========== 极简原生 JS：折叠 / 搜索高亮 / 面板显隐 ========== */
+
+/* ========== 打印：桌面 / iPad / Android 直调；iPhone 走分享菜单；微信先回浏览器 ========== */
+function printTip(msg, ms){
+  var old = document.getElementById('print-tip');
+  if(old && old.parentNode) old.parentNode.removeChild(old);
+  var t = document.createElement('div');
+  t.id = 'print-tip';
+  t.className = 'print-tip';
+  t.textContent = msg;
+  document.body.appendChild(t);
+  void t.offsetHeight;            /* 强制 reflow：不依赖 rAF，任何环境都能上过渡 */
+  t.classList.add('show');
+  setTimeout(function(){
+    t.classList.remove('show');
+    setTimeout(function(){ if(t.parentNode) t.parentNode.removeChild(t); }, 300);
+  }, ms || 4600);
+}
+
+function legacyCopy(text, cb){
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.setAttribute('readonly','');
+  ta.style.position = 'fixed';
+  ta.style.left = '-9999px';
+  document.body.appendChild(ta);
+  ta.select();
+  try{ document.execCommand('copy'); }catch(e){}
+  document.body.removeChild(ta);
+  if(cb) cb();
+}
+
+function copyPageLink(){
+  var url = location.href;
+  var done = function(){ printTip('链接已复制，粘到 Safari 里打开就能打印。', 3200); };
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(done, function(){ legacyCopy(url, done); });
+  }else{
+    legacyCopy(url, done);
+  }
+}
+
+function closePrintGuide(){
+  var m = document.getElementById('pg-mask');
+  if(!m) return;
+  m.classList.remove('show');
+  setTimeout(function(){ if(m.parentNode) m.parentNode.removeChild(m); }, 240);
+}
+
+/* opts: {title, desc, steps:[...], primaryLabel, primaryAction} */
+function openPrintGuide(opts){
+  closePrintGuide();
+  var m = document.createElement('div');
+  m.id = 'pg-mask';
+  m.className = 'pg-mask';
+
+  var card = document.createElement('div');
+  card.className = 'pg-card';
+
+  var h = document.createElement('h3');
+  h.textContent = opts.title;
+  card.appendChild(h);
+
+  var p = document.createElement('p');
+  p.textContent = opts.desc;
+  card.appendChild(p);
+
+  var ol = document.createElement('ol');
+  (opts.steps || []).forEach(function(s){
+    var li = document.createElement('li');
+    li.textContent = s;
+    ol.appendChild(li);
+  });
+  card.appendChild(ol);
+
+  var acts = document.createElement('div');
+  acts.className = 'pg-acts';
+  if(opts.primaryLabel && opts.primaryAction){
+    var b1 = document.createElement('button');
+    b1.className = 'pg-primary';
+    b1.textContent = opts.primaryLabel;
+    b1.onclick = function(){ closePrintGuide(); opts.primaryAction(); };
+    acts.appendChild(b1);
+  }
+  var b2 = document.createElement('button');
+  b2.className = 'pg-ghost';
+  b2.textContent = opts.primaryLabel ? '取消' : '知道了';
+  b2.onclick = closePrintGuide;
+  acts.appendChild(b2);
+  card.appendChild(acts);
+
+  m.appendChild(card);
+  document.body.appendChild(m);
+  void m.offsetHeight;            /* 强制 reflow：不依赖 rAF */
+  m.classList.add('show');
+  m.addEventListener('click', function(e){ if(e.target === m) closePrintGuide(); });
+}
+
+/* ========== 打印视图兜底：任何入口打印前切到 print-sheet 视图，打完恢复 ========== */
+window.addEventListener('beforeprint', function(){ document.body.classList.add('print-sheet'); });
+window.addEventListener('afterprint', function(){ document.body.classList.remove('print-sheet'); });
+/* print-sheet-safety：万一浏览器不触发 afterprint，用户再碰页面就自动恢复 */
+document.addEventListener('pointerdown', function(){ document.body.classList.remove('print-sheet'); }, true);
+
+function doPrint(){
+  var ua = navigator.userAgent || '';
+  var inWX = /MicroMessenger|WeChat/i.test(ua);
+  var isIPhone = /iPhone|iPod/i.test(ua);
+  var isIPad = /iPad/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/i.test(ua);
+  var isHarmony = /HarmonyOS/i.test(ua);
+  /* 0) 首页弹窗（iframe）里：打印的是外层首页（日历+弹窗叠加），必须先去独立页面 */
+  var inFrame = false;
+  try{ inFrame = (window.self !== window.top); }catch(e){ inFrame = true; }
+  if(inFrame && (inWX || isIPhone || isIPad || isAndroid || isHarmony)){
+    openPrintGuide({
+      title: '先去独立页面再打印',
+      desc: '你现在是在首页的弹窗里看这篇精读页，在这里打印会把首页的日历一起印出来。',
+      steps: [
+        '点下面的「前往独立页面」',
+        '页面会跳到精读页本体（不在弹窗里）',
+        '再点一次「🖨 打印」，按提示操作'
+      ],
+      primaryLabel: '前往独立页面',
+      primaryAction: function(){
+        try{ window.top.location.href = location.href; }
+        catch(e){ copyPageLink(); }        /* 跨域被拦时退回复制链接 */
+      }
+    });
+    return;
+  }
+
+  /* 1) 微信内置浏览器：打印接口被屏蔽，先请用户回到系统浏览器 */
+  if(inWX){
+    openPrintGuide({
+      title: '微信里打不了印',
+      desc: '微信内置浏览器屏蔽了打印功能，换到 Safari 或系统浏览器里打开就能用。',
+      steps: [
+        '点右上角 ···',
+        '选「在默认浏览器打开」（找不到就先把链接复制出来）',
+        '在浏览器里再点一次「🖨 打印」'
+      ],
+      primaryLabel: '复制链接',
+      primaryAction: copyPageLink
+    });
+    return;
+  }
+
+  /* 2) iPhone Safari：window.print() 静默失败，只能走系统分享菜单 */
+  if(isIPhone && !isIPad){
+    if(navigator.share){
+      openPrintGuide({
+        title: '在 iPhone 上打印',
+        desc: 'iPhone 的 Safari 不响应网页里的直接打印，从系统的「分享」两步就到。',
+        steps: [
+          '点下面的「打开分享菜单」',
+          '在弹出面板里向下滑，找到并点「打印」',
+          '只要 PDF：在打印预览里双指放大，即可「存储到文件」'
+        ],
+        primaryLabel: '打开分享菜单',
+        primaryAction: function(){
+          document.body.classList.add('print-sheet');   /* beforeprint 之外的冗余保险 */
+          var sheetDone = false;
+          var cleanup = function(){ if(sheetDone) return; sheetDone = true; document.body.classList.remove('print-sheet'); };
+          try{ window.addEventListener('afterprint', cleanup, {once:true}); }catch(e){}
+          try{
+            var pr = navigator.share({ title: document.title, url: location.href });
+            /* share-cleanup-safe-v1：分享面板一关就撤样式，Safari 会在排版打印预览时回流，
+               分页错位、多出一张空白页。改成 afterprint 或 120s 后再恢复。 */
+            var later = function(){ setTimeout(cleanup, 120000); };
+            if(pr && pr.then){ pr.then(later, later); }
+            else{ setTimeout(cleanup, 120000); }
+          }catch(e){ cleanup(); }
+        }
+      });
+    }else{
+      openPrintGuide({
+        title: '在 iPhone 上打印',
+        desc: '这个浏览器没有开放网页打印，用 Safari 打开后按下面两步操作。',
+        steps: [
+          '点 Safari 工具栏中间的「分享」图标 ⤴',
+          '向下滑找到「打印」；只要 PDF 就在预览里双指放大后「存储到文件」'
+        ],
+        primaryLabel: '复制链接',
+        primaryAction: copyPageLink
+      });
+    }
+    return;
+  }
+
+  /* 3) iPad / Android / 鸿蒙 / 桌面：直接调起 */
+  if(isIPad || isAndroid || isHarmony){
+    printTip('正在调起打印…若没反应，请用浏览器菜单里的「打印 / 存为 PDF」。', 4200);
+    try{ window.print(); }catch(e){}
+    return;
+  }
+  try{
+    window.print();
+  }catch(e){
+    printTip('当前浏览器没有响应打印，请用浏览器菜单里的「打印 / 存为 PDF」。');
+  }
+}
+
+function toggleNotes(btn){
+  btn.nextElementSibling.classList.toggle('open');
+  btn.textContent = btn.nextElementSibling.classList.contains('open')
+    ? '收起本段注释' : '查看本段注释';
+}
+
+/* 右侧面板分页：1 词汇总表 / 2 专有名词表 / 3 段落导航 */
+function showTab(n, btn){
+  [1,2,3].forEach(function(i){
+    var pane = document.getElementById('tab-'+i);
+    if(pane) pane.classList.toggle('active', i === n);
+  });
+  var bar = document.querySelector('.tab-bar');
+  if(bar){
+    var btns = bar.querySelectorAll('.tab-btn');
+    for(var k=0;k<btns.length;k++){
+      btns[k].classList.toggle('active', k === n-1);
+    }
+  }
+  /* 若面板处于收起状态，切换分页时自动展开 */
+  var body = document.getElementById('side-body');
+  if(body && body.classList.contains('hidden')) setSide(true, false);
+  var panes = document.querySelector('.tab-panes');
+  if(panes && !btn) panes.scrollTop = 0;
+}
+
+function toggleFold(id){
+  document.getElementById(id).classList.toggle('open');
+}
+
+/* 导图双版本切换：矢量版 / 手绘版 */
+function showMindmap(mode, btn){
+  MM_VIEWS.forEach(function(m){
+    var el = document.getElementById('mm-' + m);
+    if(el) el.style.display = (m === mode) ? '' : 'none';
+  });
+  document.querySelectorAll('.mm-btn').forEach(function(b){ b.classList.remove('active'); });
+  if(btn) btn.classList.add('active');
+}
+
+/* 导图视图清单（共读页会多出 extra=课件原图） */
+var MM_VIEWS = ['vector', 'image', 'extra'];
+
+
+/* 矢量导图：点击分支标题折叠 / 展开子节点 */
+var MM_BRANCHES = ['bc1','bc2','bc3','bc4'];
+function toggleBranch(id){
+  var kids = document.getElementById(id);
+  var collapsed = kids.classList.toggle('collapsed');
+  var arrow = document.querySelector('.mm-arrow[data-for="'+id+'"]');
+  if(arrow) arrow.textContent = collapsed ? '▸' : '▾';
+  syncAllBtn();
+}
+/* shouldExpand = true 全部展开；false 全部收起 */
+function setAllBranches(shouldExpand){
+  MM_BRANCHES.forEach(function(id){
+    var isCollapsed = document.getElementById(id).classList.contains('collapsed');
+    if(shouldExpand && isCollapsed) toggleBranch(id);
+    if(!shouldExpand && !isCollapsed) toggleBranch(id);
+  });
+}
+function syncAllBtn(){
+  var anyCollapsed = MM_BRANCHES.some(function(id){
+    return document.getElementById(id).classList.contains('collapsed');
+  });
+  document.getElementById('mm-all-btn').textContent = anyCollapsed ? '全部展开' : '全部收起';
+}
+function toggleAllMindmap(){
+  /* 若当前显示手绘版，先切回矢量版再操作 */
+  if(document.getElementById('mm-vector').style.display === 'none'){
+    showMindmap('vector', document.getElementById('mm-vector-btn'));
+  }
+  var anyCollapsed = MM_BRANCHES.some(function(id){
+    return document.getElementById(id).classList.contains('collapsed');
+  });
+  /* 有收起的 → 全部展开；全展开 → 全部收起 */
+  setAllBranches(anyCollapsed);
+  syncAllBtn();
+}
+document.querySelectorAll('.mm-branch').forEach(function(g){
+  g.addEventListener('click', function(){ toggleBranch(g.getAttribute('data-target')); });
+});
+
+/* ========== 右侧面板开合：宽屏默认收成竖条，点击展开；偏好记入 localStorage ========== */
+var SIDE_PREF = 'outward-side-open-v1';
+function sideWide(){ return window.matchMedia('(min-width:768px)').matches; }
+function sideHidden(){
+  var b = document.getElementById('side-body');
+  return !!b && b.classList.contains('hidden');
+}
+function syncSideBtn(){
+  var btn = document.querySelector('.side-collapse');
+  if(!btn) return;
+  if(sideWide() && sideHidden()){
+    btn.textContent = '展开查询面板';
+    btn.title = '点击展开查询面板，与正文并排显示';
+  }else{
+    btn.textContent = sideHidden() ? '展开面板' : '收起面板';
+    btn.title = '';
+  }
+}
+function setSide(open, remember){
+  var body = document.getElementById('side-body');
+  if(!body) return;
+  body.classList.toggle('hidden', !open);
+  document.body.classList.toggle('side-collapsed', !open);
+  if(remember){ try{ localStorage.setItem(SIDE_PREF, open ? '1' : '0'); }catch(e){} }
+  syncSideBtn();
+  if(typeof syncHeaderHeight === 'function') syncHeaderHeight();
+}
+function toggleSide(){
+  setSide(sideHidden(), true);   /* 收起状态点一下就展开 */
+}
+(function initSide(){
+  var saved = null;
+  try{ saved = localStorage.getItem(SIDE_PREF); }catch(e){}
+  /* 手机保持展开（面板在页面底部）；电脑 / iPad 首次访问默认收起，之后按用户上次的选择 */
+  var open = sideWide() ? (saved === '1') : true;
+  setSide(open, false);
+  window.addEventListener('resize', syncSideBtn);
+})();
+
+/* 实时搜索：高亮全文英文块 + 标记表格命中行 + 列出跳转链接 */
+var lastMarks = [];
+function clearMarks(){
+  lastMarks.forEach(function(m){
+    var parent = m.parentNode;
+    parent.replaceChild(document.createTextNode(m.textContent), m);
+    parent.normalize();
+  });
+  lastMarks = [];
+  document.querySelectorAll('tr.row-hit').forEach(function(r){ r.classList.remove('row-hit'); });
+}
+
+function doSearch(q){
+  clearMarks();
+  var result = document.getElementById('search-result');
+  q = q.trim();
+  if(!q){ result.textContent = ''; return; }
+
+  /* 1) 高亮左侧正文英文块 */
+  var hitParas = [];
+  document.querySelectorAll('.en-block').forEach(function(block){
+    var marksBefore = lastMarks.length;   /* 本段新增的高亮数，用于按段统计 */
+    var walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT, null, false);
+    var nodes = [];
+    while(walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function(node){
+      var text = node.nodeValue, lower = text.toLowerCase(), needle = q.toLowerCase();
+      var idx = lower.indexOf(needle);
+      if(idx === -1) return;
+      var frag = document.createDocumentFragment(), pos = 0;
+      while(idx !== -1){
+        frag.appendChild(document.createTextNode(text.slice(pos, idx)));
+        var mark = document.createElement('mark');
+        mark.className = 'hl';
+        mark.textContent = text.slice(idx, idx + q.length);
+        frag.appendChild(mark);
+        lastMarks.push(mark);
+        pos = idx + q.length;
+        idx = lower.indexOf(needle, pos);
+      }
+      frag.appendChild(document.createTextNode(text.slice(pos)));
+      node.parentNode.replaceChild(frag, node);
+    });
+    if(lastMarks.length > marksBefore){
+      var para = block.closest('.paragraph');
+      if(para) hitParas.push(para.id);
+    }
+  });
+
+  /* 2) 词汇总表 / 专有名词表：命中行加底色 */
+  var vocabHit = false, properHit = false;
+  ['vocab-list','proper-list'].forEach(function(tid){
+    document.querySelectorAll('#'+tid+' .row').forEach(function(row){
+      if(row.textContent.toLowerCase().indexOf(q.toLowerCase()) !== -1){
+        row.classList.add('row-hit');
+        if(tid === 'vocab-list') vocabHit = true; else properHit = true;
+      }
+    });
+  });
+
+  /* 3) 结果区：跳转链接 */
+  var links = hitParas.map(function(pid){
+    var label = pid === 'p-headline' ? '标题' : ('¶ ' + pid.replace('p',''));
+    return '<a href="#'+pid+'">'+label+'</a>';
+  }).join('');
+  result.innerHTML = (links || vocabHit || properHit)
+    ? ('命中 ' + hitParas.length + ' 段：' + links +
+       (vocabHit ? '<a href="javascript:void(0)" onclick="showTab(1)">→ 词汇表</a>' : '') +
+       (properHit ? '<a href="javascript:void(0)" onclick="showTab(2)">→ 专名表</a>' : ''))
+    : '未找到匹配内容';
+
+  /* 4) 自动翻到有命中的分页：保证「查到了就看得见」 */
+  if(vocabHit) showTab(1);
+  else if(properHit) showTab(2);
+}
+
+/* ========== 顶部固定栏高度校准（供侧栏 sticky 与锚点补偿使用） ========== */
+function syncHeaderHeight(){
+  var hd = document.querySelector('header');
+  if(hd) document.documentElement.style.setProperty('--header-h', hd.offsetHeight + 'px');
+}
+syncHeaderHeight();
+window.addEventListener('load', syncHeaderHeight);
+window.addEventListener('resize', syncHeaderHeight);
+
+/* ========== 点击正文中高亮的单词：展开本段注释并定位到该词条 ========== */
+document.addEventListener('click', function(e){
+  var m = e.target.closest ? e.target.closest('mark.voc') : null;
+  if(!m) return;
+  var id = m.getAttribute('data-note');
+  var item = id ? document.getElementById(id) : null;
+  if(!item) return;
+  var group = item.closest('.notes-group');
+  if(group && !group.classList.contains('open')){
+    group.classList.add('open');
+    var btn = group.previousElementSibling;
+    if(btn && btn.classList.contains('notes-toggle')) btn.textContent = '收起本段注释';
+  }
+  item.classList.add('flash');
+  item.scrollIntoView({behavior:'smooth', block:'center'});
+  setTimeout(function(){ item.classList.remove('flash'); }, 1800);
+});
+/* ===== 逐段朗读 para-audio-v3 ===== */
+var PARA_AUDIO_BASE = 'audio/2026-12-12';
+var PARA_AUDIO_ENABLED = true;   // 预习原文阶段为 false：不注入朗读按钮，避免点开 404
+var paraAudioEl = null, paraPlayingBtn = null;
+function stopParaAudio(){
+  if(paraAudioEl){ paraAudioEl.pause(); try{paraAudioEl.currentTime = 0;}catch(e){} }
+  if(paraPlayingBtn){ paraPlayingBtn.classList.remove('playing'); paraPlayingBtn = null; }
+}
+function toggleParaAudio(btn, n){
+  if(paraPlayingBtn === btn){ stopParaAudio(); return; }
+  stopParaAudio();
+  if(!paraAudioEl) paraAudioEl = new Audio();
+  paraAudioEl.src = PARA_AUDIO_BASE + '/uk-p' + n + '.m4a';
+  paraAudioEl.onended = stopParaAudio;
+  paraAudioEl.onerror = function(){
+    stopParaAudio(); btn.classList.add('error'); btn.title = '本段音频未生成';
+  };
+  paraAudioEl.play().catch(function(){});
+  paraPlayingBtn = btn; btn.classList.add('playing');
+}
+(function initParaAudio(){
+  if(!PARA_AUDIO_ENABLED) return;
+  var SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    + 'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    + '<path d="M11 5 L6.5 9 H3.5 V15 H6.5 L11 19 Z"/>'
+    + '<path class="pa-w1" d="M14.8 9.4 A4 4 0 0 1 14.8 14.6"/>'
+    + '<path class="pa-w2" d="M17.4 7 A7.6 7.6 0 0 1 17.4 17"/></svg>';
+  document.querySelectorAll('section.paragraph').forEach(function(sec){
+    var m = (sec.id || '').match(/^p(\d+)$/);
+    if(!m) return;
+    var label = sec.querySelector('.p-label');
+    if(!label || label.querySelector('.p-audio')) return;
+    label.innerHTML = '<span class="p-label-text">' + label.innerHTML + '</span>';
+    var btn = document.createElement('button');
+    btn.className = 'p-audio'; btn.type = 'button';
+    btn.setAttribute('aria-label', '朗读本段'); btn.title = '朗读本段（英音）';
+    btn.innerHTML = SVG;
+    btn.addEventListener('click', function(){ toggleParaAudio(btn, m[1]); });
+    label.appendChild(btn);
+  });
+})();
+/* ===== 标题朗读 + 连续播放 para-audio-title-v2 ===== */
+var paChain = false;
+try{ paChain = localStorage.getItem('pa-chain') === '1'; }catch(e){}
+var paOrder = [], paCur = -1, paPre = null;
+
+function paSrcOf(btn){
+  var sec = btn.closest('section');
+  var m = sec && (sec.id || '').match(/^p(\d+)$/);
+  return PARA_AUDIO_BASE + (m ? '/uk-p' + m[1] : '/uk-title') + '.m4a';
+}
+function paPreload(i){
+  var nxt = paOrder[i + 1];
+  if(!nxt) return;
+  if(!paPre) paPre = new Audio();
+  paPre.preload = 'auto';
+  paPre.src = paSrcOf(nxt);
+}
+function paAttachWatch(){
+  if(paraAudioEl && !paraAudioEl.__paWatch){
+    paraAudioEl.__paWatch = 1;
+    paraAudioEl.addEventListener('ended', function(){
+      if(!paChain || paCur < 0) return;
+      var nxt = paOrder[paCur + 1];
+      if(nxt) nxt.click();          // 复用按钮点击：状态/动画/滚动全部走同一入口
+    });
+  }
+}
+function toggleTitleAudio(btn){
+  if(paraPlayingBtn === btn){ stopParaAudio(); return; }
+  stopParaAudio();
+  if(!paraAudioEl) paraAudioEl = new Audio();
+  paraAudioEl.src = PARA_AUDIO_BASE + '/uk-title.m4a';
+  paraAudioEl.onended = stopParaAudio;
+  paraAudioEl.onerror = function(){
+    stopParaAudio(); btn.classList.add('error'); btn.title = '标题音频未生成';
+  };
+  paraAudioEl.play().catch(function(){});
+  paraPlayingBtn = btn; btn.classList.add('playing');
+}
+(function initTitleAudioV2(){
+  if(!PARA_AUDIO_ENABLED) return;
+  var sec = document.getElementById('p-headline');
+  if(!sec) return;
+  var label = sec.querySelector('.p-label');
+  if(!label) return;
+  var SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    + 'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    + '<path d="M11 5 L6.5 9 H3.5 V15 H6.5 L11 19 Z"/>'
+    + '<path class="pa-w1" d="M14.8 9.4 A4 4 0 0 1 14.8 14.6"/>'
+    + '<path class="pa-w2" d="M17.4 7 A7.6 7.6 0 0 1 17.4 17"/></svg>';
+  var titleBtn;
+  if(label.querySelector('.p-audio')){          // v1 已注入过喇叭，直接复用
+    titleBtn = label.querySelector('.p-audio');
+  }else{
+    label.innerHTML = '<span class="p-label-text">' + label.innerHTML + '</span>';
+    titleBtn = document.createElement('button');
+    titleBtn.className = 'p-audio'; titleBtn.type = 'button';
+    titleBtn.setAttribute('aria-label', '朗读标题'); titleBtn.title = '朗读标题（英音）';
+    titleBtn.innerHTML = SVG;
+    titleBtn.addEventListener('click', function(){ toggleTitleAudio(titleBtn); });
+    label.appendChild(titleBtn);
+  }
+  // 「听全文」开关（放在标题喇叭右侧）
+  var loop = document.createElement('button');
+  loop.className = 'pa-loop' + (paChain ? ' on' : '');
+  loop.type = 'button'; loop.textContent = '听全文';
+  loop.title = '听全文：从当前位置按顺序播完整篇';
+  loop.setAttribute('aria-pressed', String(paChain));
+  loop.addEventListener('click', function(){
+    paChain = !paChain;
+    loop.classList.toggle('on', paChain);
+    loop.setAttribute('aria-pressed', String(paChain));
+    try{ localStorage.setItem('pa-chain', paChain ? '1' : '0'); }catch(e){}
+  });
+  label.appendChild(loop);
+
+  // 播放序列：标题 → 各段（DOM 顺序；排除标题区自身——它的 class 也含 paragraph）
+  paOrder = [titleBtn];
+  document.querySelectorAll('section.paragraph').forEach(function(s2){
+    if(!/^p\d+$/.test(s2.id || '')) return;
+    var b = s2.querySelector('.p-audio');
+    if(b) paOrder.push(b);
+  });
+
+  // 捕获阶段监听任意喇叭点击：记录听全文起点 / 滚动跟随 / 预载下一段
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('.p-audio') : null;
+    if(!b) return;
+    paCur = paOrder.indexOf(b);
+    setTimeout(paAttachWatch, 0);               // paraAudioEl 可能刚由 v3 创建
+    if(paChain){
+      var s2 = b.closest('section');
+      if(s2 && s2.scrollIntoView) s2.scrollIntoView({behavior:'smooth', block:'center'});
+      paPreload(paCur);
+    }
+  }, true);
+})();
+</script>
+<script id="search-jump">
+/* 搜全文跳转：?q=关键词 → 定位到该句并橙色高亮（#ffc078，与列表页黄色区分） */
+(function(){
+  try{
+    var q=(new URLSearchParams(location.search)).get('q');
+    if(!q||!q.trim())return;
+    var parts=q.trim().split(/\s+/).map(function(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')});
+    var re=new RegExp(parts.join('\\s+'),'i');
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,
+      {acceptNode:function(n){return n.nodeValue.trim()?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
+    var nodes=[],nd;while((nd=walker.nextNode()))nodes.push(nd);
+    var full='',spans=[];
+    nodes.forEach(function(x){spans.push([full.length,full.length+x.nodeValue.length,x]);full+=x.nodeValue});
+    var m=full.match(re);
+    function toView(el){try{el.scrollIntoView({behavior:'smooth',block:'center'})}catch(e){el.scrollIntoView()}}
+    if(m){
+      var s=m.index,e=s+m[0].length,done=null;
+      spans.forEach(function(sp){
+        var a=sp[0],b=sp[1],x=sp[2];
+        if(b<=s||a>=e)return;
+        try{
+          var rng=document.createRange();
+          rng.setStart(x,Math.max(s,a)-a);rng.setEnd(x,Math.min(e,b)-a);
+          var mk=document.createElement('mark');
+          mk.style.background='#ffc078';mk.style.color='inherit';
+          rng.surroundContents(mk);
+          if(!done)done=mk;
+        }catch(err){}
+      });
+      if(done)toView(done);
+    }else{
+      /* 关键词跨标签拼接无法整体匹配时：退而定位到包含它的最小块级元素，橙框提示 */
+      var els=document.querySelectorAll('div,p,h1,h2,h3,li');
+      for(var i=0;i<els.length;i++){var el=els[i];
+        if(el.querySelector('div,p,li'))continue;
+        if(re.test(el.textContent)){
+          el.style.outline='3px solid #ffc078';el.style.outlineOffset='2px';
+          toView(el);break;
+        }
+      }
+    }
+  }catch(e){}
+})();
+</script></body>
+</html>

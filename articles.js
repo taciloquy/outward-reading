@@ -1,6 +1,13 @@
 // ===== 文章数据库（独立静态资源；正文全文见 search-index.js） =====
     const ARTICLES = [
       {
+        title: "Why Dario Amodei Is TIME’s 2026 Person of the Year",
+        publishDate: "2026-12-12",
+        fileKey: "2026-12-12_001",
+        readingPath: "/outward-reading/articles/2026/12/2026-12-12_001.reading.html",
+        source: "时代周刊"
+      },
+      {
         title: "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges",
         publishDate: "2026-12-11",
         fileKey: "2026-12-11_001",
