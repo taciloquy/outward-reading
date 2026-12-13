@@ -1,73 +1,970 @@
 {
  "date": "2026-12-13",
- "title_tag": "Netanyahu's long rule has reshaped Israel and the region. Is this the end? —— 美国《AP美联社》外刊讲解第1257天",
+ "title_tag": "Netanyahu's long rule has reshaped Israel and the region. Is this the end? —— 美国《美联社》外刊讲解第1257天",
  "h1": "Netanyahu's long rule has reshaped Israel and the region. Is this the end?",
- "source_label": "AP美联社",
- "category": "美国《AP美联社》外刊讲解 第1257天",
+ "source_label": "美联社",
+ "category": "美国《美联社》外刊讲解 第1257天",
  "read_minutes": 12,
- "nav_hint": "执政19年，77岁的内塔尼亚胡终于下台：一个时代结束了吗？",
- "audio": false,
+ "nav_hint": "执政近17年，内塔尼亚胡终于下台：以色列真的变天了吗？",
  "headline": {
-  "en_html": "",
-  "zh": "",
-  "notes": []
+  "en_html": "<span>Netanyahu's long <mark class=\"voc\">rule</mark> has <mark class=\"voc\">reshaped</mark> Israel and the region. Is this the end?</span><span class=\"headline-sub\">1. Benjamin Netanyahu’s nearly unmatched mastery of Israeli politics has come to an end — at least for now. After 17 nearly unbroken years in power, he is leaving office with Israel embroiled in multiple wars, internally divided and estranged from many of its allies, its rule over millions of Palestinians as firmly entrenched as ever. His main rival, former military chief Gadi Eisenkot, became prime minister on Thursday after cobbling together a governing coalition from across the political spectrum, promising change while largely endorsing Netanyahu’s approach to the Palestinians and the wider region.</span>",
+  "zh": "执政近17年，内塔尼亚胡终于下台：以色列真的变天了吗？英文释义：better or greater than anyone or anything else中文释义：无与伦比的；无人能及的；无可匹敌的文中意：内塔尼亚胡对以色列政坛的掌控能力几乎无人能及例句一：Her ability to turn complicated ideas into simple stories is unmatched. 她将复杂的思想转化为简单故事的能力无人能及。例句二：The restaurant offers an unmatched combination of quality and affordability. 这家餐厅在品质与价格之间实现了无与伦比的平衡。英文释义：to stop holding an official or political position中文释义：卸任；离职；离开公职文中意：内塔尼亚胡卸下以色列总理一职例句一：The president promised to complete the reforms before leaving office. 总统承诺在卸任之前完成这些改革。例句二：Many political leaders continue to influence public opinion long after they leaveoffice. 许多政治领导人在卸任很久之后仍然能够影响公众舆论。",
+  "notes": [
+   {
+    "w": "rule",
+    "ipa": "/ruːl/",
+    "pos": "n.",
+    "en": "the exercise of power or control over a country or its people",
+    "zh": "统治；治理；执政",
+    "ctx": "内塔尼亚胡对以色列的长期执政",
+    "ex1": "The country underwent dramatic changes during his twenty years of rule. 在他执政的二十年间，这个国家发生了巨大的变化。",
+    "ex2": "The island remained under British rule for more than a century. 这座岛屿曾处于英国统治之下长达一个多世纪。"
+   },
+   {
+    "w": "reshape",
+    "ipa": "/ˌriːˈʃeɪp/",
+    "pos": "v.",
+    "en": "to change the structure, character or nature of something significantly",
+    "zh": "重塑；重新塑造；彻底改变",
+    "ctx": "深刻改变以色列及整个中东地区的政治与社会格局",
+    "ex1": "Artificial intelligence is reshaping the way we work and learn. 人工智能正在重塑我们的工作和学习方式。",
+    "ex2": "Living abroad completely reshaped my understanding of success and happiness. 海外生活彻底改变了我对成功和幸福的理解。"
+   }
+  ]
  },
  "paragraphs": [
   {
-   "en_html": "Benjamin Netanyahu’s nearly unmatched mastery of Israeli politics has come to an end — at least for now. After 17 nearly unbroken years in power, he is leaving office with Israel embroiled in multiple wars, internally divided and estranged from many of its allies, its rule over millions of Palestinians as firmly entrenched as ever. His main rival, former military chief Gadi Eisenkot, became prime minister on Thursday after cobbling together a governing coalition from across the political spectrum, promising change while largely endorsing Netanyahu’s approach to the Palestinians and the wider region.",
-   "zh": "",
-   "notes": []
+   "en_html": "Benjamin Netanyahu’s nearly <mark class=\"voc\">unmatched</mark> mastery of <mark class=\"voc\">Is</mark>raeli politics has come to an end — at least for now. After 17 nearly unbroken years in power, he <mark class=\"voc\">is</mark> <mark class=\"voc\">leaving office</mark> with Israel embroiled in multiple wars, internally divided and estranged from many of its allies, its rule over millions of Palestinians as firmly <mark class=\"voc\">entrenched</mark> <mark class=\"voc\">as ever</mark>. His main rival, former military chief Gadi Eisenkot, became prime minister on Thursday after <mark class=\"voc\">cobbling together</mark> a <mark class=\"voc\">governing coalition</mark> from across the <mark class=\"voc\">political spectrum</mark>, promising change while largely <mark class=\"voc\">endorsing</mark> Netanyahu’s approach to the Palestinians and the wider region.",
+   "zh": "本雅明·内塔尼亚胡对以色列政坛近乎无人能及的掌控已经画上了句号——至少目前如此。在近乎连续执政17年之后，他即将卸任，而此时的以色列深陷多场战争，国内分裂，与许多盟友的关系日渐疏远，对数百万巴勒斯坦人的统治却依然如以往一样根深蒂固。他的主要竞争对手、前军方领导人加迪·艾森科特，在将不同政治立场的力量拼凑成一个执政联盟之后，于周四出任总理。他承诺带来改变，但在很大程度上仍然认同内塔尼亚胡对待巴勒斯坦人及更广泛地区的政策方针。",
+   "notes": [
+    {
+     "w": "unmatched",
+     "ipa": "/ʌnˈmætʃt/",
+     "pos": "adj.",
+     "en": "better or greater than anyone or anything else",
+     "zh": "无与伦比的；无人能及的；无可匹敌的",
+     "ctx": "内塔尼亚胡对以色列政坛的掌控能力几乎无人能及",
+     "ex1": "Her ability to turn complicated ideas into simple stories is unmatched. 她将复杂的思想转化为简单故事的能力无人能及。",
+     "ex2": "The restaurant offers an unmatched combination of quality and affordability. 这家餐厅在品质与价格之间实现了无与伦比的平衡。"
+    },
+    {
+     "w": "be embroiled in",
+     "ipa": "/bi ɪmˈbrɔɪld ɪn/",
+     "pos": "phr.",
+     "en": "to be deeply involved in a difficult situation, conflict or argument",
+     "zh": "卷入；陷入；深陷",
+     "ctx": "以色列深陷多场战争之中",
+     "ex1": "The company became embroiled in a legal dispute with its former employees. 这家公司卷入了与前员工之间的法律纠纷。",
+     "ex2": "I don't want to get embroiled in other people's personal conflicts. 我不想卷入别人的私人矛盾。"
+    },
+    {
+     "w": "be estranged from",
+     "ipa": "/bi ɪˈstreɪndʒd frəm/",
+     "pos": "phr.",
+     "en": "to no longer have a close or friendly relationship with someone",
+     "zh": "与……疏远；与……关系破裂",
+     "ctx": "以色列与许多传统盟友的关系变得疏远",
+     "ex1": "He has been estranged from his father for nearly ten years. 他与父亲关系疏远已经将近十年了。",
+     "ex2": "As their values changed, she gradually became estranged from her old friends. 随着彼此价值观的改变，她逐渐与过去的朋友疏远了。"
+    },
+    {
+     "w": "leave office",
+     "ipa": "/liːv ˈɒfɪs/",
+     "pos": "phr.",
+     "en": "to stop holding an official or political position",
+     "zh": "卸任；离职；离开公职",
+     "ctx": "内塔尼亚胡卸下以色列总理一职",
+     "ex1": "The president promised to complete the reforms before leaving office. 总统承诺在卸任之前完成这些改革。",
+     "ex2": "Many political leaders continue to influence public opinion long after they leave office. 许多政治领导人在卸任很久之后仍然能够影响公众舆论。"
+    },
+    {
+     "w": "entrenched",
+     "ipa": "/ɪnˈtrentʃt/",
+     "pos": "adj.",
+     "en": "firmly established and therefore difficult to change or remove",
+     "zh": "根深蒂固的；牢固确立的；难以改变的",
+     "ctx": "以色列对数百万巴勒斯坦人的统治依然牢固，难以改变",
+     "ex1": "It takes time to change deeply entrenched habits. 改变根深蒂固的习惯需要时间。",
+     "ex2": "Education plays an important role in challenging entrenched social prejudices. 教育在挑战根深蒂固的社会偏见方面发挥着重要作用。"
+    },
+    {
+     "w": "as...as ever",
+     "ipa": "/əz ... əz ˈevə/",
+     "pos": "phr.",
+     "en": "to the same degree as at any previous time",
+     "zh": "一如既往地……；仍然和过去一样……",
+     "ctx": "以色列对巴勒斯坦人的统治仍然和以往一样牢固",
+     "ex1": "Despite all the setbacks, she remains as determined as ever. 尽管经历了种种挫折，她仍然和过去一样坚定。",
+     "ex2": "Even after twenty years of marriage, they are as affectionate as ever. 即使结婚二十年，他们依然像从前一样恩爱。"
+    },
+    {
+     "w": "cobble together",
+     "ipa": "/ˈkɒbəl təˈɡeðə/",
+     "pos": "phr.",
+     "en": "to put something together quickly or roughly using whatever is available",
+     "zh": "拼凑；临时组建；勉强凑成",
+     "ctx": "艾森科特将不同政治立场的力量联合起来，组建执政联盟",
+     "ex1": "We managed to cobble together a presentation just hours before the meeting. 我们设法在会议开始前几个小时临时拼凑出了一份演示文稿。",
+     "ex2": "She cobbled together a meal using whatever was left in the fridge. 她利用冰箱里剩下的食材凑合做了一顿饭。"
+    },
+    {
+     "w": "governing coalition",
+     "ipa": "/ˈɡʌvənɪŋ ˌkəʊəˈlɪʃən/",
+     "pos": "n.",
+     "en": "an alliance of political parties that work together to form and run a government",
+     "zh": "执政联盟；联合执政的政党联盟",
+     "ctx": "艾森科特联合不同政党所组建的新执政联盟",
+     "ex1": "Several smaller parties agreed to join the governing coalition. 几个较小的政党同意加入执政联盟。",
+     "ex2": "Disagreements over economic policy threatened the stability of the governing coalition. 经济政策上的分歧威胁到了执政联盟的稳定。"
+    },
+    {
+     "w": "political spectrum",
+     "ipa": "/pəˈlɪtɪkəl ˈspektrəm/",
+     "pos": "n.",
+     "en": "the range of different political beliefs and positions, typically from left to right",
+     "zh": "政治光谱；不同政治立场的范围",
+     "ctx": "以色列政坛从左翼到右翼的不同政治力量",
+     "ex1": "The proposal received support from across the political spectrum. 这项提议得到了不同政治立场人士的支持。",
+     "ex2": "People at opposite ends of the political spectrum can still agree on certain issues. 即使处于政治光谱两端的人，也仍然可以在某些问题上达成共识。"
+    },
+    {
+     "w": "endorse",
+     "ipa": "/ɪnˈdɔːs/",
+     "pos": "v.",
+     "en": "to publicly express support or approval for someone or something",
+     "zh": "支持；赞同；认可；公开背书",
+     "ctx": "艾森科特在很大程度上认同内塔尼亚胡的政策方针",
+     "ex1": "You can respect someone's opinion without endorsing it. 你可以尊重一个人的观点，而不必认同它。",
+     "ex2": "Several leading scientists have endorsed the proposed environmental policy. 几位顶尖科学家已经公开支持这项拟议中的环境政策。"
+    }
+   ]
   },
   {
-   "en_html": "Israel ’ s longest-serving prime minister, and its most agile English-fluent pitchman, repeatedly defied two American presidents and persuaded a third to adopt his core ambitions of bombing Iran’s nuclear program and eviscerating whatever remained of the 1990s peace process. His long tenure, including the turbulent period following Hamas’ Oct. 7, 2023, attack, saw many Israelis sign on to his vision for the Middle East. But he left them bitterly divided over who bore responsibility for the security breakdown that day and a host of other issues – including his own moral character after he was indicted on corruption charges seven years ago.",
-   "zh": "",
-   "notes": []
+   "en_html": "Israel’s <mark class=\"voc\">longest-serving</mark> prime minister, and its most <mark class=\"voc\">agile</mark> English-fluent <mark class=\"voc\">pitchman</mark>, repeatedly <mark class=\"voc\">defied</mark> two American presidents and persuaded a third to adopt his core ambitions of bombing Iran’s nuclear program and <mark class=\"voc\">eviscerating</mark> whatever remained of the 1990s peace process. His long <mark class=\"voc\">tenure</mark>, including the <mark class=\"voc\">turbulent</mark> period following Hamas’ Oct. 7, 2023, attack, saw many Israelis <mark class=\"voc\">sign on to</mark> his vision for the Middle East. But he left them <mark class=\"voc\">bitterly</mark> divided over who <mark class=\"voc\">bore responsibility for</mark> the security breakdown that day and a host of other issues – including his own <mark class=\"voc\">moral character</mark> after he <mark class=\"voc\">was indicted on</mark> corruption charges seven years ago.",
+   "zh": "作为以色列任职时间最长的总理，也是该国最善于用流利英语进行宣传的人，内塔尼亚胡曾多次公然违抗两位美国总统，并说服第三位美国总统接受他的核心政治目标：轰炸伊朗的核计划相关设施，以及彻底摧毁20世纪90年代和平进程仅存的成果。在他漫长的任期内，包括2023年10月7日哈马斯发动袭击之后的动荡时期，许多以色列人逐渐认同了他对中东未来的构想。然而，他卸任时，以色列民众却在谁应当为当天的安全防线失守负责，以及其他一系列问题上存在严重分歧，其中还包括他七年前因腐败指控遭到起诉之后，其个人道德品格所引发的争议。",
+   "notes": [
+    {
+     "w": "longest-serving",
+     "ipa": "/ˌlɒŋɡɪst ˈsɜːvɪŋ/",
+     "pos": "adj.",
+     "en": "having held a particular position or performed a particular duty for longer than anyone else",
+     "zh": "任职时间最长的；服务时间最久的",
+     "ctx": "内塔尼亚胡是以色列历史上任职时间最长的总理",
+     "ex1": "She became the longest-serving CEO in the company's history. 她成为这家公司历史上任职时间最长的首席执行官。",
+     "ex2": "The school's longest-serving teacher retired after forty years in the classroom. 这所学校任教时间最长的老师在执教四十年后退休了。"
+    },
+    {
+     "w": "agile",
+     "ipa": "/ˈædʒaɪl/",
+     "pos": "adj.",
+     "en": "able to move, think or respond quickly and easily",
+     "zh": "敏捷的；灵活的；反应迅速的",
+     "ctx": "内塔尼亚胡善于灵活应对政治局势，并利用语言技巧进行宣传和说服",
+     "ex1": "In a rapidly changing world, businesses need to remain agile. 在一个快速变化的世界里，企业需要保持灵活性。",
+     "ex2": "An agile mind allows you to adapt quickly when things don't go according to plan. 敏捷的思维能让你在事情没有按计划发展时迅速作出调整。"
+    },
+    {
+     "w": "pitchman",
+     "ipa": "/ˈpɪtʃmən/",
+     "pos": "n.",
+     "en": "a person who promotes a product, idea or cause in a persuasive way",
+     "zh": "推销员；宣传者；善于说服他人的人",
+     "ctx": "内塔尼亚胡善于向国际社会，尤其是英语世界，宣传和推销自己的政治理念",
+     "ex1": "The founder became the company's most effective pitchman. 这位创始人成为了公司最有说服力的宣传者。",
+     "ex2": "A successful pitchman knows how to turn a complicated idea into a message that people can relate to. 一位成功的宣传者知道如何将复杂的理念转化为能够引起人们共鸣的信息。"
+    },
+    {
+     "w": "defy",
+     "ipa": "/dɪˈfaɪ/",
+     "pos": "v.",
+     "en": "to openly refuse to obey someone or something, or to act against what is expected",
+     "zh": "公然违抗；反抗；挑战；超出预期",
+     "ctx": "内塔尼亚胡公然违抗两位美国总统的政治意愿",
+     "ex1": "She defied her family's expectations and chose to pursue a career in art. 她打破了家人对她的期待，选择从事艺术事业。",
+     "ex2": "The company's remarkable recovery defied everyone's expectations. 这家公司惊人的复苏超出了所有人的预期。"
+    },
+    {
+     "w": "eviscerate",
+     "ipa": "/ɪˈvɪsəreɪt/",
+     "pos": "v.",
+     "en": "to remove the essential or most important parts of something, making it much weaker or ineffective",
+     "zh": "掏空；严重削弱；彻底摧毁",
+     "ctx": "彻底破坏20世纪90年代巴以和平进程仅存的成果，使其失去实际作用",
+     "ex1": "Years of budget cuts have eviscerated the country's public healthcare system. 多年的预算削减已经严重削弱了该国的公共医疗体系。",
+     "ex2": "The new regulations could eviscerate the protections that workers have fought for over decades. 新规定可能会彻底削弱劳动者几十年来努力争取的权益保障。"
+    },
+    {
+     "w": "tenure",
+     "ipa": "/ˈtenjə/",
+     "pos": "n.",
+     "en": "the period of time during which someone holds an official position or job",
+     "zh": "任期；任职期间；在职时期",
+     "ctx": "内塔尼亚胡担任以色列总理的漫长时期",
+     "ex1": "During her tenure as CEO, the company expanded into several international markets. 在她担任首席执行官期间，公司拓展了多个国际市场。",
+     "ex2": "His tenure as headmaster was marked by significant improvements in the quality of education. 他担任校长期间，教育质量得到了显著提升。"
+    },
+    {
+     "w": "turbulent",
+     "ipa": "/ˈtɜːbjələnt/",
+     "pos": "adj.",
+     "en": "characterized by a lot of sudden changes, confusion, conflict or uncertainty",
+     "zh": "动荡的；混乱的；不稳定的",
+     "ctx": "2023年10月7日哈马斯发动袭击之后，以色列经历的动荡时期",
+     "ex1": "The global economy has experienced several turbulent years. 全球经济经历了数年的动荡时期。",
+     "ex2": "Even during the most turbulent periods of her life, she never stopped pursuing her dreams. 即使在人生最动荡的时期，她也从未停止追逐自己的梦想。"
+    },
+    {
+     "w": "sign on to",
+     "ipa": "/saɪn ɒn tuː/",
+     "pos": "phr.",
+     "en": "to agree to support or participate in a particular plan, idea or cause",
+     "zh": "认同；同意支持；同意参与",
+     "ctx": "许多以色列人认同并支持内塔尼亚胡对中东未来的构想",
+     "ex1": "Several companies have signed on to the government's environmental initiative. 多家公司已经同意支持政府的环保倡议。",
+     "ex2": "Before asking people to sign on to your vision, you need to help them understand why it matters. 在要求别人认同你的愿景之前，你需要先帮助他们理解这一愿景为何重要。"
+    },
+    {
+     "w": "bitterly",
+     "ipa": "/ˈbɪtəli/",
+     "pos": "adv.",
+     "en": "in a way that shows strong anger, disappointment or disagreement",
+     "zh": "激烈地；强烈地；痛苦地；愤恨地",
+     "ctx": "以色列民众在责任归属及其他政治问题上存在激烈分歧",
+     "ex1": "The two sides remain bitterly divided over the proposed reforms. 双方在拟议中的改革问题上仍然存在严重分歧。",
+     "ex2": "She bitterly regretted allowing fear to prevent her from pursuing her dreams. 她深深后悔曾经让恐惧阻碍自己追逐梦想。"
+    },
+    {
+     "w": "bear responsibility for",
+     "ipa": "/beə rɪˌspɒnsəˈbɪləti fɔː/",
+     "pos": "phr.",
+     "en": "to be responsible or accountable for something that has happened",
+     "zh": "为……承担责任；对……负责",
+     "ctx": "谁应当为2023年10月7日以色列的安全防线失守承担责任",
+     "ex1": "Senior managers must bear responsibility for the decisions they make. 高级管理人员必须为自己作出的决定承担责任。",
+     "ex2": "Children should not be expected to bear responsibility for their parents' mistakes. 不应该要求孩子为父母犯下的错误承担责任。"
+    },
+    {
+     "w": "moral character",
+     "ipa": "/ˈmɒrəl ˈkærəktə/",
+     "pos": "n.",
+     "en": "the qualities and principles that determine whether a person behaves in an honest, fair and ethical way",
+     "zh": "道德品格；个人品德；道德品质",
+     "ctx": "内塔尼亚胡在遭到腐败指控后受到质疑的个人道德品格",
+     "ex1": "A person's moral character is often revealed by how they treat people who can offer them nothing in return. 一个人的道德品格往往体现在他如何对待那些无法给他任何回报的人。",
+     "ex2": "Professional success does not necessarily reflect a person's moral character. 事业上的成功并不一定能够反映一个人的道德品格。"
+    },
+    {
+     "w": "be indicted on charges",
+     "ipa": "/bi ɪnˈdaɪtɪd ɒn ˈtʃɑːdʒɪz/",
+     "pos": "phr.",
+     "en": "to be formally accused of committing a crime through a legal process",
+     "zh": "因某项指控被正式起诉",
+     "ctx": "内塔尼亚胡七年前因腐败指控遭到正式起诉",
+     "ex1": "The former official was indicted on charges of fraud and bribery. 这名前官员因欺诈和贿赂指控遭到正式起诉。",
+     "ex2": "Being indicted on criminal charges does not necessarily mean that a person is guilty. 因刑事指控遭到起诉并不一定意味着一个人有罪。"
+    }
+   ]
   },
   {
-   "en_html": "His 2023 attempt to overhaul the judiciary brought hundreds of thousands of protesters into the streets and bitterly divided the country on the eve of Oct. 7. Many of his opponents were onetime-allies turned virulent critics. His strident rhetoric attacking Israel’s Arab minority came back to haunt him when they voted in record numbers to oust him. Historians will likely judge that Oct. 7, the deadliest day in Israel’s history, was what finally ended Netanyahu’s long run. But the fact that it took three years and a competitive election for his opponents to oust him also says much about his unmatched legacy.",
-   "zh": "",
-   "notes": []
+   "en_html": "His 2023 attempt to <mark class=\"voc\">overhaul</mark> the <mark class=\"voc\">judiciary</mark> <mark class=\"voc\">brought</mark> hundreds of thousands of protesters into the streets and bitterly divided the country <mark class=\"voc\">on the eve of</mark> Oct. 7. Many of his opponents were <mark class=\"voc\">onetime</mark>-allies turned <mark class=\"voc\">virulent</mark> critics. His <mark class=\"voc\">strident</mark> <mark class=\"voc\">rhetoric</mark> attacking Israel’s Arab minority <mark class=\"voc\">came back to haunt</mark> him when they voted <mark class=\"voc\">in record numbers</mark> to <mark class=\"voc\">oust</mark> him. Historians will likely judge that Oct. 7, the deadliest day in Israel’s history, was what finally ended Netanyahu’s long run. But the fact that it took three years and a competitive election for his opponents to oust him also <mark class=\"voc\">says much about</mark> his unmatched legacy.",
+   "zh": "2023年，内塔尼亚胡试图对司法体系进行全面改革，引发数十万抗议者走上街头，并使以色列在10月7日袭击发生前夕陷入严重分裂。他的许多反对者曾经是他的盟友，如今却变成了猛烈批评他的人。他针对以色列阿拉伯少数族裔发表的激烈言论最终反噬了他，因为这些人以创纪录的人数参加投票，试图将他赶下台。历史学家很可能会认为，10月7日——以色列历史上最致命的一天——最终终结了内塔尼亚胡长期主导政坛的时代。然而，他的反对者用了整整三年，并经历了一场竞争激烈的选举，才将他赶下台，这一事实也充分说明了他无可比拟的政治遗产。",
+   "notes": [
+    {
+     "w": "overhaul",
+     "ipa": "/ˌəʊvəˈhɔːl/",
+     "pos": "v.",
+     "en": "to examine and completely change a system in order to improve it",
+     "zh": "全面改革；彻底改造；全面检修",
+     "ctx": "内塔尼亚胡试图对以色列现有的司法体系进行大规模改革",
+     "ex1": "The company decided to overhaul its management system after years of declining sales. 在销售额连续多年下滑之后，这家公司决定全面改革其管理体系。",
+     "ex2": "You don't need to overhaul your entire life overnight to become a better version of yourself. 你不需要在一夜之间彻底改变自己的生活，才能成为更好的自己。"
+    },
+    {
+     "w": "judiciary",
+     "ipa": "/dʒuːˈdɪʃəri/",
+     "pos": "n.",
+     "en": "the system of courts and judges responsible for interpreting and applying the law",
+     "zh": "司法体系；司法部门；司法机构",
+     "ctx": "以色列负责解释和实施法律的司法体系",
+     "ex1": "An independent judiciary is essential to protecting citizens' rights. 独立的司法体系对于保护公民权利至关重要。",
+     "ex2": "The proposed reforms raised concerns about the independence of the judiciary. 拟议中的改革引发了人们对司法独立性的担忧。"
+    },
+    {
+     "w": "bring sb. into the streets",
+     "ipa": "/brɪŋ ˈsʌmbədi ˈɪntuː ðə striːts/",
+     "pos": "phr.",
+     "en": "to cause people to gather in public places, especially to express opposition or demand change",
+     "zh": "促使某人走上街头；引发民众上街抗议",
+     "ctx": "司法改革计划引发数十万以色列民众走上街头抗议",
+     "ex1": "Rising living costs brought thousands of angry citizens into the streets. 不断上涨的生活成本促使数千名愤怒的市民走上街头。",
+     "ex2": "The government's controversial decision brought students and teachers into the streets. 政府这一备受争议的决定引发学生和教师走上街头抗议。"
+    },
+    {
+     "w": "on the eve of",
+     "ipa": "/ɒn ðiː iːv əv/",
+     "pos": "phr.",
+     "en": "immediately before an important event or period of time",
+     "zh": "在……前夕；在……即将发生之际",
+     "ctx": "在2023年10月7日哈马斯发动袭击之前",
+     "ex1": "On the eve of her wedding, she found herself thinking about all the choices that had brought her there. 在婚礼前夕，她不由得回想起那些让自己走到今天的人生选择。",
+     "ex2": "The company announced a major leadership change on the eve of its annual conference. 这家公司在年度会议召开前夕宣布了一项重大领导层变动。"
+    },
+    {
+     "w": "onetime",
+     "ipa": "/ˈwʌntaɪm/",
+     "pos": "adj.",
+     "en": "having been someone or something in the past but no longer being so",
+     "zh": "曾经的；昔日的；以前的",
+     "ctx": "曾经与内塔尼亚胡站在同一政治阵营中的盟友",
+     "ex1": "The two onetime friends have not spoken to each other for years. 这两位昔日的好友已经多年没有说过话了。",
+     "ex2": "The company's onetime rival eventually became its most important business partner. 这家公司昔日的竞争对手最终成为了它最重要的商业伙伴。"
+    },
+    {
+     "w": "virulent",
+     "ipa": "/ˈvɪrələnt/",
+     "pos": "adj.",
+     "en": "showing extremely strong hatred, hostility or opposition towards someone or something",
+     "zh": "恶毒的；猛烈的；充满敌意的；剧毒的",
+     "ctx": "内塔尼亚胡昔日的盟友如今对他持有极为强烈的批评态度",
+     "ex1": "The actress became the target of virulent criticism on social media. 这位女演员成为社交媒体上猛烈批评的对象。",
+     "ex2": "What began as a minor disagreement developed into a virulent campaign against the company's founder. 最初的小小分歧演变成了一场针对公司创始人的猛烈抨击。"
+    },
+    {
+     "w": "strident",
+     "ipa": "/ˈstraɪdənt/",
+     "pos": "adj.",
+     "en": "expressing opinions in a forceful and unpleasant way that is likely to cause disagreement",
+     "zh": "尖锐的；咄咄逼人的；激烈刺耳的",
+     "ctx": "内塔尼亚胡针对以色列阿拉伯少数族裔发表的强硬而激烈的言论",
+     "ex1": "His increasingly strident tone made constructive discussion almost impossible. 他越来越咄咄逼人的语气使建设性的讨论几乎无法进行。",
+     "ex2": "The politician faced strident opposition to his proposed economic reforms. 这位政治家提出的经济改革遭到了强烈反对。"
+    },
+    {
+     "w": "rhetoric",
+     "ipa": "/ˈretərɪk/",
+     "pos": "n.",
+     "en": "language used to persuade or influence people, especially in political speeches",
+     "zh": "修辞；政治言辞；具有说服或煽动目的的言论",
+     "ctx": "内塔尼亚胡针对以色列阿拉伯少数族裔发表的政治言论",
+     "ex1": "Voters are growing tired of political rhetoric that is not followed by meaningful action. 选民越来越厌倦那些没有实际行动作为支撑的政治言辞。",
+     "ex2": "The company's inspiring rhetoric about employee well-being did not match its actual workplace culture. 这家公司关于员工福祉的动听言辞与其实际的职场文化并不相符。"
+    },
+    {
+     "w": "come back to haunt sb.",
+     "ipa": "/kʌm bæk tə hɔːnt ˈsʌmbədi/",
+     "pos": "phr.",
+     "en": "to cause problems for someone later as a result of something they did or said in the past",
+     "zh": "反噬某人；使某人自食其果；过去的行为或言论在日后给某人带来麻烦",
+     "ctx": "内塔尼亚胡过去针对阿拉伯少数族裔发表的激烈言论最终对他的选举结果产生了不利影响",
+     "ex1": "The promises he made during the campaign eventually came back to haunt him. 他在竞选期间作出的那些承诺最终给他自己带来了麻烦。",
+     "ex2": "Ignoring small health problems today may come back to haunt you years later. 今天忽视的小健康问题，可能会在多年之后给你带来严重的困扰。"
+    },
+    {
+     "w": "in record numbers",
+     "ipa": "/ɪn ˈrekɔːd ˈnʌmbəz/",
+     "pos": "phr.",
+     "en": "in greater numbers than ever before",
+     "zh": "以创纪录的人数；以史无前例的数量",
+     "ctx": "以色列阿拉伯少数族裔以创纪录的人数参加投票",
+     "ex1": "Young people are applying for jobs abroad in record numbers. 申请海外工作的年轻人人数创下了历史新高。",
+     "ex2": "Tourists returned to the city in record numbers after travel restrictions were lifted. 旅行限制解除之后，返回这座城市的游客人数创下了历史纪录。"
+    },
+    {
+     "w": "oust",
+     "ipa": "/aʊst/",
+     "pos": "v.",
+     "en": "to force someone to leave a position of power or authority",
+     "zh": "罢免；驱逐；赶下台；迫使离职",
+     "ctx": "通过选举使内塔尼亚胡失去总理职位",
+     "ex1": "The board voted to oust the CEO after months of internal conflict. 在经历数月内部冲突之后，董事会投票决定罢免首席执行官。",
+     "ex2": "The opposition party launched a campaign to oust the ruling government. 反对党发起了一场旨在使现任政府下台的运动。"
+    },
+    {
+     "w": "say much about",
+     "ipa": "/seɪ mʌtʃ əˈbaʊt/",
+     "pos": "phr.",
+     "en": "to reveal or indicate a great deal about the nature or qualities of someone or something",
+     "zh": "充分说明；深刻反映；揭示出许多关于……的信息",
+     "ctx": "反对者花费三年才成功使内塔尼亚胡下台，这充分反映了他长期积累的政治影响力",
+     "ex1": "The way you treat people who cannot benefit you says much about your character. 你如何对待那些无法给你带来利益的人，很大程度上反映了你的人品。",
+     "ex2": "How a society treats its most vulnerable members says much about its values. 一个社会如何对待其中最脆弱的群体，充分反映了这个社会的价值观。"
+    }
+   ]
   },
   {
-   "en_html": "It ’ s often said that the peace process ended with the outbreak of the 2000 Palestinian uprising, or intifada. But U.S.-led talks continued, on and off, for nearly another decade, with Israeli and Palestinian leaders saying they came closer to a deal than ever before in face-to-face talks in 2008. Netanyahu, who had served a brief term as prime minister in the 1990s, returned to office the following year. He immediately confronted a newly elected and popular U.S. President Barack Obama, who was committed to a two-state solution and pressed Israel to freeze the growth of settlements.",
-   "zh": "",
-   "notes": []
+   "en_html": "It’s often said that the peace process ended with the outbreak of the 2000 Palestinian <mark class=\"voc\">uprising</mark>, or <mark class=\"voc\">intifada</mark>. But U.S.-led talks continued, <mark class=\"voc\">on and off</mark>, for nearly another decade, with Israeli and Palestinian leaders saying they came closer to a deal than ever before in face-to-face talks in 2008. Netanyahu, who had <mark class=\"voc\">served a</mark> brief term as prime minister in the 1990s, returned to office the following year. He immediately confronted a newly elected and popular U.S. President Barack Obama, who <mark class=\"voc\">was committed to</mark> a two-state solution and pressed Israel to <mark class=\"voc\">freeze</mark> the growth of settlements.",
+   "zh": "人们常说，随着2000年巴勒斯坦起义（即“因提法达”）的爆发，和平进程便宣告结束。然而，由美国主导的谈判此后仍断断续续地持续了近十年。以色列和巴勒斯坦领导人表示，在2008年的面对面谈判中，双方比以往任何时候都更接近达成协议。曾于20世纪90年代短暂担任总理的内塔尼亚胡于次年重新上台。他随即与刚刚当选且深受欢迎的美国总统⻉拉克·奥巴马发生了正面交锋。奥巴马致力于推动“两国方案”，并向以色列施压，要求其停止扩建定居点。",
+   "notes": [
+    {
+     "w": "uprising",
+     "ipa": "/ˈʌpraɪzɪŋ/",
+     "pos": "n.",
+     "en": "an act of resistance or rebellion by a group of people against a government or ruling authority",
+     "zh": "起义；反抗；暴动",
+     "ctx": "2000年爆发的巴勒斯坦人反抗以色列占领的运动",
+     "ex1": "The popular uprising was driven by years of economic hardship and political dissatisfaction. 这场民众起义源于多年的经济困境和政治不满。",
+     "ex2": "The novel tells the story of an ordinary family caught up in a political uprising. 这部小说讲述了一个普通家庭被卷入一场政治起义的故事。"
+    },
+    {
+     "w": "intifada",
+     "ipa": "/ˌɪntɪˈfɑːdə/",
+     "pos": "n.",
+     "en": "a Palestinian uprising against Israeli occupation",
+     "zh": "因提法达；巴勒斯坦起义",
+     "ctx": "2000年爆发的第二次巴勒斯坦大起义",
+     "ex1": "The first intifada began in 1987 and marked a turning point in the Israeli- Palestinian conflict. 第一次巴勒斯坦大起义始于1987年，标志着巴以冲突的一个转折点。",
+     "ex2": "The second intifada had a profound impact on relations between Israelis and Palestinians. 第二次巴勒斯坦大起义对以色列人与巴勒斯坦人之间的关系产生了深远影响。"
+    },
+    {
+     "w": "on and off",
+     "ipa": "/ɒn ən ɒf/",
+     "pos": "phr.",
+     "en": "happening occasionally over a period of time rather than continuously",
+     "zh": "断断续续地；时断时续地；不时地",
+     "ctx": "由美国主导的巴以和平谈判并非持续进行，而是在近十年间多次中断和恢复",
+     "ex1": "I've been learning French on and off for the past five years. 过去五年里，我一直断断续续地学习法语。",
+     "ex2": "They dated on and off for several years before finally deciding to get married. 他们分分合合地交往了好几年，最终决定结婚。"
+    },
+    {
+     "w": "serve a term as",
+     "ipa": "/sɜːv ə tɜːm æz/",
+     "pos": "phr.",
+     "en": "to hold a particular official position for a fixed period of time",
+     "zh": "担任一届……；在一定任期内担任……",
+     "ctx": "内塔尼亚胡曾在20世纪90年代担任过一届以色列总理",
+     "ex1": "She served a four-year term as mayor before returning to her previous profession. 她担任了四年市长，随后回到了原来的职业领域。",
+     "ex2": "After serving a term as president of the student union, he became more confident in public speaking. 在担任了一届学生会主席之后，他在公开演讲方面变得更加自信。"
+    },
+    {
+     "w": "be committed to",
+     "ipa": "/bi kəˈmɪtɪd tuː/",
+     "pos": "phr.",
+     "en": "to be firmly dedicated to a particular goal, belief or course of action",
+     "zh": "致力于；坚定地支持；决心实现",
+     "ctx": "奥巴马坚定支持并致力于推动解决巴以冲突的“两国方案”",
+     "ex1": "If you are truly committed to improving your English, you need to make it part of your daily life. 如果你真的致力于提高英语水平，就需要让英语成为日常生活的一部分。",
+     "ex2": "A healthy relationship requires two people who are equally committed to understanding and supporting each other. 一段健康的关系需要双方都同样致力于理解和支持彼此。"
+    },
+    {
+     "w": "freeze",
+     "ipa": "/friːz/",
+     "pos": "v.",
+     "en": "to officially stop something from increasing, developing or changing for a period of time",
+     "zh": "冻结；暂停；停止增长；使维持现状",
+     "ctx": "奥巴马要求以色列停止犹太人定居点的进一步扩张",
+     "ex1": "The company decided to freeze salaries until its financial situation improved. 这家公司决定冻结薪资，直到财务状况有所改善。",
+     "ex2": "The government announced plans to freeze public transport fares for another year. 政府宣布计划将公共交通票价再冻结一年。"
+    }
+   ]
   },
   {
-   "en_html": "Under heavy U.S. pressure, Netanyahu reluctantly endorsed Palestinian statehood in a 2009 speech — he would later backtrack — while adding conditions that even the most moderate Palestinian leaders found unacceptable. No serious or substantive talks have been held since then, and Jewish settlements have rapidly expanded to the point where establishing a viable Palestinian state in Gaza, the West Bank and east Jerusalem — territories Israel seized in the 1967 Mideast war — seems almost unimaginable. The new government is dominated by parties that oppose Palestinian statehood.",
-   "zh": "",
-   "notes": []
+   "en_html": "Under heavy U.S. pressure, Netanyahu reluctantly endorsed Palestinian <mark class=\"voc\">statehood</mark> in a 2009 speech — he would later <mark class=\"voc\">backtrack</mark> — while adding conditions that even the most moderate Palestinian leaders found unacceptable. No serious or <mark class=\"voc\">substantive</mark> talks have been held since then, and Jewish settlements have rapidly expanded <mark class=\"voc\">to the point where</mark> establishing a <mark class=\"voc\">viable</mark> Palestinian state in Gaza, the West Bank and east Jerusalem — territories Israel <mark class=\"voc\">seized</mark> in the 1967 Mideast war — seems almost unimaginable. The new government is dominated by parties that oppose Palestinian statehood.",
+   "zh": "在美国的巨大压力下，内塔尼亚胡在2009年的一次演讲中不情愿地表示支持巴勒斯坦建国——但他后来又改变了立场——与此同时，他还附加了一些连最温和的巴勒斯坦领导人都认为无法接受的条件。自那以后，双方再也没有举行过任何严肃或实质性的谈判，而犹太人定居点迅速扩张，以至于在加沙、约旦河西岸和东耶路撒冷建立一个能够正常运转的巴勒斯坦国似乎已经变得几乎不可想象。这些领土是以色列在1967年中东战争中夺取的。新政府则由反对巴勒斯坦建国的政党主导。",
+   "notes": [
+    {
+     "w": "statehood",
+     "ipa": "/ˈsteɪthʊd/",
+     "pos": "n.",
+     "en": "the status of being an independent country or a recognized political state",
+     "zh": "国家地位；独立国家资格；建国地位",
+     "ctx": "巴勒斯坦建立独立国家并获得相应国家地位",
+     "ex1": "The movement for statehood gained international attention over the following decades. 在随后的几十年里，这场争取国家地位的运动获得了国际关注。",
+     "ex2": "International recognition of statehood can have significant political and diplomatic consequences. 国际社会对国家地位的承认可能产生重大的政治和外交影响。"
+    },
+    {
+     "w": "backtrack",
+     "ipa": "/ˈbæktræk/",
+     "pos": "v.",
+     "en": "to change or withdraw a previous statement, promise or decision",
+     "zh": "改变原先的立场；收回承诺；出尔反尔；走回头路",
+     "ctx": "内塔尼亚胡后来改变了此前支持巴勒斯坦建国的政治立场",
+     "ex1": "The company was forced to backtrack on its decision after receiving thousands of customer complaints. 在收到数千条顾客投诉之后，这家公司被迫收回此前的决定。",
+     "ex2": "If you keep backtracking on your promises, people will eventually stop trusting you. 如果你不断收回自己的承诺，人们最终会不再信任你。"
+    },
+    {
+     "w": "substantive",
+     "ipa": "/səbˈstæntɪv/",
+     "pos": "adj.",
+     "en": "important, meaningful and dealing with real issues rather than superficial matters",
+     "zh": "实质性的；有实际意义的；涉及核心问题的",
+     "ctx": "能够真正涉及巴以冲突核心问题、推动双方取得实际进展的谈判",
+     "ex1": "The meeting lasted three hours, but no substantive progress was made. 会议持续了三个小时，却没有取得任何实质性进展。",
+     "ex2": "Instead of making empty promises, the company needs to introduce substantive changes to its workplace culture. 与其作出空洞的承诺，这家公司更需要对其职场文化作出实质性改变。"
+    },
+    {
+     "w": "to the point where",
+     "ipa": "/tə ðə pɔɪnt weə/",
+     "pos": "phr.",
+     "en": "to such a degree or extent that a particular result or situation occurs",
+     "zh": "达到……的程度；以至于……；到了……的地步",
+     "ctx": "犹太人定居点扩张到了建立一个可行的巴勒斯坦国几乎变得不可想象的程度",
+     "ex1": "She had been working so hard to the point where she could no longer enjoy her weekends. 她工作过于拼命，以至于已经无法享受自己的周末。",
+     "ex2": "Social media has become part of our daily lives to the point where many people feel uncomfortable without their phones. 社交媒体已经成为我们日常生活的一部分，以至于许多人没有手机就会感到不自在。"
+    },
+    {
+     "w": "viable",
+     "ipa": "/ˈvaɪəbəl/",
+     "pos": "adj.",
+     "en": "capable of working successfully or continuing to exist independently",
+     "zh": "可行的；能够成功运作的；具有生存能力的",
+     "ctx": "拥有足够的生存和发展条件、能够正常运转的巴勒斯坦国",
+     "ex1": "Having a creative idea is not the same as having a viable business model. 拥有一个有创意的想法，并不等于拥有一个可行的商业模式。",
+     "ex2": "For many young people, working remotely has become a viable alternative to traditional office employment. 对许多年轻人而言，远程办公已经成为传统办公室工作的一个可行替代方案。"
+    },
+    {
+     "w": "seize",
+     "ipa": "/siːz/",
+     "pos": "v.",
+     "en": "to take control or possession of something suddenly, often by force",
+     "zh": "夺取；占领；没收；抓住",
+     "ctx": "以色列在1967年中东战争中通过军事行动夺取相关领土",
+     "ex1": "When an unexpected opportunity presents itself, you should be ready to seize it. 当一个意想不到的机会出现时，你应该做好抓住它的准备。",
+     "ex2": "The authorities seized several properties that were believed to have been purchased with illegal funds. 有关部门查封了几处据信是使用非法资金购买的房产。"
+    }
+   ]
   },
   {
-   "en_html": "Netanyahu justified many of his actions on security grounds, citing the threat posed by Iran, its disputed nuclear program and its support for armed groups like Hamas in Gaza and Hezbollah in Lebanon. After outlasting Obama, Netanyahu found a close partner in U.S. President Donald Trump, who largely endorsed his approach. During his first term, Trump broke with decades of U.S. policy by recognizing Jerusalem as Israel ’ s capital and accepting Israel ’ s annexation of the Golan Heights. The 2020 Abraham Accords, in which the United Arab Emirates and other Arab countries normalized relations with Israel without demanding anything for the Palestinians, further vindicated Netanyahu’ s approach.",
-   "zh": "",
-   "notes": []
+   "en_html": "Netanyahu justified many of his actions on security <mark class=\"voc\">grounds</mark>, citing the threat posed by Iran, its <mark class=\"voc\">disputed</mark> nuclear program and its support for armed groups like Hamas in Gaza and Hezbollah in Lebanon. After <mark class=\"voc\">outlasting</mark> Obama, Netanyahu found a close partner in U.S. President Donald Trump, who largely endorsed his approach. During his first term, Trump broke with decades of U.S. policy by recognizing Jerusalem as Israel’s capital and accepting Israel’s <mark class=\"voc\">annexation</mark> of the Golan Heights. The 2020 Abraham <mark class=\"voc\">Accords</mark>, in which the United Arab Emirates and other Arab countries normalized relations with Israel without demanding anything for the Palestinians, further <mark class=\"voc\">vindicated</mark> Netanyahu’s approach.",
+   "zh": "内塔尼亚胡以国家安全为由，为自己的许多行动辩护，援引的理由包括伊朗构成的威胁、伊朗备受争议的核计划，以及伊朗对加沙地带的哈马斯和黎巴嫩真主党等武装组织的支持。在执政时间超过奥巴马之后，内塔尼亚胡在美国总统唐纳德·特朗普身上找到了一个亲密的合作伙伴，特朗普在很大程度上认同他的政策方针。在第一个总统任期内，特朗普打破了美国延续数十年的政策，承认耶路撒冷为以色列首都，并承认以色列对戈兰高地的吞并。在2020年签署的《亚伯拉罕协议》中，阿拉伯联合酋长国及其他阿拉伯国家实现了与以色列关系的正常化，却没有为巴勒斯坦人提出任何要求。这进一步印证了内塔尼亚胡政策方针的有效性。",
+   "notes": [
+    {
+     "w": "on...grounds",
+     "ipa": "/ɒn ... ɡraʊndz/",
+     "pos": "phr.",
+     "en": "for a particular reason or on the basis of a particular argument",
+     "zh": "以……为理由；基于……的原因；出于……的考虑",
+     "ctx": "内塔尼亚胡以国家安全为由，为自己的行动辩护",
+     "ex1": "She refused to accept the job on ethical grounds. 她出于道德方面的考虑，拒绝接受这份工作。",
+     "ex2": "The application was rejected on the grounds that the information provided was incomplete. 该申请因所提供的信息不完整而被拒绝。"
+    },
+    {
+     "w": "disputed",
+     "ipa": "/dɪˈspjuːtɪd/",
+     "pos": "adj.",
+     "en": "being the subject of disagreement, argument or debate",
+     "zh": "有争议的；存在分歧的；受到质疑的",
+     "ctx": "伊朗核计划的性质、目的及其潜在威胁在国际社会中存在争议",
+     "ex1": "The ownership of the painting has been disputed for decades. 这幅画的所有权已经存在了几十年的争议。",
+     "ex2": "The documentary explores one of the most disputed events in modern history. 这部纪录片探讨了现代历史上最具争议的事件之一。"
+    },
+    {
+     "w": "outlast",
+     "ipa": "/ˌaʊtˈlɑːst/",
+     "pos": "v.",
+     "en": "to continue to exist, remain active or stay in a particular position for longer than someone or something else",
+     "zh": "比……持续得更久；比……存在得更久；比……任职时间更长",
+     "ctx": "内塔尼亚胡的执政时间超过了奥巴马的总统任期，在奥巴马卸任之后仍然掌握权力",
+     "ex1": "A strong reputation can outlast even the most successful advertising campaign. 良好的声誉甚至可以比最成功的广告宣传活动产生更持久的影响。",
+     "ex2": "The friendship between the two women outlasted several major changes in their lives. 这两位女性之间的友谊经历了她们人生中的数次重大变化，依然延续了下来。"
+    },
+    {
+     "w": "annexation",
+     "ipa": "/ˌænekˈseɪʃən/",
+     "pos": "n.",
+     "en": "the act of taking control of a territory and formally making it part of another country",
+     "zh": "吞并；兼并；将某片领土并入本国",
+     "ctx": "以色列将戈兰高地并入其领土的行为",
+     "ex1": "The annexation of the territory triggered widespread international criticism. 对该领土的吞并引发了国际社会的广泛批评。",
+     "ex2": "The history textbook examines how wars and territorial annexations have shaped national borders. 这本历史教科书探讨了战争和领土吞并如何塑造国家边界。"
+    },
+    {
+     "w": "accord",
+     "ipa": "/əˈkɔːd/",
+     "pos": "n.",
+     "en": "a formal agreement between countries, organizations or groups",
+     "zh": "协议；协定；条约；一致",
+     "ctx": "《亚伯拉罕协议》中的Accords指相关国家之间达成的一系列正式外交协议",
+     "ex1": "After years of negotiations, the two countries finally signed a peace accord. 经过多年的谈判，两国终于签署了一项和平协议。",
+     "ex2": "The international climate accord encouraged countries to reduce their greenhouse gas emissions. 这项国际气候协议鼓励各国减少温室气体排放。"
+    },
+    {
+     "w": "vindicate",
+     "ipa": "/ˈvɪndɪkeɪt/",
+     "pos": "v.",
+     "en": "to prove that someone was right or that a decision, belief or action was reasonable or justified",
+     "zh": "证明……是正确的；证实……的合理性；为……正名；洗清指责",
+     "ctx": "按照文章的叙述，《亚伯拉罕协议》的达成进一步证明了内塔尼亚胡外交政策方针的有效性",
+     "ex1": "The company's remarkable recovery vindicated the CEO's decision to invest during the economic downturn. 这家公司惊人的复苏证明了首席执行官在经济低迷时期进行投资的决定是正确的。",
+     "ex2": "After years of criticism and doubt, her eventual success vindicated her decision to follow an unconventional career path. 在经历了多年的批评与质疑之后，她最终取得的成功证明了自己选择非传统职业道路的决定是正确的。"
+    }
+   ]
   },
   {
-   "en_html": "Hamas said the Oct. 7 attack was a response to Israel’s deepening oppression of the Palestinians. Netanyahu’ s critics in Israel said it was a failure of his containment policy, in which the easing of a longstanding blockade on Gaza and an influx of cash from Qatar were thought to have purchased calm. But by that point, Netanyahu was at the helm of the most nationalist and religious government in Israel’s history, and his allies agreed to stick with him as long as he promised “total victory.”",
-   "zh": "",
-   "notes": []
+   "en_html": "Hamas said the Oct. 7 attack was a response to Israel’s deepening <mark class=\"voc\">oppression</mark> of the Palestinians. Netanyahu’s critics in Israel said it was a failure of his containment policy, in which the easing of a longstanding <mark class=\"voc\">blockade</mark> on Gaza and <mark class=\"voc\">an influx of</mark> cash from Qatar were thought to have purchased calm. But by that point, Netanyahu was <mark class=\"voc\">at the helm of</mark> the most nationalist and religious government in Israel’s history, and his allies agreed to stick with him as long as he promised “total victory.”",
+   "zh": "哈马斯表示，10月7日的袭击是对以色列日益加深的对巴勒斯坦人压迫的回应。以色列国内批评内塔尼亚胡的人则认为，这是他的遏制政策的失败。在这一政策下，人们原本认为，通过放松对加沙长期实施的封锁，以及让来自卡塔尔的大量资金流入，可以换取局势的平静。但到了那个时候，内塔尼亚胡已经领导着以色列历史上民族主义和宗教色彩最为浓厚的政府，而他的盟友们同意，只要他承诺取得“彻底胜利”，就会继续支持他。",
+   "notes": [
+    {
+     "w": "oppression",
+     "ipa": "/əˈpreʃən/",
+     "pos": "n.",
+     "en": "the cruel or unfair treatment of people, especially through the abuse of power or authority",
+     "zh": "压迫；压制；不公平的统治",
+     "ctx": "哈马斯所指的以色列对巴勒斯坦人的压迫",
+     "ex1": "Throughout history, literature has often given a voice to people suffering from oppression. 纵观历史，文学常常为遭受压迫的人们发声。",
+     "ex2": "The novel explores how ordinary people struggle to maintain their dignity in the face of oppression. 这部小说探讨了普通人在面对压迫时如何努力维护自己的尊严。"
+    },
+    {
+     "w": "blockade",
+     "ipa": "/blɒˈkeɪd/",
+     "pos": "n.",
+     "en": "an action taken to prevent people, goods or supplies from entering or leaving a particular place",
+     "zh": "封锁；封锁措施；阻断进出",
+     "ctx": "以色列对加沙地带实施的限制人员和物资进出的封锁措施",
+     "ex1": "The blockade disrupted the delivery of essential food and medical supplies. 封锁影响了基本食品和医疗物资的运送。",
+     "ex2": "International organizations called for the lifting of the blockade to allow humanitarian aid to reach civilians. 国际组织呼吁解除封锁，使人道主义援助能够送达平民手中。"
+    },
+    {
+     "w": "an influx of",
+     "ipa": "/ən ˈɪnflʌks əv/",
+     "pos": "phr.",
+     "en": "the arrival of a large number of people or a large amount of something at the same time",
+     "zh": "大量涌入的……；……的大量流入",
+     "ctx": "来自卡塔尔的大量资金流入加沙地带",
+     "ex1": "The small coastal town experienced an influx of tourists during the summer holidays. 暑假期间，大量游客涌入这座沿海小镇。",
+     "ex2": "An influx of foreign investment helped transform the city's economy. 大量外国投资的涌入推动了这座城市的经济转型。"
+    },
+    {
+     "w": "at the helm of",
+     "ipa": "/ət ðə helm əv/",
+     "pos": "phr.",
+     "en": "in charge of or in control of an organization, government or important operation",
+     "zh": "掌管；领导；掌舵；处于……的领导地位",
+     "ctx": "内塔尼亚胡处于以色列政府的最高领导位置",
+     "ex1": "With an experienced leader at the helm, the company successfully navigated the economic downturn. 在一位经验丰富的领导者掌舵之下，这家公司成功度过了经济低迷时期。",
+     "ex2": "After fifteen years at the helm of the organization, she decided it was time to step down. 在领导这个组织十五年之后，她决定是时候卸任了。"
+    }
+   ]
   },
   {
-   "en_html": "Netanyahu was served an international arrest warrant on war crimes charges, and Israel faces genocide allegations that it has vehemently denied. The country is more internationally isolated than it has been in decades, with even American support looking increasingly shaky. Then, in February, after staking much of his career on combatting what he insisted was an existential threat, Netanyahu finally convinced the U.S. to join Israel in launching a full-fledged war against Iran.",
-   "zh": "",
-   "notes": []
+   "en_html": "Netanyahu was <mark class=\"voc\">served</mark> an international arrest warrant on war crimes charges, and Israel faces <mark class=\"voc\">genocide</mark> allegations that it has <mark class=\"voc\">vehemently</mark> denied. The country is more internationally isolated than it has been in decades, with even American support looking increasingly <mark class=\"voc\">shaky</mark>. Then, in February, after <mark class=\"voc\">staking</mark> much of his career on <mark class=\"voc\">combatting</mark> what he insisted was an existential threat, Netanyahu finally convinced the U.S. to join Israel in launching a <mark class=\"voc\">full-fledged</mark> war against Iran.",
+   "zh": "内塔尼亚胡因战争罪指控被签发国际逮捕令，而以色列则面临种族灭绝的指控，以色列对此予以强烈否认。该国如今在国际社会中受到的孤立程度超过了过去几十年中的任何时候，甚至连美国的支持似乎也变得越来越不稳固。随后，在2月份，内塔尼亚胡将自己政治生涯的很大一部分押在了对抗他坚称事关国家生死存亡的威胁上，并最终说服美国与以色列一道，对伊朗发动了一场全面战争。",
+   "notes": [
+    {
+     "w": "serve",
+     "ipa": "/sɜːv/",
+     "pos": "v.",
+     "en": "to officially deliver a legal document to someone",
+     "zh": "正式送达；向某人送交法律文件；送达法律通知",
+     "ctx": "内塔尼亚胡成为国际逮捕令的对象",
+     "ex1": "The company was served with a legal notice requiring it to stop using the copyrighted material. 这家公司收到了一份法律通知，要求其停止使用受版权保护的材料。",
+     "ex2": "The landlord served the tenant with an eviction notice after several months of unpaid rent. 在房客数月未支付房租之后，房东向其正式送达了驱逐通知。"
+    },
+    {
+     "w": "genocide",
+     "ipa": "/ˈdʒenəsaɪd/",
+     "pos": "n.",
+     "en": "acts committed with the intent to destroy, in whole or in part, a national, ethnic, racial or religious group",
+     "zh": "种族灭绝；意图全部或部分消灭某一民族、族裔、种族或宗教群体的行为",
+     "ctx": "以色列面临的有关种族灭绝的指控，以色列对此予以强烈否认",
+     "ex1": "The international community has a responsibility to prevent genocide and protect vulnerable populations. 国际社会有责任防止种族灭绝并保护弱势群体。",
+     "ex2": "The court examined whether the evidence met the legal definition of genocide. 法院审查了相关证据是否符合种族灭绝的法律定义。"
+    },
+    {
+     "w": "vehemently",
+     "ipa": "/ˈviːəməntli/",
+     "pos": "adv.",
+     "en": "in a way that expresses very strong feelings, opposition or disagreement",
+     "zh": "强烈地；激烈地；坚决地",
+     "ctx": "以色列强烈否认针对其提出的种族灭绝指控",
+     "ex1": "She vehemently opposed the suggestion that success should be measured solely by income. 她强烈反对仅仅以收入来衡量成功的观点。",
+     "ex2": "The former executive vehemently denied allegations that he had deliberately misled investors. 这位前高管坚决否认自己曾故意误导投资者的指控。"
+    },
+    {
+     "w": "shaky",
+     "ipa": "/ˈʃeɪki/",
+     "pos": "adj.",
+     "en": "weak, uncertain or unlikely to remain stable or successful",
+     "zh": "不稳固的；不可靠的；摇摇欲坠的；不确定的",
+     "ctx": "美国对以色列长期以来的支持似乎出现动摇，变得不再稳固",
+     "ex1": "A relationship built on shaky foundations is unlikely to survive serious difficulties. 一段建立在不稳固基础上的关系很难经受住严重困难的考验。",
+     "ex2": "The company's financial position looked increasingly shaky after several major investors withdrew their support. 在几位主要投资者撤回支持之后，这家公司的财务状况显得越来越不稳定。"
+    },
+    {
+     "w": "stake sth. on sth.",
+     "ipa": "/steɪk/",
+     "pos": "phr.",
+     "en": "to risk something valuable on the success or outcome of a particular action or decision",
+     "zh": "将……押在……上；拿……作为赌注；将……的成败寄托于……",
+     "ctx": "内塔尼亚胡将自己政治生涯的很大一部分押在对抗他所认定的生存威胁上",
+     "ex1": "The entrepreneur staked his entire fortune on the success of a single product. 这位企业家将自己的全部财富都押在了一款产品的成功上。",
+     "ex2": "Don't stake your happiness on someone else's approval. 不要把自己的幸福寄托在别人的认可上。"
+    },
+    {
+     "w": "combat",
+     "ipa": "/ˈkɒmbæt/",
+     "pos": "v.",
+     "en": "to take action to fight against or reduce something harmful or undesirable",
+     "zh": "对抗；打击；抗击；努力消除",
+     "ctx": "内塔尼亚胡长期致力于对抗他所认定的来自伊朗的生存威胁",
+     "ex1": "Regular exercise and sufficient sleep can help combat the effects of chronic stress. 规律运动和充足睡眠有助于抵御长期压力带来的影响。",
+     "ex2": "Education is one of the most effective tools for combating prejudice and misinformation. 教育是消除偏见和打击虚假信息最有效的手段之一。"
+    },
+    {
+     "w": "full-fledged",
+     "ipa": "/ˌfʊl ˈfledʒd/",
+     "pos": "adj.",
+     "en": "fully developed or having all the characteristics necessary to be considered complete",
+     "zh": "全面的；完全成熟的；正式的；名副其实的",
+     "ctx": "美国与以色列对伊朗发动的全面战争，而非局部或有限的军事冲突",
+     "ex1": "What started as a weekend hobby eventually developed into a full-fledged business. 一项最初只是周末爱好的活动，最终发展成了一份成熟的事业。",
+     "ex2": "A minor disagreement between the two departments gradually escalated into a full-fledged conflict. 两个部门之间最初的小小分歧逐渐升级为一场全面冲突。"
+    }
+   ]
   },
   {
-   "en_html": "To Netanyahu’s supporters, an unrivaled statesman who swaggered across the world stage is being replaced by lesser political talents who may buckle under the pressures he withstood. To his domestic opponents, it’s the end of an era of corruption, self-dealing and manipulation, in which everything from the country’ s security and democratic institutions to its solemn promise to bring back hostages appeared to have been sacrificed to one man’s political ambitions. For the Palestinians, one Israeli government committed to open-ended military rule has been replaced by another, which at best will polish some of the occupation ’ s rougher edges to curry favor in the U.S. and Europe. For Americans, the rupture brought about by Netanyahu’s response to Oct. 7 could be permanent. Bipartisan support for Israel has crumbled, with many Democrats and even some Republicans calling for an aid cutoff. Everyone will wonder if it’s really over — if Netanyahu, who recently turned 77, has another comeback in store, or if the torch will be passed to a new generation raised in a country he did so much to shape.",
-   "zh": "",
-   "notes": []
+   "en_html": "To Netanyahu’s supporters, an <mark class=\"voc\">unrivaled</mark> <mark class=\"voc\">statesman</mark> who <mark class=\"voc\">swaggered</mark> across the world stage is being replaced by lesser political talents who may <mark class=\"voc\">buckle under</mark> the pressures he withstood. To his domestic opponents, it’s the end of an era of corruption, <mark class=\"voc\">self-dealing</mark> and <mark class=\"voc\">manipulation</mark>, in which everything from the country’s security and democratic institutions to its <mark class=\"voc\">solemn</mark> promise to bring back <mark class=\"voc\">hostages</mark> appeared to <mark class=\"voc\">have</mark> been <mark class=\"voc\">sacrificed to</mark> one man’s political ambitions. For the Palestinians, one Israeli government committed to open-ended military rule has been replaced by another, which <mark class=\"voc\">at best</mark> will <mark class=\"voc\">polish</mark> some of the occupation’s rougher edges to <mark class=\"voc\">curry favor</mark> in the U.S. and Europe. For Americans, the <mark class=\"voc\">rupture</mark> <mark class=\"voc\">brought about</mark> by Netanyahu’s response to Oct. 7 could be permanent. Bipartisan support for Israel has crumbled, with many Democrats and even some Republicans calling for an aid cutoff. Everyone will wonder if it’s really over — if Netanyahu, who recently turned 77, has another comeback in store, or if the torch will be <mark class=\"voc\">passed</mark> to a new generation raised in a country he did so much to shape.",
+   "zh": "在内塔尼亚胡的支持者看来，一位曾经在世界舞台上昂首阔步、无人能及的政治家，正在被一些政治才能不及他的人所取代，而这些人可能会在他曾经顶住的压力面前屈服。在他的国内反对者看来，这是一个充斥着腐败、以权谋私和操纵的时代的终结。在这个时代，从国家安全、民主制度，到将人质带回家的庄严承诺，似乎一切都为了一个人的政治野心而被牺牲。对于巴勒斯坦人而言，不过是一个致力于无限期军事统治的以色列政府被另一个政府所取代，而后者充其量只会缓和占领政策中一些较为严酷的做法，以博取美国和欧洲的好感。对于美国人而言，内塔尼亚胡对10月7日袭击事件的回应所造成的裂痕可能是永久性的。美国两党对以色列的共同支持已经瓦解，许多民主党人，甚至一些共和党人，都在呼吁切断援助。所有人都会想知道，这一切是否真的结束了——刚刚年满77岁的内塔尼亚胡是否还会再次东山再起，还是说，接力棒将被传递给新一代人，而这一代人正是在一个深受他塑造的国家中成长起来的。",
+   "notes": [
+    {
+     "w": "unrivaled",
+     "ipa": "/ʌnˈraɪvəld/",
+     "pos": "adj.",
+     "en": "better or greater than anyone or anything else of the same kind",
+     "zh": "无与伦比的；无人能及的；无可匹敌的",
+     "ctx": "在支持者眼中，内塔尼亚胡是一位政治才能和影响力无人能及的政治家",
+     "ex1": "The city offers an unrivaled combination of history, culture and modern architecture. 这座城市将历史、文化与现代建筑完美融合，无与伦比。",
+     "ex2": "Her ability to explain complicated ideas in simple language is unrivaled. 她用简单的语言解释复杂概念的能力无人能及。"
+    },
+    {
+     "w": "statesman",
+     "ipa": "/ˈsteɪtsmən/",
+     "pos": "n.",
+     "en": "an experienced and respected political leader, especially one who demonstrates wisdom and leadership in national or international affairs",
+     "zh": "政治家；具有丰富经验和卓越领导能力的政治领袖",
+     "ctx": "内塔尼亚胡的支持者认为他是一位具有卓越政治才能和国际影响力的政治家",
+     "ex1": "A great statesman must be able to look beyond short-term political interests. 一位伟大的政治家必须能够超越短期政治利益。",
+     "ex2": "History remembers him not merely as a politician but as a statesman who helped shape his country’s future. 历史铭记他，不仅因为他是一名政客，更因为他是一位帮助塑造国家未来的政治家。"
+    },
+    {
+     "w": "swagger",
+     "ipa": "/ˈswæɡə/",
+     "pos": "v.",
+     "en": "to walk or behave in a very confident and sometimes arrogant manner",
+     "zh": "昂首阔步；趾高气扬地行走；表现得十分自信甚至傲慢",
+     "ctx": "内塔尼亚胡曾以极其自信、甚至带有傲慢色彩的姿态活跃在国际政治舞台上",
+     "ex1": "He swaggered into the meeting room as though he already owned the company. 他大摇大摆地走进会议室，仿佛自己已经是这家公司的老板。",
+     "ex2": "There is a difference between walking with confidence and swaggering around as if you are better than everyone else. 自信地走路与趾高气扬地表现得仿佛自己比所有人都优秀，是有区别的。"
+    },
+    {
+     "w": "buckle under",
+     "ipa": "/ˈbʌkəl ˈʌndə/",
+     "pos": "phr.",
+     "en": "to give in, collapse or become unable to cope because of pressure or difficulty",
+     "zh": "在……压力下屈服；因……而崩溃；无法承受……",
+     "ctx": "接替内塔尼亚胡的政治人物可能无法承受他曾经顶住的政治和外交压力",
+     "ex1": "Even highly successful people can buckle under the pressure of unrealistic expectations. 即使是非常成功的人，也可能在不切实际的期待所带来的压力下崩溃。",
+     "ex2": "The company refused to buckle under pressure from its competitors. 这家公司拒绝在竞争对手施加的压力下屈服。"
+    },
+    {
+     "w": "self-dealing",
+     "ipa": "/ˌself ˈdiːlɪŋ/",
+     "pos": "n.",
+     "en": "the practice of using a position of power or responsibility to obtain personal benefits, often at the expense of others",
+     "zh": "以权谋私；自利交易；利用职权谋取个人利益",
+     "ctx": "内塔尼亚胡的反对者认为，他利用政治权力维护和谋取个人利益",
+     "ex1": "The investigation uncovered evidence of self-dealing among several senior executives. 调查发现了几名高级管理人员以权谋私的证据。",
+     "ex2": "Strict financial regulations are necessary to prevent corruption and self- dealing. 严格的金融监管对于防止腐败和以权谋私十分必要。"
+    },
+    {
+     "w": "manipulation",
+     "ipa": "/məˌnɪpjəˈleɪʃən/",
+     "pos": "n.",
+     "en": "the act of controlling or influencing people or situations in a clever, unfair or dishonest way",
+     "zh": "操纵；操控；不正当地控制或影响",
+     "ctx": "内塔尼亚胡的反对者所指的为了实现个人政治目的而进行的政治操纵",
+     "ex1": "Emotional manipulation can make people question their own feelings and judgment. 情感操纵可能使人们开始怀疑自己的感受和判断。",
+     "ex2": "The spread of misleading information has raised concerns about the manipulation of public opinion. 误导性信息的传播引发了人们对公众舆论受到操纵的担忧。"
+    },
+    {
+     "w": "solemn",
+     "ipa": "/ˈsɒləm/",
+     "pos": "adj.",
+     "en": "very serious, formal and sincere, especially when expressing a promise or responsibility",
+     "zh": "庄严的；郑重的；严肃的",
+     "ctx": "以色列将被扣押的人质带回家的郑重承诺",
+     "ex1": "She made a solemn promise to take care of her younger sister. 她郑重承诺会照顾自己的妹妹。",
+     "ex2": "Marriage is not merely a celebration but also a solemn commitment to another person. 婚姻不仅仅是一场庆典，也是对另一个人作出的庄严承诺。"
+    },
+    {
+     "w": "hostage",
+     "ipa": "/ˈhɒstɪdʒ/",
+     "pos": "n.",
+     "en": "a person who is held prisoner by someone in order to force another person or organization to meet certain demands",
+     "zh": "人质；被扣押以迫使他人满足某些要求的人",
+     "ctx": "以色列承诺将其带回家的被扣押人质",
+     "ex1": "Negotiators worked tirelessly to secure the release of the hostages. 谈判人员不知疲倦地努力争取人质获释。",
+     "ex2": "Don't allow your happiness to become hostage to other people's expectations. 不要让自己的幸福被他人的期待所绑架。"
+    },
+    {
+     "w": "have sth. in store",
+     "ipa": "/hæv ˈsʌmθɪŋ ɪn stɔː/",
+     "pos": "phr.",
+     "en": "to have something planned, prepared or likely to happen in the future",
+     "zh": "未来还有……；准备着……；有……等待发生",
+     "ctx": "内塔尼亚胡未来是否还可能再次实现政治复出",
+     "ex1": "None of us knows exactly what life has in store for us. 我们谁也不知道生活究竟为我们准备了什么。",
+     "ex2": "The company has several exciting projects in store for the coming year. 这家公司为即将到来的一年准备了几个令人期待的项目。"
+    },
+    {
+     "w": "sacrifice sth. to sth.",
+     "ipa": "/ˈsækrɪfaɪs/",
+     "pos": "phr.",
+     "en": "to give up or destroy something valuable in order to serve another purpose or achieve another goal",
+     "zh": "为了……而牺牲……；使……成为……的牺牲品",
+     "ctx": "在内塔尼亚胡的反对者看来，国家安全、民主制度以及解救人质的承诺似乎都成为了他个人政治野心的牺牲品",
+     "ex1": "Too often, long-term interests are sacrificed to short-term political goals. 长期利益常常为了短期政治目标而被牺牲。",
+     "ex2": "Don't sacrifice your health to the pursuit of professional success. 不要为了追求事业上的成功而牺牲自己的健康。"
+    },
+    {
+     "w": "at best",
+     "ipa": "/ət best/",
+     "pos": "phr.",
+     "en": "even in the most favorable or optimistic circumstances",
+     "zh": "充其量；往最好的情况看；即使在最理想的情况下",
+     "ctx": "按照作者的判断，以色列新政府即使在最好的情况下，也只会对占领政策作出有限的改善",
+     "ex1": "Without a clear strategy, your efforts will produce limited results at best. 如果没有明确的策略，你的努力充其量只能取得有限的成果。",
+     "ex2": "The proposed changes are, at best, a temporary solution to a much deeper problem. 这些拟议中的改变充其量只是一个更深层次问题的临时解决方案。"
+    },
+    {
+     "w": "polish the rough edges",
+     "ipa": "/ˈpɒlɪʃ ðə rʌf ˈedʒɪz/",
+     "pos": "phr.",
+     "en": "to improve the less attractive, imperfect or unpleasant aspects of something without fundamentally changing it",
+     "zh": "打磨棱角；改善不完善的地方；对表面问题进行修饰",
+     "ctx": "作者认为新政府可能只会缓和占领政策中一些较为严酷的做法，而不会从根本上改变占领政策",
+     "ex1": "The presentation is almost ready, but we still need to polish a few rough edges. 演示文稿基本准备好了，但我们仍需要完善一些细节。",
+     "ex2": "The reforms merely polished the rough edges of the existing system without addressing its fundamental problems. 这些改革只是对现有制度的表面问题进行了修饰，并没有解决其根本问题。"
+    },
+    {
+     "w": "curry favor with sb.",
+     "ipa": "/ˌkʌri ˈfeɪvə/",
+     "pos": "phr.",
+     "en": "to try to gain someone's approval or support by pleasing or flattering them, often for personal advantage",
+     "zh": "讨好某人；博取某人的好感；巴结；迎合",
+     "ctx": "作者认为以色列新政府可能通过有限调整占领政策来博取美国和欧洲的好感，原文使用的是curry favor in the U.S. and Europe",
+     "ex1": "She refused to curry favor with senior managers just to get a promotion. 她拒绝仅仅为了获得晋升而讨好高级管理人员。",
+     "ex2": "Some politicians make unrealistic promises in an attempt to curry favor with voters. 一些政治人物作出不切实际的承诺，试图博取选民的好感。"
+    },
+    {
+     "w": "rupture",
+     "ipa": "/ˈrʌptʃə/",
+     "pos": "n.",
+     "en": "a serious break or ending in a relationship, agreement or previously stable situation",
+     "zh": "破裂；决裂；严重裂痕；断裂",
+     "ctx": "内塔尼亚胡对10月7日袭击事件的回应在美国对以色列的支持方面造成的严重裂痕",
+     "ex1": "The disagreement led to a permanent rupture in their relationship. 这场分歧导致了他们关系的永久性破裂。",
+     "ex2": "The diplomatic crisis caused a serious rupture in relations between the two countries. 这场外交危机导致两国关系出现严重裂痕。"
+    },
+    {
+     "w": "bring about",
+     "ipa": "/brɪŋ əˈbaʊt/",
+     "pos": "phr.",
+     "en": "to cause something to happen or to produce a particular result",
+     "zh": "引起；导致；促成；带来",
+     "ctx": "内塔尼亚胡对10月7日袭击事件的回应所造成的政治裂痕",
+     "ex1": "Small but consistent changes in your daily habits can bring about remarkable results over time. 日常习惯中微小却持续的改变，随着时间推移可以带来显著的成果。",
+     "ex2": "The development of artificial intelligence has brought about profound changes in the workplace. 人工智能的发展给职场带来了深刻的变化。"
+    },
+    {
+     "w": "pass the torch",
+     "ipa": "/pɑːs ðə tɔːtʃ/",
+     "pos": "phr.",
+     "en": "to transfer responsibility, leadership, knowledge or a tradition to another person or generation",
+     "zh": "传递火炬；交接权力；传递接力棒；将责任传承下去",
+     "ctx": "以色列的政治领导权是否将从内塔尼亚胡这一代人转交给新一代政治人物",
+     "ex1": "After thirty years of running the family business, he decided it was time to pass the torch to his children. 在经营家族企业三十年之后，他决定是时候将接力棒交给自己的孩子了。",
+     "ex2": "Every generation has a responsibility to pass the torch of knowledge and experience to the next. 每一代人都有责任将知识与经验的火炬传递给下一代。"
+    }
+   ]
   }
  ],
- "proper": [],
- "sources_note": "依据《AP美联社》2026-12-13 报道。",
- "practice": {},
+ "proper": [
+  {
+   "name": "1 / Benjamin Netanyahu",
+   "def": "1949年出生于特拉维夫，是以色列历史上任职时间最长的总理。他曾在美国麻省理工学院学习，并担任以色列驻联合国大使。1996年首次出任总理，1999年下台，2009年重新执政， 2021年再次卸任，2022年重返权力中心。他长期强调国家安全、军事威慑以及对伊朗的防范，其政治路线深刻影响了以色列与巴勒斯坦及其他中东国家的关系。"
+  },
+  {
+   "name": "2 / Gadi Eisenkot",
+   "def": "1960年出生，是以色列前国防军总参谋长，曾于2015年至2019年担任这一职务，拥有丰富的军事和国家安全事务经验。退役后进入政坛，并于2023年加入以色列战时内阁。文章将他描述为内塔尼亚胡的主要政治竞争对手。理解这一人物的关键在于，反对内塔尼亚胡并不必然意味着反对其全部国家安全政策。"
+  },
+  {
+   "name": "3 / Israel’s parliamentary system",
+   "def": "以色列实行议会制，其议会被称为Knesset（以色列议会），共有120个席位。由于采用比例代表制，单一政党通常难以独立获得多数席位，因此往往需要联合其他政党组成执政联盟（governing coalition）。获得至少61名议员支持通常是建立稳定多数派政府的关键。这也解释了为什么以色列总理必须不断协调不同政治派别的利益。"
+  },
+  {
+   "name": "5 / Netanyahu’s corruption trial",
+   "def": "2019年，内塔尼亚胡受到贿赂、欺诈和背信等罪名的正式指控，主要涉及三起案件，分别被称为1000号案、2000号案和4000号案，涉及收受贵重礼物、媒体报道及涉嫌以政策利益换取有利报道等问题。内塔尼亚胡否认相关指控，并认为案件具有政治动机。这些案件不仅是法律问题，也成为以色列国内政治分裂的重要原因。需要注意，受到指控并不等于已经被判定有罪。"
+  },
+  {
+   "name": "6 / The 2023 judicial overhaul",
+   "def": "2023年，内塔尼亚胡领导的政府推动司法改革，试图调整最高法院的司法审查权以及法官任命机制。支持者认为，司法机构拥有过大的权力，改革能够使民选政府更有效地施政；反对者则认为，以色列缺乏一部完整的成文宪法，削弱司法机构可能破坏权力制衡，使行政权力失去有效监督。这场改革引发了大规模抗议，也暴露出以色列社会在民主制度、宗教和国家认同等问题上的深刻分歧。"
+  },
+  {
+   "name": "7 / Arab citizens of Israel",
+   "def": "以色列约五分之一的人口属于阿拉伯族群，其中包括穆斯林、基督徒和德鲁兹人等。他们拥有以色列公民身份及选举权，可以参与议会选举，但在社会资源分配、就业和国家认同等方面仍面临诸多争议。需要区分的是，以色列阿拉伯裔公民与生活在约旦河西岸和加沙地带的巴勒斯坦人并不具有完全相同的法律身份和政治权利。文章第三段强调了这一群体的选票对以色列政治格局的影响。"
+  },
+  {
+   "name": "8 / The October 7 attack",
+   "def": "2023年10月7日，哈马斯等巴勒斯坦武装组织对以色列发动袭击，造成大量人员伤亡，并扣押人质。随后，以色列在加沙展开大规模军事行动，引发严重的人道主义危机。这一事件成为以色列现代历史的重要转折点，也使内塔尼亚胡政府面临有关情报失误、国家安全责任以及人质救援政策的质疑。文章将这一事件视为影响内塔尼亚胡政治命运的关键节点。"
+  },
+  {
+   "name": "9 / Intifada",
+   "def": "Intifada源自阿拉伯语，字面含义接近“摆脱”或“抖落”，在政治语境中通常指巴勒斯坦人反抗以色列占领的起义。第一次巴勒斯坦大起义始于1987年，并推动了后来的和平谈判；第二次大起义始于2000年，持续至2005年前后，伴随着严重的暴力冲突，使巴以双方的政治互信进一步恶化。原文第四段提到的正是第二次巴勒斯坦大起义。"
+  },
+  {
+   "name": "11 / The two-state solution",
+   "def": "两国方案是解决巴以冲突的重要国际外交构想，即建立一个独立的巴勒斯坦国，使其与以色列和平共存。其通常以1967年战争前的边界为谈判基础，并允许双方通过协商进行领土交换。然而，耶路撒冷的归属、巴勒斯坦难民的安置、以色列定居点的处理以及双方的安全保障，始终是阻碍该方案落实的核心问题。两国方案获得联合国及许多国家的支持，但具体实施方式仍存在重大分歧。"
+  },
+  {
+   "name": "12 / The Six-Day War",
+   "def": "又称第三次中东战争，发生于1967年6月，以色列与埃及、叙利亚、约旦等阿拉伯国家发生军事冲突。战争结束后，以色列控制了约旦河西岸、东耶路撒冷、加沙地带、戈兰高地和西奈半岛。此后，西奈半岛依据埃以和平协议归还埃及，但其他地区的地位问题长期存在争议。这场战争深刻改变了中东地区的领土格局，也是理解当今巴以冲突最重要的历史事件之一。"
+  },
+  {
+   "name": "13 / Gaza, the West Bank and East Jerusalem",
+   "def": "加沙地带位于地中海东岸，与以色列和埃及接壤；约旦河西岸位于约旦河以西、以色列以东；东耶路撒冷则具有极其重要的政治、历史和宗教意义。巴勒斯坦方面希望以约旦河西岸和加沙地带为主要领土建立独立国家，并以东耶路撒冷为首都。由于加沙与约旦河西岸在地理上并不相连，加上领土控制和定居点等问题，建立一个具有领土连贯性和独立治理能力的巴勒斯坦国面临诸多困难。"
+  },
+  {
+   "name": "14 / Israeli settlements",
+   "def": "以色列定居点主要指1967年战争后，以色列人在被占领的约旦河西岸和东耶路撒冷建立的居民社区。2005年，以色列撤除了位于加沙地带的定居点，但约旦河西岸和东耶路撒冷的定居点继续存在和扩张。联合国及国际法院认为相关定居点政策违反国际法，以色列政府则对这一法律认定持有异议。定居点扩张使未来巴勒斯坦国的领土连贯性面临挑战，也是巴以和平谈判中的核心争议之一。"
+  },
+  {
+   "name": "15 / Iran’s nuclear program",
+   "def": "伊朗长期发展核技术，并声称其核计划主要用于能源、科研等和平目的，但以色列及部分西方国家担忧伊朗可能获得制造核武器的能力。2015年，伊朗与美国、英国、法国、德国、俄罗斯和中国等达成《联合全面行动计划》（JCPOA），通过限制伊朗核活动及加强国际监督，换取部分经济制裁的解除。2018年，特朗普宣布美国退出该协议。内塔尼亚胡长期将伊朗视为以色列面临的重大安全威胁，伊朗核问题也因此成为其政治生涯的重要议题。"
+  },
+  {
+   "name": "16 / Donald Trump and Israel",
+   "def": "特朗普在第一个总统任期内对美国传统的中东外交政策作出了多项重大调整。2017年，美国正式承认耶路撒冷为以色列首都，并于2018年将美国驻以色列大使馆迁至耶路撒冷。 2019年，美国承认以色列对戈兰高地的主权，而国际社会普遍仍将戈兰高地视为被以色列占领的叙利亚领土。这些政策受到内塔尼亚胡政府的欢迎，却引发了巴勒斯坦方面及多个国家的反对。"
+  },
+  {
+   "name": "18 / Hamas, Hezbollah and the containment policy",
+   "def": "策哈马斯成立于1987年，是巴勒斯坦伊斯兰主义政治及武装组织，自2007年起控制加沙地带；黎巴嫩真主党成立于20世纪80年代，是受到伊朗支持的黎巴嫩什叶派政治及武装组织。美国等国家将两者列为恐怖组织。2007年后，以色列和埃及对加沙实施不同程度的边境限制。卡塔尔曾在以色列允许的情况下向加沙提供资金，用于燃料、贫困家庭援助等用途。原文所说的containment policy，是指试图通过有限经济援助、边境管控等方式维持相对平静，而非从根本上解决巴以政治冲突的政策。"
+  },
+  {
+   "name": "19 / The ICC, the ICJ and genocide allegations",
+   "def": "国际刑事法院（International Criminal Court，ICC）与国际法院（International Court of Justice，ICJ）均位于荷兰海牙，但两者的职责不同。ICC主要追究个人涉嫌战争罪、危害人类罪和种族灭绝罪等国际犯罪的刑事责任，2024年11月曾对内塔尼亚胡和以色列前国防部长加兰特签发逮捕令。ICJ则主要处理国家之间的法律争端，南非于2023年12月向其提起诉讼，指控以色列违反《防止及惩治灭绝种族罪公约》。以色列否认种族灭绝指控，并对 ICC的管辖权提出异议。需要特别注意，签发逮捕令不等于刑事定罪，国际法院发布临时措施也不等于已经就种族灭绝指控作出最终判决。Question of Palestine +3 早安英文 MORNING ENGLISH 20261211"
+  },
+  {
+   "name": "20 / Bipartisan support for Israel",
+   "def": "长期以来，支持以色列是美国民主党和共和党在外交政策上为数不多的共同立场之一。美国向以色列提供军事援助、武器装备和外交支持。2016年，奥巴马政府与以色列签署一项为期十年、总额约380亿美元的军事援助谅解备忘录，覆盖2019至2028财年。然而，加沙战争及其引发的人道主义危机，使美国国内围绕对以色列提供援助的必要性、条件和限度产生更加明显的分歧。文章最后提出，美国对以色列的传统两党共识可能发生长期变化，这不仅关系到内塔尼亚胡个人的政治遗产，也可能影响未来整个中东地区的国际关系。早安英文 MORNING ENGLISH 20261127"
+  }
+ ],
+ "sources_note": "依据《美联社》2026-12-13 报道。",
+ "practice": {
+  "intro": "",
+  "items": [],
+  "critical_en": "",
+  "critical_zh": "",
+  "answer": "",
+  "exercise_verbatim": "请根据今天学习的文章，用 80–100个英文单词复述文章内容。<br><br>1. 内塔尼亚胡结束了近17年连续执政的政治生涯，但他对以色列和中东地区的影响依然深远。<br><br>(tenure, shape, legacy)<br><br>2. 在他的执政期间，巴以和平进程陷入停滞，犹太人定居点不断扩张。<br><br>(be embroiled in, substantive, viable)<br><br>3. 他以国家安全为由为自己的政策辩护，并获得了特朗普的支持。<br><br>(justify, endorse)<br><br>4. 战争、国内政治分歧和国际孤立使他的政治地位受到挑战。<br><br>(overhaul, be isolated, bitterly divided)<br><br>5. 支持者和反对者对他的政治遗产持有截然不同的看法，而他是否会再次复出仍是未知数。<br><br>(legacy, bitterly divided, comeback)<br><br>思考题<br><br>Can a political leader be considered successful if they strengthen their country’s power but leave its society deeply divided?<br><br>如果一位政治领导人增强了国家的实力，却留下了一个严重分裂的社会，那么他还能被视为一位成功的领导人吗？",
+  "answer_verbatim": "参考答案：<br><br>Benjamin Netanyahu’s long tenure has come to an end, leaving Israel embroiled in wars and bitterly divided. Under his leadership, the peace process stalled, and the expansion of Jewish settlements made a viable Palestinian state increasingly difficult to establish. Netanyahu justified his policies on security grounds and gained strong support from Donald Trump. However, Israel became increasingly isolated internationally. While his supporters regard him as an unrivaled statesman, his opponents criticize his corruption and political manipulation. His political legacy remains controversial, and whether he will make another comeback is still uncertain.<br><br>本雅明·内塔尼亚胡漫长的执政生涯已经结束，留下了一个深陷战争且存在严重分歧的以色列。在他的领导下，和平进程陷入停滞，而犹太人定居点的扩张使建立一个能够正常运转的巴勒斯坦国变得越来越困难。内塔尼亚胡以国家安全为由为自己的政策辩护，并获得了唐纳德·特朗普的大力支持。然而，以色列在国际社会中变得越来越孤立。虽然他的支持者将他视为一位无人能及的政治家，但他的反对者批评其腐败行为和政治操纵。他的政治遗产仍然备受争议，而他是否会再次东山再起，依然是一个未知数。<br><br>思考题参考答案（选做）<br><br>In my opinion, a successful political leader should not pursue national power at the expense of social unity. Although protecting national security is essential, maintaining democratic institutions and public trust is equally important. Netanyahu’s controversial legacy reminds us that political success should not be measured solely by the ability to withstand pressure or remain in power. A truly successful leader should also help build a peaceful, stable and united society.<br><br>在我看来，一位成功的政治领导人不应该以牺牲社会团结为代价来追求国家实力。尽管保护国家安全至关重要，但维护民主制度和公众信任同样重要。内塔尼亚胡备受争议的政治遗产提醒我们，政治上的成功不应该仅仅以抵御压力或维持权力的能力来衡量。一位真正成功的领导人还应该帮助建立一个和平、稳定且团结的社会。"
+ },
  "mindmap": {
   "aria": "",
   "alt": "",
   "svg": "",
   "img": ""
  },
- "print_compact_dense": true,
- "print_compact": true
+ "audio": true,
+ "print_compact": true,
+ "print_compact_dense": true
 }
