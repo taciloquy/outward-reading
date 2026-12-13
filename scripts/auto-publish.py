@@ -51,7 +51,7 @@ SOURCE_EN = {
     "CNN": "CNN", "QUARTZ": "Quartz", "金融时报": "The Financial Times",
     "国家报": "EL PAÍS", "华尔街日报": "The Wall Street Journal",
     "时代周刊": "TIME", "大西洋月刊": "The Atlantic",
-    "斯坦福日报": "The Stanford Daily", "美联社": "AP", "路透社": "Reuters",
+    "斯坦福日报": "The Stanford Daily", "美联社": "AP", "AP美联社": "AP", "路透社": "Reuters",
     "世界报": "Le Monde", "南华早报": "South China Morning Post",
     "边缘": "The Verge",
 }
@@ -62,7 +62,7 @@ COUNTRY = {
     "CNN": "美国", "纽约时报": "美国", "华盛顿邮报": "美国",
     "经济学人": "英国", "卫报": "英国", "金融时报": "英国", "彭博社": "美国", "QUARTZ": "美国",
     "国家报": "西班牙", "华尔街日报": "美国", "时代周刊": "美国",
-    "大西洋月刊": "美国", "斯坦福日报": "美国", "美联社": "美国", "边缘": "美国",
+    "大西洋月刊": "美国", "斯坦福日报": "美国", "美联社": "美国", "AP美联社": "美国", "边缘": "美国",
     "路透社": "英国", "BBC": "英国", "世界报": "法国", "南华早报": "中国香港",
 }
 
@@ -804,6 +804,16 @@ def stage_preview(date, pdf, stage):
         raise PublishError("预习版逐字核验失败：" + (r.stdout or "")[-1500:])
     page = stage / "page.html"
     py(ROOT / "scripts/build-reading-page.py", content, page)
+    # 打印档位兜底：只收紧打印态留白，不合段、不改屏幕版式
+    # （B 流程早已有此兜底，A 流程此前遗漏，长文预习会卡在 3 页）
+    if print_page_count(page) > 2:
+        c["print_compact"] = True
+        json.dump(c, open(content, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        py(ROOT / "scripts/build-reading-page.py", content, page)
+        if print_page_count(page) > 2:
+            c["print_compact_dense"] = True
+            json.dump(c, open(content, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            py(ROOT / "scripts/build-reading-page.py", content, page)
     verify_page_stage(page, len(paras), 0, False)
     return {
         "date": date, "kind": "PREVIEW", "pdf": str(pdf), "content": c,
