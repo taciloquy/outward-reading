@@ -116,6 +116,12 @@ IRREGULAR = {
 # 前缀截断会退到「sins of」与同段「sin of omission」卡冲突，改取特质词「commission」。
 MARK_SURFACE_OVERRIDE = {
     "sin of commission": "commission",
+    # 框架式短语 as...as ever：正文写作 as firmly entrenched as ever，
+    # 中间的 ... 是占位符，整词正则会把字面点号当文本导致定位失败。
+    # 取尾部特质词 as ever（在 entrenched 之后，不吞卡、顺序正确）。20261213 案例。
+    "as...as ever": "as ever",
+    # on...grounds：正文写作 on security grounds，取特质词 grounds。20261213 案例。
+    "on...grounds": "grounds",
 }
 
 

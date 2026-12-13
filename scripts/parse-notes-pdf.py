@@ -179,9 +179,12 @@ CARD_FIELD_RE = re.compile(r'^(英文释义|中文释义|文中含义|文中意|
 # 连接号会被当成英文名与中文名之间的分隔符，把名字劈成 "U.S. / China…"。
 # 英文名长度上限 90：20261211 的「U.S. Attorney's Office for the Northern District of
 # California（美国加利福尼亚州北区联邦检察官办公室）」英文名 62 字，原本超 60 被当成正文段。
+# 第三分支（20261213 起）：「N. 英文名 中文名」空格直接分隔，无括号/斜杠/破折号，
+# 例「13. Gaza, the West Bank and East Jerusalem 加沙、约旦河西岸与东耶路撒冷」。
 PROPER_LINE = re.compile(
     r'^(\d{1,2})\.\s+([A-Z][^（\u4e00-\u9fff]{0,90}?)（([^）]{1,50})）\s*$'
-    r'|^(\d{1,2})\.\s+([A-Z][^/—–]{1,90}?)\s*[/—–]\s*(.*[\u4e00-\u9fff].*)$')
+    r'|^(\d{1,2})\.\s+([A-Z][^/—–]{1,90}?)\s*[/—–]\s*(.*[\u4e00-\u9fff].*)$'
+    r'|^(\d{1,2})\.\s+([A-Z][^（\u4e00-\u9fff]{1,90}?)\s+((?:\d+[\u4e00-\u9fff]|[\u4e00-\u9fff“”"]).*)$')
 # 20261125 起编号与正文之间带空格（「1. Comebacks are…」），放宽为可选空白
 PARA_HEAD = re.compile(r'^(\d{1,2})\.\s*(?=\S)(.+)$')
 CARD_FIELDS = [('英文释义', 'en'), ('中文释义', 'zh'), ('文中意', 'ctx'),
@@ -337,8 +340,10 @@ def run_new_edition(clean, practice_mark):
         if mp:
             if mp.group(2) is not None:
                 name = f'{mp.group(2).strip()} / {mp.group(3).strip()}'
-            else:
+            elif mp.group(5) is not None:
                 name = f'{mp.group(5).strip()} / {mp.group(6).strip()}'
+            else:
+                name = f'{mp.group(7).strip()} / {mp.group(8).strip()}'
             proper.append({'name': name, 'def': ''})
             i += 1
             # 说明文字 = 后续普通行，直到下一个专名/段落/卡片；
