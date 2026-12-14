@@ -1,0 +1,1501 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations —— 美国《纽约时报》外刊讲解第1258天</title>
+<style>
+/* ========== 全局变量：改这里即可换配色 ========== */
+:root{
+  --bg: #f7f5f0;
+  --paper: #ffffff;
+  --paper-trans: #f0ede6;
+  --ink: #3d3a34;
+  --ink-light: #8a857c;
+  --accent: #6b8f71;
+  --accent-light: #e6efe7;
+  --line: #e2ddd3;
+  --hl: #f5e6a8;
+  --voc: #eef3d8;          /* 正文中「有注释的单词」底色 */
+  --voc-line: #c3d19b;
+  --radius: 10px;
+  --side-w: clamp(288px,30%,404px); /* 侧栏宽度 */
+  --header-h: 116px;       /* 顶部固定栏高度，JS 会实时校准 */
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  line-height:1.75;
+}
+.en, .mono{font-family:Menlo, Monaco, "Courier New", monospace}
+
+/* ========== 页面头部 ========== */
+/* 顶部标题栏：固定在页面顶端，滚动时不动 */
+header{
+  position:sticky; top:0; z-index:60;
+  max-width:1400px;margin:0 auto;
+  padding:0 clamp(36px,5vw,80px); /* header-gutter-v5：可见栏占满内容区整宽，左缘对正文、右缘对查询面板 */
+}
+.head-inner{
+  max-width:100%;
+  padding:14px 20px 12px; /* header-inner-gutter-v1：与 headline 卡片内边距对齐，页头两头不顶格 */
+  background:rgba(255,255,255,.95);
+  -webkit-backdrop-filter:saturate(180%) blur(10px);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.meta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:baseline}
+h1{font-size:22px;font-weight:700}
+.meta{color:var(--ink-light);font-size:13px}
+.meta span{margin-right:14px}
+.tool-row{display:flex;align-items:center;gap:10px;margin-top:10px}
+.anchors{display:flex;flex-wrap:wrap;gap:8px;flex:1;min-width:0}
+.anchors a{
+  text-decoration:none;font-size:13px;color:var(--accent);
+  background:var(--accent-light);padding:4px 12px;border-radius:999px;
+}
+.anchors a:hover{filter:brightness(.96)}
+
+/* ========== 左右分栏 ========== */
+.layout{
+  display:flex;gap:24px;align-items:flex-start;
+  max-width:1400px;margin:0 auto;padding:24px clamp(36px,5vw,80px);
+}
+.main{flex:7;min-width:0}
+/* 右侧面板：固定悬浮，高度不超一屏 */
+.side{
+  flex:0 0 var(--side-w);min-width:0;
+  position:sticky; top:calc(var(--header-h) + 12px);
+  height:calc(100vh - var(--header-h) - 24px);
+  display:flex;
+}
+
+/* ========== 左侧主阅读区 ========== */
+.mindmap{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 14px 16px;color:var(--ink-light);font-size:14px;margin-bottom:24px;
+}
+.mindmap img{max-width:100%;border-radius:8px}
+/* 导图双版本切换 */
+.mm-switch{display:flex;justify-content:flex-end;gap:8px;margin-bottom:10px}
+.mm-btn{
+  font-size:13.5px;padding:4px 14px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-light);
+}
+.mm-btn:hover{border-color:var(--accent)}
+.mm-btn.active{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:600}
+.mm-view img{width:100%;display:block;border-radius:8px}
+/* 矢量导图交互：分支可点击折叠 */
+.mm-branch rect,.mm-branch text,.mm-arrow{cursor:pointer}
+.mm-branch:hover rect{stroke-width:2.5}
+.mm-children.collapsed{display:none}
+.mm-arrow{font-size:12.5px;user-select:none}
+
+.headline-block{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;margin-bottom:22px;
+}
+.headline-en{font-size:19.5px;font-weight:700;line-height:1.6;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+.headline-sub{display:block;font-size:15px;font-weight:400;color:var(--ink-light);margin-top:6px}
+
+.paragraph{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;margin-bottom:22px;
+}
+.p-label{
+  font-size:12.5px;color:var(--ink-light);letter-spacing:.08em;
+  margin-bottom:8px;text-transform:uppercase;
+}
+.en-block{
+  background:var(--paper);border-radius:6px;padding:4px 0;
+  font-size:17px;line-height:1.9;white-space:pre-wrap;
+}
+.zh-block{
+  background:var(--paper-trans);border-radius:8px;padding:12px 16px;
+  margin-top:10px;font-size:15.5px;color:#55524b;white-space:pre-wrap;
+}
+mark.hl{background:var(--hl);border-radius:3px;padding:0 1px}
+/* 正文中「有注释的单词」：淡绿底 + 虚线下划线，点击跳到该词注释 */
+mark.voc{
+  background:var(--voc);border-bottom:1px dashed var(--voc-line);
+  border-radius:3px;padding:0 1px;cursor:pointer;color:inherit;
+}
+mark.voc:hover{background:#e0eabf;border-bottom-color:var(--accent)}
+.note-item.flash{background:#fdf6db;border-radius:6px;box-shadow:0 0 0 6px #fdf6db}
+
+/* —— 本段注释组（默认收起） —— */
+.notes-toggle{
+  margin-top:12px;font-size:13.5px;color:var(--accent);background:none;
+  border:1px solid var(--accent);border-radius:6px;padding:4px 12px;cursor:pointer;
+}
+.notes-group{display:none;margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}
+.notes-group.open{display:block}
+.note-item{font-size:15px;margin-bottom:14px;line-height:1.8}
+.note-item b{color:var(--accent)}
+
+/* 锚点跳转补偿：不被固定标题栏挡住 */
+.paragraph,.headline-block,#practice,#main-reading,.mindmap,#side-panel{
+  scroll-margin-top:calc(var(--header-h) + 16px);
+}
+
+/* ========== 右侧查询面板（固定悬浮 + 分页） ========== */
+.side-inner{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px;display:flex;flex-direction:column;width:100%;height:100%;overflow:hidden;
+}
+.side-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;flex:none}
+.side-head h2{font-size:15px}
+.side-collapse{font-size:12px;color:var(--accent);background:var(--accent-light);border:none;border-radius:6px;padding:4px 10px;cursor:pointer}
+.side-body{display:flex;flex-direction:column;flex:1;min-height:0}
+.side-body.hidden{display:none}
+
+.search-box{margin-bottom:10px;flex:none}
+.search-box input{
+  width:100%;border:1px solid var(--line);border-radius:8px;
+  padding:9px 12px;font-size:15.5px;background:var(--bg);color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--accent-light);border-color:var(--accent)}
+.search-result{font-size:13.5px;color:var(--ink-light);margin-top:6px;line-height:1.9}
+.search-result a{color:var(--accent);text-decoration:none;margin-right:10px}
+
+/* 分页内容区：只有这一块滚动，搜索框与分页按钮固定 */
+.tab-panes{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;padding-right:2px}
+.tab-pane{display:none}
+.tab-pane.active{display:block}
+.tab-list{display:flex;flex-direction:column}
+.row{padding:7px 8px;border-radius:7px;border-bottom:1px solid var(--bg)}
+.row.row-hit{background:var(--hl)}
+.row:hover{background:#faf8f3}
+.row-top{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.row-top .w{font-weight:700;font-size:15px;color:var(--ink)}
+.row-top .ph{font-size:12.5px;color:var(--ink-light)}
+.row-top .src{
+  margin-left:auto;font-size:11.5px;color:var(--accent);text-decoration:none;
+  background:var(--accent-light);padding:1px 7px;border-radius:5px;white-space:nowrap;
+}
+.row .def{font-size:13.5px;color:#55524b;line-height:1.76;margin-top:4px}
+.row .def.role{color:var(--ink-light);border-left:2px solid var(--accent-light);padding-left:8px;margin-top:6px}
+
+/* 段落导航（第 3 页） */
+.p-nav{display:flex;flex-direction:column;gap:2px}
+.p-nav a{
+  display:block;padding:7px 10px;border-radius:6px;text-decoration:none;
+  color:var(--ink);font-size:14px;border-left:2px solid transparent;
+}
+.p-nav a:hover{background:var(--accent-light);border-left-color:var(--accent)}
+.p-nav a.sub{font-size:13.5px;color:var(--ink-light);padding-left:22px}
+.p-nav a .hint{display:block;font-size:12px;color:var(--ink-light);margin-top:1px;font-family:Menlo,monospace}
+
+/* 底部分页按钮 1 / 2 / 3 */
+.tab-bar{
+  flex:none;display:flex;gap:6px;margin-top:10px;padding-top:10px;
+  border-top:1px solid var(--line);
+}
+.tab-btn{
+  flex:1;font-size:12.5px;padding:8px 4px;border-radius:7px;cursor:pointer;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-light);
+  font-family:inherit;white-space:nowrap;
+}
+.tab-btn:hover{border-color:var(--accent);color:var(--accent)}
+.tab-btn.active{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:600}
+
+/* ========== 底部：翻译练习 ========== */
+.practice{
+  max-width:1400px;margin:0 auto;padding:0 clamp(36px,5vw,80px) 40px;
+}
+.practice h2{font-size:18px;margin-bottom:12px}
+.fold{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:12px;overflow:hidden;
+}
+.fold-head{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:12px 18px;font-size:14.5px;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;
+}
+.fold-body{display:none;padding:0 18px 16px;font-size:14.5px;white-space:pre-wrap}
+.fold.open .fold-body{display:block}
+.fold.open .fold-head .arrow{transform:rotate(90deg)}
+.fold-head .arrow{color:var(--ink-light);font-size:12px;transition:transform .2s}
+
+/* ========== 移动端自适应 ========== */
+@media (max-width:767px){
+  header{padding:0 clamp(24px,5.5vw,40px)}
+  header .head-inner{max-width:none}
+  .layout{flex-direction:column}
+  .main{flex:none;width:100%}
+  /* 窄屏：面板下沉页面底部，不再固定高度 */
+  .side{flex:none;width:100%;position:static;order:2;height:auto;display:block}
+  .side-inner{height:auto}
+  .tab-panes{max-height:56vh}
+  .practice{order:3}
+  header{padding:12px clamp(24px,5.5vw,40px) 10px}
+  .layout,.practice{padding-left:clamp(24px,5.5vw,40px);padding-right:clamp(24px,5.5vw,40px)}
+}
+
+/* ========== 手机（≤700px）：头部不再固定，压缩高度，把屏幕留给正文 ========== */
+@media (max-width:700px){
+  header{position:static;padding:12px clamp(24px,5.5vw,40px) 10px}
+  h1{font-size:17px;line-height:1.45}
+  .meta-row{display:block}
+  .meta{font-size:12px;margin-top:5px}
+  .meta span{margin-right:10px}
+  .tool-row{margin-top:8px;gap:8px}
+  .anchors{flex-wrap:nowrap;overflow-x:auto;gap:6px;padding-bottom:2px;-webkit-overflow-scrolling:touch}
+  .anchors::-webkit-scrollbar{display:none}
+  .anchors a{flex:none;font-size:12.5px;padding:4px 10px}
+  .print-btn{font-size:15px;padding:5px 9px;border-radius:999px}
+  .paragraph,.headline-block,#practice,#main-reading,.mindmap,#side-panel{scroll-margin-top:10px}
+  .layout{padding-top:14px}
+  .mindmap{padding:10px;margin-bottom:16px}
+  .paragraph,.headline-block{padding:14px}
+  header .head-inner{padding:14px}
+}
+
+/* ========== 打印按钮（屏幕显示） ========== */
+.print-btn{
+  flex:none;
+  border:1px solid var(--line);background:var(--paper);color:var(--ink-light);
+  font-size:15px;line-height:1;border-radius:8px;padding:6px 10px;cursor:pointer;
+  font-family:inherit;white-space:nowrap;
+}
+.print-btn:hover{color:var(--accent);border-color:var(--accent)}
+
+/* ========== 打印提示条：手机 / 微信内兜底 ========== */
+.print-tip{
+  position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));
+  transform:translate(-50%,10px);
+  max-width:min(92vw,460px);width:max-content;
+  background:rgba(28,32,38,.94);color:#f5f2ec;
+  font-size:13px;line-height:1.6;letter-spacing:.01em;
+  padding:10px 14px;border-radius:12px;
+  box-shadow:0 8px 24px rgba(0,0,0,.22);
+  z-index:9999;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;
+  text-align:center;
+}
+.print-tip.show{opacity:1;transform:translate(-50%,0)}
+
+/* ========== 打印引导卡片：iPhone / 微信内 ========== */
+.pg-mask{
+  position:fixed;inset:0;z-index:10000;
+  background:rgba(28,24,20,.44);
+  display:flex;align-items:flex-end;justify-content:center;
+  opacity:0;transition:opacity .22s ease;
+}
+.pg-mask.show{opacity:1}
+.pg-card{
+  width:100%;max-width:480px;
+  background:var(--paper,#fbf8f2);color:var(--ink,#2b2622);
+  border-radius:18px 18px 0 0;
+  padding:20px 20px calc(20px + env(safe-area-inset-bottom));
+  box-shadow:0 -10px 34px rgba(0,0,0,.2);
+  transform:translateY(16px);transition:transform .26s ease;
+  font-family:-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;
+}
+.pg-mask.show .pg-card{transform:translateY(0)}
+.pg-card h3{margin:0 0 6px;font-size:16px;font-weight:600;letter-spacing:.01em}
+.pg-card p{margin:0 0 12px;font-size:13px;line-height:1.7;color:var(--ink-light,#6b6259)}
+.pg-card ol{margin:0 0 16px;padding-left:20px;font-size:13.5px;line-height:1.85}
+.pg-card ol li{margin-bottom:2px}
+.pg-acts{display:flex;gap:10px}
+.pg-acts button{
+  flex:1;font-size:14px;padding:11px 0;border-radius:10px;cursor:pointer;
+  font-family:inherit;-webkit-tap-highlight-color:transparent;
+}
+.pg-primary{border:1px solid var(--accent,#8a6b4f);background:var(--accent,#8a6b4f);color:#fff}
+.pg-ghost{border:1px solid var(--line,#e2dad0);background:transparent;color:var(--ink-light,#6b6259)}
+@media print{.print-tip{display:none !important}.pg-mask{display:none !important}}
+
+/* ========== 打印样式：A4，仅标题 + 英文正文（v3 / Safari 兼容） ========== */
+@page{size:A4 portrait;margin:14mm 13mm}
+
+@media print{
+  html,body{
+    width:auto !important;max-width:none !important;
+    margin:0 !important;padding:0 !important;
+    background:#fff !important;color:#111 !important;
+    -webkit-text-size-adjust:100% !important;text-size-adjust:100% !important;
+  }
+  /* 一律不打印：导航 / 元信息 / 按钮 / 导图 / 侧栏 / 译文 / 注释 / 练习 / 提示层 */
+  .anchors,.meta,.tool-row,.print-btn,.mindmap,.side,.practice,
+  .zh-block,.notes-toggle,.notes-group,.mm-switch,
+  .print-tip,.pg-mask{display:none !important}
+  .meta-row{display:block !important;margin:0 !important}
+  header{
+    position:static !important;display:block !important;
+    background:#fff !important;border:none !important;box-shadow:none !important;
+    padding:0 0 6pt !important;margin:0 !important;
+  }
+  h1{font-size:17pt !important;line-height:1.35 !important;margin:0 0 5pt !important;color:#111 !important}
+  .layout{
+    display:block !important;max-width:none !important;
+    padding:0 !important;margin:0 !important;gap:0 !important;
+  }
+  .main,main{width:100% !important;max-width:none !important;flex:none !important;min-width:0 !important}
+  .paragraph,.headline-block{
+    background:#fff !important;border:none !important;border-radius:0 !important;
+    box-shadow:none !important;padding:0 !important;margin:0 0 8pt !important;
+  }
+  .p-label{font-size:8.5pt !important;color:#777 !important;letter-spacing:.06em !important;margin:0 0 3pt !important}
+  .en-block{
+    background:#fff !important;border:none !important;border-left:2px solid #ccc !important;
+    border-radius:0 !important;box-shadow:none !important;
+    padding:1pt 0 1pt 8pt !important;
+    font-size:10pt !important;line-height:1.55 !important;color:#111 !important;
+  }
+  mark.voc{
+    background:transparent !important;border-bottom:none !important;
+    padding:0 !important;color:inherit !important;font-weight:600 !important;
+  }
+  .headline-en{font-size:12pt !important;line-height:1.45 !important;color:#111 !important}
+  .headline-sub{font-size:9.5pt !important;color:#444 !important;font-style:italic !important;margin-top:3pt !important}
+  h2,h3{page-break-after:avoid}
+  a{color:#111 !important;text-decoration:none !important}
+}
+
+/* 紧凑打印：段落数较多（≥11）时启用，把打印从 3 页压回 2 页，只改间距不改内容 */
+@media print{
+  body.print-compact .paragraph,body.print-compact .headline-block{margin:0 0 4pt !important}
+  body.print-compact .p-label{margin:0 0 2pt !important}
+  body.print-compact .en-block{line-height:1.44 !important;padding:1pt 0 1pt 7pt !important}
+  body.print-compact h1{margin:0 0 4pt !important}
+}
+
+
+/* ========== 打印视图兜底：body.print-sheet（普通规则，任何 WebKit 都生效） ========== */
+body.print-sheet{background:#fff !important;margin:0 !important;padding:0 !important}
+body.print-sheet .layout{display:block !important}
+body.print-sheet .side,body.print-sheet .mindmap,body.print-sheet .practice,
+body.print-sheet .zh-block,body.print-sheet .notes-toggle,body.print-sheet .notes-group,
+body.print-sheet .mm-switch,body.print-sheet .anchors,body.print-sheet .tool-row,
+body.print-sheet .meta,body.print-sheet .print-tip,body.print-sheet .pg-mask{display:none !important}
+body.print-sheet .meta-row{display:block !important}
+body.print-sheet .main{width:100% !important;max-width:100% !important;margin:0 !important;padding:0 !important}
+body.print-sheet header,body.print-sheet .headline-block{background:none !important;border:none !important;box-shadow:none !important;padding:0 0 5pt !important;margin:0 0 8pt !important}
+body.print-sheet .paragraph{background:none !important;border:none !important;border-radius:0 !important;box-shadow:none !important;padding:0 0 8pt !important;color:#000 !important}
+body.print-sheet .paragraph .en-block{font-size:10pt !important;line-height:1.55 !important;color:#000 !important}
+body.print-sheet mark,body.print-sheet mark.voc{background:none !important;color:inherit !important}
+body.print-sheet .p-label{color:#555 !important}
+
+/* 打印分页控制：段落序号 / 标题不孤悬页底 */
+.p-label{break-after:avoid !important;page-break-after:avoid !important}
+h1,.headline-block{break-after:avoid !important;page-break-after:avoid !important}
+
+/* 返回日历入口：文章页独立打开时（首页点击直达），顶部提供回日历链接 */
+.back-cal{display:inline-block;font-size:13px;color:#4a6fa5;text-decoration:none;padding:0 0 8px}
+.back-cal:hover{color:#2c4a7c}
+.back-cal:active{opacity:.55}
+/* 上一篇 / 下一篇 跳转 */
+.seq-nav{display:flex;gap:14px;margin:2px 0 8px;font-size:13px;flex-wrap:wrap}
+.seq-nav a{display:inline-flex;flex-direction:column;max-width:48%;text-decoration:none;color:#4a6fa5;padding:5px 12px;border:1px solid #d8e0ec;border-radius:9px;background:#f7f9fc;transition:.15s}
+.seq-nav a:hover{color:#2c4a7c;border-color:#9fb6d6;background:#eef3fa}
+.seq-nav .seq-l{font-weight:600;font-size:12px;color:#6b7d97;letter-spacing:.5px}
+.seq-nav .seq-t{font-size:13px;color:#33475f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;margin-top:1px}
+.seq-nav .seq-next{text-align:right;align-items:flex-end;margin-left:auto}
+@media print{.back-cal,.seq-nav{display:none !important}}
+body.print-sheet .back-cal,body.print-sheet .seq-nav{display:none !important}
+
+/* ===== print-hardened-v1：WebKit / Safari 打印分页加固，勿删 ===== */
+@media print{
+  html,body{height:auto !important;min-height:0 !important;overflow:visible !important}
+  /* 非正文块彻底移出流：固定定位 / 视口高元素是 Safari 空白页的头号来源 */
+  .side,.mindmap,.mm-switch,.mm-legend,.practice,.anchors,.tool-row,.meta,
+  .zh-block,.notes-toggle,.notes-group,.print-tip,.pg-mask,.back-cal,.print-btn{
+    display:none !important;position:static !important;
+    height:0 !important;min-height:0 !important;max-height:0 !important;
+    margin:0 !important;padding:0 !important;border:0 !important;
+    overflow:hidden !important;
+  }
+  /* flex 容器分页在 WebKit 上不可靠，一律摊成块级文档流 */
+  .layout,.main,main,.paragraph,.headline-block,header,section,.en-block{
+    display:block !important;float:none !important;
+    width:auto !important;max-width:none !important;
+  }
+  header{
+    position:static !important;
+    -webkit-backdrop-filter:none !important;backdrop-filter:none !important;
+  }
+  header .head-inner{
+    position:static !important;max-width:none !important;margin:0 !important;padding:0 !important;
+    background:none !important;border:0 !important;
+    -webkit-backdrop-filter:none !important;backdrop-filter:none !important;
+  }
+  /* 分页控制：只留低风险的 avoid，高块不 avoid */
+  h1{break-after:avoid !important;page-break-after:avoid !important}
+  .headline-block{break-after:auto !important;page-break-after:auto !important;
+                   break-inside:auto !important;page-break-inside:auto !important}
+  .paragraph,.en-block{break-inside:auto !important;page-break-inside:auto !important}
+  .p-label{break-after:avoid !important;page-break-after:avoid !important}
+  p{orphans:2 !important;widows:2 !important}
+}
+body.print-sheet header{position:static !important;
+  -webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+body.print-sheet .head-inner{background:none!important;border:0!important;padding:0!important;max-width:none!important}
+body.print-sheet .layout,body.print-sheet .main{display:block !important}
+/* ========== 右侧查询面板：宽屏默认收成竖条，点击展开（side-rail-v1） ========== */
+/* 平板（768–1080）：展开态是右侧抽屉浮层，正文宽度不变、不重排，只盖住右侧一小条 */
+@media (min-width:768px) and (max-width:1080px){
+  body:not(.side-collapsed) .side{
+    position:fixed;z-index:70;right:12px;
+    top:calc(var(--header-h) + 12px);
+    width:min(360px,64vw);height:calc(100vh - var(--header-h) - 24px);
+    flex:none;min-width:0;
+  }
+  body:not(.side-collapsed) .side-inner{
+    box-shadow:0 16px 40px rgba(24,25,28,.22),0 2px 8px rgba(24,25,28,.10);
+  }
+  body:not(.side-collapsed) .side-collapse{font-size:12.5px;padding:4px 8px}
+  header .head-inner{max-width:none}
+}
+@media (min-width:768px){
+  body.side-collapsed .layout{gap:14px}
+  body.side-collapsed .side{flex:0 0 60px;width:60px;min-width:0;height:auto}
+  body.side-collapsed .side-inner{
+    background:transparent;border:0;padding:0;height:auto;display:block;overflow:visible;
+  }
+  body.side-collapsed .side-head{margin:0;padding:0;display:block}
+  body.side-collapsed .side-head h2{display:none}
+  body.side-collapsed .side-collapse{
+    writing-mode:vertical-rl;-webkit-writing-mode:vertical-rl;
+    display:block;margin:0 auto;width:38px;height:auto;padding:18px 0;
+    border-radius:999px;border:1px solid var(--line);
+    background:var(--accent-light);color:var(--accent);
+    font-size:13px;letter-spacing:.2em;line-height:1;
+  }
+  body.side-collapsed .side-collapse:hover{border-color:var(--accent);filter:brightness(.98)}
+  body.side-collapsed .side-body{display:none}
+}
+/* ===== 逐段朗读 para-audio-v3 ===== */
+.p-label{display:flex;align-items:center;gap:8px}
+.p-label .p-label-text{flex:none}
+.p-audio{appearance:none;border:none;background:transparent;cursor:pointer;
+  padding:3px;line-height:0;color:var(--ink-light);border-radius:6px;
+  transition:color .15s,background .15s}
+.p-audio:hover{color:#0F6E56;background:rgba(15,110,86,.08)}
+.p-audio:focus-visible{outline:2px solid #0F6E56;outline-offset:1px}
+.p-audio svg{width:16px;height:16px;display:block}
+.p-audio .pa-w1,.p-audio .pa-w2{opacity:.45;transition:opacity .15s}
+.p-audio:hover .pa-w1,.p-audio:hover .pa-w2{opacity:.75}
+.p-audio.playing{color:#0F6E56}
+.p-audio.playing .pa-w1{opacity:1;animation:paWave 1.2s ease-in-out infinite}
+.p-audio.playing .pa-w2{opacity:1;animation:paWave 1.2s ease-in-out infinite reverse}
+@keyframes paWave{0%,100%{opacity:.2}50%{opacity:1}}
+.p-audio.error{color:#b3543e}
+@media print{.p-audio{display:none !important}}
+/* ===== 连续播放 para-audio-title-v2 ===== */
+.pa-loop{appearance:none;border:1px solid rgba(24,25,28,.25);background:transparent;cursor:pointer;
+  font:inherit;font-size:12px;line-height:1;color:var(--ink-light);
+  padding:4px 9px;border-radius:999px;transition:color .15s,background .15s,border-color .15s;
+  white-space:nowrap;flex:none}
+.pa-loop:hover{color:#0F6E56;border-color:#0F6E56;background:rgba(15,110,86,.08)}
+.pa-loop.on{color:#fff;background:#0F6E56;border-color:#0F6E56}
+.pa-loop:focus-visible{outline:2px solid #0F6E56;outline-offset:1px}
+@media print{.pa-loop{display:none !important}}
+</style>
+<style id="pager-css">
+/* 上一篇 / 下一篇：与「返回日历」同行，右侧双箭头，悬停出字 */
+.head-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.pager{display:flex;align-items:center;gap:6px;flex:none;margin:0}
+.pg-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;
+  width:30px;height:30px;border-radius:50%;flex:none;
+  color:#4a6fa5;background:rgba(74,111,165,.10);text-decoration:none;
+  font:600 15px/1 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-tap-highlight-color:transparent;transition:background .15s,color .15s,transform .15s}
+.pg-btn:hover,.pg-btn:focus-visible{background:#4a6fa5;color:#fff;transform:translateY(-1px)}
+.pg-btn:active{transform:translateY(0)}
+.pg-btn.is-off{background:transparent;color:#cfc9bd;pointer-events:none;cursor:default}
+.pg-tip{position:absolute;top:calc(100% + 7px);left:50%;
+  transform:translateX(-50%) translateY(-4px);
+  padding:4px 9px;border-radius:6px;background:#3d3a34;color:#fff;
+  font:500 12px/1.3 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  white-space:nowrap;opacity:0;visibility:hidden;pointer-events:none;z-index:90;
+  transition:opacity .15s,visibility .15s,transform .15s}
+.pg-tip:before{content:"";position:absolute;bottom:100%;left:50%;transform:translateX(-50%);
+  border:5px solid transparent;border-bottom-color:#3d3a34}
+.pg-btn:hover .pg-tip,.pg-btn:focus-visible .pg-tip{opacity:1;visibility:visible;
+  transform:translateX(-50%) translateY(0)}
+@media print{.pager{display:none !important}}
+body.print-sheet .pager{display:none !important}
+</style>
+</head>
+<body>
+
+<!-- ==================== 页面头部 ==================== -->
+<header>
+  <div class="head-inner">
+  <div class="head-top"><a class="back-cal" href="../../../index.html?d=2026-12-14" onclick="try{var h=new URL(this.href,location.href),r=document.referrer?new URL(document.referrer):null,f=function(p){return p.replace(/index\.html$/,'').replace(/\/$/,'')};if(history.length-1&&r&&r.origin===location.origin&&f(r.pathname)===f(h.pathname)){event.preventDefault();setTimeout(function(){history.back()},0)}}catch(e){}">← 返回日历</a><nav class="pager" aria-label="文章翻页"><a class="pg-btn pg-prev" href="/outward-reading/articles/2026/12/2026-12-13_001.reading.html" aria-label="上一篇"><span class="pg-ico" aria-hidden="true">←</span><span class="pg-tip" role="tooltip">上一篇</span></a><span class="pg-btn pg-next is-off" aria-hidden="true"><span class="pg-ico">→</span></span></nav></div>
+  <div class="meta-row">
+    <h1>‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations</h1>
+    <div class="meta">
+      <span>日期：2026-12-14</span>
+      <span>分类：美国《纽约时报》外刊讲解 第1258天</span>
+      <span>阅读时长：约 12 分钟</span>
+    </div>
+  </div>
+  <div class="tool-row">
+    <nav class="anchors">
+      <a href="#main-reading">正文</a>
+      <a href="#side-panel" onclick="showTab(1)">词汇</a>
+      <a href="#side-panel" onclick="showTab(2)">专有名词</a>
+      <a href="#practice">练习</a>
+    </nav>
+    <button class="print-btn" onclick="doPrint()" title="A4 打印：仅标题与英文正文" aria-label="打印">🖨</button>
+  </div>
+  </div>
+</header>
+
+<div class="layout">
+
+  <!-- ==================== 左侧主阅读区 ==================== -->
+  <main class="main" id="main-reading">
+
+    <!-- 思维导图 -->
+        <section class="paragraph headline-block" id="p-headline">
+      <div class="p-label">纽约时报 · 标题</div>
+      <div class="headline-en"><span>‘Who Will Be <mark class="voc" data-note="n-p-headline-1">Next</mark>?’ <mark class="voc" data-note="n-p-headline-2">Race</mark> for President Is the Most <mark class="voc" data-note="n-p-headline-3">Wide Open</mark> <mark class="voc" data-note="n-p-headline-4">in Generations</mark></span><span class="headline-sub">Washington is entering a two-year transition marked by uncertainty and generational change as both parties begin to redefine themselves for the post-Trump era.</span></div>
+      <div class="zh-block">川总之后，谁来接管美国？几十年来最难预测的总统之争开始了华盛顿正步入一个为期两年的过渡期：不确定，与换代之变。两党都已开始，为"后川时代"重新定义自己。川总之后，谁来接管美国？几十年来最难预测的总统之争开始了美国纽约时报外刊讲解第1258天</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看标题注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p-headline-1"><b>next</b> /nekst/ adj.<br>英文释义：next (adj.) means coming immediately after the present one in order or time<br>中文释义：“最近、紧挨着的”（古英语niehst，是neah“近”的最高级），政治语境核心义为下一任<br>例句一：He is next in line for the chairmanship. 他是接任主席的下一位。<br>例句二：Nobody knows who will be next to lead the party. 没人知道接下来由谁来领导这个党。</div>
+        <div class="note-item" id="n-p-headline-2"><b>race</b> /reɪs/ n.<br>英文释义：race (n.) means a competition to see who is fastest, or a campaign to win an elected position<br>中文释义：“急速奔跑”（古诺斯语ras），政治语境核心义为竞选、选战<br>例句一：She entered the race late and still finished second. 她参选很晚，最后还是拿了第二。<br>例句二：The race for the party's nomination has turned into a three-way fight. 党内提名的争夺已经变成三方混战。</div>
+        <div class="note-item" id="n-p-headline-3"><b>wide open</b> /ˌwaɪd ˈoʊpən/ adj. phrase<br>英文释义：wide open (adj. phrase) means having no clear favourite or likely winner, so that any competitor could win<br>中文释义：“敞得大大的”（wide 宽+ open 开），赛事与选情语境核心义为毫无定数、谁都有机会<br>例句一：With two weeks to go, the Senate race is still wide open. 离投票还有两周，这场参议院选战依然谁都说不好。<br>例句二：The contest was so wide open that six candidates were polling within the margin of error. 这场角逐毫无定数，六名候选人的民调都落在误差范围内。</div>
+        <div class="note-item" id="n-p-headline-4"><b>in generations</b> /ɪn ˌdʒenəˈreɪʃnz/ prep. phrase<br>英文释义：in generations (prep. phrase) means over a span of time measured by generations, used to stress that something has not happened for a very long time<br>中文释义：“以代为单位的时间跨度”（generation 出自拉丁generare 生育），比较语境核心义为几代人以来（第一次）<br>例句一：This is the most competitive market in generations. 这是几代人以来竞争最激烈的一次。<br>例句二：The party has not faced such a choice in generations. 这个党几代人以来都没面临过这样的选择。</div>
+      </div>
+    </section>
+
+    <!-- Paragraph 1 -->
+        <section class="paragraph" id="p1">
+      <div class="p-label">Paragraph 1</div>
+      <div class="en-block en">Washington <mark class="voc" data-note="n-p1-1">is</mark> entering a two-year transition marked by uncertainty and generational change as both parties begin to <mark class="voc" data-note="n-p1-2">redefine</mark> themselves for the post- Trump era.</div>
+      <div class="zh-block">华盛顿正步入一个为期两年的过渡期：不确定，与换代之变。两党都已开始，为"后川时代"重新定义自己。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p1-1"><b>be marked by</b> /bi mɑːrkt baɪ/ v. phrase<br>英文释义：be marked by (v. phrase) means to have a particular feature that is easy to notice<br>中文释义：“被打上记号”（mark 记号，古英语mearc 边界），描写语境核心义为以……为特征、突出表现为<br>文中意：marked by uncertainty and generational change 等于给这段时期贴了两张标签。语法上marked 是过去分词作后置定语，修饰transition；中文更顺的说法是把两个抽象名词往前挪：“这段过渡期的特征是两个词：不确定、换代”<br>例句一：The year was marked by strikes and shortages. 那一年以罢工和物资短缺为标志。<br>例句二：Her tenure was marked by a marked reluctance to speak in public. 她的任期有一个显著特征：极不愿意公开讲话。</div>
+        <div class="note-item" id="n-p1-2"><b>redefine</b> /ˌriːdɪˈfaɪn/ v.<br>英文释义：redefine (v.) means to change the meaning or nature of something so that it is understood differently<br>中文释义：“重新划界”（re- 再+ define 划界；define 出自拉丁de- 彻底+ finis 边界），政治语境核心义为重新定义、重塑<br>例句一：The pandemic forced the company to redefine what “the office” means. 疫情迫使这家公司重新界定什么叫“办公室”。<br>例句二：Each generation redefines what it means to be patriotic. 每一代人都重新定义什么叫爱国。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p2">
+      <div class="p-label">Paragraph 2</div>
+      <div class="en-block en">Along the Colonnade at the White House where President Trump has <mark class="voc" data-note="n-p2-1">posted</mark> his “Walk of Fame” images of America’s past presidents, a new gold frame appeared in recent days, empty <mark class="voc" data-note="n-p2-2">except for</mark> the words: “Who will be next?” The <mark class="voc" data-note="n-p2-3">nameplate</mark> at the bottom has the dates, “2029-2033.” No one has the faintest clue who will be next, <mark class="voc" data-note="n-p2-4">not</mark> even the current <mark class="voc" data-note="n-p2-5">occupant</mark> of the White House who has done so much to transform American politics over the past decade.</div>
+      <div class="zh-block">白宫柱廊上，川总挂起了他那面"星光大道"，一幅幅画像排着美国历任总统。最近几天，这条走廊上多了一个新的金框，框里空着，只写着一句话：下一个是谁？框下的铭牌刻着年份，2029到2033。没人知道下一个会是谁，连白宫现在这位住户也不知道。而过去十年，正是他把美国政治改了个样。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p2-1"><b>post</b> /poʊst/ v.<br>英文释义：post (v.) means to put a picture or message on a wall or on the internet for people to see<br>中文释义：“竖桩、张贴”（拉丁postis 柱子；贴在柱上的公告就叫post），陈列语境核心义为挂出来、张贴展示<br>例句一：He posted a photo of the empty frame on social media. 他把那个空画框的照片发到了社交媒体上。<br>例句二：Notices were posted at every entrance. 每个入口都贴了告示。</div>
+        <div class="note-item" id="n-p2-2"><b>except for</b> /ɪkˈsept fɔːr/ prep.<br>英文释义：except for (prep.) means apart from; used to introduce the only thing that is different from the rest<br>中文释义：“被挑出去”（拉丁excipere，ex- 出+ capere 拿），限定语境核心义为除……之外（整体成立，只有一个例外）<br>文中意：empty except for the words 是“整体空空，只有那行字”。这是except for 最典型的用法：先给整体状态（空），再挑出唯一的例外。考点在这——except 排除同类（All came except Tom），except for 是先判断整体再挑例外，且放句首只能用 except for<br>例句一：The room was empty except for a chair and a lamp. 房间里空空的，只有一把椅子和一盏灯。<br>例句二：Except for the ending, the film is faithful to the book. 除了结尾，这部电影忠实于原著。</div>
+        <div class="note-item" id="n-p2-3"><b>nameplate</b> /ˈneɪmpleɪt/ n.<br>英文释义：nameplate (n.) means a small sign on a door or under a picture showing a person's name<br>中文释义：“刻名字的板”（name 名+ plate 板），陈列语境核心义为铭牌<br>例句一：The nameplate on the door still carried his predecessor's name. 门上的铭牌还刻着前任的名字。<br>例句二：A small nameplate beneath the portrait gives the dates of his term. 画像下方的小铭牌上刻着他的任期。</div>
+        <div class="note-item" id="n-p2-4"><b>not have the faintest clue</b> /nɑːt hæv ðə ˈfeɪntɪst kluː/ phrase<br>英文释义：not have the faintest clue (phrase) means to have no idea at all<br>中文释义：“连最淡的一点线索都没有”（faint 微弱的最高级+ clue 线索；clue 原义“线团”，出自忒修斯走出迷宫的神话），口语语境核心义为一点头绪都没有<br>文中意：这句是全段的转折。前面全在写“框、牌、年份”这些确定的东西，忽然一句“没人有头绪”，把确定感全掀了。faintest 这个最高级是英语表示“完全没有”的固定套路：not the faintest idea、not the slightest chance、not the foggiest notion<br>例句一：I don't have the faintest clue where she went. 她去了哪儿，我一点头绪都没有。<br>例句二：He had not the faintest idea what the letter contained. 那封信里写了什么，他完全不知道。</div>
+        <div class="note-item" id="n-p2-5"><b>occupant</b> /ˈɑːkjəpənt/ n.<br>英文释义：occupant (n.) means a person who lives or works in a particular room, building or vehicle<br>中文释义：“占着这个位置的人”（拉丁occupare，ob- 向+ capere 抓），政治语境核心义为现任者、在位者（带降格意味）<br>例句一：The previous occupant had left the walls painted dark green. 前一任住户把墙刷成了深绿。<br>例句二：The occupant of the office has changed, but the sign outside has not. 办公室里的人换了，门口的牌子却没换。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p3">
+      <div class="p-label">Paragraph 3</div>
+      <div class="en-block en">While Vice President JD Vance has advantages if he runs, he is not a <mark class="voc" data-note="n-p3-1">commanding</mark> favorite among Republicans at this stage, especially after his party’s midterm <mark class="voc" data-note="n-p3-2">thrashing</mark>. New <mark class="voc" data-note="n-p3-3">polling</mark>, <mark class="voc" data-note="n-p3-4">in fact</mark>, shows him <mark class="voc" data-note="n-p3-5">trailing</mark> Secretary of State Marco Rubio, who has so far <mark class="voc" data-note="n-p3-6">deferred to</mark> Mr. Vance’s ambitions. On the Democratic side, <mark class="voc" data-note="n-p3-7">a host of</mark> governors, senators and other relatively fresh faces are <mark class="voc" data-note="n-p3-8">in the paddock</mark>, but none can be described as a dominant figure in their party.</div>
+      <div class="zh-block">副总统万斯若参选，是有优势的。但在现阶段，他在共和党内还称不上压倒性的热门，尤其是在他那个党中期选举惨败之后。而最新民调显示，他反倒落后于国务卿卢比奥，后者到目前为止，一直在为万斯的野心让路。民主党那边，一大批州长、参议员，以及别的相对新鲜的面孔，都已经关在起跑栏里了，但没有一个称得上是本党的压场人物。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p3-1"><b>commanding</b> /kəˈmændɪŋ/ adj.<br>英文释义：commanding (adj.) means giving a position of such strength that others cannot challenge it<br>中文释义：“有指挥权的”（command 命令+ -ing），选情语境核心义为压倒性的<br>例句一：She holds a commanding lead in the polls with three weeks to go. 离投票还有三周，她在民调中领先到对手看不见她。<br>例句二：The building occupies a commanding position above the bay. 这栋楼占据着俯瞰海湾的高处。</div>
+        <div class="note-item" id="n-p3-2"><b>thrashing</b> /ˈθræʃɪŋ/ n.<br>英文释义：a thrashing (n.) means a very heavy defeat in a game, contest or election<br>中文释义：“打谷”（thrash 摔打脱粒），选举语境核心义为惨败<br>文中意：thrash 是“反复地打”，一下一下，直到谷粒全掉下来。所以 thrashing 的重心在过程与力度，比loss、defeat 都重。作者不用rout（溃败），用 thrashing，是想让你听见“打到脱粒”的那个声音。顺带一提：thrash 与thresh （打谷）本是同源异体<br>例句一：The party took a thrashing in the local elections. 这个党在地方选举中惨败。<br>例句二：They were thrashed three goals to nil. 他们零比三被彻底打崩。</div>
+        <div class="note-item" id="n-p3-3"><b>polling</b> /ˈpoʊlɪŋ/ n.<br>英文释义：polling (n.) means the activity of asking people how they will vote, or the results of such surveys<br>中文释义：“点数人头”（poll 本义“头、人头”，中世纪英语polle），选情语境核心义为民调（不可数）<br>例句一：Polling suggests the race has narrowed to two candidates. 民调显示这场选战已缩小到两名候选人。<br>例句二：A single poll is a snapshot; polling over months is a trend. 一次民调是一个快照，连着看几个月才是趋势。</div>
+        <div class="note-item" id="n-p3-4"><b>in fact</b> /ɪn fækt/ phrase<br>英文释义：in fact (phrase) means used to add information that makes the previous statement stronger or more surprising<br>中文释义：“在事实中”，语篇语境核心义为而且更狠的是（递进）<br>文中意：中国学生背的“事实上”在这句里不对。New polling, in fact, shows him trailing 的逻辑是：要说他不行，先说更难看的一层——民调里他连第一都不是。这是递进，不是澄清。外刊里的in fact 十次有七次在干这个活<br>例句一：He did not merely agree; in fact, he proposed it himself. 他不只是同意，而且更进一层，是他自己提的。<br>例句二：The plan is expensive. In fact, it may be unaffordable. 这个方案很贵。而且更糟的是，可能根本负担不起。</div>
+        <div class="note-item" id="n-p3-5"><b>trail</b> /treɪl/ v.<br>英文释义：trail (v.) means to be behind a competitor in a contest or in the results<br>中文释义：“被拖在后面”（trail 拖、曳，与train 同源），选情语境核心义为落后于<br>例句一：He trails his rival by four points among independent voters. 他在独立选民中落后对手四个百分点。<br>例句二：The company trails its competitors in battery technology. 这家公司在电池技术上落后于竞争对手。</div>
+        <div class="note-item" id="n-p3-6"><b>defer to</b> /dɪˈfɜːr tə/ v. phrase<br>英文释义：defer to (v. phrase) means to accept someone else's authority or judgment and let them decide<br>中文释义：“往下送”（拉丁deferre，de- 向下+ ferre 带），人际语境核心义为让位于、听某人的<br>文中意：这是两个不同的拉丁词撞成了一个拼写——defer to（deferre）是“让”， defer（differre）是“推迟”。看到defer 先看后面有没有to：有to 是让，没to 是推。文中who has so far deferred to Mr. Vance's ambitions 是“到目前为止他一直在让着万斯的雄心”，一个动作，不是一句承诺<br>例句一：The junior senator deferred to his senior colleague on the vote. 投票时这位资浅参议员让资深同僚做主。<br>例句二：I will defer to your experience on this one. 这件事我听你的经验。</div>
+        <div class="note-item" id="n-p3-7"><b>a host of</b> /ə hoʊst əv/ phrase<br>英文释义：a host of (phrase) means a large number of people or things<br>中文释义：“一支军队”（host 出自拉丁hostis，本义“陌生人、敌人”，后指军队），数量语境核心义为一大批<br>例句一：A host of small firms have sprung up around the campus. 校园周边冒出了一大批小公司。<br>例句二：She faced a host of questions she could not answer. 她面对一大串答不上来的问题。</div>
+        <div class="note-item" id="n-p3-8"><b>in the paddock</b> /ɪn ðə ˈpædək/ phrase<br>英文释义：in the paddock (phrase) means among the competitors waiting to take part in a race<br>中文释义：“在围起来的那块地里”（paddock 与park 同源，都出自古英语pearroc 围场），赛马语境核心义为（候选人）都已入场、在栏里等开闸<br>文中意：paddock 是赛马场里马匹出场前被牵进去绕圈的地方——马都到齐了，闸还没开。作者用它写民主党那一堆人，画面是“人和马都站在栏里，互相打量”。这是全文赛马暗线真正立住的地方：他不打比方，他直接用行话<br>例句一：Six horses are in the paddock, and the going is soft. 六匹马已经入场，场地偏软。<br>例句二：All the likely candidates are already in the paddock. 所有可能参选的人都已经站到起跑区了。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p4">
+      <div class="p-label">Paragraph 4</div>
+      <div class="en-block en">Which means that Washington is entering a period of <mark class="voc" data-note="n-p4-1">flux</mark> and uncertainty, a two-year transition as both parties begin to redefine themselves for the post-Trump era. The <mark class="voc" data-note="n-p4-2">generational</mark> change has been <mark class="voc" data-note="n-p4-3">highlighted</mark> in recent days as Senator Chuck Schumer of New York, the longtime Democratic leader, announced that he will <mark class="voc" data-note="n-p4-4">retire</mark> after 2028. Senator Mitch McConnell of Kentucky, and Representative Nancy Pelosi of California, both <mark class="voc" data-note="n-p4-5">bid farewell</mark> this week after decades on <mark class="voc" data-note="n-p4-6">Capitol Hill</mark>.</div>
+      <div class="zh-block">也就是说，华盛顿正走进一段流动不居、前途未定的日子，一个长达两年的过渡期。两党都要在这两年里，为"后川时代"重新划清自己是谁。这几天，世代更替被摆到了明面上：纽约州参议员舒默，民主党在参议院多年的领袖，宣布2028年任满后不再连任；肯塔基州参议员麦康奈尔与加州众议员佩洛西，在国会山待了几十年之后，本周一同告别。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p4-1"><b>flux</b> /flʌks/ n.<br>英文释义：flux (n.) means a state of continuous change in which things are not settled<br>中文释义：“流动”（拉丁fluere 流，同源flow、fluid、fluctuate），形势描写核心义为变动不居、尚未定型<br>文中意：作者不用change（有方向），用flux（还没定型）。flux 有三张脸：还在流的铁水；焊东西时撒的那层助熔剂（让金属流得动、把杂质带走）；老英文里a flux 还指拉肚子。三个画面，一个“流”字。家里装修墙都砸了，你说不上来现在什么样，那个状态不叫change，叫flux<br>例句一：The industry is in a state of flux as regulation takes shape. 随着监管逐步成形，整个行业处于变动之中。<br>例句二：Fashion is always in flux; taste outlives trend. 时尚总在流动，而品味比潮流活得久。</div>
+        <div class="note-item" id="n-p4-2"><b>generational</b> /ˌdʒenəˈreɪʃənl/ adj.<br>英文释义：generational (adj.) means relating to a generation or to the differences between generations<br>中文释义：“与生育、世代有关的”（拉丁generare 生育+ -ation + -al），社会语境核心义为代际的<br>例句一：The company is going through a generational handover. 这家公司正在经历一次代际交接。<br>例句二：Climate policy has become a generational fault line.气候政策已经成为一条代际断层线。</div>
+        <div class="note-item" id="n-p4-3"><b>highlight</b> /ˈhaɪlaɪt/ v.<br>英文释义：highlight (v.) means to draw attention to something so that it is easy to notice<br>中文释义：“打高光”（high 高+ light 光），书面语语境核心义为凸显、使突出<br>例句一：The report highlights the gap between rich and poor districts. 报告凸显了富区与穷区之间的差距。<br>例句二：This week's resignations highlighted how thin the bench is. 本周的连串辞职凸显出可用之人何其单薄。</div>
+        <div class="note-item" id="n-p4-4"><b>retire</b> /rɪˈtaɪər/ v.<br>英文释义：retire (v.) means to leave a job or position permanently because of age or after a long career<br>中文释义：“退到一边去”（法语retirer，re- 回+ tirer 拉），政治语境核心义为任满不再参选、退出政坛<br>例句一：She will retire at the end of her fourth term. 她将在第四个任期结束后退休。<br>例句二：He retired from the bench after thirty years. 他在法官席上坐了三十年之后退休了。</div>
+        <div class="note-item" id="n-p4-5"><b>bid farewell</b> /bɪd ˈferwel/ phrase<br>英文释义：bid farewell (phrase) means to say goodbye in a formal or slightly old-fashioned way<br>中文释义：“祝你走好”（bid 致意+ farewell = fare well；fare 是“走、过活”，故fare 又是车费，welfare 是“过得好”），告别语境核心义为告别、辞行<br>文中意：farewell 不是“再见”，是“愿你一路走好”。语感上：goodbye 是随口说的，farewell 是站着说的。作者给两位在国会待了几十年的人用farewell，给的是一场仪式，不是一句再见<br>例句一：The outgoing chairman bade farewell to staff on Friday. 即将离任的董事长在周五向员工告别。<br>例句二：She gave a short farewell address and walked out of the chamber. 她作了简短的告别讲话，然后走出议事厅。</div>
+        <div class="note-item" id="n-p4-6"><b>Capitol Hill</b> /ˈkæpɪtl hɪl/ n.<br>英文释义：Capitol Hill (n.) means the hill in Washington where Congress meets, used to refer to Congress itself<br>中文释义：“国会山”（Capitol 搬自罗马卡比托利欧山，hill 就是那座土坡），借代语境核心义为美国国会<br>文中意：这是借代——一座山指一整套立法权。有意思的是这个“山”是真的：国会大厦建在詹金斯山上，1791 年规划首都的朗方看了那个土坡一眼，说这是“一座等着纪念碑的基座”。两百多年后，基座上真立起了一座。另注意别与capital（首都）混，Capitol 是那座楼<br>例句一：The bill has been stuck on Capitol Hill for two years.这项法案在国会已经卡了两年。<br>例句二：She spent thirty years as a Capitol Hill staffer.她在国会做了三十年职员。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p5">
+      <div class="p-label">Paragraph 5</div>
+      <div class="en-block en">“We’re <mark class="voc" data-note="n-p5-1">going through</mark> a big change,” Senator Cory Booker, Democrat of New Jersey, told reporters last month. “This is the last baby boomer head of the Senate or baby boomer president. It’s a great generation, but it’s time for a new generation to <mark class="voc" data-note="n-p5-2">step up</mark> and lead. That time is coming.”</div>
+      <div class="zh-block">"我们正在经历一场大变化。"新泽西州民主党参议员布克上个月对记者说。"这是参议院最后一个婴儿潮一代的领袖，也可能是最后一个婴儿潮总统。那是很了不起的一代，但现在是新一代站出来、担起来的时候了。那个时间，正在到来。"</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p5-1"><b>go through</b> /ɡoʊ θruː/ phrasal v.<br>英文释义：go through (phrasal v.) means to experience a difficult or important period or event<br>中文释义：“从里面穿过去”（go 走+ through 穿过），体验语境核心义为经历（带痛感）<br>文中意：go through 和experience 的差别在身体感——experience 是档案里的“经历过”，go through 是从里面穿过去，衣服会磨破。布克说We're going through a big change，用进行时，意思是“正在过，还没过完”，比we are experiencing 有体温<br>例句一：The industry is going through its biggest shake-up in years. 这个行业正在经历多年来最大的一次洗牌。<br>例句二：She went through a difficult divorce last year.她去年经历了一场艰难的离婚。</div>
+        <div class="note-item" id="n-p5-2"><b>step up</b> /step ʌp/ phrasal v.<br>英文释义：step up (phrasal v.) means to take responsibility or take action when it is needed<br>中文释义：“往前迈一步”（step 步子+ up 向上），担当语境核心义为站出来担起来<br>例句一：Someone has to step up and take responsibility. 总得有人站出来承担责任。<br>例句二：The company stepped up production to meet demand. 公司加大产量以满足需求。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p6">
+      <div class="p-label">Paragraph 6</div>
+      <div class="en-block en">This shift to a new generation will be <mark class="voc" data-note="n-p6-1">shadowed</mark> by Mr. Trump, who even as he enters the <mark class="voc" data-note="n-p6-2">lame</mark>-duck phase of his presidency <mark class="voc" data-note="n-p6-3">retains</mark> the loudest <mark class="voc" data-note="n-p6-4">bullhorn</mark> in American politics and is not afraid to use it. Not one to willingly <mark class="voc" data-note="n-p6-5">cede</mark> the <mark class="voc" data-note="n-p6-6">spotlight</mark>, he will still shape the national conversation over the next two years, <mark class="voc" data-note="n-p6-7">effectively</mark> <mark class="voc" data-note="n-p6-8">setting out</mark> the terms of the debate to <mark class="voc" data-note="n-p6-9">succeed</mark> him.</div>
+      <div class="zh-block">这场向新一代的交接，会被川总的影子罩着。他正当进入总统任期的"跛脚鸭"阶段，却还握着美国政治里最响的那只喇叭，而且他敢用。他这个人，从来不会主动把聚光灯让出去。未来两年，他仍然会给这个国家眼下在谈的那件事定形，等于把"谁来接他"这场辩论的题目，提前出好了。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p6-1"><b>shadow</b> /ˈʃædoʊ/ v.<br>英文释义：shadow (v.) means to follow someone closely, or to cover something with a shadow<br>中文释义：“投下影子”（古英语sceadu 阴影），语境核心义为笼罩、如影随形<br>文中意：will be shadowed by Mr. Trump 中文常翻“笼罩在阴影里”，只翻了一半。影子的特点是：你走到哪儿它跟到哪儿，甩不掉，而且总在你背后。再往下一层：没有光就没有影子——这场交接之所以有影子，是因为光还在他那儿。作者没说谁挡了谁的路，他说的是这个房间的光源还是他<br>例句一：The celebrations were shadowed by the news from the border. 庆祝活动被边境传来的消息蒙上了一层阴影。<br>例句二：A detective shadowed him for three days.一名警探跟踪了他三天。</div>
+        <div class="note-item" id="n-p6-2"><b>lame duck</b> /ˌleɪm ˈdʌk/ n.<br>英文释义：a lame duck (n.) means an elected official still in office but with little power because a successor has been chosen<br>中文释义：“瘸腿的鸭子”（lame 瘸+ duck 鸭），政治语境核心义为跛脚鸭（任期将尽、说话不再算数的官员）<br>例句一：In his final year he was written off as a lame duck. 在最后一年，他被当作跛脚鸭，没人再当回事。<br>例句二：The bill passed during the lame-duck session.这项法案在跛脚鸭会期通过了。</div>
+        <div class="note-item" id="n-p6-3"><b>retain</b> /rɪˈteɪn/ v.<br>英文释义：retain (v.) means to keep something, especially when you could lose it<br>中文释义：“握住不放”（re- 回+ 拉丁tenere 握，同源tenant、tenure），语境核心义为仍然握着<br>例句一：The party retains a narrow majority in the upper house. 这个党在上院仍握有微弱多数。<br>例句二：Despite the scandal, he retained the support of the base. 尽管有丑闻，他仍握有基本盘的支持。</div>
+        <div class="note-item" id="n-p6-4"><b>bullhorn</b> /ˈbʊlhɔːrn/ n.<br>英文释义：a bullhorn (n.) means a handheld device that makes the voice much louder<br>中文释义：“牛角”（bull 公牛+ horn 角），语境核心义为手持扩音喇叭<br>文中意：最早的扩音器真是拿牛角做的，后来变成电的、红的、塑料的，名字没改。英国人叫megaphone。这个词狠在三个特点：很响（不跟你讲道理，盖过你）、单向（举着喇叭的人只能喊不能听）、很土（站在人群外举喇叭喊，不管多大年纪都像在菜市场）。作者用它替掉了“影响力”这个抽象词<br>例句一：He addressed the crowd through a bullhorn. 他举着喇叭对人群讲话。<br>例句二：The union's message was delivered by bullhorn, not by briefing. 工会的消息是靠喇叭喊出去的，不是靠发布会。</div>
+        <div class="note-item" id="n-p6-5"><b>cede</b> /siːd/ v.<br>英文释义：cede (v.) means to give up power, control or territory to someone else<br>中文释义：“走开、让开”（拉丁cedere 走、让），语境核心义为让出、交出<br>文中意：cede 的宾语都是能割的东西：cede territory（割地）、cede control （交出控制权）、cede the spotlight（让出聚光灯）。作者用“割地”那个“割”字去写“让镜头”，重量立刻不对等，这就是他要的效果。而cede 与下一句的succeed 是同一个拉丁词根cedere：一个让开，一个接上<br>例句一：The company refused to cede control to its creditors. 这家公司拒绝把控制权交给债权人。<br>例句二：He never ceded the stage to younger colleagues. 他从没把舞台让给年轻同事。</div>
+        <div class="note-item" id="n-p6-6"><b>spotlight</b> /ˈspɑːtlaɪt/ n.<br>英文释义：the spotlight (n.) means a strong beam of light directed at a performer, or public attention<br>中文释义：“一束打在一个点上的光”（spot 点+ light 光），语境核心义为聚光灯、公众目光<br>例句一：The scandal put the agency in the spotlight. 这起丑闻把这个机构推到了聚光灯下。<br>例句二：She stepped out of the spotlight and let others lead. 她走出聚光灯，让别人来领头。</div>
+        <div class="note-item" id="n-p6-7"><b>effectively</b> /ɪˈfektɪvli/ adv.<br>英文释义：effectively (adv.) means in fact, in practice, although not officially<br>中文释义：“在效果上”（effect 效果+ -ive + -ly），语境核心义为实际上、等于说<br>文中意：这是中国学生混得最厉害的一个词——effectively 绝大多数时候是“实际上、等于说”，“有效地”是efficiently。effectively setting out the terms 的意思是“他实际上等于在定条件”。一个副词，把“他在说话”升级成“他在定规矩”<br>例句一：The rule effectively bars small firms from bidding. 这条规定实际上把小公司挡在了投标之外。<br>例句二：He effectively ran the department for two years. 他实际上管了那个部门两年。</div>
+        <div class="note-item" id="n-p6-8"><b>set out</b> /set aʊt/ phrasal v.<br>英文释义：set out (phrasal v.) means to present ideas or plans in an organized way<br>中文释义：“铺开、摆出来”（set 放+ out 向外），论述语境核心义为摆出、列明<br>文中意：set out the terms 的画面是把条款一条条摊在桌上。三个set 分清：set out（摆出来／出发）、set off（引爆／启程）、set up（搭起来／设局）。作者用set out 不用state，因为state 只是“陈述”，set out 是“摆好让人照着办”<br>例句一：The contract sets out who pays for what. 合同列明了各项费用由谁承担。<br>例句二：She set out to prove them all wrong and did. 她当初就想证明他们都错了，而且做到了。</div>
+        <div class="note-item" id="n-p6-9"><b>succeed</b> /səkˈsiːd/ v.<br>英文释义：succeed (v.) means to take over a position from someone who has left it; also means to achieve what you wanted<br>中文释义：“跟在后面走”（sub 在下+ cedere 走，同源proceed、exceed），语境核心义为接替（不是“成功”）<br>文中意：本文用的是the debate to succeed him，接替他（的位置）。这是最容易读反的一处：succeed 的“成功”是引申义，本义是“接上”。而这一段讲的正是“一个人让（cede）、一个人接（succeed）”——让和接，在同一个词根cedere 上。读完这一段，这个词根会显得很懂事<br>例句一：She succeeded him as chief executive in March. 她在三月接替他出任首席执行官。<br>例句二：The heir succeeded to the estate at eighteen. 继承人在十八岁时继承了这份产业。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p7">
+      <div class="p-label">Paragraph 7</div>
+      <div class="en-block en">There are certainly no <mark class="voc" data-note="n-p7-1">giants</mark> <mark class="voc" data-note="n-p7-2">waiting</mark> <mark class="voc" data-note="n-p7-3">in the wings</mark> this time around, no Bushes or Clintons, no one who has spent a half-century on Capitol Hill waiting his or her turn. It is so wide open that politicians who normally might have little chance <mark class="voc" data-note="n-p7-4">figure</mark> they <mark class="voc" data-note="n-p7-5">might as well</mark> try. <mark class="voc" data-note="n-p7-6">Lightning</mark> has struck before — many doubted that Barack Obama could overcome centuries of racial history at this stage of the 2008 contest or that Donald Trump could overcome not one but two American political dynasties two years before the 2016 election.</div>
+      <div class="zh-block">这一次，侧幕后面确实没有巨人在等着上场，没有布什，也没有克林顿，没有那种在国会山待了半个世纪、只等轮到自己的人。局面开放到这种地步：平时几乎没戏的政客，都觉得不妨试一把。闪电以前劈中过。很多人当时都不信，奥巴马能跨过几百年的种族史，那还只是2008年竞选的早期；也不信川总能掀翻两个美国政治王朝，而那是在2016年大选前两年。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p7-1"><b>giants</b> /ˈdʒaɪənts/ n.<br>英文释义：a giant (n.) means a person of outstanding ability or importance in a field<br>中文释义：“巨人”（希腊gigas，与giga- 同源），语境核心义为巨擘、重量级人物<br>例句一：He was a giant of twentieth-century economics. 他是二十世纪经济学的一位巨擘。<br>例句二：The deal was brokered by two industry giants. 这笔交易由两家行业巨头撮合。</div>
+        <div class="note-item" id="n-p7-2"><b>wait one's turn</b> /weɪt wʌnz tɜːrn/ phrase<br>英文释义：wait one's turn (phrase) means to wait patiently until it is your opportunity<br>中文释义：“等轮到自己”（turn 轮次，出自拉丁tornare 转），制度语境核心义为排队等资历<br>文中意：美国政治里“排队”是真实制度：委员会主席按资历排，党团领袖按年头排。所以waiting his or her turn 说的是“熬资历”这条老路。作者说这一次没人这么干了，等于废掉第二条上位路径：靠排队。顺带一个细节：his or her 是老派写法，如今媒体多写their，而这一句写的正是最老的规矩<br>例句一：Everyone must wait their turn at the counter. 在柜台前每个人都要排队。<br>例句二：He had waited his turn for twenty years and then lost it in one night. 他排队等了二十年，一夜之间全丢了。</div>
+        <div class="note-item" id="n-p7-3"><b>in the wings</b> /ɪn ðə wɪŋz/ phrase<br>英文释义：in the wings (phrase) means ready to take over or take action when the opportunity comes<br>中文释义：“在舞台侧幕后面”（wing 翼、侧翼），剧场语境核心义为在侧幕候场、随时可以上场<br>文中意：剧场里，台前有人在演，侧幕里站着下一个，不出声，但一直在。这个词承认了一件事：权力交接是有后台的。而这一次，侧幕是空的。它和第5 段的 spotlight 是同一套剧场比喻：一个在光里，一个在幕布后<br>例句一：A younger generation has been waiting in the wings for years. 更年轻的一代已经在侧幕后等了很多年。<br>例句二：Two former ministers are waiting in the wings should she resign. 一旦她辞职，两位前部长随时可以接上。</div>
+        <div class="note-item" id="n-p7-4"><b>figure</b> /ˈfɪɡjər/ v.<br>英文释义：figure (v.) means to think or decide that something is probably true<br>中文释义：“算、估”（拉丁fingere 塑造；figure 本义“形状”，引申为“盘算”），口语语境核心义为估摸、心想<br>文中意：figure 是口语词，带一点“算了算”的味道：政客不是“判断”自己有机会，是“盘算了一下，觉得可以试试”。作者用figure 不用believe 或calculate，因为它顺手、不庄重——正好配“反正没损失”的心态<br>例句一：I figure we have about an hour before the rain. 我估摸着下雨前我们还有一个小时。<br>例句二：They figured the risk was worth taking.他们盘算着这个风险值得一冒。</div>
+        <div class="note-item" id="n-p7-5"><b>might as well</b> /maɪt æz wel/ phrase<br>英文释义：might as well (phrase) means used to say you will do something because there is no better alternative<br>中文释义：“倒不如、也不亏”，语气语境核心义为不妨（反正没别的更好选择）<br>文中意：这个词组里没有一点雄心：不是“我有把握”，是“反正也没别的更好的事，那就这个吧”。所以那帮人不是有底气，是没负担。这个差别是全段的转折点——路都断了，人才会自己开路<br>例句一：We've come this far; we might as well finish. 都走到这一步了，不如做完。<br>例句二：There's no bus, so we might as well walk. 没公交了，咱们不妨走过去。</div>
+        <div class="note-item" id="n-p7-6"><b>lightning</b> /ˈlaɪtnɪŋ/ n.<br>英文释义：lightning (n.) means a sudden flash of bright light in the sky during a storm<br>中文释义：“照亮”（light 光+ -en + -ing，源自古英语lehtan 照亮），语境核心义为闪电<br>例句一：The tree was split by lightning. 那棵树被闪电劈开了。<br>例句二：Lightning is a discharge of static electricity built up in clouds. 闪电是云中积累的静电放电。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p8">
+      <div class="p-label">Paragraph 8</div>
+      <div class="en-block en">And there are fewer <mark class="voc" data-note="n-p8-1">barriers to entry</mark>. Political money is certainly available and the changing social media landscape means that candidates can <mark class="voc" data-note="n-p8-2">go around</mark> the filters of party leadership or the traditional news <mark class="voc" data-note="n-p8-3">establishment</mark>. <mark class="voc" data-note="n-p8-4">If nothing else</mark>, potential candidates can raise their <mark class="voc" data-note="n-p8-5">profiles</mark>, maybe <mark class="voc" data-note="n-p8-6">set</mark> themselves up for a future <mark class="voc" data-note="n-p8-7">cabinet</mark> post or, perhaps even better given what seems to <mark class="voc" data-note="n-p8-8">count</mark> in modern Washington, a cable television show of their own. “They’re <mark class="voc" data-note="n-p8-9">anxious to</mark> start being taken seriously as a candidate, so they go to forums big and small where you can meet people they would be relying on to launch a campaign. And that’s not just fund-raising, but it is people who are policy people and members of the press that need to take them seriously.”</div>
+      <div class="zh-block">而且，进场的门槛还更低了。政治献金肯定不缺；社交媒体格局的变化，又让候选人可以绕过党内高层和传统媒体的层层把关。退一万步说，有潜力的候选人至少能把知名度提上去，也许还能为将来入阁铺条路；或者，考虑到如今在华盛顿似乎什么才算数，更好的选择是，有一档自己的有线电视节目。"他们急着被当成一个正经的候选人，所以就往大大小小的论坛里跑，在那儿能见到将来竞选要靠的那些人。而且不只是筹款，还有政策圈的人、还有记者，得让他们把你当回事。"</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p8-1"><b>barriers to entry</b> /ˈbæriərz tu ˈentri/ n. phrase<br>英文释义：barriers to entry (n. phrase) means the costs or difficulties that make it hard for a new competitor to enter a market<br>中文释义：“进门的栏杆”（barrier 栅栏+ entry 进入），经济语境核心义为进入门槛<br>文中意：这是个经济学词，作者把它从市场搬到了政治上：参选的门槛。门槛低，什么人都敢进；门槛高，只有家底厚的进得来。这一个词组就解释了后面为什么“谁都想试”。介词固定用to，不用of<br>例句一：Cheap cloud computing lowered the barriers to entry for startups. 廉价云计算降低了创业公司的进入门槛。<br>例句二：Language is often the highest barrier to entry for newcomers. 语言常常是新来者面前最高的一道门槛。</div>
+        <div class="note-item" id="n-p8-2"><b>go around</b> /ɡoʊ əˈraʊnd/ phrasal v.<br>英文释义：go around (phrasal v.) means to avoid something by passing it, or to circulate<br>中文释义：“绕过去”（go 走+ around 绕），语境核心义为绕过、绕开<br>文中意：go around the filters 的画面是“从旁边绕过去”，不是“打破”。作者不说break the filters（砸掉把关），说go around（绕开），因为社交媒体并没有取消把关，只是把把关人换成了算法。美式常用go around，英式go round<br>例句一：Campaigns now go around party gatekeepers entirely. 如今的竞选活动完全绕开了党内的把关人。<br>例句二：There aren't enough tickets to go around.票不够分。</div>
+        <div class="note-item" id="n-p8-3"><b>establishment</b> /ɪˈstæblɪʃmənt/ n.<br>英文释义：the establishment (n.) means the group of people who hold power and influence in a society or organization<br>中文释义：“设立起来的那套东西”（establish 建立+ -ment），政治语境核心义为建制派、说了算的那个圈子<br>文中意：the traditional news establishment 不是“新闻机构”，是“新闻界里那批定调子的人”。加the、不加复数，指一个圈子。它的反义词是anti-establishment （反建制），2016 年之后成了高频词。另注意establishment 还有“一家机构、企业”的常用义，要分场合<br>例句一：He ran against the party establishment and won. 他对着建制派选，而且赢了。<br>例句二：The establishment closed ranks behind the minister. 建制派迅速把部长围在中间护住。</div>
+        <div class="note-item" id="n-p8-4"><b>If nothing else</b> /ɪf ˈnʌθɪŋ els/ phrase<br>英文释义：if nothing else (phrase) means used to say that even if nothing better comes of it, at least this is true<br>中文释义：“如果没有别的”，语篇语境核心义为退一万步说、至少<br>例句一：If nothing else, the trip taught me how to travel light. 退一万步说，这趟至少教会了我轻装出行。<br>例句二：If nothing else, the row has forced the issue into the open. 至少，这场争吵把问题逼到了台面上。</div>
+        <div class="note-item" id="n-p8-5"><b>profile</b> /ˈproʊfaɪl/ n.<br>英文释义：a profile (n.) means the amount of attention a person receives from the public<br>中文释义：“侧面像”（意大利语profilo，pro- 前+ filum 线条），语境核心义为公众形象、知名度<br>例句一：The case raised her profile but cost her the chairmanship. 这桩案子让她更出名了，却让她丢了主席位子。<br>例句二：He keeps a low profile and rarely gives interviews. 他一向低调，很少接受采访。</div>
+        <div class="note-item" id="n-p8-6"><b>set oneself up for</b> /set wʌnˈself ʌp fɔːr/ phrase<br>英文释义：set oneself up for (phrase) means to put oneself in a position to get something, or to make it likely one will experience it<br>中文释义：“把自己摆到某个位置上”（set up 搭起、安置），语境核心义为为……铺路（也可指“给自己招来”）<br>文中意：这个词组有两张脸：set oneself up for a cabinet post（为自己铺一条入阁的路）、set oneself up for a fall（给自己挖坑等着摔）。作者用的是第一张。判断靠后半句的名词：接好事是“铺路”，接坏事是“招祸”<br>例句一：He set himself up for a cabinet post by campaigning for the nominee. 他为提名人跑前跑后，给自己铺了一条入阁的路。<br>例句二：By promising a quick fix, she set herself up for a fall. 她承诺速战速决，等于给自己挖了个坑。</div>
+        <div class="note-item" id="n-p8-7"><b>cabinet</b> /ˈkæbɪnət/ n.<br>英文释义：the cabinet (n.) means the group of senior ministers who advise a head of government<br>中文释义：“小房间”（法语cabine 小屋），政治语境核心义为内阁<br>文中意：十七世纪英国国王不跟全体大臣开会，只跟几个亲信关在小屋里说话，那间屋叫cabinet。一间小屋，变成了一个国家的最高决策机构。顺手辟个谣：有人说cabinet 是五个大臣姓氏首字母拼成的CABAL，那五个人真存在、首字母也真拼得上，但这是巧合——cabal 比他们早得多，来自希伯来语，本义“接受、传授”<br>例句一：She was promoted to the cabinet after the election. 大选后她升入内阁。<br>例句二：The prime minister reshuffled the cabinet twice in a year. 首相一年内两次改组内阁。</div>
+        <div class="note-item" id="n-p8-8"><b>count</b> /kaʊnt/ v.<br>英文释义：count (v.) means to be important or to matter<br>中文释义：“数数”（拉丁computare 计算），语境核心义为算数、重要 =<br>例句一：It's not the size of the gift that counts. 重要的不是礼物的分量。<br>例句二：In this town, who you know counts for more than what you know. 在这个圈子里，认识谁比懂什么更算数。</div>
+        <div class="note-item" id="n-p8-9"><b>anxious to</b> /ˈæŋkʃəs tuː/ adj. phrase<br>英文释义：anxious to do sth (adj. phrase) means very eager to do something<br>中文释义：“心里发紧”（拉丁anxius，同源anxiety），语境核心义为急着想（不是“担心”）<br>文中意：anxious to do 与anxious about sth 方向正好相反：一个往前（急着做），一个往后（担心）。这里是to do，所以是“急着”。英文里这类“同一个形容词、介词一换意思就反”的坑很多：keen on / keen to、afraid of / afraid to<br>例句一：They are anxious to be taken seriously as a serious contender. 他们急着想被当作真正的竞争者来看待。<br>例句二：She was anxious about the interview all week. 她为那场面试紧张了一个星期。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p9">
+      <div class="p-label">Paragraph 9</div>
+      <div class="en-block en">The developing race stands out for its <mark class="voc" data-note="n-p9-1">fluidity</mark>. In modern American history, there is a “<mark class="voc" data-note="n-p9-2">short list</mark> of elections where both parties have <mark class="voc" data-note="n-p9-3">considerable</mark> <mark class="voc" data-note="n-p9-4">instability</mark> about who will become <mark class="voc" data-note="n-p9-5">the voice of the party</mark>,” said Julian E. Zelizer, “This election <mark class="voc" data-note="n-p9-6">fits</mark> that bill.” As a result, both parties are not only looking for new leadership but fresh <mark class="voc" data-note="n-p9-7">identities</mark>. Will the Republican Party after Mr. Trump still define itself as a product of the MAGA movement or will it try to distance itself from a deeply unpopular president who was just <mark class="voc" data-note="n-p9-8">repudiated</mark> in the midterm elections? Will the Democratic Party <mark class="voc" data-note="n-p9-9">embrace</mark> the energetic progressive <mark class="voc" data-note="n-p9-10">wing</mark> pushing for more extensive change or turn in a more moderate direction given the midterm victories in red states?</div>
+      <div class="zh-block">这场正在成形的选战，最扎眼的一点就是它的流动性。在现代美国历史上，能让两党都说不准"谁才是党的那个声音"的选举，屈指可数。"这一次正好对上了。"于是，两党要找的不只是一套新班子，还有一个新的身份。川总之后的共和党，还会把自己界定为MAGA运动的产物吗，还是会设法跟一个极不受欢迎、刚刚在中期选举中被选民"解除关系"的总统拉开距离？民主党呢，是拥抱那股精力旺盛、要求更彻底改变的进步派，还是考虑到在红州拿下的那些胜利，往温和的方向转？</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p9-1"><b>fluidity</b> /fluˈɪdəti/ n.<br>英文释义：fluidity (n.) means the quality of being likely to change, or of flowing easily<br>中文释义：“能流动的性质”（拉丁fluidus 流动的+ -ity），语境核心义为流动性、随时可变<br>文中意：fluidity 是个物理量，黏度的倒数：蜂蜜fluidity 低，水一倒就散。所以“这场选战fluidity 高”，意思是它现在呈现的是水的性质，不是蜂蜜的性质。它和第3 段的flux 是一组：flux 是“正在流”，fluidity 是“能流”。而它与uncertainty 的分工是：fluidity 怪“它”，uncertainty 怪“你”<br>例句一：The fluidity of the race makes early polling almost useless. 这场选战的流动性让早期民调几乎没用。<br>例句二：Modern dance is built on fluidity rather than fixed positions. 现代舞建立在流动之上，而不是固定姿势。</div>
+        <div class="note-item" id="n-p9-2"><b>short list</b> /ʃɔːrt lɪst/ n. phrase<br>英文释义：a short list (n. phrase) means a small number of selected people or things<br>中文释义：“一张短名单”（short 短+ list 名单），语境核心义为名单很短、屈指可数<br>文中意：there is a short list of elections where... 的意思是“这样的选举，历史上数得过来”。short 在这里是评价，不是客观长度。注意shortlist 一个词是“入围名单”（招聘、评奖），两个词是“为数不多的几个”<br>例句一：There is a short list of people who could do this job. 能胜任这份工作的人屈指可数。<br>例句二：She is on the shortlist for the award. 她进入了该奖项的入围名单。</div>
+        <div class="note-item" id="n-p9-3"><b>considerable</b> /kənˈsɪdərəbl/ adj.<br>英文释义：considerable (adj.) means large in amount or degree<br>中文释义：“值得考虑的”→“不容忽视的”（consider 考虑+ -able），语境核心义为相当大的<br>文中意：considerable instability 是“晃动得不容忽视”。与considerate（体贴的）只差一个字母，意思完全不同。记忆法：-able 是“值得被考虑的”（数量大到值得考虑），-ate 是“会替别人考虑的”（人<br>例句一：The bill passed by a considerable margin. 这项法案以相当大的优势通过。<br>例句二：There is considerable doubt about whether the plan will work. 这个方案是否行得通，存在相当大的疑问。</div>
+        <div class="note-item" id="n-p9-4"><b>instability</b> /ˌɪnstəˈbɪləti/ n.<br>英文释义：instability (n.) means a lack of steadiness, especially in a political or economic situation<br>中文释义：“站不稳”（in- 不+ 拉丁stabilis 站得住+ -ity），语境核心义为不稳定<br>例句一：Political instability has scared off foreign investors. 政局不稳吓跑了外国投资者。<br>例句二：The instability of the currency makes long contracts risky. 货币不稳定让长期合同风险很大。</div>
+        <div class="note-item" id="n-p9-5"><b>the voice of the party</b> /vɔɪs əv ðə ˈpɑːrti/ n. phrase<br>英文释义：the voice of the party (n. phrase) means the person who speaks for a party and is recognised as its representative<br>中文释义：“这个党的声音”，政治语境核心义为党的代言人<br>文中意：作者用voice，不用leader。差别在：leader 是制度给的（选出来就是）， voice 是别人认的（大家愿意听你）。所以这句话问的不是“谁当主席”，是“以后谁说话大家会听”。全篇关于话筒的那条线，第三站就在这儿：bullhorn（第5 段）→ 电视节目（第7 段）→ voice（这里）→ microphone（第9 段）<br>例句一：For a decade he was the voice of the party on foreign policy. 十年来，他在外交政策上就是那个党的声音。<br>例句二：She became the voice of a generation almost by accident. 她几乎是偶然之间成了一代人的声音。</div>
+        <div class="note-item" id="n-p9-6"><b>fit the bill</b> /fɪt ðə bɪl/ phrase<br>英文释义：fit the bill (phrase) means to be exactly what is needed or suitable<br>中文释义：“符合那张单子”（fit 符合+ bill 单子、清单），语境核心义为正合要求、符合条件<br>文中意：This election fits that bill 的意思是“这次选举正好符合那个条件”。坑在这：bill 不是“账单”，是“一张写了字的正式单子”——菜单、法案、海报、钞票都是它。付账是pay the bill，符合要求是fit the bill。一个fit，一个pay，差一个字母，差一个世界<br>例句一：We need someone with media experience, and she fits the bill. 我们需要有媒体经验的人，她正合适。<br>例句二：None of the candidates quite fits the bill.没有一个候选人完全够得上这个条件。</div>
+        <div class="note-item" id="n-p9-7"><b>identity</b> /aɪˈdentəti/ n.<br>英文释义：identity (n.) means who or what a person or group is<br>中文释义：“同一个”（拉丁idem 同一个+ -itas），语境核心义为身份、自我认同<br>例句一：The party is still searching for a post-election identity.这个党仍在寻找大选后的自我定位。<br>例句二：Losing the factory cost the town more than jobs; it cost it its identity. 失去那家工厂，这个镇丢的不只是工作，还有自我认同。</div>
+        <div class="note-item" id="n-p9-8"><b>repudiate</b> /rɪˈpjuːdieɪt/ v.<br>英文释义：repudiate (v.) means to refuse to accept something or be associated with it, or to reject its validity<br>中文释义：“单方面解除婚约”（拉丁repudium 休妻、断绝），语境核心义为断然否认、被选民抛弃<br>文中意：出自罗马法里的repudium：单方面解除婚约。三张脸：不认你了、拒付（repudiate a debt）、否认（repudiate a claim）。所以a president who was just repudiated 不是“被打败”，不是“被否决”，是“被选民休了”。顺便说一句： repudiate 和reputation 一点关系都没有，看着像，来源不同<br>例句一：The government repudiated the treaty it had signed.政府否认了自己签署的那份条约。<br>例句二：He was repudiated by the voters who had elected him twice. 两次选他上台的选民，这次把他抛弃了。</div>
+        <div class="note-item" id="n-p9-9"><b>embrace</b> /ɪmˈbreɪs/ v.<br>英文释义：embrace (v.) means to accept something new, especially enthusiastically<br>中文释义：“抱在怀里”（法语embrasser，em- 进入+ bras 手臂），语境核心义为欣然接受、拥抱<br>例句一：The party embraced the reforms rather than resisting them. 这个党不是抵制改革，而是欣然接受了改革。<br>例句二：Rural voters have yet to embrace the new payment system. 农村选民还没有接受这套新的支付方式。</div>
+        <div class="note-item" id="n-p9-10"><b>wing</b> /wɪŋ/ n.<br>英文释义：a wing (n.) means a part of a political party that has particular beliefs<br>中文释义：“翅膀”（古诺斯语vaengr），语境核心义为（党派的）一翼<br>文中意：wing 在所有这些用法里，核心都是“往两边伸出去的那一片”：鸟翼、建筑侧翼、党派一翼、舞台侧幕。所以progressive wing 是“党往左边伸出去的那一片”。而第6 段的in the wings 是同一个wing——一个词的四个方向，说的都是“旁边那一块”<br>例句一：The party's youth wing opposed the deal. 这个党的青年翼反对这项协议。<br>例句二：He is on the moderate wing of the party. 他属于党内的温和一翼。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p10">
+      <div class="p-label">Paragraph 10</div>
+      <div class="en-block en">Among those watching it all <mark class="voc" data-note="n-p10-1">play out</mark>, of course, is Mr. Trump, who seems to <mark class="voc" data-note="n-p10-2">relish</mark> <mark class="voc" data-note="n-p10-3">stoking</mark> the uncertainty. At a news conference last month, he let both Mr. Vance and Mr. Rubio speak before <mark class="voc" data-note="n-p10-4">turning over</mark> the microphone to Stephen Miller, his newly appointed White House chief of staff. Mr. Miller <mark class="voc" data-note="n-p10-5">proceeded to</mark> deliver a <mark class="voc" data-note="n-p10-6">full-throated</mark> defense of the president’s record, calling him an “<mark class="voc" data-note="n-p10-7">extraordinary</mark> American leader.” Mr. Trump loved it. “He was better than these two guys,” Mr. Trump declared, referring to his vice president and secretary of state. Turning to Mr. Miller, he asked, “You want to run for president?”</div>
+      <div class="zh-block">当然，在看着这一切上演的人里，就有川总。他似乎很享受把这份不确定越烧越旺。上个月的一场记者会上，他先让万斯和卢比奥都讲完，才把话筒交给斯蒂芬·米勒，他新任命的白宫办公厅主任。米勒接着就放开喉咙替总统的政绩辩护，称他是"一位非凡的美国领导人"。川总爱听。"他比这两个家伙强。"川总宣布，指的是他的副总统和国务卿。然后他转向米勒，问："你想选总统吗？"</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p10-1"><b>play out</b> /pleɪ aʊt/ phrasal v.<br>英文释义：play out (phrasal v.) means to develop or end in a particular way<br>中文释义：“演到落幕”（play 演+ out 完），语境核心义为演下去、见分晓<br>文中意：watching it all play out 的画面是“坐在台下，看这出戏怎么演完”。这个词把全文从“赛马”切回了“剧场”：前面是马在跑，最后一段是戏在演。作者收尾用的是看戏的姿态，不是押注的姿态<br>例句一：Nobody knows how the standoff will play out. 没人知道这场僵局会怎么收场。<br>例句二：The drama played out in public over three weeks. 这出戏在公众面前演了三个星期。</div>
+        <div class="note-item" id="n-p10-2"><b>relish</b> /ˈrelɪʃ/ v.<br>英文释义：relish (v.) means to enjoy something greatly<br>中文释义：“留在后面的余味”（古法语reles，本义“剩下、遗留”），语境核心义为津津有味地享受<br>文中意：词源是“余味”：吃完了嘴里还留着味道，所以relish 是“咂摸”。名词义是佐餐的酸黄瓜酱（relish）。它带一点“看热闹不嫌事大”的味道：不是单纯喜欢，是享受那个过程。作者用它写川总看着这一片混乱，一个词就把姿态写出来了<br>例句一：He relished the chaos his announcement caused. 他对自己那番宣布引起的混乱津津有味。<br>例句二：She ate the whole thing with obvious relish. 她显然很享受地把整份吃完了。</div>
+        <div class="note-item" id="n-p10-3"><b>stoke</b> /stoʊk/ v.<br>英文释义：stoke (v.) means to make a feeling stronger, especially a bad one<br>中文释义：“给炉子添煤”（荷兰语stoken，火车头上铲煤的人叫stoker），语境核心义为煽动、加剧<br>文中意：这个词的画面是“有人拿着铲子往炉子里送煤”，火本来就有，他只是让它更旺。它的宾语有个规律：stoke fears、stoke tensions、stoke controversy、stoke inflation——全是能烧起来的东西。作者用它写“他喜欢把不确定性烧得更旺”，画面和判断一起到位<br>例句一：The remarks stoked fears of a wider conflict. 这番话加剧了人们对冲突扩大的担忧。<br>例句二：He kept stoking the argument long after it was settled. 事情早就了结了，他还在往火里添柴。</div>
+        <div class="note-item" id="n-p10-4"><b>turn over</b> /tɜːrn ˈoʊvər/ phrasal v.<br>英文释义：turn over (phrasal v.) means to give something to someone else<br>中文释义：“翻过来、转交”，语境核心义为交出、递给<br>例句一：He turned the microphone over to his deputy and sat down. 他把话筒交给副手，坐下了。<br>例句二：The company turned over $40m last year. 这家公司去年营业额四千万美元。</div>
+        <div class="note-item" id="n-p10-5"><b>proceed to</b> /prəˈsiːd tuː/ v. phrase<br>英文释义：proceed to do sth (v. phrase) means to do something next, especially after a pause or as a formal step<br>中文释义：“往前走”（拉丁procedere，pro- 向前+ cedere 走），语境核心义为接着（正式地）做<br>文中意：proceed to 比go on to 正式，带程序感：像议程上写着“接下来进行下一项”。作者用它写米勒“接着就放开喉咙辩护”，那个“接着”里有程序正义的味道。而 proceed 与第5 段的succeed、cede 同根cedere——往前走的三种走法<br>例句一：He read the statement, then proceeded to take questions. 他念完声明，接着开始回答问题。<br>例句二：The case will proceed to trial next month. 此案下月进入审理。</div>
+        <div class="note-item" id="n-p10-6"><b>full-throated</b> /ˌfʊl ˈθroʊtɪd/ adj.<br>英文释义：full-throated (adj.) means expressed with great enthusiasm and force<br>中文释义：“整个喉咙都用上”（full 满+ throat 喉咙+ -ed），语境核心义为放开喉咙的、毫无保留的<br>例句一：The paper gave the plan its full-throated support. 这家报纸对方案给予了毫无保留的支持。<br>例句二：The crowd let out a full-throated roar. 人群放开喉咙吼了起来。</div>
+        <div class="note-item" id="n-p10-7"><b>extraordinary</b> /ɪkˈstrɔːrdəneri/ adj.<br>英文释义：extraordinary (adj.) means very unusual or surprising, and not necessarily good<br>中文释义：“超出常规”（extra 超出+ 拉丁ordo 常规+ -ary），语境核心义为非同寻常的（本身不褒不贬）<br>文中意：extra + ordin（order 的拉丁词根），字面就是“超出常规”，所以an extraordinary disaster 完全成立。它不是“特别好”，是“不一般”。这也正是它在政治语言里好用的原因：听着像夸奖，其实什么都没承诺。米勒用它，是夸；作者照抄不评，是把评判权交给读者<br>例句一：It took an extraordinary effort to get the bill through. 让这项法案通过，费了非同寻常的力气。<br>例句二：The court called the delay extraordinary and unacceptable. 法院称这一拖延非同寻常，不可接受。</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 右侧查询面板 ==================== -->
+  <aside class="side" id="side-panel">
+    <div class="side-inner">
+      <div class="side-head">
+        <h2>查询面板</h2>
+        <button class="side-collapse" onclick="toggleSide()">收起面板</button>
+      </div>
+
+      <div class="side-body" id="side-body">
+
+        <div class="search-box">
+          <input type="text" id="search-input" placeholder="输入单词 / 短语，实时检索全文…"
+                 oninput="doSearch(this.value)">
+          <div class="search-result" id="search-result"></div>
+        </div>
+
+        <div class="tab-panes">
+          <div class="tab-pane active" id="tab-1">
+            <div class="tab-list" id="vocab-list">
+<div class="row" id="v-1"><div class="row-top"><span class="w en">next</span><span class="ph en">/nekst/</span><a class="src" href="#p-headline">标题</a></div><div class="def">英文释义：next (adj.) means coming immediately after the present one in order or time</div></div>
+<div class="row" id="v-2"><div class="row-top"><span class="w en">race</span><span class="ph en">/reɪs/</span><a class="src" href="#p-headline">标题</a></div><div class="def">英文释义：race (n.) means a competition to see who is fastest, or a campaign to win an elected position</div></div>
+<div class="row" id="v-3"><div class="row-top"><span class="w en">wide open</span><span class="ph en">/ˌwaɪd ˈoʊpən/</span><a class="src" href="#p-headline">标题</a></div><div class="def">英文释义：wide open (adj. phrase) means having no clear favourite or likely winner, so that any competitor could win</div></div>
+<div class="row" id="v-4"><div class="row-top"><span class="w en">in generations</span><span class="ph en">/ɪn ˌdʒenəˈreɪʃnz/</span><a class="src" href="#p-headline">标题</a></div><div class="def">英文释义：in generations (prep. phrase) means over a span of time measured by generations, used to stress that something has not happened for a very long time</div></div>
+<div class="row" id="v-5"><div class="row-top"><span class="w en">be marked by</span><span class="ph en">/bi mɑːrkt baɪ/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：be marked by (v. phrase) means to have a particular feature that is easy to notice</div></div>
+<div class="row" id="v-6"><div class="row-top"><span class="w en">redefine</span><span class="ph en">/ˌriːdɪˈfaɪn/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：redefine (v.) means to change the meaning or nature of something so that it is understood differently</div></div>
+<div class="row" id="v-7"><div class="row-top"><span class="w en">post</span><span class="ph en">/poʊst/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：post (v.) means to put a picture or message on a wall or on the internet for people to see</div></div>
+<div class="row" id="v-8"><div class="row-top"><span class="w en">except for</span><span class="ph en">/ɪkˈsept fɔːr/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：except for (prep.) means apart from; used to introduce the only thing that is different from the rest</div></div>
+<div class="row" id="v-9"><div class="row-top"><span class="w en">nameplate</span><span class="ph en">/ˈneɪmpleɪt/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：nameplate (n.) means a small sign on a door or under a picture showing a person's name</div></div>
+<div class="row" id="v-10"><div class="row-top"><span class="w en">not have the faintest clue</span><span class="ph en">/nɑːt hæv ðə ˈfeɪntɪst kluː/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：not have the faintest clue (phrase) means to have no idea at all</div></div>
+<div class="row" id="v-11"><div class="row-top"><span class="w en">occupant</span><span class="ph en">/ˈɑːkjəpənt/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：occupant (n.) means a person who lives or works in a particular room, building or vehicle</div></div>
+<div class="row" id="v-12"><div class="row-top"><span class="w en">commanding</span><span class="ph en">/kəˈmændɪŋ/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：commanding (adj.) means giving a position of such strength that others cannot challenge it</div></div>
+<div class="row" id="v-13"><div class="row-top"><span class="w en">thrashing</span><span class="ph en">/ˈθræʃɪŋ/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：a thrashing (n.) means a very heavy defeat in a game, contest or election</div></div>
+<div class="row" id="v-14"><div class="row-top"><span class="w en">polling</span><span class="ph en">/ˈpoʊlɪŋ/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：polling (n.) means the activity of asking people how they will vote, or the results of such surveys</div></div>
+<div class="row" id="v-15"><div class="row-top"><span class="w en">in fact</span><span class="ph en">/ɪn fækt/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：in fact (phrase) means used to add information that makes the previous statement stronger or more surprising</div></div>
+<div class="row" id="v-16"><div class="row-top"><span class="w en">trail</span><span class="ph en">/treɪl/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：trail (v.) means to be behind a competitor in a contest or in the results</div></div>
+<div class="row" id="v-17"><div class="row-top"><span class="w en">defer to</span><span class="ph en">/dɪˈfɜːr tə/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：defer to (v. phrase) means to accept someone else's authority or judgment and let them decide</div></div>
+<div class="row" id="v-18"><div class="row-top"><span class="w en">a host of</span><span class="ph en">/ə hoʊst əv/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：a host of (phrase) means a large number of people or things</div></div>
+<div class="row" id="v-19"><div class="row-top"><span class="w en">in the paddock</span><span class="ph en">/ɪn ðə ˈpædək/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：in the paddock (phrase) means among the competitors waiting to take part in a race</div></div>
+<div class="row" id="v-20"><div class="row-top"><span class="w en">flux</span><span class="ph en">/flʌks/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：flux (n.) means a state of continuous change in which things are not settled</div></div>
+<div class="row" id="v-21"><div class="row-top"><span class="w en">generational</span><span class="ph en">/ˌdʒenəˈreɪʃənl/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：generational (adj.) means relating to a generation or to the differences between generations</div></div>
+<div class="row" id="v-22"><div class="row-top"><span class="w en">highlight</span><span class="ph en">/ˈhaɪlaɪt/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：highlight (v.) means to draw attention to something so that it is easy to notice</div></div>
+<div class="row" id="v-23"><div class="row-top"><span class="w en">retire</span><span class="ph en">/rɪˈtaɪər/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：retire (v.) means to leave a job or position permanently because of age or after a long career</div></div>
+<div class="row" id="v-24"><div class="row-top"><span class="w en">bid farewell</span><span class="ph en">/bɪd ˈferwel/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：bid farewell (phrase) means to say goodbye in a formal or slightly old-fashioned way</div></div>
+<div class="row" id="v-25"><div class="row-top"><span class="w en">Capitol Hill</span><span class="ph en">/ˈkæpɪtl hɪl/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：Capitol Hill (n.) means the hill in Washington where Congress meets, used to refer to Congress itself</div></div>
+<div class="row" id="v-26"><div class="row-top"><span class="w en">go through</span><span class="ph en">/ɡoʊ θruː/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：go through (phrasal v.) means to experience a difficult or important period or event</div></div>
+<div class="row" id="v-27"><div class="row-top"><span class="w en">step up</span><span class="ph en">/step ʌp/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：step up (phrasal v.) means to take responsibility or take action when it is needed</div></div>
+<div class="row" id="v-28"><div class="row-top"><span class="w en">shadow</span><span class="ph en">/ˈʃædoʊ/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：shadow (v.) means to follow someone closely, or to cover something with a shadow</div></div>
+<div class="row" id="v-29"><div class="row-top"><span class="w en">lame duck</span><span class="ph en">/ˌleɪm ˈdʌk/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：a lame duck (n.) means an elected official still in office but with little power because a successor has been chosen</div></div>
+<div class="row" id="v-30"><div class="row-top"><span class="w en">retain</span><span class="ph en">/rɪˈteɪn/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：retain (v.) means to keep something, especially when you could lose it</div></div>
+<div class="row" id="v-31"><div class="row-top"><span class="w en">bullhorn</span><span class="ph en">/ˈbʊlhɔːrn/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：a bullhorn (n.) means a handheld device that makes the voice much louder</div></div>
+<div class="row" id="v-32"><div class="row-top"><span class="w en">cede</span><span class="ph en">/siːd/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：cede (v.) means to give up power, control or territory to someone else</div></div>
+<div class="row" id="v-33"><div class="row-top"><span class="w en">spotlight</span><span class="ph en">/ˈspɑːtlaɪt/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：the spotlight (n.) means a strong beam of light directed at a performer, or public attention</div></div>
+<div class="row" id="v-34"><div class="row-top"><span class="w en">effectively</span><span class="ph en">/ɪˈfektɪvli/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：effectively (adv.) means in fact, in practice, although not officially</div></div>
+<div class="row" id="v-35"><div class="row-top"><span class="w en">set out</span><span class="ph en">/set aʊt/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：set out (phrasal v.) means to present ideas or plans in an organized way</div></div>
+<div class="row" id="v-36"><div class="row-top"><span class="w en">succeed</span><span class="ph en">/səkˈsiːd/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：succeed (v.) means to take over a position from someone who has left it; also means to achieve what you wanted</div></div>
+<div class="row" id="v-37"><div class="row-top"><span class="w en">giants</span><span class="ph en">/ˈdʒaɪənts/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：a giant (n.) means a person of outstanding ability or importance in a field</div></div>
+<div class="row" id="v-38"><div class="row-top"><span class="w en">wait one's turn</span><span class="ph en">/weɪt wʌnz tɜːrn/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：wait one's turn (phrase) means to wait patiently until it is your opportunity</div></div>
+<div class="row" id="v-39"><div class="row-top"><span class="w en">in the wings</span><span class="ph en">/ɪn ðə wɪŋz/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：in the wings (phrase) means ready to take over or take action when the opportunity comes</div></div>
+<div class="row" id="v-40"><div class="row-top"><span class="w en">figure</span><span class="ph en">/ˈfɪɡjər/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：figure (v.) means to think or decide that something is probably true</div></div>
+<div class="row" id="v-41"><div class="row-top"><span class="w en">might as well</span><span class="ph en">/maɪt æz wel/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：might as well (phrase) means used to say you will do something because there is no better alternative</div></div>
+<div class="row" id="v-42"><div class="row-top"><span class="w en">lightning</span><span class="ph en">/ˈlaɪtnɪŋ/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：lightning (n.) means a sudden flash of bright light in the sky during a storm</div></div>
+<div class="row" id="v-43"><div class="row-top"><span class="w en">barriers to entry</span><span class="ph en">/ˈbæriərz tu ˈentri/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：barriers to entry (n. phrase) means the costs or difficulties that make it hard for a new competitor to enter a market</div></div>
+<div class="row" id="v-44"><div class="row-top"><span class="w en">go around</span><span class="ph en">/ɡoʊ əˈraʊnd/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：go around (phrasal v.) means to avoid something by passing it, or to circulate</div></div>
+<div class="row" id="v-45"><div class="row-top"><span class="w en">establishment</span><span class="ph en">/ɪˈstæblɪʃmənt/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：the establishment (n.) means the group of people who hold power and influence in a society or organization</div></div>
+<div class="row" id="v-46"><div class="row-top"><span class="w en">If nothing else</span><span class="ph en">/ɪf ˈnʌθɪŋ els/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：if nothing else (phrase) means used to say that even if nothing better comes of it, at least this is true</div></div>
+<div class="row" id="v-47"><div class="row-top"><span class="w en">profile</span><span class="ph en">/ˈproʊfaɪl/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：a profile (n.) means the amount of attention a person receives from the public</div></div>
+<div class="row" id="v-48"><div class="row-top"><span class="w en">set oneself up for</span><span class="ph en">/set wʌnˈself ʌp fɔːr/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：set oneself up for (phrase) means to put oneself in a position to get something, or to make it likely one will experience it</div></div>
+<div class="row" id="v-49"><div class="row-top"><span class="w en">cabinet</span><span class="ph en">/ˈkæbɪnət/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：the cabinet (n.) means the group of senior ministers who advise a head of government</div></div>
+<div class="row" id="v-50"><div class="row-top"><span class="w en">count</span><span class="ph en">/kaʊnt/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：count (v.) means to be important or to matter</div></div>
+<div class="row" id="v-51"><div class="row-top"><span class="w en">anxious to</span><span class="ph en">/ˈæŋkʃəs tuː/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：anxious to do sth (adj. phrase) means very eager to do something</div></div>
+<div class="row" id="v-52"><div class="row-top"><span class="w en">fluidity</span><span class="ph en">/fluˈɪdəti/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：fluidity (n.) means the quality of being likely to change, or of flowing easily</div></div>
+<div class="row" id="v-53"><div class="row-top"><span class="w en">short list</span><span class="ph en">/ʃɔːrt lɪst/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：a short list (n. phrase) means a small number of selected people or things</div></div>
+<div class="row" id="v-54"><div class="row-top"><span class="w en">considerable</span><span class="ph en">/kənˈsɪdərəbl/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：considerable (adj.) means large in amount or degree</div></div>
+<div class="row" id="v-55"><div class="row-top"><span class="w en">instability</span><span class="ph en">/ˌɪnstəˈbɪləti/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：instability (n.) means a lack of steadiness, especially in a political or economic situation</div></div>
+<div class="row" id="v-56"><div class="row-top"><span class="w en">the voice of the party</span><span class="ph en">/vɔɪs əv ðə ˈpɑːrti/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：the voice of the party (n. phrase) means the person who speaks for a party and is recognised as its representative</div></div>
+<div class="row" id="v-57"><div class="row-top"><span class="w en">fit the bill</span><span class="ph en">/fɪt ðə bɪl/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：fit the bill (phrase) means to be exactly what is needed or suitable</div></div>
+<div class="row" id="v-58"><div class="row-top"><span class="w en">identity</span><span class="ph en">/aɪˈdentəti/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：identity (n.) means who or what a person or group is</div></div>
+<div class="row" id="v-59"><div class="row-top"><span class="w en">repudiate</span><span class="ph en">/rɪˈpjuːdieɪt/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：repudiate (v.) means to refuse to accept something or be associated with it, or to reject its validity</div></div>
+<div class="row" id="v-60"><div class="row-top"><span class="w en">embrace</span><span class="ph en">/ɪmˈbreɪs/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：embrace (v.) means to accept something new, especially enthusiastically</div></div>
+<div class="row" id="v-61"><div class="row-top"><span class="w en">wing</span><span class="ph en">/wɪŋ/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：a wing (n.) means a part of a political party that has particular beliefs</div></div>
+<div class="row" id="v-62"><div class="row-top"><span class="w en">play out</span><span class="ph en">/pleɪ aʊt/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：play out (phrasal v.) means to develop or end in a particular way</div></div>
+<div class="row" id="v-63"><div class="row-top"><span class="w en">relish</span><span class="ph en">/ˈrelɪʃ/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：relish (v.) means to enjoy something greatly</div></div>
+<div class="row" id="v-64"><div class="row-top"><span class="w en">stoke</span><span class="ph en">/stoʊk/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：stoke (v.) means to make a feeling stronger, especially a bad one</div></div>
+<div class="row" id="v-65"><div class="row-top"><span class="w en">turn over</span><span class="ph en">/tɜːrn ˈoʊvər/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：turn over (phrasal v.) means to give something to someone else</div></div>
+<div class="row" id="v-66"><div class="row-top"><span class="w en">proceed to</span><span class="ph en">/prəˈsiːd tuː/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：proceed to do sth (v. phrase) means to do something next, especially after a pause or as a formal step</div></div>
+<div class="row" id="v-67"><div class="row-top"><span class="w en">full-throated</span><span class="ph en">/ˌfʊl ˈθroʊtɪd/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：full-throated (adj.) means expressed with great enthusiasm and force</div></div>
+<div class="row" id="v-68"><div class="row-top"><span class="w en">extraordinary</span><span class="ph en">/ɪkˈstrɔːrdəneri/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：extraordinary (adj.) means very unusual or surprising, and not necessarily good</div></div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="tab-2">
+            <div class="tab-list" id="proper-list">
+<div class="row" id="pn-1"><div class="row-top"><span class="w">Washington</span></div><div class="def">简要介绍：美国的首都，位于哥伦比亚特区，城市本身人口约七十万，却集中了总统府、国会与联邦各部。华盛顿的城市规划出自法国工程师朗方（Pierre L'Enfant）1791 年的设计，街道呈棋盘状、大道呈放射状，从国会大厦向四面散开。它的经济几乎完全依赖联邦政府，本地没有成规模的制造业。<br>本文中的意思：借代——不是指这座城市，是指“住在那座城里的那一整套权力”：白宫、国会、两党、游说集团。新闻写作里Washington 一出现，读者自动理解为“美国政府在做什么”。理解这层借代，才会明白为什么作者说“华盛顿进入一个过渡期”，而不是“美国进入一个过渡期”。</div></div>
+<div class="row" id="pn-2"><div class="row-top"><span class="w">the Colonnade</span></div><div class="def">简要介绍：白宫建筑群中连接主楼与西翼的一条带柱廊道，铺着石板，两侧是立柱。它本是日常通道——总统从官邸走到椭圆形办公室就经过这里。因为走的人特殊，这条廊道成了白宫最有名的“内部空间”之一：摄影师最常拍到总统在此送客、上车、独自走。<br>本文中的意思：作者把镜头架在这条走廊上，是有讲究的——它不是大厅，不是草坪，是一条“经过”的路。空画框挂在一条人走来走去的过道上，谁经过都会看见。它让这个悬念变成了日常的一部分：不是一次仪式，是每天路过一次。</div></div>
+<div class="row" id="pn-3"><div class="row-top"><span class="w">Walk of Fame</span></div><div class="def">简要介绍：白宫柱廊一侧的墙面被改成一排总统铭牌，据白宫方面说共47 块，从华盛顿排到现任总统，每块标有编号、任期、党派，并配一段说明文字（白宫称说明主要由总统本人撰写，字数逾五千）。白宫官网另设线上导览，可逐站浏览。首块铭牌于2025 年12 月亮相。（本文仅陈述事实，不作评论。）<br>本文中的意思：标题下方的整个画面都由它撑起来。记者写Walk of Fame 时打了引号——这个引号不是打比方，是“这名字我不认”。好莱坞那条大道才叫Walk of Fame。而更狠的是，这个框就挂在这面墙上：一套“历届总统”的陈列里，偏偏空着一格。</div></div>
+<div class="row" id="pn-4"><div class="row-top"><span class="w">2029-2033</span></div><div class="def">简要介绍：美国总统选举在偶数年的11 月举行，胜选者于次年1 月20 日宣誓就职，一届四年。所以下一任的任期是2029 年1 月20 日至2033 年1 月20 日。美国宪法第廿二修正案规定，任何人当选总统不得超过两次。<br>本文中的意思：这四个数字是全文最锋利的一处细节——空画框下面刻着年份，等于连“下一块的位置和尺寸”都量好了。而挂这个框、修这面墙、写这些说明的人，正是当下坐在白宫里那一位。他亲手排好了自己之后的下一格。</div></div>
+<div class="row" id="pn-5"><div class="row-top"><span class="w">JD Vance</span></div><div class="def">简要介绍：美国副总统。俄亥俄州出身，曾服役于海军陆战队，后就读耶鲁法学院，因回忆录《乡下人的悲歌》（Hillbilly Elegy）成名，该书讲述美国“铁锈带”白人劳工阶层的困境，2016 年出版后被广泛引用。2022 年当选联邦参议员，其后成为副总统候选人并当选。（本文仅陈述事实，不作评论。）<br>本文中的意思：储位之争的主角之一。副总统在制度上是接班的“第一顺位”——所以按常理，他该是天然热门。文章第一句先给他优势，第二句立刻压下去：不是压倒性热门。这个“先抬后压”的写法，是全篇第一个反转。</div></div>
+<div class="row" id="pn-6"><div class="row-top"><span class="w">Marco Rubio</span></div><div class="def">简要介绍：美国国务卿。古巴裔，佛罗里达州出身，曾任佛罗里达州众议院议长，2010 年当选联邦参议员，2016 年参加共和党总统初选。国务卿是美国内阁首席部长，主管外交，在总统继任顺位中排第四（在副总统、众议院议长、参议院临时议长之后）。<br>本文中的意思：那个“在后面等着”的人。文章说他so far deferred to Mr. Vance's ambitions——到目前为止都在让。而民调偏偏显示副总统落后于他。一个让位的人排在前面，这才是尴尬的地方：不是两人在抢，是一个人还没出手。</div></div>
+<div class="row" id="pn-7"><div class="row-top"><span class="w">Chuck Schumer</span></div><div class="def">简要介绍：纽约州联邦参议员，1981 年进入众议院，1999 年起转任参议员，长期担任参议院民主党领袖，是国会山资历最深的人物之一。纽约州在众议院按人口分配席位、在参议院固定两席，他两种身份都做过。（本文仅陈述事实，不作评论。）<br>本文中的意思：三人退场中的第一位，也是唯一一个“预告式”退场——宣布2028 年之后不再参选。注意这个表述的精确含义：不是2028 年退休，是2028 年不选，2029 年1 月任期满了走人。作者用announced that he will retire after 2028，一个after 就把时间说准了。</div></div>
+<div class="row" id="pn-8"><div class="row-top"><span class="w">Mitch McConnell</span></div><div class="def">简要介绍：肯塔基州联邦参议员，1985 年进入参议院，曾任参议院共和党领袖多年，是美国历史上任期最长的参议院党团领袖之一。其妻赵小兰（Elaine Chao）曾任美国劳工部长与交通部长。（本文仅陈述事实，不作评论。）<br>本文中的意思：三人中的第二位，也是“当场告别”的两位之一——他的参议员任期在2027 年1 月初结束，所以bid farewell thisweek 是真告别，不是预告。作者把“一个预告、两个当场”压进一个both，句子因此短而重。</div></div>
+<div class="row" id="pn-9"><div class="row-top"><span class="w">Nancy Pelosi</span></div><div class="def">简要介绍：加利福尼亚州联邦众议员，1987 年首次当选，曾两度担任众议院议长，是美国历史上第一位女性众议长。众议员按人口分配、任期两年，因此她需要频繁面对选民。（本文仅陈述事实，不作评论。）<br>本文中的意思：三人中的第三位。作者给她的头衔是Representative（众议员），不是Speaker（议长）——因为议长是党内职位，会随多数党更替；众议员是身份，跟人一辈子。一个头衔的选择，把她从“曾经的权力”放回了“一个议员”。</div></div>
+<div class="row" id="pn-10"><div class="row-top"><span class="w">Cory Booker</span></div><div class="def">简要介绍：新泽西州联邦参议员，曾任纽瓦克市市长，2013 年当选参议员。他是参议院里较年轻的一代，曾参加2020 年民主党总统初选。（本文仅陈述事实，不作评论。）<br>本文中的意思：全文第一个开口说话的人，也是唯一一个被直接引用的人。作者把“谁说的”（一长串身份）放在引语后面，先让你听见话，再告诉你身份——等于先拿掉“民主党参议员”这层滤网。而他说的话，正好给上一段三份讣告下了结论。</div></div>
+<div class="row" id="pn-11"><div class="row-top"><span class="w">baby boomers</span></div><div class="def">简要介绍：指1946 年至1964 年出生的美国人。二战结束后生育率骤升，十九年间出生约7,600 万人，而当时美国总人口约1.4 亿——相当于十九年里多出半个国家。1946 年出生约340 万，1957 年达峰值约430 万。被媒体认定的“第一个婴儿潮宝宝”是1946年1 月1 日凌晨零点零一分生于费城的Kathleen Casey-Kirschling，她2008 年领取了第一张婴儿潮社保支票。<br>本文中的意思：布克那句话的支点——“这是参议院最后一位婴儿潮领袖，或者最后一位婴儿潮总统。”而白宫那位生于1946 年，正好是婴儿潮第一年。所以这句话的意思不是“该我们上了”，是“这一代人到此为止了”。一个词，划出了一个时代的上限。</div></div>
+<div class="row" id="pn-12"><div class="row-top"><span class="w">the Senate and the House</span></div><div class="def">简要介绍：美国国会两院。参议院共100 席，每州两名，任期六年，每两年改选约三分之一；众议院共435 席，按各州人口分配，任期两年，每两年全部改选。参议院独享批准条约与确认高级任命的权力，众议院独享发起税收法案的权力。参议院名义上的议长是副总统，但平时不投票，只在票数相等时投一票。<br>本文中的意思：全篇所有人物的“坐标系”。舒默、麦康奈尔、布克是Senator；佩洛西是Representative。听懂“参议员论州、众议员论人”，才知道为什么参院领袖的分量比众院重，也才知道为什么“参议院最后一个婴儿潮领袖”这句话值得单说。</div></div>
+<div class="row" id="pn-13"><div class="row-top"><span class="w">midterm elections</span></div><div class="def">简要介绍：美国总统任期内、即任期第二年的11 月举行的国会选举。众议院435 席全部改选，参议院约三分之一改选，多数州长与州议会同期改选。历史上执政党在中期选举中通常会丢失席位，只有极少数例外，因此它被普遍视为对现任总统的一次“打分”。<br>本文中的意思：文章的政治前提。作者的判断句是his party's midterm thrashing（本党中期选举惨败）——注意“his party's”，惨败的是党，不是他本人；但下一段又写a presidentwho was just repudiated in the midterm elections（刚在中期选举中被否定的总统）。同一个事件，两种写法：一次落在党身上，一次落在他身上。</div></div>
+<div class="row" id="pn-14"><div class="row-top"><span class="w">MAGA</span></div><div class="def">简要介绍：Make America Great Again 的缩写，是川总2016 年竞选的口号，后来成为其政治运动的代称，支持者常戴红色棒球帽，帽上印着这行字。它既指一套政策主张，也指一种身份认同。（本文仅陈述事实，不作评论。）<br>本文中的意思：共和党“身份问题”的那个选项。作者问：后特朗普时代的共和党，还要不要把自己定义成MAGA 运动的产物？一个党成了某个运动的“产物”，那它自己是什么？</div></div>
+<div class="row" id="pn-15"><div class="row-top"><span class="w">red states and blue states</span></div><div class="def">简要介绍：美国媒体用语，红色指共和党占优的州，蓝色指民主党占优的州。这套颜色并非法律规定，而是媒体习惯：2000 年大选计票争议持续一个多月，各家电视台长时间挂着同一张红蓝electoral map，此后红蓝对应固定下来。在此之前各家各用一套，有些年份共和党还被标成蓝色。<br>本文中的意思：文中the midterm victories in red states 是民主党那一问的前提——在共和党的地盘上赢了，才谈得上“要不要往中间走”。这条最容易让中国听众听拧：中国的红是“红”，美国的红是共和党，方向正好相反。</div></div>
+<div class="row" id="pn-16"><div class="row-top"><span class="w">the Bushes and the Clintons</span></div><div class="def">简要介绍：美国现代两个政治世家。布什家族：老布什（第41 任总统）、小布什（第43任总统），另有杰布·布什曾任佛罗里达州州长并参加2016 年共和党初选。克林顿家族：比尔·克林顿（第42 任总统）、希拉里·克林顿（前国务卿，2016 年民主党总统候选人）。两家在近四十年里几乎垄断了两党的最高层入口。<br>本文中的意思：全文背景依赖最重的一句。作者说no Bushes or Clintons，意思是“这次侧幕后面没有姓这个的人”。而下一句not one but two American political dynasties，说的正是2016 年：川总在初选里掀掉布什家，在大选里掀掉克林顿家——一年之内，两个王朝。不知道这一层，这两句完全作废。</div></div>
+<div class="row" id="pn-17"><div class="row-top"><span class="w">Stephen Miller</span></div><div class="def">简要介绍：长期参与美国移民与国安政策制定的幕僚人物，曾任总统高级顾问，以强硬立场与善写演讲稿著称。白宫办公厅主任（White House chief of staff）是总统幕僚体系的最高职位，负责管理整个行政办公室的运转与信息进出。（本文仅陈述事实，不作评论。）<br>本文中的意思：最后一个段落的“第三个说话的人”。作者写他deliver a full-throateddefense of the president's record，然后写川总当场评价“他比这两个家伙强”——被比下去的是副总统和国务卿。这一段的排序本身就是判断：最先说话的两个人，最后成了背景。</div></div>
+<div class="row" id="pn-18"><div class="row-top"><span class="w">White House chief of staff</span></div><div class="def">简要介绍：白宫幕僚之首，被称为“总统守门人”（gatekeeper）。这个职位不需要参议院批准，不由法律设定具体职权，但实际决定谁能进椭圆形办公室、什么文件能送到总统桌上。其权力大小完全取决于与总统的私人信任程度，因此历任之间差异极大。<br>本文中的意思：一个头衔里藏着整个段落的逻辑。米勒不是内阁部长，没有部门、没有预算；他是“管那扇门的人”。而恰恰是这个管门的人，被总统当着副总统和国务卿的面夸成“比他们强”，还被问“你想不想选总统”。职位不在宪制序列里，风头却在序列之上。</div></div>
+<div class="row" id="pn-19"><div class="row-top"><span class="w">Barack Obama</span></div><div class="def">简要介绍：美国第44 任总统，2009 年至2017 年在任，美国历史上第一位非裔总统。2007 年2 月宣布参选时，全国知名度有限，且面对的是希拉里·克林顿这样拥有前第一夫人与前参议员身份的对手。他在艾奥瓦州初选获胜，成为转折点。<br>本文中的意思：作者的第一个“先例”。many doubted that Barack Obama could overcome centuries ofracial history——这里centuries 不是修辞：1619 年第一批非洲人被运抵弗吉尼亚，到2008 年，中间三百八十九年。作者要说明的是：看上去不可能的事，发生过。</div></div>
+<div class="row" id="pn-20"><div class="row-top"><span class="w">Donald Trump</span></div><div class="def">简要介绍：美国第45 任与第47 任总统，商人、电视节目主持人出身，2015 年宣布参选时被普遍认为无望，最终赢得2016 年大选。其竞选与执政风格以直接、对抗性强、高度依</div></div>
+<div class="row" id="pn-21"><div class="row-top"><span class="w">赖社交媒体为特征。</span></div><div class="def"><br>本文中的意思：全文的“影子”与最后一段的“那个人”。九段里他一次判断都没被下——作者只写他握着最大的喇叭、不肯让出聚光灯、喜欢把不确定性烧得更旺。直到最后一个词of course，作者才出声：当然是他。整篇文章的悬念是“下一个是谁”，答案却是“这一个还没走”。</div></div>
+<div class="row" id="pn-22"><div class="row-top"><span class="w">post-Trump era</span></div><div class="def">简要介绍：美国政治写作中的分期说法，指川总离任之后、两党重新寻找定位的时期。同类构词很多：postwar（战后）、post-Cold War（冷战后）、post-9/11（9·11 之后）。post- 作前缀表示“在……之后”，常带“那件事留下的形状还在”的意思。<br>本文中的意思：全文的时间坐标。两党要redefine themselves for the post-Trumpera——不是“没有他的时代”，是“他走了、但形状还在的时代”。这也解释了为什么他还能笼罩这场交接：时代以他命名，他就不会真的退场。川总之后，谁来接管美国？几十年来最难预测的总统之争开始了<div class="def role">依据《纽约时报》2026-12-14 报道。</div></div></div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="tab-3">
+            <div class="p-nav">
+<a href="#p-headline">标题 · 纽约时报<span class="hint">川总之后，谁来接管美国？几十年来最难预测的总统之争开始了</span></a>
+<a href="#p1">Paragraph 1<span class="hint">Washington is entering a two-year …</span></a>
+<a href="#p2">Paragraph 2<span class="hint">Along the Colonnade at the White H…</span></a>
+<a href="#p3">Paragraph 3<span class="hint">While Vice President JD Vance has …</span></a>
+<a href="#p4">Paragraph 4<span class="hint">Which means that Washington is ent…</span></a>
+<a href="#p5">Paragraph 5<span class="hint">“We’re going through a big change,…</span></a>
+<a href="#p6">Paragraph 6<span class="hint">This shift to a new generation wil…</span></a>
+<a href="#p7">Paragraph 7<span class="hint">There are certainly no giants wait…</span></a>
+<a href="#p8">Paragraph 8<span class="hint">And there are fewer barriers to en…</span></a>
+<a href="#p9">Paragraph 9<span class="hint">The developing race stands out for…</span></a>
+<a href="#p10">Paragraph 10<span class="hint">Among those watching it all play o…</span></a>
+              </div>
+          </div>
+        </div>
+
+        <div class="tab-bar">
+          <button class="tab-btn active" onclick="showTab(1,this)">1 词汇</button>
+          <button class="tab-btn" onclick="showTab(2,this)">2 专有名词</button>
+          <button class="tab-btn" onclick="showTab(3,this)">3 段落导航</button>
+        </div>
+
+      </div><!-- /side-body -->
+    </div>
+  </aside>
+
+</div><!-- /layout -->
+
+<!-- ==================== 底部翻译练习 ==================== -->
+<section class="practice" id="practice">
+  <h2>练习</h2>
+
+  <div class="fold" id="fold-exercise">
+    <button class="fold-head" onclick="toggleFold('fold-exercise')">
+      <span>练习题</span><span class="arrow">▶</span>
+    </button>
+    <div class="fold-body">川总之后，谁来接管美国？几十年来最难预测的总统之争开始了请将以下中文句子翻译为英文（参考答案见后）<br><br>1. 没人有半点头绪下一个会是谁，连白宫现在的那位住户也不知道；过去十年，他彻底改变了美国政治。2. 副总统万斯若参选自有优势，但现阶段他在共和党内算不上压倒性的热门，尤其是在本党中期选举惨败之后。3. 民调其实显示他落后于国务卿卢比奥，而卢比奥到目前为止一直在让着万斯的雄心。4. 这是参议院最后一位婴儿潮一代的领袖，或者最后一位婴儿潮一代的总统。5. 这场向新一代的交接，将笼罩在川总的影子里；即便已进入总统任期的跛脚鸭阶段，他仍握着美国政坛最响的那只喇叭，而且不怕用它。6. 他绝不会心甘情愿让出聚光灯；未来两年，他仍将塑造全国的讨论，实际上等于为“谁来接替他”这场辩论定下了议题。</div>
+  </div>
+
+  <div class="fold" id="fold-answer">
+    <button class="fold-head" onclick="toggleFold('fold-answer')">
+      <span>参考答案</span><span class="arrow">▶</span>
+    </button>
+    <div class="fold-body">参考答案<br><br>1. No one has the faintest clue who will be next, not even the current occupant of the White House who has done so much to transform American politics over the past decade. 2. While Vice President JD Vance has advantages if he runs, he is not a commanding favorite among Republicans at this stage, especially after his party's midterm thrashing. 3. New polling, in fact, shows him trailing Secretary of State Marco Rubio, who has so far deferred to Mr. Vance's ambitions. 4. This is the last baby boomer head of the Senate or baby boomer president. 5. This shift to a new generation will be shadowed by Mr. Trump, who even as he enters the lame-duck phase of his presidency retains the loudest bullhorn in American politics and is not afraid to use it. 6. Not one to willingly cede the spotlight, he will still shape the national conversation over the next two years, effectively setting out the terms of the debate to succeed him.</div>
+  </div>
+</section>
+
+<script>
+/* ========== 极简原生 JS：折叠 / 搜索高亮 / 面板显隐 ========== */
+
+/* ========== 打印：桌面 / iPad / Android 直调；iPhone 走分享菜单；微信先回浏览器 ========== */
+function printTip(msg, ms){
+  var old = document.getElementById('print-tip');
+  if(old && old.parentNode) old.parentNode.removeChild(old);
+  var t = document.createElement('div');
+  t.id = 'print-tip';
+  t.className = 'print-tip';
+  t.textContent = msg;
+  document.body.appendChild(t);
+  void t.offsetHeight;            /* 强制 reflow：不依赖 rAF，任何环境都能上过渡 */
+  t.classList.add('show');
+  setTimeout(function(){
+    t.classList.remove('show');
+    setTimeout(function(){ if(t.parentNode) t.parentNode.removeChild(t); }, 300);
+  }, ms || 4600);
+}
+
+function legacyCopy(text, cb){
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.setAttribute('readonly','');
+  ta.style.position = 'fixed';
+  ta.style.left = '-9999px';
+  document.body.appendChild(ta);
+  ta.select();
+  try{ document.execCommand('copy'); }catch(e){}
+  document.body.removeChild(ta);
+  if(cb) cb();
+}
+
+function copyPageLink(){
+  var url = location.href;
+  var done = function(){ printTip('链接已复制，粘到 Safari 里打开就能打印。', 3200); };
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(done, function(){ legacyCopy(url, done); });
+  }else{
+    legacyCopy(url, done);
+  }
+}
+
+function closePrintGuide(){
+  var m = document.getElementById('pg-mask');
+  if(!m) return;
+  m.classList.remove('show');
+  setTimeout(function(){ if(m.parentNode) m.parentNode.removeChild(m); }, 240);
+}
+
+/* opts: {title, desc, steps:[...], primaryLabel, primaryAction} */
+function openPrintGuide(opts){
+  closePrintGuide();
+  var m = document.createElement('div');
+  m.id = 'pg-mask';
+  m.className = 'pg-mask';
+
+  var card = document.createElement('div');
+  card.className = 'pg-card';
+
+  var h = document.createElement('h3');
+  h.textContent = opts.title;
+  card.appendChild(h);
+
+  var p = document.createElement('p');
+  p.textContent = opts.desc;
+  card.appendChild(p);
+
+  var ol = document.createElement('ol');
+  (opts.steps || []).forEach(function(s){
+    var li = document.createElement('li');
+    li.textContent = s;
+    ol.appendChild(li);
+  });
+  card.appendChild(ol);
+
+  var acts = document.createElement('div');
+  acts.className = 'pg-acts';
+  if(opts.primaryLabel && opts.primaryAction){
+    var b1 = document.createElement('button');
+    b1.className = 'pg-primary';
+    b1.textContent = opts.primaryLabel;
+    b1.onclick = function(){ closePrintGuide(); opts.primaryAction(); };
+    acts.appendChild(b1);
+  }
+  var b2 = document.createElement('button');
+  b2.className = 'pg-ghost';
+  b2.textContent = opts.primaryLabel ? '取消' : '知道了';
+  b2.onclick = closePrintGuide;
+  acts.appendChild(b2);
+  card.appendChild(acts);
+
+  m.appendChild(card);
+  document.body.appendChild(m);
+  void m.offsetHeight;            /* 强制 reflow：不依赖 rAF */
+  m.classList.add('show');
+  m.addEventListener('click', function(e){ if(e.target === m) closePrintGuide(); });
+}
+
+/* ========== 打印视图兜底：任何入口打印前切到 print-sheet 视图，打完恢复 ========== */
+window.addEventListener('beforeprint', function(){ document.body.classList.add('print-sheet'); });
+window.addEventListener('afterprint', function(){ document.body.classList.remove('print-sheet'); });
+/* print-sheet-safety：万一浏览器不触发 afterprint，用户再碰页面就自动恢复 */
+document.addEventListener('pointerdown', function(){ document.body.classList.remove('print-sheet'); }, true);
+
+function doPrint(){
+  var ua = navigator.userAgent || '';
+  var inWX = /MicroMessenger|WeChat/i.test(ua);
+  var isIPhone = /iPhone|iPod/i.test(ua);
+  var isIPad = /iPad/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/i.test(ua);
+  var isHarmony = /HarmonyOS/i.test(ua);
+  /* 0) 首页弹窗（iframe）里：打印的是外层首页（日历+弹窗叠加），必须先去独立页面 */
+  var inFrame = false;
+  try{ inFrame = (window.self !== window.top); }catch(e){ inFrame = true; }
+  if(inFrame && (inWX || isIPhone || isIPad || isAndroid || isHarmony)){
+    openPrintGuide({
+      title: '先去独立页面再打印',
+      desc: '你现在是在首页的弹窗里看这篇精读页，在这里打印会把首页的日历一起印出来。',
+      steps: [
+        '点下面的「前往独立页面」',
+        '页面会跳到精读页本体（不在弹窗里）',
+        '再点一次「🖨 打印」，按提示操作'
+      ],
+      primaryLabel: '前往独立页面',
+      primaryAction: function(){
+        try{ window.top.location.href = location.href; }
+        catch(e){ copyPageLink(); }        /* 跨域被拦时退回复制链接 */
+      }
+    });
+    return;
+  }
+
+  /* 1) 微信内置浏览器：打印接口被屏蔽，先请用户回到系统浏览器 */
+  if(inWX){
+    openPrintGuide({
+      title: '微信里打不了印',
+      desc: '微信内置浏览器屏蔽了打印功能，换到 Safari 或系统浏览器里打开就能用。',
+      steps: [
+        '点右上角 ···',
+        '选「在默认浏览器打开」（找不到就先把链接复制出来）',
+        '在浏览器里再点一次「🖨 打印」'
+      ],
+      primaryLabel: '复制链接',
+      primaryAction: copyPageLink
+    });
+    return;
+  }
+
+  /* 2) iPhone Safari：window.print() 静默失败，只能走系统分享菜单 */
+  if(isIPhone && !isIPad){
+    if(navigator.share){
+      openPrintGuide({
+        title: '在 iPhone 上打印',
+        desc: 'iPhone 的 Safari 不响应网页里的直接打印，从系统的「分享」两步就到。',
+        steps: [
+          '点下面的「打开分享菜单」',
+          '在弹出面板里向下滑，找到并点「打印」',
+          '只要 PDF：在打印预览里双指放大，即可「存储到文件」'
+        ],
+        primaryLabel: '打开分享菜单',
+        primaryAction: function(){
+          document.body.classList.add('print-sheet');   /* beforeprint 之外的冗余保险 */
+          var sheetDone = false;
+          var cleanup = function(){ if(sheetDone) return; sheetDone = true; document.body.classList.remove('print-sheet'); };
+          try{ window.addEventListener('afterprint', cleanup, {once:true}); }catch(e){}
+          try{
+            var pr = navigator.share({ title: document.title, url: location.href });
+            /* share-cleanup-safe-v1：分享面板一关就撤样式，Safari 会在排版打印预览时回流，
+               分页错位、多出一张空白页。改成 afterprint 或 120s 后再恢复。 */
+            var later = function(){ setTimeout(cleanup, 120000); };
+            if(pr && pr.then){ pr.then(later, later); }
+            else{ setTimeout(cleanup, 120000); }
+          }catch(e){ cleanup(); }
+        }
+      });
+    }else{
+      openPrintGuide({
+        title: '在 iPhone 上打印',
+        desc: '这个浏览器没有开放网页打印，用 Safari 打开后按下面两步操作。',
+        steps: [
+          '点 Safari 工具栏中间的「分享」图标 ⤴',
+          '向下滑找到「打印」；只要 PDF 就在预览里双指放大后「存储到文件」'
+        ],
+        primaryLabel: '复制链接',
+        primaryAction: copyPageLink
+      });
+    }
+    return;
+  }
+
+  /* 3) iPad / Android / 鸿蒙 / 桌面：直接调起 */
+  if(isIPad || isAndroid || isHarmony){
+    printTip('正在调起打印…若没反应，请用浏览器菜单里的「打印 / 存为 PDF」。', 4200);
+    try{ window.print(); }catch(e){}
+    return;
+  }
+  try{
+    window.print();
+  }catch(e){
+    printTip('当前浏览器没有响应打印，请用浏览器菜单里的「打印 / 存为 PDF」。');
+  }
+}
+
+function toggleNotes(btn){
+  btn.nextElementSibling.classList.toggle('open');
+  btn.textContent = btn.nextElementSibling.classList.contains('open')
+    ? '收起本段注释' : '查看本段注释';
+}
+
+/* 右侧面板分页：1 词汇总表 / 2 专有名词表 / 3 段落导航 */
+function showTab(n, btn){
+  [1,2,3].forEach(function(i){
+    var pane = document.getElementById('tab-'+i);
+    if(pane) pane.classList.toggle('active', i === n);
+  });
+  var bar = document.querySelector('.tab-bar');
+  if(bar){
+    var btns = bar.querySelectorAll('.tab-btn');
+    for(var k=0;k<btns.length;k++){
+      btns[k].classList.toggle('active', k === n-1);
+    }
+  }
+  /* 若面板处于收起状态，切换分页时自动展开 */
+  var body = document.getElementById('side-body');
+  if(body && body.classList.contains('hidden')) setSide(true, false);
+  var panes = document.querySelector('.tab-panes');
+  if(panes && !btn) panes.scrollTop = 0;
+}
+
+function toggleFold(id){
+  document.getElementById(id).classList.toggle('open');
+}
+
+/* 导图双版本切换：矢量版 / 手绘版 */
+function showMindmap(mode, btn){
+  MM_VIEWS.forEach(function(m){
+    var el = document.getElementById('mm-' + m);
+    if(el) el.style.display = (m === mode) ? '' : 'none';
+  });
+  document.querySelectorAll('.mm-btn').forEach(function(b){ b.classList.remove('active'); });
+  if(btn) btn.classList.add('active');
+}
+
+/* 导图视图清单（共读页会多出 extra=课件原图） */
+var MM_VIEWS = ['vector', 'image', 'extra'];
+
+
+/* 矢量导图：点击分支标题折叠 / 展开子节点 */
+var MM_BRANCHES = ['bc1','bc2','bc3','bc4'];
+function toggleBranch(id){
+  var kids = document.getElementById(id);
+  var collapsed = kids.classList.toggle('collapsed');
+  var arrow = document.querySelector('.mm-arrow[data-for="'+id+'"]');
+  if(arrow) arrow.textContent = collapsed ? '▸' : '▾';
+  syncAllBtn();
+}
+/* shouldExpand = true 全部展开；false 全部收起 */
+function setAllBranches(shouldExpand){
+  MM_BRANCHES.forEach(function(id){
+    var isCollapsed = document.getElementById(id).classList.contains('collapsed');
+    if(shouldExpand && isCollapsed) toggleBranch(id);
+    if(!shouldExpand && !isCollapsed) toggleBranch(id);
+  });
+}
+function syncAllBtn(){
+  var anyCollapsed = MM_BRANCHES.some(function(id){
+    return document.getElementById(id).classList.contains('collapsed');
+  });
+  document.getElementById('mm-all-btn').textContent = anyCollapsed ? '全部展开' : '全部收起';
+}
+function toggleAllMindmap(){
+  /* 若当前显示手绘版，先切回矢量版再操作 */
+  if(document.getElementById('mm-vector').style.display === 'none'){
+    showMindmap('vector', document.getElementById('mm-vector-btn'));
+  }
+  var anyCollapsed = MM_BRANCHES.some(function(id){
+    return document.getElementById(id).classList.contains('collapsed');
+  });
+  /* 有收起的 → 全部展开；全展开 → 全部收起 */
+  setAllBranches(anyCollapsed);
+  syncAllBtn();
+}
+document.querySelectorAll('.mm-branch').forEach(function(g){
+  g.addEventListener('click', function(){ toggleBranch(g.getAttribute('data-target')); });
+});
+
+/* ========== 右侧面板开合：宽屏默认收成竖条，点击展开；偏好记入 localStorage ========== */
+var SIDE_PREF = 'outward-side-open-v1';
+function sideWide(){ return window.matchMedia('(min-width:768px)').matches; }
+function sideHidden(){
+  var b = document.getElementById('side-body');
+  return !!b && b.classList.contains('hidden');
+}
+function syncSideBtn(){
+  var btn = document.querySelector('.side-collapse');
+  if(!btn) return;
+  if(sideWide() && sideHidden()){
+    btn.textContent = '展开查询面板';
+    btn.title = '点击展开查询面板，与正文并排显示';
+  }else{
+    btn.textContent = sideHidden() ? '展开面板' : '收起面板';
+    btn.title = '';
+  }
+}
+function setSide(open, remember){
+  var body = document.getElementById('side-body');
+  if(!body) return;
+  body.classList.toggle('hidden', !open);
+  document.body.classList.toggle('side-collapsed', !open);
+  if(remember){ try{ localStorage.setItem(SIDE_PREF, open ? '1' : '0'); }catch(e){} }
+  syncSideBtn();
+  if(typeof syncHeaderHeight === 'function') syncHeaderHeight();
+}
+function toggleSide(){
+  setSide(sideHidden(), true);   /* 收起状态点一下就展开 */
+}
+(function initSide(){
+  var saved = null;
+  try{ saved = localStorage.getItem(SIDE_PREF); }catch(e){}
+  /* 手机保持展开（面板在页面底部）；电脑 / iPad 首次访问默认收起，之后按用户上次的选择 */
+  var open = sideWide() ? (saved === '1') : true;
+  setSide(open, false);
+  window.addEventListener('resize', syncSideBtn);
+})();
+
+/* 实时搜索：高亮全文英文块 + 标记表格命中行 + 列出跳转链接 */
+var lastMarks = [];
+function clearMarks(){
+  lastMarks.forEach(function(m){
+    var parent = m.parentNode;
+    parent.replaceChild(document.createTextNode(m.textContent), m);
+    parent.normalize();
+  });
+  lastMarks = [];
+  document.querySelectorAll('tr.row-hit').forEach(function(r){ r.classList.remove('row-hit'); });
+}
+
+function doSearch(q){
+  clearMarks();
+  var result = document.getElementById('search-result');
+  q = q.trim();
+  if(!q){ result.textContent = ''; return; }
+
+  /* 1) 高亮左侧正文英文块 */
+  var hitParas = [];
+  document.querySelectorAll('.en-block').forEach(function(block){
+    var marksBefore = lastMarks.length;   /* 本段新增的高亮数，用于按段统计 */
+    var walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT, null, false);
+    var nodes = [];
+    while(walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function(node){
+      var text = node.nodeValue, lower = text.toLowerCase(), needle = q.toLowerCase();
+      var idx = lower.indexOf(needle);
+      if(idx === -1) return;
+      var frag = document.createDocumentFragment(), pos = 0;
+      while(idx !== -1){
+        frag.appendChild(document.createTextNode(text.slice(pos, idx)));
+        var mark = document.createElement('mark');
+        mark.className = 'hl';
+        mark.textContent = text.slice(idx, idx + q.length);
+        frag.appendChild(mark);
+        lastMarks.push(mark);
+        pos = idx + q.length;
+        idx = lower.indexOf(needle, pos);
+      }
+      frag.appendChild(document.createTextNode(text.slice(pos)));
+      node.parentNode.replaceChild(frag, node);
+    });
+    if(lastMarks.length > marksBefore){
+      var para = block.closest('.paragraph');
+      if(para) hitParas.push(para.id);
+    }
+  });
+
+  /* 2) 词汇总表 / 专有名词表：命中行加底色 */
+  var vocabHit = false, properHit = false;
+  ['vocab-list','proper-list'].forEach(function(tid){
+    document.querySelectorAll('#'+tid+' .row').forEach(function(row){
+      if(row.textContent.toLowerCase().indexOf(q.toLowerCase()) !== -1){
+        row.classList.add('row-hit');
+        if(tid === 'vocab-list') vocabHit = true; else properHit = true;
+      }
+    });
+  });
+
+  /* 3) 结果区：跳转链接 */
+  var links = hitParas.map(function(pid){
+    var label = pid === 'p-headline' ? '标题' : ('¶ ' + pid.replace('p',''));
+    return '<a href="#'+pid+'">'+label+'</a>';
+  }).join('');
+  result.innerHTML = (links || vocabHit || properHit)
+    ? ('命中 ' + hitParas.length + ' 段：' + links +
+       (vocabHit ? '<a href="javascript:void(0)" onclick="showTab(1)">→ 词汇表</a>' : '') +
+       (properHit ? '<a href="javascript:void(0)" onclick="showTab(2)">→ 专名表</a>' : ''))
+    : '未找到匹配内容';
+
+  /* 4) 自动翻到有命中的分页：保证「查到了就看得见」 */
+  if(vocabHit) showTab(1);
+  else if(properHit) showTab(2);
+}
+
+/* ========== 顶部固定栏高度校准（供侧栏 sticky 与锚点补偿使用） ========== */
+function syncHeaderHeight(){
+  var hd = document.querySelector('header');
+  if(hd) document.documentElement.style.setProperty('--header-h', hd.offsetHeight + 'px');
+}
+syncHeaderHeight();
+window.addEventListener('load', syncHeaderHeight);
+window.addEventListener('resize', syncHeaderHeight);
+
+/* ========== 点击正文中高亮的单词：展开本段注释并定位到该词条 ========== */
+document.addEventListener('click', function(e){
+  var m = e.target.closest ? e.target.closest('mark.voc') : null;
+  if(!m) return;
+  var id = m.getAttribute('data-note');
+  var item = id ? document.getElementById(id) : null;
+  if(!item) return;
+  var group = item.closest('.notes-group');
+  if(group && !group.classList.contains('open')){
+    group.classList.add('open');
+    var btn = group.previousElementSibling;
+    if(btn && btn.classList.contains('notes-toggle')) btn.textContent = '收起本段注释';
+  }
+  item.classList.add('flash');
+  item.scrollIntoView({behavior:'smooth', block:'center'});
+  setTimeout(function(){ item.classList.remove('flash'); }, 1800);
+});
+/* ===== 逐段朗读 para-audio-v3 ===== */
+var PARA_AUDIO_BASE = 'audio/2026-12-14';
+var PARA_AUDIO_ENABLED = true;   // 预习原文阶段为 false：不注入朗读按钮，避免点开 404
+var paraAudioEl = null, paraPlayingBtn = null;
+function stopParaAudio(){
+  if(paraAudioEl){ paraAudioEl.pause(); try{paraAudioEl.currentTime = 0;}catch(e){} }
+  if(paraPlayingBtn){ paraPlayingBtn.classList.remove('playing'); paraPlayingBtn = null; }
+}
+function toggleParaAudio(btn, n){
+  if(paraPlayingBtn === btn){ stopParaAudio(); return; }
+  stopParaAudio();
+  if(!paraAudioEl) paraAudioEl = new Audio();
+  paraAudioEl.src = PARA_AUDIO_BASE + '/uk-p' + n + '.m4a';
+  paraAudioEl.onended = stopParaAudio;
+  paraAudioEl.onerror = function(){
+    stopParaAudio(); btn.classList.add('error'); btn.title = '本段音频未生成';
+  };
+  paraAudioEl.play().catch(function(){});
+  paraPlayingBtn = btn; btn.classList.add('playing');
+}
+(function initParaAudio(){
+  if(!PARA_AUDIO_ENABLED) return;
+  var SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    + 'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    + '<path d="M11 5 L6.5 9 H3.5 V15 H6.5 L11 19 Z"/>'
+    + '<path class="pa-w1" d="M14.8 9.4 A4 4 0 0 1 14.8 14.6"/>'
+    + '<path class="pa-w2" d="M17.4 7 A7.6 7.6 0 0 1 17.4 17"/></svg>';
+  document.querySelectorAll('section.paragraph').forEach(function(sec){
+    var m = (sec.id || '').match(/^p(\d+)$/);
+    if(!m) return;
+    var label = sec.querySelector('.p-label');
+    if(!label || label.querySelector('.p-audio')) return;
+    label.innerHTML = '<span class="p-label-text">' + label.innerHTML + '</span>';
+    var btn = document.createElement('button');
+    btn.className = 'p-audio'; btn.type = 'button';
+    btn.setAttribute('aria-label', '朗读本段'); btn.title = '朗读本段（英音）';
+    btn.innerHTML = SVG;
+    btn.addEventListener('click', function(){ toggleParaAudio(btn, m[1]); });
+    label.appendChild(btn);
+  });
+})();
+/* ===== 标题朗读 + 连续播放 para-audio-title-v2 ===== */
+var paChain = false;
+try{ paChain = localStorage.getItem('pa-chain') === '1'; }catch(e){}
+var paOrder = [], paCur = -1, paPre = null;
+
+function paSrcOf(btn){
+  var sec = btn.closest('section');
+  var m = sec && (sec.id || '').match(/^p(\d+)$/);
+  return PARA_AUDIO_BASE + (m ? '/uk-p' + m[1] : '/uk-title') + '.m4a';
+}
+function paPreload(i){
+  var nxt = paOrder[i + 1];
+  if(!nxt) return;
+  if(!paPre) paPre = new Audio();
+  paPre.preload = 'auto';
+  paPre.src = paSrcOf(nxt);
+}
+function paAttachWatch(){
+  if(paraAudioEl && !paraAudioEl.__paWatch){
+    paraAudioEl.__paWatch = 1;
+    paraAudioEl.addEventListener('ended', function(){
+      if(!paChain || paCur < 0) return;
+      var nxt = paOrder[paCur + 1];
+      if(nxt) nxt.click();          // 复用按钮点击：状态/动画/滚动全部走同一入口
+    });
+  }
+}
+function toggleTitleAudio(btn){
+  if(paraPlayingBtn === btn){ stopParaAudio(); return; }
+  stopParaAudio();
+  if(!paraAudioEl) paraAudioEl = new Audio();
+  paraAudioEl.src = PARA_AUDIO_BASE + '/uk-title.m4a';
+  paraAudioEl.onended = stopParaAudio;
+  paraAudioEl.onerror = function(){
+    stopParaAudio(); btn.classList.add('error'); btn.title = '标题音频未生成';
+  };
+  paraAudioEl.play().catch(function(){});
+  paraPlayingBtn = btn; btn.classList.add('playing');
+}
+(function initTitleAudioV2(){
+  if(!PARA_AUDIO_ENABLED) return;
+  var sec = document.getElementById('p-headline');
+  if(!sec) return;
+  var label = sec.querySelector('.p-label');
+  if(!label) return;
+  var SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    + 'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    + '<path d="M11 5 L6.5 9 H3.5 V15 H6.5 L11 19 Z"/>'
+    + '<path class="pa-w1" d="M14.8 9.4 A4 4 0 0 1 14.8 14.6"/>'
+    + '<path class="pa-w2" d="M17.4 7 A7.6 7.6 0 0 1 17.4 17"/></svg>';
+  var titleBtn;
+  if(label.querySelector('.p-audio')){          // v1 已注入过喇叭，直接复用
+    titleBtn = label.querySelector('.p-audio');
+  }else{
+    label.innerHTML = '<span class="p-label-text">' + label.innerHTML + '</span>';
+    titleBtn = document.createElement('button');
+    titleBtn.className = 'p-audio'; titleBtn.type = 'button';
+    titleBtn.setAttribute('aria-label', '朗读标题'); titleBtn.title = '朗读标题（英音）';
+    titleBtn.innerHTML = SVG;
+    titleBtn.addEventListener('click', function(){ toggleTitleAudio(titleBtn); });
+    label.appendChild(titleBtn);
+  }
+  // 「听全文」开关（放在标题喇叭右侧）
+  var loop = document.createElement('button');
+  loop.className = 'pa-loop' + (paChain ? ' on' : '');
+  loop.type = 'button'; loop.textContent = '听全文';
+  loop.title = '听全文：从当前位置按顺序播完整篇';
+  loop.setAttribute('aria-pressed', String(paChain));
+  loop.addEventListener('click', function(){
+    paChain = !paChain;
+    loop.classList.toggle('on', paChain);
+    loop.setAttribute('aria-pressed', String(paChain));
+    try{ localStorage.setItem('pa-chain', paChain ? '1' : '0'); }catch(e){}
+  });
+  label.appendChild(loop);
+
+  // 播放序列：标题 → 各段（DOM 顺序；排除标题区自身——它的 class 也含 paragraph）
+  paOrder = [titleBtn];
+  document.querySelectorAll('section.paragraph').forEach(function(s2){
+    if(!/^p\d+$/.test(s2.id || '')) return;
+    var b = s2.querySelector('.p-audio');
+    if(b) paOrder.push(b);
+  });
+
+  // 捕获阶段监听任意喇叭点击：记录听全文起点 / 滚动跟随 / 预载下一段
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('.p-audio') : null;
+    if(!b) return;
+    paCur = paOrder.indexOf(b);
+    setTimeout(paAttachWatch, 0);               // paraAudioEl 可能刚由 v3 创建
+    if(paChain){
+      var s2 = b.closest('section');
+      if(s2 && s2.scrollIntoView) s2.scrollIntoView({behavior:'smooth', block:'center'});
+      paPreload(paCur);
+    }
+  }, true);
+})();
+</script>
+<script id="search-jump">
+/* 搜全文跳转：?q=关键词 → 定位到该句并橙色高亮（#ffc078，与列表页黄色区分） */
+(function(){
+  try{
+    var q=(new URLSearchParams(location.search)).get('q');
+    if(!q||!q.trim())return;
+    var parts=q.trim().split(/\s+/).map(function(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')});
+    var re=new RegExp(parts.join('\\s+'),'i');
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,
+      {acceptNode:function(n){return n.nodeValue.trim()?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
+    var nodes=[],nd;while((nd=walker.nextNode()))nodes.push(nd);
+    var full='',spans=[];
+    nodes.forEach(function(x){spans.push([full.length,full.length+x.nodeValue.length,x]);full+=x.nodeValue});
+    var m=full.match(re);
+    function toView(el){try{el.scrollIntoView({behavior:'smooth',block:'center'})}catch(e){el.scrollIntoView()}}
+    if(m){
+      var s=m.index,e=s+m[0].length,done=null;
+      spans.forEach(function(sp){
+        var a=sp[0],b=sp[1],x=sp[2];
+        if(b<=s||a>=e)return;
+        try{
+          var rng=document.createRange();
+          rng.setStart(x,Math.max(s,a)-a);rng.setEnd(x,Math.min(e,b)-a);
+          var mk=document.createElement('mark');
+          mk.style.background='#ffc078';mk.style.color='inherit';
+          rng.surroundContents(mk);
+          if(!done)done=mk;
+        }catch(err){}
+      });
+      if(done)toView(done);
+    }else{
+      /* 关键词跨标签拼接无法整体匹配时：退而定位到包含它的最小块级元素，橙框提示 */
+      var els=document.querySelectorAll('div,p,h1,h2,h3,li');
+      for(var i=0;i<els.length;i++){var el=els[i];
+        if(el.querySelector('div,p,li'))continue;
+        if(re.test(el.textContent)){
+          el.style.outline='3px solid #ffc078';el.style.outlineOffset='2px';
+          toView(el);break;
+        }
+      }
+    }
+  }catch(e){}
+})();
+</script></body>
+</html>
