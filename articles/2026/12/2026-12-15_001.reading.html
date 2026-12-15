@@ -1,0 +1,1525 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jacky Liang’s 11-year-old son, now in the US, awaits his father’s funeral —— 美国《时代周刊》外刊讲解第1259天</title>
+<style>
+/* ========== 全局变量：改这里即可换配色 ========== */
+:root{
+  --bg: #f7f5f0;
+  --paper: #ffffff;
+  --paper-trans: #f0ede6;
+  --ink: #3d3a34;
+  --ink-light: #8a857c;
+  --accent: #6b8f71;
+  --accent-light: #e6efe7;
+  --line: #e2ddd3;
+  --hl: #f5e6a8;
+  --voc: #eef3d8;          /* 正文中「有注释的单词」底色 */
+  --voc-line: #c3d19b;
+  --radius: 10px;
+  --side-w: clamp(288px,30%,404px); /* 侧栏宽度 */
+  --header-h: 116px;       /* 顶部固定栏高度，JS 会实时校准 */
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  line-height:1.75;
+}
+.en, .mono{font-family:Menlo, Monaco, "Courier New", monospace}
+
+/* ========== 页面头部 ========== */
+/* 顶部标题栏：固定在页面顶端，滚动时不动 */
+header{
+  position:sticky; top:0; z-index:60;
+  max-width:1400px;margin:0 auto;
+  padding:0 clamp(36px,5vw,80px); /* header-gutter-v5：可见栏占满内容区整宽，左缘对正文、右缘对查询面板 */
+}
+.head-inner{
+  max-width:100%;
+  padding:14px 20px 12px; /* header-inner-gutter-v1：与 headline 卡片内边距对齐，页头两头不顶格 */
+  background:rgba(255,255,255,.95);
+  -webkit-backdrop-filter:saturate(180%) blur(10px);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.meta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:baseline}
+h1{font-size:22px;font-weight:700}
+.meta{color:var(--ink-light);font-size:13px}
+.meta span{margin-right:14px}
+.tool-row{display:flex;align-items:center;gap:10px;margin-top:10px}
+.anchors{display:flex;flex-wrap:wrap;gap:8px;flex:1;min-width:0}
+.anchors a{
+  text-decoration:none;font-size:13px;color:var(--accent);
+  background:var(--accent-light);padding:4px 12px;border-radius:999px;
+}
+.anchors a:hover{filter:brightness(.96)}
+
+/* ========== 左右分栏 ========== */
+.layout{
+  display:flex;gap:24px;align-items:flex-start;
+  max-width:1400px;margin:0 auto;padding:24px clamp(36px,5vw,80px);
+}
+.main{flex:7;min-width:0}
+/* 右侧面板：固定悬浮，高度不超一屏 */
+.side{
+  flex:0 0 var(--side-w);min-width:0;
+  position:sticky; top:calc(var(--header-h) + 12px);
+  height:calc(100vh - var(--header-h) - 24px);
+  display:flex;
+}
+
+/* ========== 左侧主阅读区 ========== */
+.mindmap{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 14px 16px;color:var(--ink-light);font-size:14px;margin-bottom:24px;
+}
+.mindmap img{max-width:100%;border-radius:8px}
+/* 导图双版本切换 */
+.mm-switch{display:flex;justify-content:flex-end;gap:8px;margin-bottom:10px}
+.mm-btn{
+  font-size:13.5px;padding:4px 14px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-light);
+}
+.mm-btn:hover{border-color:var(--accent)}
+.mm-btn.active{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:600}
+.mm-view img{width:100%;display:block;border-radius:8px}
+/* 矢量导图交互：分支可点击折叠 */
+.mm-branch rect,.mm-branch text,.mm-arrow{cursor:pointer}
+.mm-branch:hover rect{stroke-width:2.5}
+.mm-children.collapsed{display:none}
+.mm-arrow{font-size:12.5px;user-select:none}
+
+.headline-block{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;margin-bottom:22px;
+}
+.headline-en{font-size:19.5px;font-weight:700;line-height:1.6;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+.headline-sub{display:block;font-size:15px;font-weight:400;color:var(--ink-light);margin-top:6px}
+
+.paragraph{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;margin-bottom:22px;
+}
+.p-label{
+  font-size:12.5px;color:var(--ink-light);letter-spacing:.08em;
+  margin-bottom:8px;text-transform:uppercase;
+}
+.en-block{
+  background:var(--paper);border-radius:6px;padding:4px 0;
+  font-size:17px;line-height:1.9;white-space:pre-wrap;
+}
+.zh-block{
+  background:var(--paper-trans);border-radius:8px;padding:12px 16px;
+  margin-top:10px;font-size:15.5px;color:#55524b;white-space:pre-wrap;
+}
+mark.hl{background:var(--hl);border-radius:3px;padding:0 1px}
+/* 正文中「有注释的单词」：淡绿底 + 虚线下划线，点击跳到该词注释 */
+mark.voc{
+  background:var(--voc);border-bottom:1px dashed var(--voc-line);
+  border-radius:3px;padding:0 1px;cursor:pointer;color:inherit;
+}
+mark.voc:hover{background:#e0eabf;border-bottom-color:var(--accent)}
+.note-item.flash{background:#fdf6db;border-radius:6px;box-shadow:0 0 0 6px #fdf6db}
+
+/* —— 本段注释组（默认收起） —— */
+.notes-toggle{
+  margin-top:12px;font-size:13.5px;color:var(--accent);background:none;
+  border:1px solid var(--accent);border-radius:6px;padding:4px 12px;cursor:pointer;
+}
+.notes-group{display:none;margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}
+.notes-group.open{display:block}
+.note-item{font-size:15px;margin-bottom:14px;line-height:1.8}
+.note-item b{color:var(--accent)}
+
+/* 锚点跳转补偿：不被固定标题栏挡住 */
+.paragraph,.headline-block,#practice,#main-reading,.mindmap,#side-panel{
+  scroll-margin-top:calc(var(--header-h) + 16px);
+}
+
+/* ========== 右侧查询面板（固定悬浮 + 分页） ========== */
+.side-inner{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px;display:flex;flex-direction:column;width:100%;height:100%;overflow:hidden;
+}
+.side-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;flex:none}
+.side-head h2{font-size:15px}
+.side-collapse{font-size:12px;color:var(--accent);background:var(--accent-light);border:none;border-radius:6px;padding:4px 10px;cursor:pointer}
+.side-body{display:flex;flex-direction:column;flex:1;min-height:0}
+.side-body.hidden{display:none}
+
+.search-box{margin-bottom:10px;flex:none}
+.search-box input{
+  width:100%;border:1px solid var(--line);border-radius:8px;
+  padding:9px 12px;font-size:15.5px;background:var(--bg);color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--accent-light);border-color:var(--accent)}
+.search-result{font-size:13.5px;color:var(--ink-light);margin-top:6px;line-height:1.9}
+.search-result a{color:var(--accent);text-decoration:none;margin-right:10px}
+
+/* 分页内容区：只有这一块滚动，搜索框与分页按钮固定 */
+.tab-panes{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;padding-right:2px}
+.tab-pane{display:none}
+.tab-pane.active{display:block}
+.tab-list{display:flex;flex-direction:column}
+.row{padding:7px 8px;border-radius:7px;border-bottom:1px solid var(--bg)}
+.row.row-hit{background:var(--hl)}
+.row:hover{background:#faf8f3}
+.row-top{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.row-top .w{font-weight:700;font-size:15px;color:var(--ink)}
+.row-top .ph{font-size:12.5px;color:var(--ink-light)}
+.row-top .src{
+  margin-left:auto;font-size:11.5px;color:var(--accent);text-decoration:none;
+  background:var(--accent-light);padding:1px 7px;border-radius:5px;white-space:nowrap;
+}
+.row .def{font-size:13.5px;color:#55524b;line-height:1.76;margin-top:4px}
+.row .def.role{color:var(--ink-light);border-left:2px solid var(--accent-light);padding-left:8px;margin-top:6px}
+
+/* 段落导航（第 3 页） */
+.p-nav{display:flex;flex-direction:column;gap:2px}
+.p-nav a{
+  display:block;padding:7px 10px;border-radius:6px;text-decoration:none;
+  color:var(--ink);font-size:14px;border-left:2px solid transparent;
+}
+.p-nav a:hover{background:var(--accent-light);border-left-color:var(--accent)}
+.p-nav a.sub{font-size:13.5px;color:var(--ink-light);padding-left:22px}
+.p-nav a .hint{display:block;font-size:12px;color:var(--ink-light);margin-top:1px;font-family:Menlo,monospace}
+
+/* 底部分页按钮 1 / 2 / 3 */
+.tab-bar{
+  flex:none;display:flex;gap:6px;margin-top:10px;padding-top:10px;
+  border-top:1px solid var(--line);
+}
+.tab-btn{
+  flex:1;font-size:12.5px;padding:8px 4px;border-radius:7px;cursor:pointer;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-light);
+  font-family:inherit;white-space:nowrap;
+}
+.tab-btn:hover{border-color:var(--accent);color:var(--accent)}
+.tab-btn.active{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:600}
+
+/* ========== 底部：翻译练习 ========== */
+.practice{
+  max-width:1400px;margin:0 auto;padding:0 clamp(36px,5vw,80px) 40px;
+}
+.practice h2{font-size:18px;margin-bottom:12px}
+.fold{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:12px;overflow:hidden;
+}
+.fold-head{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:12px 18px;font-size:14.5px;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;
+}
+.fold-body{display:none;padding:0 18px 16px;font-size:14.5px;white-space:pre-wrap}
+.fold.open .fold-body{display:block}
+.fold.open .fold-head .arrow{transform:rotate(90deg)}
+.fold-head .arrow{color:var(--ink-light);font-size:12px;transition:transform .2s}
+
+/* ========== 移动端自适应 ========== */
+@media (max-width:767px){
+  header{padding:0 clamp(24px,5.5vw,40px)}
+  header .head-inner{max-width:none}
+  .layout{flex-direction:column}
+  .main{flex:none;width:100%}
+  /* 窄屏：面板下沉页面底部，不再固定高度 */
+  .side{flex:none;width:100%;position:static;order:2;height:auto;display:block}
+  .side-inner{height:auto}
+  .tab-panes{max-height:56vh}
+  .practice{order:3}
+  header{padding:12px clamp(24px,5.5vw,40px) 10px}
+  .layout,.practice{padding-left:clamp(24px,5.5vw,40px);padding-right:clamp(24px,5.5vw,40px)}
+}
+
+/* ========== 手机（≤700px）：头部不再固定，压缩高度，把屏幕留给正文 ========== */
+@media (max-width:700px){
+  header{position:static;padding:12px clamp(24px,5.5vw,40px) 10px}
+  h1{font-size:17px;line-height:1.45}
+  .meta-row{display:block}
+  .meta{font-size:12px;margin-top:5px}
+  .meta span{margin-right:10px}
+  .tool-row{margin-top:8px;gap:8px}
+  .anchors{flex-wrap:nowrap;overflow-x:auto;gap:6px;padding-bottom:2px;-webkit-overflow-scrolling:touch}
+  .anchors::-webkit-scrollbar{display:none}
+  .anchors a{flex:none;font-size:12.5px;padding:4px 10px}
+  .print-btn{font-size:15px;padding:5px 9px;border-radius:999px}
+  .paragraph,.headline-block,#practice,#main-reading,.mindmap,#side-panel{scroll-margin-top:10px}
+  .layout{padding-top:14px}
+  .mindmap{padding:10px;margin-bottom:16px}
+  .paragraph,.headline-block{padding:14px}
+  header .head-inner{padding:14px}
+}
+
+/* ========== 打印按钮（屏幕显示） ========== */
+.print-btn{
+  flex:none;
+  border:1px solid var(--line);background:var(--paper);color:var(--ink-light);
+  font-size:15px;line-height:1;border-radius:8px;padding:6px 10px;cursor:pointer;
+  font-family:inherit;white-space:nowrap;
+}
+.print-btn:hover{color:var(--accent);border-color:var(--accent)}
+
+/* ========== 打印提示条：手机 / 微信内兜底 ========== */
+.print-tip{
+  position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));
+  transform:translate(-50%,10px);
+  max-width:min(92vw,460px);width:max-content;
+  background:rgba(28,32,38,.94);color:#f5f2ec;
+  font-size:13px;line-height:1.6;letter-spacing:.01em;
+  padding:10px 14px;border-radius:12px;
+  box-shadow:0 8px 24px rgba(0,0,0,.22);
+  z-index:9999;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;
+  text-align:center;
+}
+.print-tip.show{opacity:1;transform:translate(-50%,0)}
+
+/* ========== 打印引导卡片：iPhone / 微信内 ========== */
+.pg-mask{
+  position:fixed;inset:0;z-index:10000;
+  background:rgba(28,24,20,.44);
+  display:flex;align-items:flex-end;justify-content:center;
+  opacity:0;transition:opacity .22s ease;
+}
+.pg-mask.show{opacity:1}
+.pg-card{
+  width:100%;max-width:480px;
+  background:var(--paper,#fbf8f2);color:var(--ink,#2b2622);
+  border-radius:18px 18px 0 0;
+  padding:20px 20px calc(20px + env(safe-area-inset-bottom));
+  box-shadow:0 -10px 34px rgba(0,0,0,.2);
+  transform:translateY(16px);transition:transform .26s ease;
+  font-family:-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;
+}
+.pg-mask.show .pg-card{transform:translateY(0)}
+.pg-card h3{margin:0 0 6px;font-size:16px;font-weight:600;letter-spacing:.01em}
+.pg-card p{margin:0 0 12px;font-size:13px;line-height:1.7;color:var(--ink-light,#6b6259)}
+.pg-card ol{margin:0 0 16px;padding-left:20px;font-size:13.5px;line-height:1.85}
+.pg-card ol li{margin-bottom:2px}
+.pg-acts{display:flex;gap:10px}
+.pg-acts button{
+  flex:1;font-size:14px;padding:11px 0;border-radius:10px;cursor:pointer;
+  font-family:inherit;-webkit-tap-highlight-color:transparent;
+}
+.pg-primary{border:1px solid var(--accent,#8a6b4f);background:var(--accent,#8a6b4f);color:#fff}
+.pg-ghost{border:1px solid var(--line,#e2dad0);background:transparent;color:var(--ink-light,#6b6259)}
+@media print{.print-tip{display:none !important}.pg-mask{display:none !important}}
+
+/* ========== 打印样式：A4，仅标题 + 英文正文（v3 / Safari 兼容） ========== */
+@page{size:A4 portrait;margin:14mm 13mm}
+
+@media print{
+  html,body{
+    width:auto !important;max-width:none !important;
+    margin:0 !important;padding:0 !important;
+    background:#fff !important;color:#111 !important;
+    -webkit-text-size-adjust:100% !important;text-size-adjust:100% !important;
+  }
+  /* 一律不打印：导航 / 元信息 / 按钮 / 导图 / 侧栏 / 译文 / 注释 / 练习 / 提示层 */
+  .anchors,.meta,.tool-row,.print-btn,.mindmap,.side,.practice,
+  .zh-block,.notes-toggle,.notes-group,.mm-switch,
+  .print-tip,.pg-mask{display:none !important}
+  .meta-row{display:block !important;margin:0 !important}
+  header{
+    position:static !important;display:block !important;
+    background:#fff !important;border:none !important;box-shadow:none !important;
+    padding:0 0 6pt !important;margin:0 !important;
+  }
+  h1{font-size:17pt !important;line-height:1.35 !important;margin:0 0 5pt !important;color:#111 !important}
+  .layout{
+    display:block !important;max-width:none !important;
+    padding:0 !important;margin:0 !important;gap:0 !important;
+  }
+  .main,main{width:100% !important;max-width:none !important;flex:none !important;min-width:0 !important}
+  .paragraph,.headline-block{
+    background:#fff !important;border:none !important;border-radius:0 !important;
+    box-shadow:none !important;padding:0 !important;margin:0 0 8pt !important;
+  }
+  .p-label{font-size:8.5pt !important;color:#777 !important;letter-spacing:.06em !important;margin:0 0 3pt !important}
+  .en-block{
+    background:#fff !important;border:none !important;border-left:2px solid #ccc !important;
+    border-radius:0 !important;box-shadow:none !important;
+    padding:1pt 0 1pt 8pt !important;
+    font-size:10pt !important;line-height:1.55 !important;color:#111 !important;
+  }
+  mark.voc{
+    background:transparent !important;border-bottom:none !important;
+    padding:0 !important;color:inherit !important;font-weight:600 !important;
+  }
+  .headline-en{font-size:12pt !important;line-height:1.45 !important;color:#111 !important}
+  .headline-sub{font-size:9.5pt !important;color:#444 !important;font-style:italic !important;margin-top:3pt !important}
+  h2,h3{page-break-after:avoid}
+  a{color:#111 !important;text-decoration:none !important}
+}
+
+/* 紧凑打印：段落数较多（≥11）时启用，把打印从 3 页压回 2 页，只改间距不改内容 */
+@media print{
+  body.print-compact .paragraph,body.print-compact .headline-block{margin:0 0 4pt !important}
+  body.print-compact .p-label{margin:0 0 2pt !important}
+  body.print-compact .en-block{line-height:1.44 !important;padding:1pt 0 1pt 7pt !important}
+  body.print-compact h1{margin:0 0 4pt !important}
+}
+
+
+/* ========== 打印视图兜底：body.print-sheet（普通规则，任何 WebKit 都生效） ========== */
+body.print-sheet{background:#fff !important;margin:0 !important;padding:0 !important}
+body.print-sheet .layout{display:block !important}
+body.print-sheet .side,body.print-sheet .mindmap,body.print-sheet .practice,
+body.print-sheet .zh-block,body.print-sheet .notes-toggle,body.print-sheet .notes-group,
+body.print-sheet .mm-switch,body.print-sheet .anchors,body.print-sheet .tool-row,
+body.print-sheet .meta,body.print-sheet .print-tip,body.print-sheet .pg-mask{display:none !important}
+body.print-sheet .meta-row{display:block !important}
+body.print-sheet .main{width:100% !important;max-width:100% !important;margin:0 !important;padding:0 !important}
+body.print-sheet header,body.print-sheet .headline-block{background:none !important;border:none !important;box-shadow:none !important;padding:0 0 5pt !important;margin:0 0 8pt !important}
+body.print-sheet .paragraph{background:none !important;border:none !important;border-radius:0 !important;box-shadow:none !important;padding:0 0 8pt !important;color:#000 !important}
+body.print-sheet .paragraph .en-block{font-size:10pt !important;line-height:1.55 !important;color:#000 !important}
+body.print-sheet mark,body.print-sheet mark.voc{background:none !important;color:inherit !important}
+body.print-sheet .p-label{color:#555 !important}
+
+/* 打印分页控制：段落序号 / 标题不孤悬页底 */
+.p-label{break-after:avoid !important;page-break-after:avoid !important}
+h1,.headline-block{break-after:avoid !important;page-break-after:avoid !important}
+
+/* 返回日历入口：文章页独立打开时（首页点击直达），顶部提供回日历链接 */
+.back-cal{display:inline-block;font-size:13px;color:#4a6fa5;text-decoration:none;padding:0 0 8px}
+.back-cal:hover{color:#2c4a7c}
+.back-cal:active{opacity:.55}
+/* 上一篇 / 下一篇 跳转 */
+.seq-nav{display:flex;gap:14px;margin:2px 0 8px;font-size:13px;flex-wrap:wrap}
+.seq-nav a{display:inline-flex;flex-direction:column;max-width:48%;text-decoration:none;color:#4a6fa5;padding:5px 12px;border:1px solid #d8e0ec;border-radius:9px;background:#f7f9fc;transition:.15s}
+.seq-nav a:hover{color:#2c4a7c;border-color:#9fb6d6;background:#eef3fa}
+.seq-nav .seq-l{font-weight:600;font-size:12px;color:#6b7d97;letter-spacing:.5px}
+.seq-nav .seq-t{font-size:13px;color:#33475f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;margin-top:1px}
+.seq-nav .seq-next{text-align:right;align-items:flex-end;margin-left:auto}
+@media print{.back-cal,.seq-nav{display:none !important}}
+body.print-sheet .back-cal,body.print-sheet .seq-nav{display:none !important}
+
+/* ===== print-hardened-v1：WebKit / Safari 打印分页加固，勿删 ===== */
+@media print{
+  html,body{height:auto !important;min-height:0 !important;overflow:visible !important}
+  /* 非正文块彻底移出流：固定定位 / 视口高元素是 Safari 空白页的头号来源 */
+  .side,.mindmap,.mm-switch,.mm-legend,.practice,.anchors,.tool-row,.meta,
+  .zh-block,.notes-toggle,.notes-group,.print-tip,.pg-mask,.back-cal,.print-btn{
+    display:none !important;position:static !important;
+    height:0 !important;min-height:0 !important;max-height:0 !important;
+    margin:0 !important;padding:0 !important;border:0 !important;
+    overflow:hidden !important;
+  }
+  /* flex 容器分页在 WebKit 上不可靠，一律摊成块级文档流 */
+  .layout,.main,main,.paragraph,.headline-block,header,section,.en-block{
+    display:block !important;float:none !important;
+    width:auto !important;max-width:none !important;
+  }
+  header{
+    position:static !important;
+    -webkit-backdrop-filter:none !important;backdrop-filter:none !important;
+  }
+  header .head-inner{
+    position:static !important;max-width:none !important;margin:0 !important;padding:0 !important;
+    background:none !important;border:0 !important;
+    -webkit-backdrop-filter:none !important;backdrop-filter:none !important;
+  }
+  /* 分页控制：只留低风险的 avoid，高块不 avoid */
+  h1{break-after:avoid !important;page-break-after:avoid !important}
+  .headline-block{break-after:auto !important;page-break-after:auto !important;
+                   break-inside:auto !important;page-break-inside:auto !important}
+  .paragraph,.en-block{break-inside:auto !important;page-break-inside:auto !important}
+  .p-label{break-after:avoid !important;page-break-after:avoid !important}
+  p{orphans:2 !important;widows:2 !important}
+}
+body.print-sheet header{position:static !important;
+  -webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+body.print-sheet .head-inner{background:none!important;border:0!important;padding:0!important;max-width:none!important}
+body.print-sheet .layout,body.print-sheet .main{display:block !important}
+/* ========== 右侧查询面板：宽屏默认收成竖条，点击展开（side-rail-v1） ========== */
+/* 平板（768–1080）：展开态是右侧抽屉浮层，正文宽度不变、不重排，只盖住右侧一小条 */
+@media (min-width:768px) and (max-width:1080px){
+  body:not(.side-collapsed) .side{
+    position:fixed;z-index:70;right:12px;
+    top:calc(var(--header-h) + 12px);
+    width:min(360px,64vw);height:calc(100vh - var(--header-h) - 24px);
+    flex:none;min-width:0;
+  }
+  body:not(.side-collapsed) .side-inner{
+    box-shadow:0 16px 40px rgba(24,25,28,.22),0 2px 8px rgba(24,25,28,.10);
+  }
+  body:not(.side-collapsed) .side-collapse{font-size:12.5px;padding:4px 8px}
+  header .head-inner{max-width:none}
+}
+@media (min-width:768px){
+  body.side-collapsed .layout{gap:14px}
+  body.side-collapsed .side{flex:0 0 60px;width:60px;min-width:0;height:auto}
+  body.side-collapsed .side-inner{
+    background:transparent;border:0;padding:0;height:auto;display:block;overflow:visible;
+  }
+  body.side-collapsed .side-head{margin:0;padding:0;display:block}
+  body.side-collapsed .side-head h2{display:none}
+  body.side-collapsed .side-collapse{
+    writing-mode:vertical-rl;-webkit-writing-mode:vertical-rl;
+    display:block;margin:0 auto;width:38px;height:auto;padding:18px 0;
+    border-radius:999px;border:1px solid var(--line);
+    background:var(--accent-light);color:var(--accent);
+    font-size:13px;letter-spacing:.2em;line-height:1;
+  }
+  body.side-collapsed .side-collapse:hover{border-color:var(--accent);filter:brightness(.98)}
+  body.side-collapsed .side-body{display:none}
+}
+/* ===== 逐段朗读 para-audio-v3 ===== */
+.p-label{display:flex;align-items:center;gap:8px}
+.p-label .p-label-text{flex:none}
+.p-audio{appearance:none;border:none;background:transparent;cursor:pointer;
+  padding:3px;line-height:0;color:var(--ink-light);border-radius:6px;
+  transition:color .15s,background .15s}
+.p-audio:hover{color:#0F6E56;background:rgba(15,110,86,.08)}
+.p-audio:focus-visible{outline:2px solid #0F6E56;outline-offset:1px}
+.p-audio svg{width:16px;height:16px;display:block}
+.p-audio .pa-w1,.p-audio .pa-w2{opacity:.45;transition:opacity .15s}
+.p-audio:hover .pa-w1,.p-audio:hover .pa-w2{opacity:.75}
+.p-audio.playing{color:#0F6E56}
+.p-audio.playing .pa-w1{opacity:1;animation:paWave 1.2s ease-in-out infinite}
+.p-audio.playing .pa-w2{opacity:1;animation:paWave 1.2s ease-in-out infinite reverse}
+@keyframes paWave{0%,100%{opacity:.2}50%{opacity:1}}
+.p-audio.error{color:#b3543e}
+@media print{.p-audio{display:none !important}}
+/* ===== 连续播放 para-audio-title-v2 ===== */
+.pa-loop{appearance:none;border:1px solid rgba(24,25,28,.25);background:transparent;cursor:pointer;
+  font:inherit;font-size:12px;line-height:1;color:var(--ink-light);
+  padding:4px 9px;border-radius:999px;transition:color .15s,background .15s,border-color .15s;
+  white-space:nowrap;flex:none}
+.pa-loop:hover{color:#0F6E56;border-color:#0F6E56;background:rgba(15,110,86,.08)}
+.pa-loop.on{color:#fff;background:#0F6E56;border-color:#0F6E56}
+.pa-loop:focus-visible{outline:2px solid #0F6E56;outline-offset:1px}
+@media print{.pa-loop{display:none !important}}
+</style>
+<style id="print-compact">@media print{
+  .paragraph,.headline-block{margin:0 0 5pt !important}
+  .p-label{margin:0 0 2pt !important}
+  .en-block{line-height:1.48 !important}
+  h1{margin:0 0 4pt !important}
+}</style>
+<style id="pager-css">
+/* 上一篇 / 下一篇：与「返回日历」同行，右侧双箭头，悬停出字 */
+.head-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.pager{display:flex;align-items:center;gap:6px;flex:none;margin:0}
+.pg-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;
+  width:30px;height:30px;border-radius:50%;flex:none;
+  color:#4a6fa5;background:rgba(74,111,165,.10);text-decoration:none;
+  font:600 15px/1 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-tap-highlight-color:transparent;transition:background .15s,color .15s,transform .15s}
+.pg-btn:hover,.pg-btn:focus-visible{background:#4a6fa5;color:#fff;transform:translateY(-1px)}
+.pg-btn:active{transform:translateY(0)}
+.pg-btn.is-off{background:transparent;color:#cfc9bd;pointer-events:none;cursor:default}
+.pg-tip{position:absolute;top:calc(100% + 7px);left:50%;
+  transform:translateX(-50%) translateY(-4px);
+  padding:4px 9px;border-radius:6px;background:#3d3a34;color:#fff;
+  font:500 12px/1.3 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  white-space:nowrap;opacity:0;visibility:hidden;pointer-events:none;z-index:90;
+  transition:opacity .15s,visibility .15s,transform .15s}
+.pg-tip:before{content:"";position:absolute;bottom:100%;left:50%;transform:translateX(-50%);
+  border:5px solid transparent;border-bottom-color:#3d3a34}
+.pg-btn:hover .pg-tip,.pg-btn:focus-visible .pg-tip{opacity:1;visibility:visible;
+  transform:translateX(-50%) translateY(0)}
+@media print{.pager{display:none !important}}
+body.print-sheet .pager{display:none !important}
+</style>
+</head>
+<body class="print-compact">
+
+<!-- ==================== 页面头部 ==================== -->
+<header>
+  <div class="head-inner">
+  <div class="head-top"><a class="back-cal" href="../../../index.html?d=2026-12-15" onclick="try{var h=new URL(this.href,location.href),r=document.referrer?new URL(document.referrer):null,f=function(p){return p.replace(/index\.html$/,'').replace(/\/$/,'')};if(history.length-1&&r&&r.origin===location.origin&&f(r.pathname)===f(h.pathname)){event.preventDefault();setTimeout(function(){history.back()},0)}}catch(e){}">← 返回日历</a><nav class="pager" aria-label="文章翻页"><a class="pg-btn pg-prev" href="/outward-reading/articles/2026/12/2026-12-14_001.reading.html" aria-label="上一篇"><span class="pg-ico" aria-hidden="true">←</span><span class="pg-tip" role="tooltip">上一篇</span></a><span class="pg-btn pg-next is-off" aria-hidden="true"><span class="pg-ico">→</span></span></nav></div>
+  <div class="meta-row">
+    <h1>Jacky Liang’s 11-year-old son, now in the US, awaits his father’s funeral</h1>
+    <div class="meta">
+      <span>日期：2026-12-15</span>
+      <span>分类：美国《时代周刊》外刊讲解 第1259天</span>
+      <span>阅读时长：约 12 分钟</span>
+    </div>
+  </div>
+  <div class="tool-row">
+    <nav class="anchors">
+      <a href="#main-reading">正文</a>
+      <a href="#side-panel" onclick="showTab(1)">词汇</a>
+      <a href="#side-panel" onclick="showTab(2)">专有名词</a>
+      <a href="#practice">练习</a>
+    </nav>
+    <button class="print-btn" onclick="doPrint()" title="A4 打印：仅标题与英文正文" aria-label="打印">🖨</button>
+  </div>
+  </div>
+</header>
+
+<div class="layout">
+
+  <!-- ==================== 左侧主阅读区 ==================== -->
+  <main class="main" id="main-reading">
+
+    <!-- 思维导图 -->
+        <section class="paragraph headline-block" id="p-headline">
+      <div class="p-label">时代周刊 · 标题</div>
+      <div class="headline-en"><span>Jacky Liang’s 11-year-old son, now in the US, <mark class="voc" data-note="n-p-headline-1">awaits</mark> his father’s <mark class="voc" data-note="n-p-headline-2">funeral</mark></span><span class="headline-sub">be hurried; the word is formal and usually suggests the thing is already arranged and will certainly come instructions、await the outcome ・The former minister is now awaiting trial on fraud charges. ・She sat by the phone, awaiting news that never came. which the body is buried or cremated arrangements、at the funeral</span></div>
+      <div class="zh-block">从11岁儿子赴美奔丧，到谷ai凌被围攻：梁杰才案为何越闹越大？梁杰财跨过一片大洋，为的是给十一岁的儿子挣一个未来。这个周末，孩子终于到了美国。来了，却是坐在一辆面包车里流泪；车外，布鲁克林那座地铁站的正下方正在守夜，上个月，他的父亲就是在那座站台上被打死的。这位被称为Jacky 的中国移民，他的一生在周六被全国各地的人共同追念：集会与守夜此起彼伏，其中一场规模浩大、情绪浓烈的黄昏集会，就在他上个月遇袭的地点附近举行。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看标题注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p-headline-1"><b>await</b> /əˈweɪt/ v.<br>英文释义：await (v.) means to wait for something that is on its way and cannot be hurried; the word is formal and usually suggests the thing is already arranged and will certainly come<br>中文释义：“守候、看住”（源自古法语awaitier，a- 朝向+ waitier 守望，与wait 同源），司法与仪式语境核心义为等候（等一个已经排上日程、催不动的东西）<br>例句一：The former minister is now awaiting trial on fraud charges. 这位前部长目前正因欺诈指控候审。<br>例句二：She sat by the phone, awaiting news that never came. 她守在电话旁，等着那个始终没有来的消息。</div>
+        <div class="note-item" id="n-p-headline-2"><b>funeral</b> /ˈfjuːnərəl/ n.<br>英文释义：funeral (n.) means the ceremony held after someone has died, at which the body is buried or cremated<br>中文释义：“送葬的仪式”（源自拉丁语funus“葬礼、遗体”，形容词funeralis），丧葬语境核心义为葬礼<br>文中意：标题里唯一一个“家常”词，可它被摆在await 后面，就变成了一个日程。中文说“等葬礼”别扭，英语也别扭——这份别扭正是作者要的。<br>例句一：More than three hundred people attended the funeral.三百多人参加了葬礼。<br>例句二：The family is still making funeral arrangements.家里人还在安排后事。</div>
+      </div>
+    </section>
+
+    <!-- Paragraph 1 -->
+        <section class="paragraph" id="p1">
+      <div class="p-label">Paragraph 1</div>
+      <div class="en-block en">Liang Jie Cai <mark class="voc" data-note="n-p1-1">crossed an ocean</mark> to build a future for his 11-year-old son. This weekend, the boy finally reached America, <mark class="voc" data-note="n-p1-2">only to</mark> sit <mark class="voc" data-note="n-p1-3">weeping</mark> in a van during a <mark class="voc" data-note="n-p1-4">vigil</mark> <mark class="voc" data-note="n-p1-5">beneath</mark> the Brooklyn subway station where his father was <mark class="voc" data-note="n-p1-6">fatally</mark> beaten. The life of the Chinese immigrant, known as “Jacky,” was <mark class="voc" data-note="n-p1-7">celebrated</mark> Saturday with rallies and vigils across the nation, including a massive, emotional <mark class="voc" data-note="n-p1-8">twilight</mark> gathering near the place where he was attacked last month.</div>
+      <div class="zh-block">梁杰财跨过一片大洋，为的是给十一岁的儿子挣一个未来。这个周末，孩子终于到了美国。来了，却是坐在一辆面包车里流泪；车外，布鲁克林那座地铁站的正下方正在守夜，上个月，他的父亲就是在那座站台上被打死的。这位被称为Jacky的中国移民，他的一生在周六被全国各地的人共同追念：集会与守夜此起彼伏，其中一场规模浩大、情绪浓烈的黄昏集会，就在他上个月遇袭的地点附近举行。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p1-1"><b>cross an ocean</b> /krɔːs ən ˈoʊʃn/ phr.<br>英文释义：to cross an ocean means to travel across a whole ocean, and by extension to make a journey so long that it separates one life from another<br>中文释义：“横渡一片大洋”（cross 渡+ ocean 洋），移民语境核心义为跨洋、远渡重洋<br>文中意：作者完全可以写he came to America。他偏写“跨过一片大洋”。 come 是结果，cross 是动作——cross 自带画面：从这边到那边，中间要熬过去。而且用的是an ocean 不是the ocean：太平洋一旦变成“一片水”，就有了可渡性，地图就变成了一个人在水里往前划。<br>例句一：She crossed the ocean at nineteen with two suitcases and no English. 她十九岁跨洋而来，带着两个箱子，一句英语不会。<br>例句二：It took him six weeks to cross the ocean by cargo ship. 他坐货轮跨洋，走了六个星期。</div>
+        <div class="note-item" id="n-p1-2"><b>only to</b> /ˈoʊnli tu/ phr.<br>英文释义：only to do sth means that someone does something and the result turns out to be the opposite of what they hoped for<br>中文释义：“结果只是……”（only 仅仅+ to do 不定式表结果），转折语境核心义为结果却、不料<br>例句一：He rushed to the airport, only to find his flight had been cancelled. 他冲到机场，结果航班取消了。<br>例句二：She spent ten years saving for the trip, only to fall ill a week before departure. 她攒了十年的钱去旅行，临出发一周却病倒了。</div>
+        <div class="note-item" id="n-p1-3"><b>weep</b> /wiːp/ v.<br>英文释义：weep (v.) means to cry quietly and continuously, usually because of grief or helplessness<br>中文释义：“为……流泪”（古英语wepan，哭泣、哀悼），书面语境核心义为默默流泪、垂泪<br>文中意：cry 可以出声、可以嚎；weep 是安静的、持续的、往往因为没办法。作者给这个孩子只用了三个词sit weeping，连“伤心地”都没给——他知道这个岁数的哭不是cry，是weep。<br>例句一：She wept silently through the whole service. 整场追思会，她一直默默流泪。<br>例句二：He wept for joy when he heard his daughter had passed the exam. 听说女儿考过了，他喜极而泣。</div>
+        <div class="note-item" id="n-p1-4"><b>vigil</b> /ˈvɪdʒl/ n.<br>英文释义：vigil (n.) means a period of staying awake, especially at night, to pray, protest or remember someone<br>中文释义：“不睡守夜”（拉丁语vigilia“守夜、警醒”，来自vigil“清醒的”；同根 vigilant 警惕的、vigilante 义警），悼念语境核心义为守夜、烛光悼念<br>例句一：Hundreds held a candlelight vigil outside the courthouse. 数百人在法院外举行烛光守夜。<br>例句二：His parents kept vigil by his bed for three nights. 他父母在他床边守了三夜。</div>
+        <div class="note-item" id="n-p1-5"><b>beneath</b> /bɪˈniːθ/ prep.<br>英文释义：beneath (prep.) means directly under something; it is more literary than under and often suggests a weight pressing down<br>中文释义：“在……下方”（古英语beneoþan：be- 在+ neothan 下面），空间描写语境核心义为在……正下方（带压迫感）<br>例句一：The market runs beneath the elevated railway. 这个市场就开在高架铁路的下面。<br>例句二：He felt the whole thing was beneath his dignity. 他觉得干这种事有失身份。</div>
+        <div class="note-item" id="n-p1-6"><b>fatally</b> /ˈfeɪtəli/ adv.<br>英文释义：fatally (adv.) means in a way that causes death<br>中文释义：“命中注定地”（拉丁语fatum“命运、神谕”，fatal 致命的+ -ly），伤亡报道语境核心义为致命地、致死<br>文中意：beaten 前面没有加brutally，没有加savagely，只加了这一个fatally。新闻体的分寸就在这儿：形容词一多，读者就开始怀疑记者在煽情；只给一个“致死”，剩下的事交给动词。<br>例句一：The cyclist was fatally injured when a truck turned across his path. 一辆卡车横切过来，骑车人伤重不治。<br>例句二：The plan was fatally flawed from the start. 这个计划从一开始就有致命缺陷。</div>
+        <div class="note-item" id="n-p1-7"><b>celebrate a life</b> /ˈselɪbreɪt ə laɪf/ phr.<br>英文释义：to celebrate someone's life means to honour and give thanks for the life a dead person lived, rather than to mourn their death<br>中文释义：“颂扬一段人生”（celebrate 颂扬，拉丁语celebrare“聚集、颂扬” + life 一生），西方悼念语境核心义为追思、颂扬某人的一生<br>文中意：这是欧美追思会的开场白——We are here today to celebrate the life of...。它和mourn a death 的方向正好相反：一个盯着“死”，一个盯着“活”。所以这句在英语读者眼里根本不是冷冰冰的新闻句，它是一句悼词，被原封不动搬进了新闻第二段。<br>例句一：Friends and family gathered to celebrate the life of a man who had taught at the same school for forty years. 亲友聚在一起，追念这位在同一所学校教了四十年的老人。<br>例句二：The service was not a mourning but a celebration of her life. 那不是一场哀悼，而是对她一生的颂扬。</div>
+        <div class="note-item" id="n-p1-8"><b>twilight</b> /ˈtwaɪlaɪt/ n.<br>英文释义：twilight (n.) means the soft, dim light just after sunset, before it is fully dark<br>中文释义：“两光之间的光”（中古英语twi-“二” + light 光，即介于白昼与黑夜之间的那段光），时间描写语境核心义为暮色、黄昏<br>例句一：The vigil began at twilight, when the candles could just be seen. 守夜在暮色里开始，那时烛光刚刚能看见。<br>例句二：He spent the twilight of his career playing for a small club. 他职业生涯的暮年，在一家小球会度过。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p2">
+      <div class="p-label">Paragraph 2</div>
+      <div class="en-block en">Amid the <mark class="voc" data-note="n-p2-1">roar</mark> of passing trains, <mark class="voc" data-note="n-p2-2">throngs</mark> filled the intersection below the Fort Hamilton Parkway station. They sang <mark class="voc" data-note="n-p2-3">in honor of</mark> the <mark class="voc" data-note="n-p2-4">beloved</mark> chef and father who loved to sing. Some carried white or yellow flowers as candles <mark class="voc" data-note="n-p2-5">flickered</mark> before a large black-and-white photo of a smiling Liang.</div>
+      <div class="zh-block">过站列车轰鸣，人潮把FortHamiltonParkway站下方的十字路口填满了。他们唱歌送他。这位受人爱戴的厨师、父亲，生前最爱唱歌。有人捧着白花黄花，烛光在一张大幅黑白照片前摇曳，照片里的梁杰财，正笑着。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p2-1"><b>roar</b> /rɔːr/ n.<br>英文释义：roar (n.) means a long, deep, loud sound, especially one made by an engine, an animal or a crowd<br>中文释义：“吼”（古英语rarian，拟声词，与古诺尔斯语同源），声响描写语境核心义为低沉的轰鸣<br>例句一：We could hear the roar of the falls from our room.从房间里就能听见瀑布的轰鸣。<br>例句二：His joke brought a roar of laughter from the audience.他的笑话引来全场一阵哄笑。</div>
+        <div class="note-item" id="n-p2-2"><b>throng</b> /θrɔːŋ/ n. / v.<br>英文释义：throng (n.) means a large densely packed crowd of people; as a verb, it means to fill a place in large numbers<br>中文释义：“被挤压的人群”（古英语þrang“人群”，与thringan“挤压、推”同源），人群描写语境核心义为人潮、涌动的人群<br>文中意：同窝三个词语感差很远—— crowd 只是中性的人口密度；mob 是失控、要动手的人群（贬义）；horde 是蝗虫般一大片（贬义）；throng 只表示“人多，而且挤”，没有恶意。新闻特写里一出现 throng，调子立刻沉下来；换成a lot of people，这段就成了社区通知。<br>例句一：Throngs of shoppers filled the street on the last weekend before Christmas. 圣诞前最后一个周末，人潮把街道挤满了。<br>例句二：Thousands thronged the square to hear the results. 数千人涌进广场等待结果。</div>
+        <div class="note-item" id="n-p2-3"><b>in honor of</b> /ɪn ˈɑːnər əv/ phr.<br>英文释义：in honor of sb means as a way of showing respect or gratitude to that person<br>中文释义：“为了某人的荣誉”（honor 荣誉，拉丁语honor + in 在……之中），纪念语境核心义为为向……致敬<br>例句一：The university held a dinner in honor of its retiring president. 学校为退休校长办了一场致敬晚宴。<br>例句二：A street was named in honor of the doctor who had served the town for fifty years. 一条街以这位服务小镇五十年的医生的名字命名。</div>
+        <div class="note-item" id="n-p2-4"><b>beloved</b> /bɪˈlʌvɪd/ adj.<br>英文释义：beloved (adj.) means dearly loved, and it is stronger and more formal than loved<br>中文释义：“被深深爱着的”（中古英语be- 加强+ loved 被爱的），悼念与称谓语境核心义为受人爱戴的、深爱的<br>文中意：loved 可以是“我爱他”， beloved 是“大家都爱他”。婚礼和葬礼上神父的第一句就是dearly beloved。而这一句真正的机关在后面：the beloved chef and father who loved to sing——一个被动（被人爱），一个主动（爱唱歌）。一个人为什么会被那么多人爱？因为他自己先爱着点什么。<br>例句一：He was a beloved teacher who remembered every student's name. 他是位深受爱戴的老师，记得每个学生的名字。<br>例句二：She returned to her beloved hometown after thirty years abroad. 在国外三十年，她回到了深爱的故乡。</div>
+        <div class="note-item" id="n-p2-5"><b>flicker</b> /ˈflɪkər/ v.<br>英文释义：flicker (v.) means to shine unsteadily, with quick changes of brightness<br>中文释义：“扑动、闪动”（古英语flicorian，像鸟翅那样一扑一扑），光影描写语境核心义为摇曳、忽明忽暗<br>文中意：这个词专管“光不老实”。它还有一个引申你必须记下来：a flicker of hope，一丝希望。中文的“一丝”说的是细，英语说的是“火光摇了一下”，快灭了——同样是“很小”，一个说它细，一个说它快没。以后写作文想表达“一闪而过”，别老写a little。<br>例句一：The candle flickered and went out. 蜡烛晃了一下，灭了。<br>例句二：There was a flicker of doubt in her eyes before she answered. 回答之前，她眼里闪过一丝犹疑。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p3">
+      <div class="p-label">Paragraph 3</div>
+      <div class="en-block en">Friends and family members, including some who traveled from China, <mark class="voc" data-note="n-p3-1">climbed up</mark> the subway stairs to <mark class="voc" data-note="n-p3-2">pay</mark> their respects on the platform where Liang was fatally beaten and <mark class="voc" data-note="n-p3-3">stomped</mark> by a group of teenagers on <mark class="voc" data-note="n-p3-4">Thanksgiving Eve</mark>. But the boy, <mark class="voc" data-note="n-p3-5">distraught</mark> and exhausted from <mark class="voc" data-note="n-p3-6">jet lag</mark>, stayed in a van.</div>
+      <div class="zh-block">亲友们爬上了地铁站的楼梯，其中有人是从中国赶来的。他们要到站台上向他致哀。上个月感恩节前夜，梁杰财就是在那座站台上被一群青少年打倒、踩踏致死的。可那个孩子没有上去。他心力交瘁，又被时差拖得精疲力尽，一直留在车里。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p3-1"><b>climb up</b> /klaɪm ʌp/ phr. v.<br>英文释义：to climb up means to go upward using effort, especially by using stairs or hands and feet<br>中文释义：“攀爬向上”（古英语climban），动作描写语境核心义为一级一级往上走<br>例句一：She climbed up the stairs with the shopping bags. 她拎着购物袋一级一级爬上楼。<br>例句二：The hikers climbed up to the ridge before sunrise. 徒步的人在日出前爬上了山脊。</div>
+        <div class="note-item" id="n-p3-2"><b>pay one's respects</b> /peɪ wʌnz rɪˈspekts/ phr.<br>英文释义：to pay one's respects means to go to a funeral or a place of mourning to show respect for someone who has died<br>中文释义：“把敬意付出去”（pay 支付，拉丁语pacare“使平息” + respects 敬意），丧葬语境核心义为致哀、送最后一程<br>文中意：妙在pay 这个动词——pay 是“付钱”的付，英语里敬意是可以“付”的：pay attention、pay a visit、pay a compliment、pay tribute。用“付”，说明敬意有成本：你得亲自到场，得走这一趟，得爬那段楼梯。你不到，这份敬意就没付出去。<br>例句一：Thousands queued for hours to pay their last respects. 数千人排队数小时，送他最后一程。<br>例句二：He went to the hospital to pay his respects to the family. 他去医院向家属致哀。</div>
+        <div class="note-item" id="n-p3-3"><b>stomp</b> /stɑːmp/ v.<br>英文释义：stomp (v.) means to walk or step heavily, or to crush something by bringing your foot down hard on it<br>中文释义：“重重踩下”（1828 年出现的美式英语，是stamp 的方言变体），暴力描写语境核心义为跺、踩踏<br>例句一：He stomped on the cigarette to put it out.他一脚把烟踩灭了。<br>例句二：The child stomped off to his room and slammed the door. 孩子跺着脚回房间，把门摔上了。</div>
+        <div class="note-item" id="n-p3-4"><b>Thanksgiving Eve</b> /ˌθæŋksˈɡɪvɪŋ iːv/ n.<br>英文释义：Thanksgiving Eve means the evening before Thanksgiving, the day before the biggest family holiday in the United States<br>中文释义：“感恩节前夜”（Thanksgiving 感恩节，美国每年十一月第四个星期四+ eve 前夜），时间语境核心义为感恩节前夜<br>文中意：这四个字必须讲清楚，不然这句的力道全丢了。感恩节是一年里“回家”的最大理由，比圣诞节还硬——几百万人上路，就为了晚上那只火鸡。所以Thanksgiving Eve 就是“所有人都该到家的一晚”。换成中国话你就懂了：除夕。除夕晚上一个人还在通勤路上，这本身就有点不对劲。而那晚，梁杰财正在回家的地铁上。<br>例句一：The roads are always jammed on Thanksgiving Eve.感恩节前夜，路上永远堵死。<br>例句二：Millions travel across the country for Thanksgiving. 数百万人为感恩节横跨全国赶回家。</div>
+        <div class="note-item" id="n-p3-5"><b>distraught</b> /dɪˈstrɔːt/ adj.<br>英文释义：distraught (adj.) means so upset and worried that you cannot think or behave normally<br>中文释义：“被从中间扯开”（中古英语distraught 是distract 的旧过去分词，拉丁语 distrahere：dis- 分开+ trahere 拉扯；同根detract、traction、tractor），情绪描写语境核心义为心神俱碎的、六神无主的<br>例句一：Distraught parents appealed for information about their missing son. 心急如焚的父母恳求提供失踪儿子的线索。<br>例句二：She was too distraught to finish the sentence. 她心神俱碎，一句话都说不完整。</div>
+        <div class="note-item" id="n-p3-6"><b>jet lag</b> /ˈdʒet læɡ/ n.<br>英文释义：jet lag (n.) means the tiredness and confusion you feel after a long flight across different time zones<br>中文释义：“喷气机造成的时差错位”（jet 喷气机+ lag 滞后，20 世纪60 年代喷气客机普及后出现），旅行语境核心义为时差反应<br>例句一：It took me three days to get over the jet lag. 我花了三天才把时差倒过来。<br>例句二：She gave the interview looking tired and jet-lagged. 她接受采访时一脸疲惫，还没倒过时差。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p4">
+      <div class="p-label">Paragraph 4</div>
+      <div class="en-block en">Across the United States and abroad, similar gatherings <mark class="voc" data-note="n-p4-1">highlighted</mark> safety concerns among Asian American communities and <mark class="voc" data-note="n-p4-2">demanded justice</mark> for Liang. Rallies and vigils <mark class="voc" data-note="n-p4-3">took place</mark> in more than 100 cities, <mark class="voc" data-note="n-p4-4">spanning</mark> from New York and Washington, DC, to California’s Silicon Valley, according to the nonprofit United Chinese Americans, which has been leading a <mark class="voc" data-note="n-p4-5">coalition</mark> organizing the events. The group is calling it “National Jacky Liang Day.”</div>
+      <div class="zh-block">在美国各地，也在海外，类似的集会凸显了亚裔美国人社区对安全的担忧，也为梁杰财讨一个公道。据非营利组织美国华人联合会介绍，从纽约、华盛顿到加州硅谷，一百多个城市举行了集会与守夜。这个组织一直在牵头一个联盟，协调这些活动。他们把它称作「全国Jacky日」。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p4-1"><b>highlight</b> /ˈhaɪlaɪt/ v.<br>英文释义：highlight (v.) means to draw attention to something so that people notice it<br>中文释义：“画面最亮的那一块”（high 高+ light 光，17 世纪画术语，指画家在人物脸上点的那一笔白；19 世纪借到摄影，20 世纪才作动词），论述语境核心义为凸显、把……顶出来<br>例句一：The report highlights the gap between rich and poor districts. 报告凸显了贫富学区之间的差距。<br>例句二：The case highlights how little protection temp workers have. 这起案子凸显了临时工受到的保障有多薄弱。</div>
+        <div class="note-item" id="n-p4-2"><b>demand justice</b> /dɪˈmænd ˈdʒʌstɪs/ phr.<br>英文释义：to demand justice means to insist, forcefully and publicly, that someone be treated fairly or that a wrong be punished<br>中文释义：“索要公道”（demand 强硬要求，拉丁语demandare“委托、索要” + justice 正义，拉丁语justitia，来自jus“法、权利”），抗议语境核心义为要求讨回公道<br>例句一：The family has spent ten years demanding justice for their son. 这家人为儿子讨公道，已经讨了十年。<br>例句二：Protesters chanted Justice for Jacky outside the courthouse. 抗议者在法院外高喊“为Jacky 讨公道”。</div>
+        <div class="note-item" id="n-p4-3"><b>take place</b> /teɪk pleɪs/ phr. v.<br>英文释义：take place (phr. v.) means to happen, especially when something has been planned or arranged<br>中文释义：“占一个位置”（take 占+ place 位置），事件报道语境核心义为举行、发生<br>文中意：它跟hold 的分工特别清楚——hold 的主语得是“办这事的人”（They held a rally）；take place 的主语是“事本身”（The rally took place）。一个看人，一个看事。你写作文，主语是活动就用take place，主语是主办方就用hold。<br>例句一：The ceremony will take place in the main hall at noon.仪式中午在大厅举行。<br>例句二：Nobody knows exactly what took place that night.没人确切知道那晚发生了什么。</div>
+        <div class="note-item" id="n-p4-4"><b>span</b> /spæn/ v.<br>英文释义：span (v.) means to extend across a period of time or a distance from one end to the other<br>中文释义：“一拃之长”（古英语spann，拇指到小指张开的距离），范围描写语境核心义为横跨、纵贯<br>文中意：spanning from New York to Silicon Valley，你脑子里应该出现一根线，从东海岸拉到西海岸。中文说“从纽约到硅谷”，英语说的是“从纽约横跨到硅谷”——多了一个“拉”的动作。它配时间也极常用：a career spanning forty years。<br>例句一：Her career spanned forty years and three continents. 她的职业生涯横跨四十年、三大洲。<br>例句二：The bridge spans the river at its widest point. 这座桥横跨河面最宽处。</div>
+        <div class="note-item" id="n-p4-5"><b>coalition</b> /ˌkoʊəˈlɪʃn/ n.<br>英文释义：coalition (n.) means a temporary alliance of different groups who join forces for one shared purpose<br>中文释义：“长到一起”（拉丁语coalescere：co- 共同+ alescere 生长；同根adult、 adolescent），组织语境核心义为联盟、联合阵线<br>文中意：三个词分得很清——alliance 偏长期结盟；union 更紧（工会、联邦）； coalition 是松的，为一个目标临时凑到一起，事办完可以散。所以UCA 干的事是：它自己没有一百个分部，它把一百个城市的华人团体串起来，一家出一段路。<br>例句一：A coalition of local groups organised the protests. 一个由本地团体组成的联盟组织了这次抗议。<br>例句二：The two parties formed a coalition after the election. 选举后两党组成联合政府。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p5">
+      <div class="p-label">Paragraph 5</div>
+      <div class="en-block en">Authorities have said there isn’t enough evidence to support <mark class="voc" data-note="n-p5-1">hate crime</mark> charges in the case, but Leung said the issue is much bigger. “Anti-Asian hate is real. <mark class="voc" data-note="n-p5-2">Discrimination</mark> against Chinese Americans is real. Government <mark class="voc" data-note="n-p5-3">inaction</mark> is real. Too often, our concerns are <mark class="voc" data-note="n-p5-4">ignored</mark>, <mark class="voc" data-note="n-p5-5">dismissed</mark>, or even <mark class="voc" data-note="n-p5-6">ridiculed</mark>. We cannot <mark class="voc" data-note="n-p5-7">tolerate</mark> this anymore.”</div>
+      <div class="zh-block">当局表示，本案证据不足以支撑仇恨犯罪指控。但一位姓梁的社区人士说，问题远不止于此。「反亚裔的仇恨是真实的。针对华裔美国人的歧视是真实的。政府的不作为是真实的。我们的忧虑，太经常被无视、被轻描淡写，甚至被当成笑话。我们再也忍不下去了。」</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p5-1"><b>hate crime</b> /ˈheɪt kraɪm/ n.<br>英文释义：a hate crime is a crime motivated by hostility towards someone's race, religion, sexuality or disability; in US law it is usually a sentencing enhancement rather than a separate offence<br>中文释义：“出于仇恨的罪”（hate 仇恨+ crime 罪，20 世纪80 年代美国社会与法律术语），司法语境核心义为仇恨犯罪<br>例句一：Prosecutors declined to treat the attack as a hate crime. 检方拒绝将此案作为仇恨犯罪处理。<br>例句二：Reported hate crimes against Asian Americans rose sharply that year. 那年针对亚裔的仇恨犯罪报案数大幅上升。</div>
+        <div class="note-item" id="n-p5-2"><b>discrimination</b> /dɪˌskrɪmɪˈneɪʃn/ n.<br>英文释义：discrimination (n.) means the unfair treatment of people because of their race, sex, age or religion<br>中文释义：“分辨、区别对待”（拉丁语discriminare“分开、区分”，来自discernere；同根discern），社会语境核心义为歧视<br>例句一：She took her employer to court over discrimination. 她以歧视为由把雇主告上法庭。<br>例句二：Discrimination against older workers is illegal. 歧视年长员工是违法的。</div>
+        <div class="note-item" id="n-p5-3"><b>inaction</b> /ɪnˈækʃn/ n.<br>英文释义：inaction (n.) means the failure to do anything, when action was needed<br>中文释义：“不作为”（in- 否定+ action 行动，这里的in- 不是“进入”；同族inactive 不活跃、inability 无能力），问责语境核心义为不作为<br>例句一：Critics blamed the council's inaction for the spread of the fire. 批评者把火势蔓延归咎于市议会的不作为。<br>例句二：His inaction in the face of bullying cost him his job. 面对霸凌他不作为，因此丢了工作。</div>
+        <div class="note-item" id="n-p5-4"><b>ignore</b> /ɪɡˈnɔːr/ v.<br>英文释义：ignore (v.) means to pay no attention to someone or something, as if they were not there<br>中文释义：“不知道”（法语ignorer，拉丁语ignorare“不知道”，来自in- 否+ gnoscere 知道；同根ignorant、recognise），态度描写语境核心义为无视、当不存在<br>例句一：She ignored my calls for a week. 她一个星期没理我的电话。<br>例句二：The warning signs were ignored for years. 那些警讯被无视了很多年。</div>
+        <div class="note-item" id="n-p5-5"><b>dismiss</b> /dɪsˈmɪs/ v.<br>英文释义：dismiss (v.) means to decide that something is not important or not worth considering<br>中文释义：“打发走”（拉丁语dimittere：dis- 离开+ mittere 送；同根mission、 admit、submit），态度描写语境核心义为不当回事、驳回<br>例句一：Officials dismissed the complaints as unfounded. 官员把投诉斥为“毫无根据”。<br>例句二：The judge dismissed the charges for lack of evidence. 法官以证据不足驳回了指控。</div>
+        <div class="note-item" id="n-p5-6"><b>ridicule</b> /ˈrɪdɪkjuːl/ v.<br>英文释义：ridicule (v.) means to make unkind fun of someone or something<br>中文释义：“让人发笑”（法语ridiculer，拉丁语ridiculus“可笑的”，来自 ridere“笑”；同根ridiculous、derision），语气语境核心义为嘲笑、讥笑<br>文中意：三连的最后一挡，也是最狠的一挡。注意中间那个even（or even ridiculed）——“甚至到了被嘲笑的地步”，它把这句的火气顶到了最高点。这三个词不是三个近义词，是一条斜线：被无视、被轻描淡写、被当成笑话。抄成一串同义词，这段就废了。<br>例句一：She was ridiculed for raising the issue in public. 她因为公开提这件事而遭人嘲笑。<br>例句二：The proposal was held up to ridicule in the press. 这个提案在媒体上被当成笑柄。</div>
+        <div class="note-item" id="n-p5-7"><b>tolerate</b> /ˈtɑːləreɪt/ v.<br>英文释义：tolerate (v.) means to accept something unpleasant without protest, or to allow it to continue<br>中文释义：“扛住”（拉丁语tolerare“忍受、承担”；同根toleration、intolerable），容忍语境核心义为容忍、忍下去<br>文中意：它比stand 正式，比bear 冷静——正因为冷静，说出来才重。anymore 放句尾，口语里就是“再也（不）”。这一句是全篇第一声真正的吼：前面全是叙述、引用、铺垫，到这儿，说话的人不忍了。<br>例句一：The school will not tolerate bullying in any form. 学校绝不容忍任何形式的霸凌。<br>例句二：I cannot tolerate that noise any longer. 那噪音我再也忍不下去了。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p6">
+      <div class="p-label">Paragraph 6</div>
+      <div class="en-block en">Julie Yang, a member of the Montgomery County <mark class="voc" data-note="n-p6-1">Council</mark>, told the crowd: “For generations, Chinese and Asian Americans come to this land and we build our life in America with two things: the food we know how to make and that connects us to our <mark class="voc" data-note="n-p6-2">heritage</mark>, and the hard work we are willing to <mark class="voc" data-note="n-p6-3">put in</mark>. Jacky’s dream was my dream and Jacky’s dream was your dream.” “We all have Jackys in our lives,” she said. “We all know people who have come here fighting for a better life. We all know people who <mark class="voc" data-note="n-p6-4">play by the rules</mark>. And we all know people who are trying to support our families and friends and just trying to <mark class="voc" data-note="n-p6-5">get home from work</mark>, and then this <mark class="voc" data-note="n-p6-6">senseless</mark> act of violence happens.”</div>
+      <div class="zh-block">茱莉·杨是蒙哥马利郡议会的议员，她对人群说：「好几代人以来，华人和亚裔来到这片土地，我们用两样东西在美国建起自己的生活：一样是我们会做的那口吃食，它把我们与祖辈的根脉连在一起；另一样是我们肯下的那份苦功。Jacky的梦就是我的梦，Jacky的梦也是你的梦。」「我们每个人的生命里都有Jacky，」她说，「我们都认识这样的人：他们来到这里，为的是拼一个更好的生活。我们都认识这样的人：他们按规矩办事。我们都认识这样的人：他们努力养着家人朋友，不过是想下班回家，然后，这样一场毫无道理的暴力就发生了。」</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p6-1"><b>council</b> /ˈkaʊnsl/ n.<br>英文释义：council (n.) means an elected or appointed body that governs a city, county or organisation<br>中文释义：“召集到一起”（拉丁语concilium“集会”，来自 con- 共同+ calare 召集；注意与counsel 劝告同音不同源），政治语境核心义为议会、委员会<br>文中意：member of the council 就是议员。这里还有一个值得学的结构：Julie Yang, a member of the Montgomery County Council, told the crowd——人名后面用逗号夹一个名词短语，这叫同位语，作用是“顺便说明这个人是谁”；读的时候当括号，先跳过去。而动词从said 换成told the crowd，你就知道现场是有麦克风的：她不是“说了一句话”，她是“对着这群人讲”。<br>例句一：The city council voted to extend the subway patrols.市议会投票决定延长地铁巡逻。<br>例句二：She was elected to the council in 2022.她2022 年当选议员。</div>
+        <div class="note-item" id="n-p6-2"><b>heritage</b> /ˈherɪtɪdʒ/ n.<br>英文释义：heritage (n.) means the traditions, language and culture passed down from earlier generations<br>中文释义：“继承下来的东西”（古法语eritage，来自heriter“继承”，拉丁语 heres“继承人”），文化语境核心义为传承、文化根脉<br>例句一：The festival is part of the region's cultural heritage.这个节日是该地区文化遗产的一部分。<br>例句二：She grew up speaking Mandarin, a heritage language she now teaches. 她从小讲普通话，如今把它当作传承语言来教。</div>
+        <div class="note-item" id="n-p6-3"><b>put in</b> /pʊt ɪn/ phr. v.<br>英文释义：to put in (phr. v.) means to spend a particular amount of time or effort on something<br>中文释义：“放进去”（put 放+ in 进），投入语境核心义为投入（时间、精力）<br>例句一：He puts in twelve hours a day at the restaurant. 他每天在餐馆干十二个钟头。<br>例句二：If you put in the work, the results will come. 你把功夫下到了，成绩自然会来。</div>
+        <div class="note-item" id="n-p6-4"><b>play by the rules</b> /pleɪ baɪ ðə ruːlz/ phr.<br>英文释义：to play by the rules means to behave fairly and follow the accepted rules, even when no one is watching<br>中文释义：“按规则打这一场”（play 比赛+ by 依照+ rules 规则），社会语境核心义为按规矩办事、守规矩<br>文中意：这个短语的妙处在于它把社会比成了一场比赛：有场地、有裁判、有规则，你只要照规则打，就该被保护。所以一个人说“我按规矩办事”，他其实在说一句更大的话——我相信这场比赛是公平的。而这场案子最让人堵的地方就在这儿：他照着规则打了一辈子，规则没接住他。<br>例句一：He has always played by the rules and expects others to do the same. 他一向按规矩来，也希望别人如此。<br>例句二：Big companies are often allowed to bend the rules that small ones must follow.大公司常被允许变通小公司必须遵守的规则。</div>
+        <div class="note-item" id="n-p6-5"><b>get home from work</b> /ɡet hoʊm frəm wɜːrk/ phr.<br>英文释义：to get home from work means to complete the journey back from one's workplace to one's home<br>中文释义：“从班上回到家”（get 到达+ home 家+ from work 从工作处），日常语境核心义为下班回家<br>例句一：It was already dark when I got home from work. 我下班到家的时候天已经黑了。<br>例句二：All he wanted was to get home from work and see his kids. 他想要的就是下班回家看看孩子。</div>
+        <div class="note-item" id="n-p6-6"><b>senseless</b> /ˈsensləs/ adj.<br>英文释义：senseless (adj.) means having no purpose or meaning, and therefore impossible to justify<br>中文释义：“没有道理的”（sense 道理、意义+ -less 无），暴力评论语境核心义为毫无道理的、讲不通的<br>文中意：这是全段最见功力的一处用词。她完全可以说hate crime，可以说racist attack——可法律上已经定了这不是仇恨犯罪，一喊就会被“证据不足”顶回来。senseless 是个谁都无法反驳的词：它不指认动机，只否定合理性。一个人下班回家被打死，这件事没有道理——这句话，检方也得点头。想让所有人站到你这边，就得挑一个连对手都没法反对的词。<br>例句一：They described the attack as a senseless act of violence. 他们称这起袭击是一桩毫无道理的暴力。<br>例句二：It is senseless to blame the weather for a decision we made ourselves. 我们自己做的决定，怪天气是没有道理的。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p7">
+      <div class="p-label">Paragraph 7</div>
+      <div class="en-block en">“When a <mark class="voc" data-note="n-p7-1">working father</mark> <mark class="voc" data-note="n-p7-2">loses</mark> his life on a <mark class="voc" data-note="n-p7-3">routine</mark> <mark class="voc" data-note="n-p7-4">commute</mark>, it is not just a <mark class="voc" data-note="n-p7-5">tragedy</mark> for one family; it is a <mark class="voc" data-note="n-p7-6">wake-up call</mark> for our entire society,” said Haipei Shue, president of United Chinese Americans, in a statement. Liang’s death, Shue told CNN, has been like “<mark class="voc" data-note="n-p7-7">lighting up</mark> a match” that has become a spreading <mark class="voc" data-note="n-p7-8">prairie fire</mark> of national protest.</div>
+      <div class="zh-block">「当一个上班的父亲，在一次日常通勤中失去生命，这不只是一个家庭的悲剧，这是对整个社会的一声警钟。」美国华人联合会会长薛海培在一份声明中说。薛海培告诉CNN，梁杰财的死就像「划亮了一根火柴」。而这一点火星，已经烧成燎原之势，成了一场席卷全国的抗议。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p7-1"><b>working father</b> /ˈwɜːrkɪŋ ˈfɑːðər/ n.<br>英文释义：a working father means a father who has a job and supports his family by working<br>中文释义：“在工作的父亲”（working 劳动的+ father 父亲），人物描写语境核心义为上班的父亲、靠工资养家的父亲<br>例句一：Working parents often struggle to find childcare. 双职工父母常常为找托儿发愁。<br>例句二：He was a working father of two who never missed a shift. 他是两个孩子的父亲，靠上班养家，从没缺过班。</div>
+        <div class="note-item" id="n-p7-2"><b>lose one's life</b> /luːz wʌnz laɪf/ phr.<br>英文释义：to lose one's life means to die, used especially in news reports and official statements<br>中文释义：“失去性命”（lose 失去，古英语losian + life 生命），新闻语体核心义为丧生<br>文中意：为什么不直接写died？lose 这个动词有“被拿走”的意思——你不是主动放弃的，是被人拿走的。所以lose one's life 比died 多一层“不该被拿走”。同类的还有lose one's battle with cancer（输掉了和癌症的那一仗），都是lose。<br>例句一：More than 1,200 people lost their lives in the earthquake. 那场地震中一千二百多人丧生。<br>例句二：He lost his temper and said things he later regretted. 他发了脾气，说了些后来后悔的话。</div>
+        <div class="note-item" id="n-p7-3"><b>routine</b> /ruːˈtiːn/ adj. / n.<br>英文释义：routine (adj.) means regular and ordinary, happening as part of a usual pattern; as a noun, it is a fixed way of doing things<br>中文释义：“老走的那条路”（法语route 道路，拉丁语rupta“开通的路” → routine“惯常的路子”），日常语境核心义为例行的、日常的<br>例句一：The car was given a routine inspection. 车子做了一次例行检查。<br>例句二：Exercise is part of his morning routine. 锻炼是他早晨例行的一部分。</div>
+        <div class="note-item" id="n-p7-4"><b>commute</b> /kəˈmjuːt/ n. / v.<br>英文释义：commute (n.) means the regular journey between home and work; as a verb, to travel this journey<br>中文释义：“以物换物”（拉丁语commutare：com- 共同+ mutare 更换；同根mutate、 mutual），通勤义来自19 世纪美国铁路的commutation ticket（月票）——用一张票“换”多次乘车，后才指这段路<br>例句一：Her commute takes an hour each way. 她通勤单程要一个小时。<br>例句二：He commutes from New Jersey to Manhattan every day. 他每天从新泽西通勤到曼哈顿。</div>
+        <div class="note-item" id="n-p7-5"><b>tragedy</b> /ˈtrædʒədi/ n.<br>英文释义：tragedy (n.) means a very sad event involving death or great suffering; also a serious play with an unhappy ending<br>中文释义：“山羊之歌”（希腊语tragoidia：tragos 山羊+ oide 歌，源自古希腊酒神祭典上由扮成山羊的合唱队所唱的颂歌），戏剧与新闻语境核心义为悲剧、惨剧<br>文中意：它比accident 重，tragedy 带命运感——希腊悲剧就是这个词。而这一句的结构是全篇最工整的：not just a tragedy for one family; it is a wake-up call for our entire society。一个家庭对一整个社会，a X for Y 对a X for Y，对称得能念出节奏来——这是写演讲稿的人刻意做出来的。<br>例句一：The whole thing ended in tragedy.整件事以惨剧收场。<br>例句二：It is a tragedy that so few of these cases are ever solved.这类案子极少被破，本身就是一场悲剧。</div>
+        <div class="note-item" id="n-p7-6"><b>wake-up call</b> /ˈweɪk ʌp kɔːl/ n.<br>英文释义：a wake-up call means an event that shocks people into realising they must act; literally, a phone call that wakes you in a hotel<br>中文释义：“叫早电话”（wake up 醒来+ call 电话，酒店前台按你定的时间打上来），警示语境核心义为警钟、让人猛醒的一击<br>例句一：The blackout was a wake-up call for the whole industry. 那次大停电给整个行业敲了警钟。<br>例句二：Losing that contract was a rude wake-up call. 丢掉那份合同，是一记刺耳的警钟。</div>
+        <div class="note-item" id="n-p7-7"><b>light up</b> /laɪt ʌp/ phr. v.<br>英文释义：to light up means to start burning or to make something start burning; also, to become bright or happy<br>中文释义：“点着、亮起来”（light 点火，古英语leoht“光” + up 起），动作描写语境核心义为划亮、点燃<br>例句一：He lit a match and held it to the wick. 他划了一根火柴，凑到灯芯上。<br>例句二：Her face lit up when she saw him. 看见他，她脸上一下亮了。</div>
+        <div class="note-item" id="n-p7-8"><b>prairie fire</b> /ˈpreri faɪər/ n.<br>英文释义：a prairie fire means a fire that spreads rapidly across open grassland and is very hard to stop<br>中文释义：“草原之火”（prairie 北美大草原，法语prairie“草地”，拉丁语pratum“草场” + fire 火），比喻语境核心义为燎原大火<br>例句一：The rumour spread like a prairie fire through the office. 谣言像草原大火一样在办公室里烧开了。<br>例句二：What began as one complaint became a prairie fire of protest. 起初只是一起投诉，后来烧成了燎原之势的抗议。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p8">
+      <div class="p-label">Paragraph 8</div>
+      <div class="en-block en">On the night of November 25, Liang was riding home on the D train after a long <mark class="voc" data-note="n-p8-1">shift</mark> at a Cantonese restaurant in Brooklyn when law enforcement officials say he was <mark class="voc" data-note="n-p8-2">confronted</mark> and <mark class="voc" data-note="n-p8-3">brutally</mark> beaten by teenagers. He died from severe head injuries more than a week later on December 4. Two teenage boys, ages 13 and 17, have been <mark class="voc" data-note="n-p8-4">accused of</mark> carrying out the beating and are <mark class="voc" data-note="n-p8-5">charged with</mark> <mark class="voc" data-note="n-p8-6">second-degree murder</mark> and <mark class="voc" data-note="n-p8-7">manslaughter</mark>. The 17-year-old also faces an assault charge. A third suspect, a 15-year-old girl, is charged with attempted assault, <mark class="voc" data-note="n-p8-8">theft of services</mark> and menacing in the third degree. The oldest is charged as an adult, while the 13- and 15-year-olds are charged as <mark class="voc" data-note="n-p8-9">minors</mark>. Prosecutors have accused the teenage girl of <mark class="voc" data-note="n-p8-10">instigating</mark> the teens’ interaction with Liang, but a judge on Friday called the argument “unpersuasive and contradicting.”</div>
+      <div class="zh-block">11月25日夜里，梁杰财在布鲁克林一家粤菜馆干完一个长班，坐D线回家。执法官员称，就在这时，他被几名青少年堵住，遭到残忍殴打。九天之后，12月4日，他因严重颅脑损伤去世。两名十几岁的男孩，一个13岁、一个17岁，被控实施了这次殴打，罪名是二级谋杀与过失杀人；17岁那个还面临一项袭击指控。第三名嫌疑人是个15岁的女孩，被控企图袭击、盗用服务与三级威胁。年纪最大的按成年人起诉，13岁与15岁的两个按未成年人起诉。检方指控那个女孩挑起了几名少年与梁杰财的冲突，但周五一名法官称这一说法「缺乏说服力，且自相矛盾」。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p8-1"><b>shift</b> /ʃɪft/ n.<br>英文释义：shift (n.) means a period of work in a factory, restaurant or hospital, especially when workers take turns<br>中文释义：“轮换、分配”（古英语sciftan“分配、安排”，与shove 同源），劳动语境核心义为班次<br>例句一：She works a twelve-hour shift at the hospital. 她在医院上十二小时的班。<br>例句二：Nobody wanted the night shift. 没人愿意上夜班。</div>
+        <div class="note-item" id="n-p8-2"><b>confront</b> /kənˈfrʌnt/ v.<br>英文释义：confront (v.) means to face someone or something directly, especially in a hostile or difficult situation<br>中文释义：“面对面站定”（拉丁语confrontare：com- 共同+ frons 前额、脸面），冲突语境核心义为迎面撞上、堵住<br>例句一：He was confronted by two men as he left the station. 他出站时被两个男人堵住了。<br>例句二：We have to confront the fact that the system is failing. 我们必须直面这个事实：这套制度正在失灵。</div>
+        <div class="note-item" id="n-p8-3"><b>brutally</b> /ˈbruːtəli/ adv.<br>英文释义：brutally (adv.) means in an extremely violent and cruel way<br>中文释义：“如野兽般地”（brute 野兽，拉丁语brutus“沉重的、愚钝的” + -al + -ly），暴力描写语境核心义为残忍地<br>文中意：这个词全篇只出现这一次，而且是在案情段——前面那些最动情的段落（孩子、歌声、蜡烛）一个brutal 都没有。这是作者的分工：情绪段里他不用力，事实段里他不留情。<br>例句一：He was brutally attacked on his way home. 他在回家路上遭到残暴袭击。<br>例句二：To be brutally honest, the plan will not work. 说句不留情面的话，这个方案行不通。</div>
+        <div class="note-item" id="n-p8-4"><b>accuse of</b> /əˈkjuːz əv/ phr. v.<br>英文释义：to accuse sb of sth means to say that they have done something wrong or illegal<br>中文释义：“把（某人）归到案由上”（拉丁语accusare：ad- 向+ causa 案由、诉讼；同根 cause、excuse），司法语境核心义为指控（做了某事）<br>例句一：Two boys have been accused of carrying out the attack. 两名男孩被控实施了这次袭击。<br>例句二：She was accused of leaking the report to the press. 她被指控把报告泄露给了媒体。</div>
+        <div class="note-item" id="n-p8-5"><b>charge with</b> /tʃɑːrdʒ wɪð/ phr. v.<br>英文释义：to charge sb with sth means to formally accuse them of a crime in a court of law<br>中文释义：“装货于车上”（拉丁语carricare，来自carrus“车”；同根car、cargo、 carriage），法律语境核心义为以某罪名起诉<br>例句一：He was charged with second-degree murder. 他被控二级谋杀。<br>例句二：The company was charged with breaching safety rules. 该公司被控违反安全规定。</div>
+        <div class="note-item" id="n-p8-6"><b>second-degree murder</b> /ˌsekənd dɪˈɡriː ˈmɜːrdər/ n.<br>英文释义：second-degree murder is an unlawful killing committed with intent to kill or cause serious harm, but without premeditation<br>中文释义：“二级谋杀”（second 第二+ degree 等级+ murder 谋杀），美国刑法语境核心义为二级谋杀<br>文中意：美国刑法把谋杀分等级，一句话记三条：一级是“想好了再杀”（预谋），二级是“想杀但没计划”，manslaughter 是“没想杀，人却死了”。这套分级的意义在于：同一件事，定在哪一级，量刑差几十年。<br>例句一：He was convicted of second-degree murder and sentenced to twenty-five years. 他被判二级谋杀罪，获刑二十五年。<br>例句二：Prosecutors upgraded the charge to first-degree murder. 检方把指控升级为一级谋杀。</div>
+        <div class="note-item" id="n-p8-7"><b>manslaughter</b> /ˈmænslɔːtər/ n.<br>英文释义：manslaughter (n.) means the crime of killing someone without intending to, or with reduced responsibility<br>中文释义：“把人打死”（古英语mann“人” + slieht“一击、击杀”，动词slean“打击”；注意这里的man 是“人”，不是“手”——那是manual 的词根），英国普通法语境核心义为过失杀人<br>例句一：The driver was convicted of manslaughter. 那名司机被判过失杀人罪。<br>例句二：The charge was reduced from murder to manslaughter. 指控由谋杀降为过失杀人。</div>
+        <div class="note-item" id="n-p8-8"><b>theft of services</b> /θeft əv ˈsɜːrvɪsɪz/ n.<br>英文释义：theft of services means taking a service you are supposed to pay for without paying — for example, riding the subway without a ticket<br>中文释义：“盗取服务”（theft 盗窃，古英语þeofþ，来自þeof“贼” + of services 服务），法律语境核心义为盗用服务（逃票、吃霸王餐）<br>例句一：He was arrested for theft of services after repeatedly jumping the turnstile. 他多次翻越闸机，因盗用服务被逮捕。<br>例句二：Shoplifting is treated as petty theft in most states. 在多数州，顺手牵羊按轻微盗窃处理。</div>
+        <div class="note-item" id="n-p8-9"><b>minor</b> /ˈmaɪnər/ n. / adj.<br>英文释义：a minor (n.) is a person below the legal age of adulthood; as an adjective, minor means small or not serious<br>中文释义：“较小的”（拉丁语minor“更小的”，是minus 的比较级；同根minimum、 minority），法律语境核心义为未成年人<br>例句一：The film is not suitable for minors. 这部电影不适合未成年人观看。<br>例句二：He played a minor role in the negotiations. 他在谈判中起了次要作用。</div>
+        <div class="note-item" id="n-p8-10"><b>instigate</b> /ˈɪnstɪɡeɪt/ v.<br>英文释义：to instigate sth means to cause it to begin, especially something violent or troublesome, often by urging others on<br>中文释义：“在后面戳”（拉丁语instigare：in- 向+ stigare 刺、戳；同根stick、sting、 instinct），法律语境核心义为煽动、策动<br>例句一：He was accused of instigating the fight. 他被指控制造了这场斗殴。<br>例句二：Who instigated the argument? 这场争吵是谁挑起来的？</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p9">
+      <div class="p-label">Paragraph 9</div>
+      <div class="en-block en">Hate crime charges have not been announced in the case, as investigators say the evidence does not <mark class="voc" data-note="n-p9-1">appear to</mark> support them. Still, the attack has <mark class="voc" data-note="n-p9-2">resurfaced</mark> <mark class="voc" data-note="n-p9-3">deeply held</mark> concerns among Asian American communities over anti-Asian hate and <mark class="voc" data-note="n-p9-4">harassment</mark>. For many, the attack <mark class="voc" data-note="n-p9-5">brings up</mark> painful memories of the <mark class="voc" data-note="n-p9-6">surge</mark> of anti-Asian violence during the Covid-19 pandemic.</div>
+      <div class="zh-block">本案至今未宣布仇恨犯罪指控，因为调查人员表示，现有证据似乎不足以支撑这类指控。尽管如此，这起袭击重新掀起了亚裔美国人社区深埋已久的忧虑：对反亚裔仇恨与骚扰的忧虑。对很多人来说，这起袭击唤起的，是新冠疫情期间反亚裔暴力激增的痛苦记忆。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p9-1"><b>appear to</b> /əˈpɪr tu/ phr. v.<br>英文释义：to appear to do sth means to seem to do it, based on what can be seen, without certainty<br>中文释义：“露面、显现”（拉丁语apparere：ad- 向+ parere 出现；同根apparent、 apparition），官方表述核心义为似乎、看起来<br>例句一：The evidence does not appear to support the charge. 现有证据似乎不足以支撑这项指控。<br>例句二：There appears to be a mistake in the figures. 这些数字里似乎有个错误。</div>
+        <div class="note-item" id="n-p9-2"><b>resurface</b> /ˌriːˈsɜːrfɪs/ v.<br>英文释义：to resurface means to come back up to the surface, or to appear again after being hidden or forgotten<br>中文释义：“再浮出水面”（re- 再+ surface 水面；surface 作动词即“浮上来”），社会语境核心义为重新浮现、旧事重提<br>文中意：这个词有个前提——它本来就在下面。你用resurface 说一件事，等于承认这件事从来没消失过，只是一直沉着。所以作者没写“这起袭击让人们开始担心安全”，他写的是“这起袭击让旧的担心浮上来了”。一个是新长出来的，一个是本来就在的。<br>例句一：The same question resurfaced again this week. 同一个问题这周又冒出来了。<br>例句二：Old tensions resurfaced after the announcement. 公告之后，旧的紧张关系又浮上来了。</div>
+        <div class="note-item" id="n-p9-3"><b>deeply held</b> /ˈdiːpli held/ phr.<br>英文释义：deeply held describes a belief or fear that someone has held for a long time and will not easily give up<br>中文释义：“被深握着”（deeply 深深地+ held 被握着，hold 的过去分词），心理语境核心义为深植于心的、根深蒂固的<br>文中意：held 值得看一眼——信念、恐惧、偏见，英语里都是可以“握”的：deeply held beliefs、deeply held fears、a widely held view。握着的东西不会自己松手，你只能等它被什么东西撞一下。这场袭击就是那一下。<br>例句一：These are deeply held beliefs that will not change overnight. 这些是根深蒂固的观念，不会一夜之间改变。<br>例句二：It is a widely held view that the law is too weak. 普遍的看法是这条法律太软。</div>
+        <div class="note-item" id="n-p9-4"><b>harassment</b> /həˈræsmənt/ n.<br>英文释义：harassment (n.) means repeated unwanted behaviour that annoys, threatens or upsets someone<br>中文释义：“反复骚扰”（法语harasser“使疲惫、追着折腾”，来源不明；动词harass 中间只有一个r），社会语境核心义为骚扰<br>例句一：She reported the harassment to her manager. 她把骚扰的事报告给了经理。<br>例句二：Street harassment is rarely reported to the police. 街头骚扰很少被报给警方。</div>
+        <div class="note-item" id="n-p9-5"><b>bring up</b> /brɪŋ ʌp/ phr. v.<br>英文释义：to bring up can mean to raise a child, to mention a subject, or to cause a memory or feeling to come back<br>中文释义：“从下往上拿”（bring 带，古英语bringan + up 向上），多义短语核心义为抚养；提出；唤起<br>例句一：The attack brought up painful memories for many in the community. 这起袭击唤起了社区里许多人的痛苦记忆。<br>例句二：Do not bring up politics at dinner. 吃饭的时候别聊政治。</div>
+        <div class="note-item" id="n-p9-6"><b>surge</b> /sɜːrdʒ/ n. / v.<br>英文释义：surge (n.) means a sudden large increase, or a strong forward movement like a wave<br>中文释义：“涌起的浪”（拉丁语surgere“升起”：sub- 在下+ regere 引直；同根source、 resurrection、insurgent），数据与情绪语境核心义为激增；涌起<br>文中意：它的本义是“涌浪”，海里那种一下推上来的大浪，所以天生带“突然、量大、挡不住”三层意思。配数据是“激增”（a surge in cases 病例激增），配情绪是“涌上来的那一股”（a surge of anger）。它永远在说“一下子”。<br>例句一：Hospitals reported a surge in cases over the winter. 医院报告冬季病例激增。<br>例句二：He felt a surge of anger as he read the message. 读那条消息时，一股怒火涌上来。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p10">
+      <div class="p-label">Paragraph 10</div>
+      <div class="en-block en">Liang’s case has <mark class="voc" data-note="n-p10-1">resonated</mark> <mark class="voc" data-note="n-p10-2">far beyond</mark> the Chinese <mark class="voc" data-note="n-p10-3">enclave</mark> of Brooklyn where he lived. A GoFundMe organized for his family is no longer taking <mark class="voc" data-note="n-p10-4">donations</mark>, having <mark class="voc" data-note="n-p10-5">raised</mark> more than $12 million <mark class="voc" data-note="n-p10-6">as of</mark> Sunday night — the largest fundraiser on the platform this year.</div>
+      <div class="zh-block">梁杰财的案子，引起的回响远远超出了他居住的那个布鲁克林华人聚居区。为他家人发起的一个GoFundMe页面已经停止接受捐款，截至周日晚已筹得一千二百多万美元，是这个平台今年金额最高的一次募捐。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p10-1"><b>resonate</b> /ˈrezəneɪt/ v.<br>英文释义：to resonate means to produce a deep sound that continues, or to be deeply meaningful to people<br>中文释义：“回声”（拉丁语resonare：re- 回+ sonare 发声；同根sonic、sonata、 consonant），共鸣语境核心义为引起共鸣、激起回响<br>文中意：字面画面是——一个声音发出去，撞到墙上，弹回来。教堂管风琴一响，整个屋顶都在震，那叫The hall resonated with the music。后来从声音借到人身上：一句话说出去，在很多人心里弹回来了。它跟echo（回声，偏重复别人的话）、strike a chord（拨动心弦，很个人）的分工是：resonate 是一群人，一句话在一个群体里一层一层荡出去。<br>例句一：Her story resonated with millions of readers.她的故事引起了数百万读者的共鸣。<br>例句二：The slogan did not resonate with younger voters.这句口号没能打动年轻选民。</div>
+        <div class="note-item" id="n-p10-2"><b>far beyond</b> /fɑːr bɪˈjɑːnd/ phr.<br>英文释义：far beyond means much further or much more than a particular point or limit<br>中文释义：“远远超出”（far 远+ beyond 在……之外，古英语begeondan），范围语境核心义为远远超出<br>例句一：The case resonated far beyond the neighbourhood. 这起案子引起的回响远远超出了这个街区。<br>例句二：The damage went far beyond what anyone had expected. 损失远远超出任何人的预料。</div>
+        <div class="note-item" id="n-p10-3"><b>enclave</b> /ˈenkleɪv/ n.<br>英文释义：an enclave is a small area inside a larger place where people of a particular nationality, culture or religion live closely together<br>中文释义：“被锁在里面的一块地”（法语enclaver“围起来”，拉丁语in- 在内+ clavis 钥匙；同根clavicle 锁骨、conclave 密室会议），族裔地理语境核心义为飞地、族裔聚居区<br>文中意：跟旁边几个词比一比——neighborhood 纯地理，谁住都叫neighborhood； community 带感情（华人社区）；ghetto 有贬义，指被歧视的群体被迫挤在一起住； Chinatown 是具体地名。enclave 是这几个里最“学术”的，不带褒贬，可它有一个别人都没有的意思：围合。用enclave，等于说这里有一圈看不见的墙。<br>例句一：The neighbourhood became an immigrant enclave in the 1980s. 这个街区在八十年代成了移民聚居区。<br>例句二：The city is a liberal enclave in a conservative state. 这座城市是保守州里的自由派飞地。</div>
+        <div class="note-item" id="n-p10-4"><b>donations</b> /doʊˈneɪʃnz/ n.<br>英文释义：a donation (n.) is money or goods given to a person or organisation to help them, without expecting anything back<br>中文释义：“给予”（拉丁语donatio，来自donare“赠送”，donum“礼物”；同根 donor、donate），筹款语境核心义为捐款<br>例句一：The page is no longer accepting donations.这个页面已停止接受捐款。<br>例句二：She made a small donation to the food bank.她给食物银行捐了一点钱。</div>
+        <div class="note-item" id="n-p10-5"><b>raise</b> /reɪz/ v.<br>英文释义：to raise money means to collect it from many people for a particular purpose<br>中文释义：“举起、使升起”（古诺尔斯语reisa“使立起”，与rise 同源但为及物），筹款语境核心义为筹（款）<br>文中意：raise money / raise funds 是固定搭配，不能说collect money（那个是“把钱收上来”，像收账）。同一段还有一处：a GoFundMe organized for his family——organized 是过去分词作定语。谁发起的？报道说是他的表弟。这类细节能让数字落地。<br>例句一：The campaign has raised more than $12 million.这场募捐已筹得一千二百多万美元。<br>例句二：The event raised money for local schools.这场活动为本地学校筹款。</div>
+        <div class="note-item" id="n-p10-6"><b>as of</b> /æz əv/ prep.<br>英文释义：as of means starting from, or up to, a stated time, used when giving figures that may change<br>中文释义：“自……起”（as 作为+ of 属于），数据语境核心义为截至<br>文中意：新闻里表示“数据截止到哪一刻”的固定说法：as of today、as of December。它是在告诉你，这个数还会动——报道发出之后，可能又多了几十万。这类时间标记是新闻可信度的一部分，读的时候不该跳过去。<br>例句一：As of Sunday night, the total stood at $12 million. 截至周日晚，总额为一千二百万美元。<br>例句二：As of next month, the service will be free. 从下个月起，这项服务免费。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p11">
+      <div class="p-label">Paragraph 11</div>
+      <div class="en-block en">Many New York residents have joined their Asian neighbors in expressing concerns over safety within the New York subway. Though <mark class="voc" data-note="n-p11-1">reported crime</mark> in the city is down overall this year, major crime in the subway system is up close to 4% through November. <mark class="voc" data-note="n-p11-2">In response to</mark> public <mark class="voc" data-note="n-p11-3">outcry</mark> following Liang’s attack and several other violent incidents, elected officials have sent hundreds of additional NYPD officers and state National Guard members to <mark class="voc" data-note="n-p11-4">patrol</mark> the transit system.</div>
+      <div class="zh-block">许多纽约市民也和他们的亚裔邻居一样，对纽约地铁里的安全表达了担忧。尽管今年全市报案犯罪总体下降，但截至十一月，地铁系统的重大犯罪上升了近4%。梁杰财遇袭以及另外几起暴力事件引发公众强烈抗议。作为回应，民选官员增派了数百名纽约警员和州国民警卫队成员，在公共交通系统内巡逻。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p11-1"><b>reported crime</b> /rɪˈpɔːrtɪd kraɪm/ n.<br>英文释义：reported crime refers to crimes that have been officially reported to the police, not all the crimes that happened<br>中文释义：“报了案的罪”（reported 被报案的，report 拉丁语reportare“带回” + crime 犯罪），治安数据语境核心义为报案犯罪<br>文中意：这四个字有个门槛：它统计的只是“报了案的”，没报的不算，所以这个数字永远偏低。新闻里但凡出现reported，你都要在脑子里给它加个括号。而这段的对比是精确的：小案子在降，重案在升——游客感觉安全了，因为小偷少了；本地人感觉更怕了，因为重案多了。两件事同时成立。<br>例句一：Reported crime fell for the third year running.报案犯罪连续第三年下降。<br>例句二：Recorded crime is only a rough guide to what is really happening. 记录在案的犯罪只能大致反映真实情况。</div>
+        <div class="note-item" id="n-p11-2"><b>in response to</b> /ɪn rɪˈspɑːns tu/ phr.<br>英文释义：in response to sth means as a reaction to it<br>中文释义：“作为对……的回应”（response 回应，拉丁语respondere：re- 回+ spondere 许诺、承诺），因果语境核心义为为回应<br>例句一：The city added patrols in response to public anger. 为回应公众愤怒，该市增派了巡逻。<br>例句二：In response to your letter of 3 May, I can confirm the following. 就您五月三日的来信，我确认如下。</div>
+        <div class="note-item" id="n-p11-3"><b>outcry</b> /ˈaʊtkraɪ/ n.<br>英文释义：an outcry (n.) means a strong expression of public anger or protest<br>中文释义：“喊出来”（out 出+ cry 喊，16 世纪“呼喊”义），舆论语境核心义为群情激愤、强烈抗议<br>文中意：它比protest 重，因为它带“群情激愤”的意思：a public outcry over something 因为某件事群情激愤。注意它可数——an outcry、outcries，不像evidence 那样不可数。<br>例句一：The decision provoked a public outcry. 这个决定引发了公众的强烈抗议。<br>例句二：There was a national outcry over the lenient sentence. 那份过轻的判决引发了全国哗然。</div>
+        <div class="note-item" id="n-p11-4"><b>patrol</b> /pəˈtroʊl/ v. / n.<br>英文释义：to patrol means to move around an area regularly in order to guard or watch it<br>中文释义：“在泥里踩来踩去”（法语patrouiller，来自patte“爪子、脚掌”，原指夜间在泥地里来回巡视），警务语境核心义为巡逻<br>文中意：名词动词都行：on patrol 在巡逻、police patrolled the streets 警察在街上巡逻。词源那个“在泥里踩来踩去”的画面挺有意思——巡逻这件事本来就不体面，是走出来的，不是坐出来的。<br>例句一：Officers now patrol the platform every twenty minutes. 警员现在每二十分钟巡一遍站台。<br>例句二：The guards patrol the building at night.保安夜里在大楼里巡逻。</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 右侧查询面板 ==================== -->
+  <aside class="side" id="side-panel">
+    <div class="side-inner">
+      <div class="side-head">
+        <h2>查询面板</h2>
+        <button class="side-collapse" onclick="toggleSide()">收起面板</button>
+      </div>
+
+      <div class="side-body" id="side-body">
+
+        <div class="search-box">
+          <input type="text" id="search-input" placeholder="输入单词 / 短语，实时检索全文…"
+                 oninput="doSearch(this.value)">
+          <div class="search-result" id="search-result"></div>
+        </div>
+
+        <div class="tab-panes">
+          <div class="tab-pane active" id="tab-1">
+            <div class="tab-list" id="vocab-list">
+<div class="row" id="v-1"><div class="row-top"><span class="w en">await</span><span class="ph en">/əˈweɪt/</span><a class="src" href="#p-headline">标题</a></div><div class="def">英文释义：await (v.) means to wait for something that is on its way and cannot be hurried; the word is formal and usually suggests the thing is already arranged and will certainly come</div></div>
+<div class="row" id="v-2"><div class="row-top"><span class="w en">funeral</span><span class="ph en">/ˈfjuːnərəl/</span><a class="src" href="#p-headline">标题</a></div><div class="def">英文释义：funeral (n.) means the ceremony held after someone has died, at which the body is buried or cremated</div></div>
+<div class="row" id="v-3"><div class="row-top"><span class="w en">cross an ocean</span><span class="ph en">/krɔːs ən ˈoʊʃn/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：to cross an ocean means to travel across a whole ocean, and by extension to make a journey so long that it separates one life from another</div></div>
+<div class="row" id="v-4"><div class="row-top"><span class="w en">only to</span><span class="ph en">/ˈoʊnli tu/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：only to do sth means that someone does something and the result turns out to be the opposite of what they hoped for</div></div>
+<div class="row" id="v-5"><div class="row-top"><span class="w en">weep</span><span class="ph en">/wiːp/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：weep (v.) means to cry quietly and continuously, usually because of grief or helplessness</div></div>
+<div class="row" id="v-6"><div class="row-top"><span class="w en">vigil</span><span class="ph en">/ˈvɪdʒl/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：vigil (n.) means a period of staying awake, especially at night, to pray, protest or remember someone</div></div>
+<div class="row" id="v-7"><div class="row-top"><span class="w en">beneath</span><span class="ph en">/bɪˈniːθ/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：beneath (prep.) means directly under something; it is more literary than under and often suggests a weight pressing down</div></div>
+<div class="row" id="v-8"><div class="row-top"><span class="w en">fatally</span><span class="ph en">/ˈfeɪtəli/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：fatally (adv.) means in a way that causes death</div></div>
+<div class="row" id="v-9"><div class="row-top"><span class="w en">celebrate a life</span><span class="ph en">/ˈselɪbreɪt ə laɪf/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：to celebrate someone's life means to honour and give thanks for the life a dead person lived, rather than to mourn their death</div></div>
+<div class="row" id="v-10"><div class="row-top"><span class="w en">twilight</span><span class="ph en">/ˈtwaɪlaɪt/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：twilight (n.) means the soft, dim light just after sunset, before it is fully dark</div></div>
+<div class="row" id="v-11"><div class="row-top"><span class="w en">roar</span><span class="ph en">/rɔːr/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：roar (n.) means a long, deep, loud sound, especially one made by an engine, an animal or a crowd</div></div>
+<div class="row" id="v-12"><div class="row-top"><span class="w en">throng</span><span class="ph en">/θrɔːŋ/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：throng (n.) means a large densely packed crowd of people; as a verb, it means to fill a place in large numbers</div></div>
+<div class="row" id="v-13"><div class="row-top"><span class="w en">in honor of</span><span class="ph en">/ɪn ˈɑːnər əv/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：in honor of sb means as a way of showing respect or gratitude to that person</div></div>
+<div class="row" id="v-14"><div class="row-top"><span class="w en">beloved</span><span class="ph en">/bɪˈlʌvɪd/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：beloved (adj.) means dearly loved, and it is stronger and more formal than loved</div></div>
+<div class="row" id="v-15"><div class="row-top"><span class="w en">flicker</span><span class="ph en">/ˈflɪkər/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：flicker (v.) means to shine unsteadily, with quick changes of brightness</div></div>
+<div class="row" id="v-16"><div class="row-top"><span class="w en">climb up</span><span class="ph en">/klaɪm ʌp/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：to climb up means to go upward using effort, especially by using stairs or hands and feet</div></div>
+<div class="row" id="v-17"><div class="row-top"><span class="w en">pay one's respects</span><span class="ph en">/peɪ wʌnz rɪˈspekts/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：to pay one's respects means to go to a funeral or a place of mourning to show respect for someone who has died</div></div>
+<div class="row" id="v-18"><div class="row-top"><span class="w en">stomp</span><span class="ph en">/stɑːmp/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：stomp (v.) means to walk or step heavily, or to crush something by bringing your foot down hard on it</div></div>
+<div class="row" id="v-19"><div class="row-top"><span class="w en">Thanksgiving Eve</span><span class="ph en">/ˌθæŋksˈɡɪvɪŋ iːv/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：Thanksgiving Eve means the evening before Thanksgiving, the day before the biggest family holiday in the United States</div></div>
+<div class="row" id="v-20"><div class="row-top"><span class="w en">distraught</span><span class="ph en">/dɪˈstrɔːt/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：distraught (adj.) means so upset and worried that you cannot think or behave normally</div></div>
+<div class="row" id="v-21"><div class="row-top"><span class="w en">jet lag</span><span class="ph en">/ˈdʒet læɡ/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：jet lag (n.) means the tiredness and confusion you feel after a long flight across different time zones</div></div>
+<div class="row" id="v-22"><div class="row-top"><span class="w en">highlight</span><span class="ph en">/ˈhaɪlaɪt/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：highlight (v.) means to draw attention to something so that people notice it</div></div>
+<div class="row" id="v-23"><div class="row-top"><span class="w en">demand justice</span><span class="ph en">/dɪˈmænd ˈdʒʌstɪs/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：to demand justice means to insist, forcefully and publicly, that someone be treated fairly or that a wrong be punished</div></div>
+<div class="row" id="v-24"><div class="row-top"><span class="w en">take place</span><span class="ph en">/teɪk pleɪs/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：take place (phr. v.) means to happen, especially when something has been planned or arranged</div></div>
+<div class="row" id="v-25"><div class="row-top"><span class="w en">span</span><span class="ph en">/spæn/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：span (v.) means to extend across a period of time or a distance from one end to the other</div></div>
+<div class="row" id="v-26"><div class="row-top"><span class="w en">coalition</span><span class="ph en">/ˌkoʊəˈlɪʃn/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：coalition (n.) means a temporary alliance of different groups who join forces for one shared purpose</div></div>
+<div class="row" id="v-27"><div class="row-top"><span class="w en">hate crime</span><span class="ph en">/ˈheɪt kraɪm/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：a hate crime is a crime motivated by hostility towards someone's race, religion, sexuality or disability; in US law it is usually a sentencing enhancement rather than a separate offence</div></div>
+<div class="row" id="v-28"><div class="row-top"><span class="w en">discrimination</span><span class="ph en">/dɪˌskrɪmɪˈneɪʃn/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：discrimination (n.) means the unfair treatment of people because of their race, sex, age or religion</div></div>
+<div class="row" id="v-29"><div class="row-top"><span class="w en">inaction</span><span class="ph en">/ɪnˈækʃn/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：inaction (n.) means the failure to do anything, when action was needed</div></div>
+<div class="row" id="v-30"><div class="row-top"><span class="w en">ignore</span><span class="ph en">/ɪɡˈnɔːr/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：ignore (v.) means to pay no attention to someone or something, as if they were not there</div></div>
+<div class="row" id="v-31"><div class="row-top"><span class="w en">dismiss</span><span class="ph en">/dɪsˈmɪs/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：dismiss (v.) means to decide that something is not important or not worth considering</div></div>
+<div class="row" id="v-32"><div class="row-top"><span class="w en">ridicule</span><span class="ph en">/ˈrɪdɪkjuːl/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：ridicule (v.) means to make unkind fun of someone or something</div></div>
+<div class="row" id="v-33"><div class="row-top"><span class="w en">tolerate</span><span class="ph en">/ˈtɑːləreɪt/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：tolerate (v.) means to accept something unpleasant without protest, or to allow it to continue</div></div>
+<div class="row" id="v-34"><div class="row-top"><span class="w en">council</span><span class="ph en">/ˈkaʊnsl/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：council (n.) means an elected or appointed body that governs a city, county or organisation</div></div>
+<div class="row" id="v-35"><div class="row-top"><span class="w en">heritage</span><span class="ph en">/ˈherɪtɪdʒ/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：heritage (n.) means the traditions, language and culture passed down from earlier generations</div></div>
+<div class="row" id="v-36"><div class="row-top"><span class="w en">put in</span><span class="ph en">/pʊt ɪn/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：to put in (phr. v.) means to spend a particular amount of time or effort on something</div></div>
+<div class="row" id="v-37"><div class="row-top"><span class="w en">play by the rules</span><span class="ph en">/pleɪ baɪ ðə ruːlz/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：to play by the rules means to behave fairly and follow the accepted rules, even when no one is watching</div></div>
+<div class="row" id="v-38"><div class="row-top"><span class="w en">get home from work</span><span class="ph en">/ɡet hoʊm frəm wɜːrk/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：to get home from work means to complete the journey back from one's workplace to one's home</div></div>
+<div class="row" id="v-39"><div class="row-top"><span class="w en">senseless</span><span class="ph en">/ˈsensləs/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：senseless (adj.) means having no purpose or meaning, and therefore impossible to justify</div></div>
+<div class="row" id="v-40"><div class="row-top"><span class="w en">working father</span><span class="ph en">/ˈwɜːrkɪŋ ˈfɑːðər/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：a working father means a father who has a job and supports his family by working</div></div>
+<div class="row" id="v-41"><div class="row-top"><span class="w en">lose one's life</span><span class="ph en">/luːz wʌnz laɪf/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：to lose one's life means to die, used especially in news reports and official statements</div></div>
+<div class="row" id="v-42"><div class="row-top"><span class="w en">routine</span><span class="ph en">/ruːˈtiːn/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：routine (adj.) means regular and ordinary, happening as part of a usual pattern; as a noun, it is a fixed way of doing things</div></div>
+<div class="row" id="v-43"><div class="row-top"><span class="w en">commute</span><span class="ph en">/kəˈmjuːt/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：commute (n.) means the regular journey between home and work; as a verb, to travel this journey</div></div>
+<div class="row" id="v-44"><div class="row-top"><span class="w en">tragedy</span><span class="ph en">/ˈtrædʒədi/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：tragedy (n.) means a very sad event involving death or great suffering; also a serious play with an unhappy ending</div></div>
+<div class="row" id="v-45"><div class="row-top"><span class="w en">wake-up call</span><span class="ph en">/ˈweɪk ʌp kɔːl/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：a wake-up call means an event that shocks people into realising they must act; literally, a phone call that wakes you in a hotel</div></div>
+<div class="row" id="v-46"><div class="row-top"><span class="w en">light up</span><span class="ph en">/laɪt ʌp/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：to light up means to start burning or to make something start burning; also, to become bright or happy</div></div>
+<div class="row" id="v-47"><div class="row-top"><span class="w en">prairie fire</span><span class="ph en">/ˈpreri faɪər/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：a prairie fire means a fire that spreads rapidly across open grassland and is very hard to stop</div></div>
+<div class="row" id="v-48"><div class="row-top"><span class="w en">shift</span><span class="ph en">/ʃɪft/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：shift (n.) means a period of work in a factory, restaurant or hospital, especially when workers take turns</div></div>
+<div class="row" id="v-49"><div class="row-top"><span class="w en">confront</span><span class="ph en">/kənˈfrʌnt/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：confront (v.) means to face someone or something directly, especially in a hostile or difficult situation</div></div>
+<div class="row" id="v-50"><div class="row-top"><span class="w en">brutally</span><span class="ph en">/ˈbruːtəli/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：brutally (adv.) means in an extremely violent and cruel way</div></div>
+<div class="row" id="v-51"><div class="row-top"><span class="w en">accuse of</span><span class="ph en">/əˈkjuːz əv/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：to accuse sb of sth means to say that they have done something wrong or illegal</div></div>
+<div class="row" id="v-52"><div class="row-top"><span class="w en">charge with</span><span class="ph en">/tʃɑːrdʒ wɪð/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：to charge sb with sth means to formally accuse them of a crime in a court of law</div></div>
+<div class="row" id="v-53"><div class="row-top"><span class="w en">second-degree murder</span><span class="ph en">/ˌsekənd dɪˈɡriː ˈmɜːrdər/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：second-degree murder is an unlawful killing committed with intent to kill or cause serious harm, but without premeditation</div></div>
+<div class="row" id="v-54"><div class="row-top"><span class="w en">manslaughter</span><span class="ph en">/ˈmænslɔːtər/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：manslaughter (n.) means the crime of killing someone without intending to, or with reduced responsibility</div></div>
+<div class="row" id="v-55"><div class="row-top"><span class="w en">theft of services</span><span class="ph en">/θeft əv ˈsɜːrvɪsɪz/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：theft of services means taking a service you are supposed to pay for without paying — for example, riding the subway without a ticket</div></div>
+<div class="row" id="v-56"><div class="row-top"><span class="w en">minor</span><span class="ph en">/ˈmaɪnər/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：a minor (n.) is a person below the legal age of adulthood; as an adjective, minor means small or not serious</div></div>
+<div class="row" id="v-57"><div class="row-top"><span class="w en">instigate</span><span class="ph en">/ˈɪnstɪɡeɪt/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：to instigate sth means to cause it to begin, especially something violent or troublesome, often by urging others on</div></div>
+<div class="row" id="v-58"><div class="row-top"><span class="w en">appear to</span><span class="ph en">/əˈpɪr tu/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：to appear to do sth means to seem to do it, based on what can be seen, without certainty</div></div>
+<div class="row" id="v-59"><div class="row-top"><span class="w en">resurface</span><span class="ph en">/ˌriːˈsɜːrfɪs/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：to resurface means to come back up to the surface, or to appear again after being hidden or forgotten</div></div>
+<div class="row" id="v-60"><div class="row-top"><span class="w en">deeply held</span><span class="ph en">/ˈdiːpli held/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：deeply held describes a belief or fear that someone has held for a long time and will not easily give up</div></div>
+<div class="row" id="v-61"><div class="row-top"><span class="w en">harassment</span><span class="ph en">/həˈræsmənt/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：harassment (n.) means repeated unwanted behaviour that annoys, threatens or upsets someone</div></div>
+<div class="row" id="v-62"><div class="row-top"><span class="w en">bring up</span><span class="ph en">/brɪŋ ʌp/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：to bring up can mean to raise a child, to mention a subject, or to cause a memory or feeling to come back</div></div>
+<div class="row" id="v-63"><div class="row-top"><span class="w en">surge</span><span class="ph en">/sɜːrdʒ/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：surge (n.) means a sudden large increase, or a strong forward movement like a wave</div></div>
+<div class="row" id="v-64"><div class="row-top"><span class="w en">resonate</span><span class="ph en">/ˈrezəneɪt/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：to resonate means to produce a deep sound that continues, or to be deeply meaningful to people</div></div>
+<div class="row" id="v-65"><div class="row-top"><span class="w en">far beyond</span><span class="ph en">/fɑːr bɪˈjɑːnd/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：far beyond means much further or much more than a particular point or limit</div></div>
+<div class="row" id="v-66"><div class="row-top"><span class="w en">enclave</span><span class="ph en">/ˈenkleɪv/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：an enclave is a small area inside a larger place where people of a particular nationality, culture or religion live closely together</div></div>
+<div class="row" id="v-67"><div class="row-top"><span class="w en">donations</span><span class="ph en">/doʊˈneɪʃnz/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：a donation (n.) is money or goods given to a person or organisation to help them, without expecting anything back</div></div>
+<div class="row" id="v-68"><div class="row-top"><span class="w en">raise</span><span class="ph en">/reɪz/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：to raise money means to collect it from many people for a particular purpose</div></div>
+<div class="row" id="v-69"><div class="row-top"><span class="w en">as of</span><span class="ph en">/æz əv/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：as of means starting from, or up to, a stated time, used when giving figures that may change</div></div>
+<div class="row" id="v-70"><div class="row-top"><span class="w en">reported crime</span><span class="ph en">/rɪˈpɔːrtɪd kraɪm/</span><a class="src" href="#p11">¶11</a></div><div class="def">英文释义：reported crime refers to crimes that have been officially reported to the police, not all the crimes that happened</div></div>
+<div class="row" id="v-71"><div class="row-top"><span class="w en">in response to</span><span class="ph en">/ɪn rɪˈspɑːns tu/</span><a class="src" href="#p11">¶11</a></div><div class="def">英文释义：in response to sth means as a reaction to it</div></div>
+<div class="row" id="v-72"><div class="row-top"><span class="w en">outcry</span><span class="ph en">/ˈaʊtkraɪ/</span><a class="src" href="#p11">¶11</a></div><div class="def">英文释义：an outcry (n.) means a strong expression of public anger or protest</div></div>
+<div class="row" id="v-73"><div class="row-top"><span class="w en">patrol</span><span class="ph en">/pəˈtroʊl/</span><a class="src" href="#p11">¶11</a></div><div class="def">英文释义：to patrol means to move around an area regularly in order to guard or watch it</div></div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="tab-2">
+            <div class="tab-list" id="proper-list">
+<div class="row" id="pn-1"><div class="row-top"><span class="w">Jacky Liang / Liang Jie Cai</span></div><div class="def">简要介绍：遇害者。据《卫报》、澎湃新闻等报道，他中文名梁杰财（Liang Jie Cai），42 岁，广东恩平人，2022 年赴美，在布鲁克林一家粤菜馆掌勺，一天工作约十一个小时，回家常用盐水泡脚解乏。文章只给了他一个英文名Jacky——那是他自己起的、给外面世界用的名字，本名的汉字写法各媒体转写不一。本文用“梁杰财”，讲那个引号（knownas “Jacky”）时才用Jacky。<br>本文中的意思：全文的情感中心。作者一次也没把他写成抽象的victim，从头到尾都是afather、a working father、the beloved chef and father。而社区给他定下的那个日子，叫National Jacky Liang Day——他给自己起的那个方便别人叫的名字，最后成了所有人记住他的方式。</div></div>
+<div class="row" id="pn-2"><div class="row-top"><span class="w">Brooklyn</span></div><div class="def">简要介绍：美国纽约市五个行政区之一，人口约260 万，是纽约人口最多的区。19 世纪后期因地铁与桥梁建成而迅速城市化，此后长期是移民落脚的第一站：加勒比裔、华人、墨西哥裔、俄罗斯裔各有聚居街区。华人社区在20 世纪下半叶由曼哈顿唐人街向外溢出，逐渐在布鲁克林南部（日落公园第八大道一带、本森赫斯特等）成形，如今是纽约第二大唐人街。<br>本文中的意思：故事发生与生活的地方。文中两处关键：the Brooklyn subway stationwhere his father was fatally beaten（案发地）与the Chinese enclave of Brooklynwhere he lived（他住的地方）。作者用这两处把“他死在哪儿”和“他活在哪儿”并置——他住在这个圈里，死在圈外。</div></div>
+<div class="row" id="pn-3"><div class="row-top"><span class="w">Fort Hamilton Parkway station</span></div><div class="def">简要介绍：布鲁克林的一个地铁站，位于地铁D 线（BMT 西端线）上，站体为高架结构，铁轨架在街面上方，站台在头顶，乘客需从街面走楼梯上去。站名取自附近的一条大道，该大道又以布鲁克林西南岸的汉密尔顿堡命名——那是一座19 世纪的海岸炮台，至今仍是美军设施。因为站体高架、紧贴居民区，列车进站出站的声响在桥墩下方格外重。<br>本文中的意思：案发地点。理解它“高架、要爬楼梯、底下是十字路口”这三个物理特征，第3 段的climbed up the subway stairs、站台上的pay their respects、第2 段的amid theroar of passing trains 才都有画面。作者写beneath 而不写under，也是因为这个站压在人头顶上。</div></div>
+<div class="row" id="pn-4"><div class="row-top"><span class="w">the D train</span></div><div class="def">简要介绍：纽约地铁的一条快速线路，标志色为橙色，起于布朗克斯区诺伍德-205 街，穿过曼哈顿中城，经布鲁克林日落公园、本森赫斯特一带，终到康尼岛。它在本森赫斯特至康尼岛段为高架线，白天列车密集，站台噪音很大。纽约地铁是全球站点最多的城市轨道系统之一，全年24 小时运行。<br>本文中的意思：他最后一趟回家的车。11 月25 日夜里，他在餐馆下工后坐上D 线往回走——文章没有写“他遇害了”，写的是“他正在回家”。这四个字，就是全篇最疼的地方。</div></div>
+<div class="row" id="pn-5"><div class="row-top"><span class="w">Thanksgiving</span></div><div class="def">简要介绍：美国联邦假日，定在每年十一月第四个星期四，2026 年为11 月26 日。源于17 世纪新英格兰殖民者的丰收感恩，1863 年由林肯定为全国节日。它对美国人的意义超过圣诞节：这是“回家”的最大理由，节日期间数千万人跨州驾车或乘机，一年中公路与机场最堵的几天就在此时。传统晚餐是烤火鸡、南瓜派，饭前常有全家轮流说“今年感谢什么”的环节。</div></div>
+<div class="row" id="pn-6"><div class="row-top"><span class="w">United Chinese Americans / UCA</span></div><div class="def">简要介绍：2016 年9 月在华盛顿特区成立的全国性非营利、无党派华人组织，创会会长为薛海培。它的定位是通过公民参与和政治参与，为美国华人社区争取权益，主张华人从“沉默的少数”转向“参与的少数”。组织规模不大，但擅长串联——把各州、各城市的华人社团临时组织成联盟，就单一议题集中发声。<br>本文中的意思：第4 段的“后台”。一百多个城市同时上街，第一反应是民愤自发；文章却点明according to、leading a coalition、organizing the events——有人拉群、排日程、分工、定同一天。这一句把文章的性质改了：它不是“一起惨案引发同情”，是“一个少数族裔社区在动用组织能力向制度施压”。</div></div>
+<div class="row" id="pn-7"><div class="row-top"><span class="w">Haipei Shue</span></div><div class="def">简要介绍：美国华人联合会（UCA）创会会长，长期从事华人社区组织与公共事务倡导工作，常就反亚裔歧视、移民政策等议题在媒体上发声。文章中他以会长身份，就梁杰财之死发表书面声明。<br>本文中的意思：第7 段的说话人，也是全篇金句的作者。“not just atragedy for one family; it is a wake-up call for our entire society”——一个组织的会长，用一份书面声明，把一起刑事案件定性成整个社会的问题。这是语言的分量，也是组织的位置。</div></div>
+<div class="row" id="pn-8"><div class="row-top"><span class="w">Julie Yang</span></div><div class="def">简要介绍：美国马里兰州蒙哥马利郡议会议员（此名为音译，中文名未见于报道）。蒙哥马利郡紧邻华盛顿特区西北，是全美亚裔人口比例较高的郡之一，华人社区规模可观。<br>本文中的意思：第6 段的说话人，全场共鸣最高点。“我们用两样东西在美国建起自己的生活：会做的那口吃食，和肯下的那份苦功”——这段之所以能让人眼眶热，是因为它没夸这个群体多聪明、多优秀，它说的是我们手里有什么。</div></div>
+<div class="row" id="pn-9"><div class="row-top"><span class="w">Montgomery County Council</span></div><div class="def">简要介绍：美国马里兰州蒙哥马利郡的立法机构，由11 名议员组成（历史上为9 人，2022 年起扩至11 人），其中4 名由全县选民选出、7 名按选区选出，任期四年。郡议会权力相当实：预算、土地使用、地方条例都在它手里，因此郡议员在本地的能见度远高于国会议员。<br>本文中的意思：Julie Yang 的身份来源，也是文章一个不动声色的信息点：站出来讲话的不只是街头的人，还有在任的民选官员。这跟第11 段那个elected officials 是呼应的——压力已经传到了体制内部。</div></div>
+<div class="row" id="pn-10"><div class="row-top"><span class="w">GoFundMe</span></div><div class="def">简要介绍：美国最大的个人众筹网站，2010 年成立于加州圣迭戈。任何人都可以开一个页面，写清缘由、定个目标金额，然后转发出去；医疗费、丧葬费、火灾、车祸、学费是常见用途。平台对个人筹款收取少量手续费，页面主人可以随时停止接受捐款。它每年会公布年度筹款榜单。<br>本文中的意思：第10 段的载体。文章没说“很多人被感动了”，它说的是这个页面已经停止接受捐款、截至周日晚筹得一千二百多万美元、是全平台今年最高的一笔。一个2022 年才落地的厨师，死后九天，收到了全美陌生人凑出来的一千二百万。</div></div>
+<div class="row" id="pn-11"><div class="row-top"><span class="w">National Jacky Liang Day</span></div><div class="def">简要介绍：不是一个官方设立的纪念日，而是UCA 及其联盟在2022 年12 月组织全美串联时，给那一天起的名字（The group is calling it...）。这类“命名”是美国社区运动的常见手法：给一个日子取名，等于给一场分散的悼念一个共同的名号，方便传播、方便被引用、方便明年再办。<br>本文中的意思：全文的收束点之一。一个2022 年才到美国、在布鲁克林掌勺、一天干十一个钟头的人，死后被冠上了National。而冠在他名字前面的，是那个他自己起的、原本只为方便别人叫的Jacky。</div></div>
+<div class="row" id="pn-12"><div class="row-top"><span class="w">NYPD</span></div><div class="def">简要介绍：New York City Police Department，1845 年成立，是美国规模最大的市警察机构，警员约3.4 万人（含文职超过5 万）。它同时负责巡逻、刑侦、反恐与交通，地铁系统由其中的交通警察局（Transit Bureau）管辖。市长与警察局长对增派警力的决定有直接权限，因此“加派多少警员”在纽约一直是政治议题。<br>本文中的意思：第11 段的动作发出者之一。hundreds of additional NYPD officers——注意additional 这个词：本来有人，又加了人。这也是文章最后的落点：制度动了，动的方式是加人，不是改法。</div></div>
+<div class="row" id="pn-13"><div class="row-top"><span class="w">National Guard</span></div><div class="def">简要介绍：美国的州属预备役武装，各州设国民警卫队，平时由州长指挥（联邦化时才归总统），成员多为有本职工作的兼职军人。它不是“军队进城”：飓风、暴雪、骚乱、大型活动（如马拉松、节日安保）都会调动。纽约州国民警卫队规模约1.7 万人，在公共交通站点协助巡逻属于常规支援任务。<br>本文中的意思：文章特意点出的一个细节。州国民警卫队成员被派去地铁巡逻——这个动作在美国通常意味着地方政府认为常规警力不够。中文读者容易误读成“军队戒严”，其实不是。</div></div>
+<div class="row" id="pn-14"><div class="row-top"><span class="w">Silicon Valley</span></div><div class="def">简要介绍：位于加州旧金山湾区南部（圣克拉拉谷一带），因20 世纪中期半导体产业聚集而得名（硅是芯片材料）。苹果、谷歌、Meta、英伟达等科技公司总部或核心机构在此，是全美亚裔、尤其华裔与印度裔工程师最集中的地区之一。<br>本文中的意思：第4 段地理跨度的一端。spanning from New York and Washington, DC, to California's SiliconValley——从东海岸到西海岸，作者用一根线把整个美国拉了出来。而硅谷这一端不是随手写的：那里正是华人技术移民最密集的地方。</div></div>
+<div class="row" id="pn-15"><div class="row-top"><span class="w">Asian Americans</span></div><div class="def">简要介绍：指具有亚洲血统的美国公民或居民，人口约2400 万（2020 年人口普查），是增长最快的族裔群体之一。内部分化极大：东亚（华、日、韩）、东南亚（越、菲、柬埔寨）、南亚（印度、巴基斯坦、孟加拉）在语言、宗教、收入与移民路径上差异悬殊，因此“亚裔社区”本身是一个被外部视角合并出来的说法。<br>本文中的意思：文章反复使用的群体单位。值得注意的是作者的用词层次：AsianAmerican communities（复数，承认内部差异）、Chinese Americans（第5 段引用原话）、their Asian neighbors（第11 段，落到“邻居”）。三个说法，三种距离。</div></div>
+<div class="row" id="pn-16"><div class="row-top"><span class="w">Covid-19 pandemic</span></div><div class="def">简要介绍：2019 年底出现、2020 年3 月由世卫组织宣布全球大流行，持续至2023 年5月才不再构成“国际关注的突发公共卫生事件”。美国累计死亡超过一百万人。疫情期间，反亚裔仇恨事件在美国大幅上升——2020 年3 月至2021 年3 月，Stop AAPI Hate 平台记录到约3800 起自报事件；2021 年3 月16 日亚特兰大三家按摩店枪击案致8 人死亡，其中6 名为亚裔女性，成为全美亚裔上街的转折点。<br>本文中的意思：第9 段的“旧伤”。for many, the attack brings up painful memoriesof the surge of anti-Asian violence during the Covid-19 pandemic——这一句不是修辞：对很多华人来说，看到这条新闻，脑子里第一个弹出来的就是那两年。作者只用一句，唤醒了整段记忆。</div></div>
+<div class="row" id="pn-17"><div class="row-top"><span class="w">Cantonese cuisine</span></div><div class="def">简要介绍：中国八大菜系之一，源自广东，讲究本味、火候与镬气，代表菜有白切鸡、烧鹅、清蒸鱼、老火靓汤。它是海外中餐的主力：19 世纪广东移民把粤菜带到美国，唐人街早期的“杂碎馆”几乎全是粤菜底子，直到20 世纪末才有川菜、湘菜、东北菜陆续进入。今天纽约的粤菜馆仍多由广东、香港移民经营。<br>本文中的意思：文章中一个不起眼但很有分量的信息：a Cantonese restaurant inBrooklyn。它说明他不是一个抽象的“移民劳工”，而是一个具体的手艺人——他会的那口菜，正是第6 段Julie Yang 说的“把我们和祖辈连在一起”的那样东西。</div></div>
+<div class="row" id="pn-18"><div class="row-top"><span class="w">charged as an adult</span></div><div class="def">简要介绍：美国刑事司法中的一项程序安排：未成年人在特定重罪案件中（各州规定不同），可被移交成人刑事法庭审理，一旦定罪，量刑、关押场所与假释规则均按成人标准执行。纽约州2019 年通过“提高刑责年龄”改革，把刑事责任年龄提高到18 岁，16、17 岁原则上进“青年法庭”；但谋杀等最重罪名仍可留在成人法庭——这就是文中17 岁者被按成人处理、13 岁与15 岁者按未成年处理的原因。此外，纽约对13 至15 岁在特定重罪上设有“青少年罪犯”（juvenile offender）制度，可不经移交而按成人量刑，这是控辩双方争夺的关键。<br>本文中的意思：第8 段最容易被听众漏掉的一句，也是全段真正的信息：同一件事，三个人，两套司法系统。作者把这句话放在罪名清单的最后，不解释、不评论——但它是这篇文章里“不平等”最具体的一次显形。</div></div>
+<div class="row" id="pn-19"><div class="row-top"><span class="w">hate crime laws in the US</span></div><div class="def">简要介绍：美国没有统一的“仇恨犯罪”罪名。联邦层面有1968 年《民权法》与2009年《马修·谢泼德法》，各州另有自己的仇恨犯罪法。通行做法是“量刑加重”（sentencing enhancement）：先定一个基础罪名（如袭击、谋杀），若检方能证明动机源于被害人的种族、宗教、性取向、性别或残疾，刑期上浮。因此“是否仇恨犯罪”的关键不在行为，而在动机能否被证据证明——聊天记录、现场辱骂、既往言论都是常见证据。<br>本文中的意思：第5、9 两段的支点。没有这个概念，作者那句there isn't enoughevidence to support hate crime charges 就只是一句官话；有了它，你才知道那句话的意思是“我们拿不到证明动机的证据”，而不是“我们认为这不是仇恨”。</div></div>
+<div class="row" id="pn-20"><div class="row-top"><span class="w">the New York subway system</span></div><div class="def">简要介绍：1904 年通车，全球站点最多的城市轨道系统之一（472 座车站），全年24 小时运营，工作日日均客流约300 多万人次。由大都会运输署（MTA）下属的纽约市捷运局运营。历史上它曾是治安焦虑的代名词——1970 至80 年代犯罪高发，1990 年代经“破窗式”治理后大幅下降；疫情后客流未完全恢复，逃票与随机暴力事件成为本地舆论的长期议题。<br>本文中的意思：文章最后的落点所在。第11 段那组数据的对照——全市报案犯罪下降、地铁重案上升近4%——之所以扎人，是因为每个纽约人每天都在用脚投票：走哪一段、等哪一班、晚上绕不绕路。从11岁儿子赴美奔丧，到谷ai凌被围攻：梁杰才案为何越闹越大？<div class="def role">依据《时代周刊》2026-12-15 报道。</div></div></div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="tab-3">
+            <div class="p-nav">
+<a href="#p-headline">标题 · 时代周刊<span class="hint">从11岁儿子赴美奔丧，到谷ai凌被围攻：梁杰才案为何越闹越大？</span></a>
+<a href="#p1">Paragraph 1<span class="hint">Liang Jie Cai crossed an ocean to …</span></a>
+<a href="#p2">Paragraph 2<span class="hint">Amid the roar of passing trains, t…</span></a>
+<a href="#p3">Paragraph 3<span class="hint">Friends and family members, includ…</span></a>
+<a href="#p4">Paragraph 4<span class="hint">Across the United States and abroa…</span></a>
+<a href="#p5">Paragraph 5<span class="hint">Authorities have said there isn’t …</span></a>
+<a href="#p6">Paragraph 6<span class="hint">Julie Yang, a member of the Montgo…</span></a>
+<a href="#p7">Paragraph 7<span class="hint">“When a working father loses his l…</span></a>
+<a href="#p8">Paragraph 8<span class="hint">On the night of November 25, Liang…</span></a>
+<a href="#p9">Paragraph 9<span class="hint">Hate crime charges have not been a…</span></a>
+<a href="#p10">Paragraph 10<span class="hint">Liang’s case has resonated far bey…</span></a>
+<a href="#p11">Paragraph 11<span class="hint">Many New York residents have joine…</span></a>
+              </div>
+          </div>
+        </div>
+
+        <div class="tab-bar">
+          <button class="tab-btn active" onclick="showTab(1,this)">1 词汇</button>
+          <button class="tab-btn" onclick="showTab(2,this)">2 专有名词</button>
+          <button class="tab-btn" onclick="showTab(3,this)">3 段落导航</button>
+        </div>
+
+      </div><!-- /side-body -->
+    </div>
+  </aside>
+
+</div><!-- /layout -->
+
+<!-- ==================== 底部翻译练习 ==================== -->
+<section class="practice" id="practice">
+  <h2>练习</h2>
+
+  <div class="fold" id="fold-exercise">
+    <button class="fold-head" onclick="toggleFold('fold-exercise')">
+      <span>练习题</span><span class="arrow">▶</span>
+    </button>
+    <div class="fold-body">从11岁儿子赴美奔丧，到谷ai凌被围攻：梁杰才案为何越闹越大？请将以下中文句子翻译为英文（参考答案见后）1. 梁杰财跨过一片大洋，为的是给十一岁的儿子挣一个未来。2. 这个周末，孩子终于到了美国，结果却是坐在一辆面包车里流泪——车外，布鲁克林那座地铁站的正下方正在守夜。3. 亲友们爬上了地铁站的楼梯，其中有人是从中国赶来的，他们要到站台上向他致哀。上个月感恩节前夜，他就是在那座站台上被一群青少年打倒、踩踏致死的。4. “反亚裔的仇恨是真实的。针对华裔美国人的歧视是真实的。政府的不作为是真实的。”5. “我们用两样东西在美国建起自己的生活：一样是我们会做的那口吃食，它把我们与祖辈的根脉连在一起；另一样是我们肯下的那份苦功。”6. “当一个上班的父亲，在一次日常通勤中失去生命，这不只是一个家庭的悲剧，这是对整个社会的一声警钟。”他说，梁杰财的死就像“划亮了一根火柴”，而这一点火星，已经烧成燎原之势，成了一场席卷全国的抗议。</div>
+  </div>
+
+  <div class="fold" id="fold-answer">
+    <button class="fold-head" onclick="toggleFold('fold-answer')">
+      <span>参考答案</span><span class="arrow">▶</span>
+    </button>
+    <div class="fold-body">参考答案<br><br>1. Liang Jie Cai crossed an ocean to build a future for his 11-year-old son. 2. This weekend, the boy finally reached America, only to sit weeping in a van during a vigil beneath the Brooklyn subway station where his father was fatally beaten. 3. Friends and family members, including some who traveled from China, climbed up the subway stairs to pay their respects on the platform where Liang was fatally beaten and stomped by a group of teenagers on Thanksgiving Eve. 4. "Anti-Asian hate is real. Discrimination against Chinese Americans is real. Government inaction is real." 5. "We build our life in America with two things: the food we know how to make and that connects us to our heritage, and the hard work we are willing to put in." 6. "When a working father loses his life on a routine commute, it is not just a tragedy for one family; it is a wake-up call for our entire society," he said. Liang's death, Shue said, has been like "lighting up a match" that has become a spreading prairie fire of national protest.</div>
+  </div>
+</section>
+
+<script>
+/* ========== 极简原生 JS：折叠 / 搜索高亮 / 面板显隐 ========== */
+
+/* ========== 打印：桌面 / iPad / Android 直调；iPhone 走分享菜单；微信先回浏览器 ========== */
+function printTip(msg, ms){
+  var old = document.getElementById('print-tip');
+  if(old && old.parentNode) old.parentNode.removeChild(old);
+  var t = document.createElement('div');
+  t.id = 'print-tip';
+  t.className = 'print-tip';
+  t.textContent = msg;
+  document.body.appendChild(t);
+  void t.offsetHeight;            /* 强制 reflow：不依赖 rAF，任何环境都能上过渡 */
+  t.classList.add('show');
+  setTimeout(function(){
+    t.classList.remove('show');
+    setTimeout(function(){ if(t.parentNode) t.parentNode.removeChild(t); }, 300);
+  }, ms || 4600);
+}
+
+function legacyCopy(text, cb){
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.setAttribute('readonly','');
+  ta.style.position = 'fixed';
+  ta.style.left = '-9999px';
+  document.body.appendChild(ta);
+  ta.select();
+  try{ document.execCommand('copy'); }catch(e){}
+  document.body.removeChild(ta);
+  if(cb) cb();
+}
+
+function copyPageLink(){
+  var url = location.href;
+  var done = function(){ printTip('链接已复制，粘到 Safari 里打开就能打印。', 3200); };
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(done, function(){ legacyCopy(url, done); });
+  }else{
+    legacyCopy(url, done);
+  }
+}
+
+function closePrintGuide(){
+  var m = document.getElementById('pg-mask');
+  if(!m) return;
+  m.classList.remove('show');
+  setTimeout(function(){ if(m.parentNode) m.parentNode.removeChild(m); }, 240);
+}
+
+/* opts: {title, desc, steps:[...], primaryLabel, primaryAction} */
+function openPrintGuide(opts){
+  closePrintGuide();
+  var m = document.createElement('div');
+  m.id = 'pg-mask';
+  m.className = 'pg-mask';
+
+  var card = document.createElement('div');
+  card.className = 'pg-card';
+
+  var h = document.createElement('h3');
+  h.textContent = opts.title;
+  card.appendChild(h);
+
+  var p = document.createElement('p');
+  p.textContent = opts.desc;
+  card.appendChild(p);
+
+  var ol = document.createElement('ol');
+  (opts.steps || []).forEach(function(s){
+    var li = document.createElement('li');
+    li.textContent = s;
+    ol.appendChild(li);
+  });
+  card.appendChild(ol);
+
+  var acts = document.createElement('div');
+  acts.className = 'pg-acts';
+  if(opts.primaryLabel && opts.primaryAction){
+    var b1 = document.createElement('button');
+    b1.className = 'pg-primary';
+    b1.textContent = opts.primaryLabel;
+    b1.onclick = function(){ closePrintGuide(); opts.primaryAction(); };
+    acts.appendChild(b1);
+  }
+  var b2 = document.createElement('button');
+  b2.className = 'pg-ghost';
+  b2.textContent = opts.primaryLabel ? '取消' : '知道了';
+  b2.onclick = closePrintGuide;
+  acts.appendChild(b2);
+  card.appendChild(acts);
+
+  m.appendChild(card);
+  document.body.appendChild(m);
+  void m.offsetHeight;            /* 强制 reflow：不依赖 rAF */
+  m.classList.add('show');
+  m.addEventListener('click', function(e){ if(e.target === m) closePrintGuide(); });
+}
+
+/* ========== 打印视图兜底：任何入口打印前切到 print-sheet 视图，打完恢复 ========== */
+window.addEventListener('beforeprint', function(){ document.body.classList.add('print-sheet'); });
+window.addEventListener('afterprint', function(){ document.body.classList.remove('print-sheet'); });
+/* print-sheet-safety：万一浏览器不触发 afterprint，用户再碰页面就自动恢复 */
+document.addEventListener('pointerdown', function(){ document.body.classList.remove('print-sheet'); }, true);
+
+function doPrint(){
+  var ua = navigator.userAgent || '';
+  var inWX = /MicroMessenger|WeChat/i.test(ua);
+  var isIPhone = /iPhone|iPod/i.test(ua);
+  var isIPad = /iPad/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/i.test(ua);
+  var isHarmony = /HarmonyOS/i.test(ua);
+  /* 0) 首页弹窗（iframe）里：打印的是外层首页（日历+弹窗叠加），必须先去独立页面 */
+  var inFrame = false;
+  try{ inFrame = (window.self !== window.top); }catch(e){ inFrame = true; }
+  if(inFrame && (inWX || isIPhone || isIPad || isAndroid || isHarmony)){
+    openPrintGuide({
+      title: '先去独立页面再打印',
+      desc: '你现在是在首页的弹窗里看这篇精读页，在这里打印会把首页的日历一起印出来。',
+      steps: [
+        '点下面的「前往独立页面」',
+        '页面会跳到精读页本体（不在弹窗里）',
+        '再点一次「🖨 打印」，按提示操作'
+      ],
+      primaryLabel: '前往独立页面',
+      primaryAction: function(){
+        try{ window.top.location.href = location.href; }
+        catch(e){ copyPageLink(); }        /* 跨域被拦时退回复制链接 */
+      }
+    });
+    return;
+  }
+
+  /* 1) 微信内置浏览器：打印接口被屏蔽，先请用户回到系统浏览器 */
+  if(inWX){
+    openPrintGuide({
+      title: '微信里打不了印',
+      desc: '微信内置浏览器屏蔽了打印功能，换到 Safari 或系统浏览器里打开就能用。',
+      steps: [
+        '点右上角 ···',
+        '选「在默认浏览器打开」（找不到就先把链接复制出来）',
+        '在浏览器里再点一次「🖨 打印」'
+      ],
+      primaryLabel: '复制链接',
+      primaryAction: copyPageLink
+    });
+    return;
+  }
+
+  /* 2) iPhone Safari：window.print() 静默失败，只能走系统分享菜单 */
+  if(isIPhone && !isIPad){
+    if(navigator.share){
+      openPrintGuide({
+        title: '在 iPhone 上打印',
+        desc: 'iPhone 的 Safari 不响应网页里的直接打印，从系统的「分享」两步就到。',
+        steps: [
+          '点下面的「打开分享菜单」',
+          '在弹出面板里向下滑，找到并点「打印」',
+          '只要 PDF：在打印预览里双指放大，即可「存储到文件」'
+        ],
+        primaryLabel: '打开分享菜单',
+        primaryAction: function(){
+          document.body.classList.add('print-sheet');   /* beforeprint 之外的冗余保险 */
+          var sheetDone = false;
+          var cleanup = function(){ if(sheetDone) return; sheetDone = true; document.body.classList.remove('print-sheet'); };
+          try{ window.addEventListener('afterprint', cleanup, {once:true}); }catch(e){}
+          try{
+            var pr = navigator.share({ title: document.title, url: location.href });
+            /* share-cleanup-safe-v1：分享面板一关就撤样式，Safari 会在排版打印预览时回流，
+               分页错位、多出一张空白页。改成 afterprint 或 120s 后再恢复。 */
+            var later = function(){ setTimeout(cleanup, 120000); };
+            if(pr && pr.then){ pr.then(later, later); }
+            else{ setTimeout(cleanup, 120000); }
+          }catch(e){ cleanup(); }
+        }
+      });
+    }else{
+      openPrintGuide({
+        title: '在 iPhone 上打印',
+        desc: '这个浏览器没有开放网页打印，用 Safari 打开后按下面两步操作。',
+        steps: [
+          '点 Safari 工具栏中间的「分享」图标 ⤴',
+          '向下滑找到「打印」；只要 PDF 就在预览里双指放大后「存储到文件」'
+        ],
+        primaryLabel: '复制链接',
+        primaryAction: copyPageLink
+      });
+    }
+    return;
+  }
+
+  /* 3) iPad / Android / 鸿蒙 / 桌面：直接调起 */
+  if(isIPad || isAndroid || isHarmony){
+    printTip('正在调起打印…若没反应，请用浏览器菜单里的「打印 / 存为 PDF」。', 4200);
+    try{ window.print(); }catch(e){}
+    return;
+  }
+  try{
+    window.print();
+  }catch(e){
+    printTip('当前浏览器没有响应打印，请用浏览器菜单里的「打印 / 存为 PDF」。');
+  }
+}
+
+function toggleNotes(btn){
+  btn.nextElementSibling.classList.toggle('open');
+  btn.textContent = btn.nextElementSibling.classList.contains('open')
+    ? '收起本段注释' : '查看本段注释';
+}
+
+/* 右侧面板分页：1 词汇总表 / 2 专有名词表 / 3 段落导航 */
+function showTab(n, btn){
+  [1,2,3].forEach(function(i){
+    var pane = document.getElementById('tab-'+i);
+    if(pane) pane.classList.toggle('active', i === n);
+  });
+  var bar = document.querySelector('.tab-bar');
+  if(bar){
+    var btns = bar.querySelectorAll('.tab-btn');
+    for(var k=0;k<btns.length;k++){
+      btns[k].classList.toggle('active', k === n-1);
+    }
+  }
+  /* 若面板处于收起状态，切换分页时自动展开 */
+  var body = document.getElementById('side-body');
+  if(body && body.classList.contains('hidden')) setSide(true, false);
+  var panes = document.querySelector('.tab-panes');
+  if(panes && !btn) panes.scrollTop = 0;
+}
+
+function toggleFold(id){
+  document.getElementById(id).classList.toggle('open');
+}
+
+/* 导图双版本切换：矢量版 / 手绘版 */
+function showMindmap(mode, btn){
+  MM_VIEWS.forEach(function(m){
+    var el = document.getElementById('mm-' + m);
+    if(el) el.style.display = (m === mode) ? '' : 'none';
+  });
+  document.querySelectorAll('.mm-btn').forEach(function(b){ b.classList.remove('active'); });
+  if(btn) btn.classList.add('active');
+}
+
+/* 导图视图清单（共读页会多出 extra=课件原图） */
+var MM_VIEWS = ['vector', 'image', 'extra'];
+
+
+/* 矢量导图：点击分支标题折叠 / 展开子节点 */
+var MM_BRANCHES = ['bc1','bc2','bc3','bc4'];
+function toggleBranch(id){
+  var kids = document.getElementById(id);
+  var collapsed = kids.classList.toggle('collapsed');
+  var arrow = document.querySelector('.mm-arrow[data-for="'+id+'"]');
+  if(arrow) arrow.textContent = collapsed ? '▸' : '▾';
+  syncAllBtn();
+}
+/* shouldExpand = true 全部展开；false 全部收起 */
+function setAllBranches(shouldExpand){
+  MM_BRANCHES.forEach(function(id){
+    var isCollapsed = document.getElementById(id).classList.contains('collapsed');
+    if(shouldExpand && isCollapsed) toggleBranch(id);
+    if(!shouldExpand && !isCollapsed) toggleBranch(id);
+  });
+}
+function syncAllBtn(){
+  var anyCollapsed = MM_BRANCHES.some(function(id){
+    return document.getElementById(id).classList.contains('collapsed');
+  });
+  document.getElementById('mm-all-btn').textContent = anyCollapsed ? '全部展开' : '全部收起';
+}
+function toggleAllMindmap(){
+  /* 若当前显示手绘版，先切回矢量版再操作 */
+  if(document.getElementById('mm-vector').style.display === 'none'){
+    showMindmap('vector', document.getElementById('mm-vector-btn'));
+  }
+  var anyCollapsed = MM_BRANCHES.some(function(id){
+    return document.getElementById(id).classList.contains('collapsed');
+  });
+  /* 有收起的 → 全部展开；全展开 → 全部收起 */
+  setAllBranches(anyCollapsed);
+  syncAllBtn();
+}
+document.querySelectorAll('.mm-branch').forEach(function(g){
+  g.addEventListener('click', function(){ toggleBranch(g.getAttribute('data-target')); });
+});
+
+/* ========== 右侧面板开合：宽屏默认收成竖条，点击展开；偏好记入 localStorage ========== */
+var SIDE_PREF = 'outward-side-open-v1';
+function sideWide(){ return window.matchMedia('(min-width:768px)').matches; }
+function sideHidden(){
+  var b = document.getElementById('side-body');
+  return !!b && b.classList.contains('hidden');
+}
+function syncSideBtn(){
+  var btn = document.querySelector('.side-collapse');
+  if(!btn) return;
+  if(sideWide() && sideHidden()){
+    btn.textContent = '展开查询面板';
+    btn.title = '点击展开查询面板，与正文并排显示';
+  }else{
+    btn.textContent = sideHidden() ? '展开面板' : '收起面板';
+    btn.title = '';
+  }
+}
+function setSide(open, remember){
+  var body = document.getElementById('side-body');
+  if(!body) return;
+  body.classList.toggle('hidden', !open);
+  document.body.classList.toggle('side-collapsed', !open);
+  if(remember){ try{ localStorage.setItem(SIDE_PREF, open ? '1' : '0'); }catch(e){} }
+  syncSideBtn();
+  if(typeof syncHeaderHeight === 'function') syncHeaderHeight();
+}
+function toggleSide(){
+  setSide(sideHidden(), true);   /* 收起状态点一下就展开 */
+}
+(function initSide(){
+  var saved = null;
+  try{ saved = localStorage.getItem(SIDE_PREF); }catch(e){}
+  /* 手机保持展开（面板在页面底部）；电脑 / iPad 首次访问默认收起，之后按用户上次的选择 */
+  var open = sideWide() ? (saved === '1') : true;
+  setSide(open, false);
+  window.addEventListener('resize', syncSideBtn);
+})();
+
+/* 实时搜索：高亮全文英文块 + 标记表格命中行 + 列出跳转链接 */
+var lastMarks = [];
+function clearMarks(){
+  lastMarks.forEach(function(m){
+    var parent = m.parentNode;
+    parent.replaceChild(document.createTextNode(m.textContent), m);
+    parent.normalize();
+  });
+  lastMarks = [];
+  document.querySelectorAll('tr.row-hit').forEach(function(r){ r.classList.remove('row-hit'); });
+}
+
+function doSearch(q){
+  clearMarks();
+  var result = document.getElementById('search-result');
+  q = q.trim();
+  if(!q){ result.textContent = ''; return; }
+
+  /* 1) 高亮左侧正文英文块 */
+  var hitParas = [];
+  document.querySelectorAll('.en-block').forEach(function(block){
+    var marksBefore = lastMarks.length;   /* 本段新增的高亮数，用于按段统计 */
+    var walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT, null, false);
+    var nodes = [];
+    while(walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function(node){
+      var text = node.nodeValue, lower = text.toLowerCase(), needle = q.toLowerCase();
+      var idx = lower.indexOf(needle);
+      if(idx === -1) return;
+      var frag = document.createDocumentFragment(), pos = 0;
+      while(idx !== -1){
+        frag.appendChild(document.createTextNode(text.slice(pos, idx)));
+        var mark = document.createElement('mark');
+        mark.className = 'hl';
+        mark.textContent = text.slice(idx, idx + q.length);
+        frag.appendChild(mark);
+        lastMarks.push(mark);
+        pos = idx + q.length;
+        idx = lower.indexOf(needle, pos);
+      }
+      frag.appendChild(document.createTextNode(text.slice(pos)));
+      node.parentNode.replaceChild(frag, node);
+    });
+    if(lastMarks.length > marksBefore){
+      var para = block.closest('.paragraph');
+      if(para) hitParas.push(para.id);
+    }
+  });
+
+  /* 2) 词汇总表 / 专有名词表：命中行加底色 */
+  var vocabHit = false, properHit = false;
+  ['vocab-list','proper-list'].forEach(function(tid){
+    document.querySelectorAll('#'+tid+' .row').forEach(function(row){
+      if(row.textContent.toLowerCase().indexOf(q.toLowerCase()) !== -1){
+        row.classList.add('row-hit');
+        if(tid === 'vocab-list') vocabHit = true; else properHit = true;
+      }
+    });
+  });
+
+  /* 3) 结果区：跳转链接 */
+  var links = hitParas.map(function(pid){
+    var label = pid === 'p-headline' ? '标题' : ('¶ ' + pid.replace('p',''));
+    return '<a href="#'+pid+'">'+label+'</a>';
+  }).join('');
+  result.innerHTML = (links || vocabHit || properHit)
+    ? ('命中 ' + hitParas.length + ' 段：' + links +
+       (vocabHit ? '<a href="javascript:void(0)" onclick="showTab(1)">→ 词汇表</a>' : '') +
+       (properHit ? '<a href="javascript:void(0)" onclick="showTab(2)">→ 专名表</a>' : ''))
+    : '未找到匹配内容';
+
+  /* 4) 自动翻到有命中的分页：保证「查到了就看得见」 */
+  if(vocabHit) showTab(1);
+  else if(properHit) showTab(2);
+}
+
+/* ========== 顶部固定栏高度校准（供侧栏 sticky 与锚点补偿使用） ========== */
+function syncHeaderHeight(){
+  var hd = document.querySelector('header');
+  if(hd) document.documentElement.style.setProperty('--header-h', hd.offsetHeight + 'px');
+}
+syncHeaderHeight();
+window.addEventListener('load', syncHeaderHeight);
+window.addEventListener('resize', syncHeaderHeight);
+
+/* ========== 点击正文中高亮的单词：展开本段注释并定位到该词条 ========== */
+document.addEventListener('click', function(e){
+  var m = e.target.closest ? e.target.closest('mark.voc') : null;
+  if(!m) return;
+  var id = m.getAttribute('data-note');
+  var item = id ? document.getElementById(id) : null;
+  if(!item) return;
+  var group = item.closest('.notes-group');
+  if(group && !group.classList.contains('open')){
+    group.classList.add('open');
+    var btn = group.previousElementSibling;
+    if(btn && btn.classList.contains('notes-toggle')) btn.textContent = '收起本段注释';
+  }
+  item.classList.add('flash');
+  item.scrollIntoView({behavior:'smooth', block:'center'});
+  setTimeout(function(){ item.classList.remove('flash'); }, 1800);
+});
+/* ===== 逐段朗读 para-audio-v3 ===== */
+var PARA_AUDIO_BASE = 'audio/2026-12-15';
+var PARA_AUDIO_ENABLED = true;   // 预习原文阶段为 false：不注入朗读按钮，避免点开 404
+var paraAudioEl = null, paraPlayingBtn = null;
+function stopParaAudio(){
+  if(paraAudioEl){ paraAudioEl.pause(); try{paraAudioEl.currentTime = 0;}catch(e){} }
+  if(paraPlayingBtn){ paraPlayingBtn.classList.remove('playing'); paraPlayingBtn = null; }
+}
+function toggleParaAudio(btn, n){
+  if(paraPlayingBtn === btn){ stopParaAudio(); return; }
+  stopParaAudio();
+  if(!paraAudioEl) paraAudioEl = new Audio();
+  paraAudioEl.src = PARA_AUDIO_BASE + '/uk-p' + n + '.m4a';
+  paraAudioEl.onended = stopParaAudio;
+  paraAudioEl.onerror = function(){
+    stopParaAudio(); btn.classList.add('error'); btn.title = '本段音频未生成';
+  };
+  paraAudioEl.play().catch(function(){});
+  paraPlayingBtn = btn; btn.classList.add('playing');
+}
+(function initParaAudio(){
+  if(!PARA_AUDIO_ENABLED) return;
+  var SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    + 'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    + '<path d="M11 5 L6.5 9 H3.5 V15 H6.5 L11 19 Z"/>'
+    + '<path class="pa-w1" d="M14.8 9.4 A4 4 0 0 1 14.8 14.6"/>'
+    + '<path class="pa-w2" d="M17.4 7 A7.6 7.6 0 0 1 17.4 17"/></svg>';
+  document.querySelectorAll('section.paragraph').forEach(function(sec){
+    var m = (sec.id || '').match(/^p(\d+)$/);
+    if(!m) return;
+    var label = sec.querySelector('.p-label');
+    if(!label || label.querySelector('.p-audio')) return;
+    label.innerHTML = '<span class="p-label-text">' + label.innerHTML + '</span>';
+    var btn = document.createElement('button');
+    btn.className = 'p-audio'; btn.type = 'button';
+    btn.setAttribute('aria-label', '朗读本段'); btn.title = '朗读本段（英音）';
+    btn.innerHTML = SVG;
+    btn.addEventListener('click', function(){ toggleParaAudio(btn, m[1]); });
+    label.appendChild(btn);
+  });
+})();
+/* ===== 标题朗读 + 连续播放 para-audio-title-v2 ===== */
+var paChain = false;
+try{ paChain = localStorage.getItem('pa-chain') === '1'; }catch(e){}
+var paOrder = [], paCur = -1, paPre = null;
+
+function paSrcOf(btn){
+  var sec = btn.closest('section');
+  var m = sec && (sec.id || '').match(/^p(\d+)$/);
+  return PARA_AUDIO_BASE + (m ? '/uk-p' + m[1] : '/uk-title') + '.m4a';
+}
+function paPreload(i){
+  var nxt = paOrder[i + 1];
+  if(!nxt) return;
+  if(!paPre) paPre = new Audio();
+  paPre.preload = 'auto';
+  paPre.src = paSrcOf(nxt);
+}
+function paAttachWatch(){
+  if(paraAudioEl && !paraAudioEl.__paWatch){
+    paraAudioEl.__paWatch = 1;
+    paraAudioEl.addEventListener('ended', function(){
+      if(!paChain || paCur < 0) return;
+      var nxt = paOrder[paCur + 1];
+      if(nxt) nxt.click();          // 复用按钮点击：状态/动画/滚动全部走同一入口
+    });
+  }
+}
+function toggleTitleAudio(btn){
+  if(paraPlayingBtn === btn){ stopParaAudio(); return; }
+  stopParaAudio();
+  if(!paraAudioEl) paraAudioEl = new Audio();
+  paraAudioEl.src = PARA_AUDIO_BASE + '/uk-title.m4a';
+  paraAudioEl.onended = stopParaAudio;
+  paraAudioEl.onerror = function(){
+    stopParaAudio(); btn.classList.add('error'); btn.title = '标题音频未生成';
+  };
+  paraAudioEl.play().catch(function(){});
+  paraPlayingBtn = btn; btn.classList.add('playing');
+}
+(function initTitleAudioV2(){
+  if(!PARA_AUDIO_ENABLED) return;
+  var sec = document.getElementById('p-headline');
+  if(!sec) return;
+  var label = sec.querySelector('.p-label');
+  if(!label) return;
+  var SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    + 'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    + '<path d="M11 5 L6.5 9 H3.5 V15 H6.5 L11 19 Z"/>'
+    + '<path class="pa-w1" d="M14.8 9.4 A4 4 0 0 1 14.8 14.6"/>'
+    + '<path class="pa-w2" d="M17.4 7 A7.6 7.6 0 0 1 17.4 17"/></svg>';
+  var titleBtn;
+  if(label.querySelector('.p-audio')){          // v1 已注入过喇叭，直接复用
+    titleBtn = label.querySelector('.p-audio');
+  }else{
+    label.innerHTML = '<span class="p-label-text">' + label.innerHTML + '</span>';
+    titleBtn = document.createElement('button');
+    titleBtn.className = 'p-audio'; titleBtn.type = 'button';
+    titleBtn.setAttribute('aria-label', '朗读标题'); titleBtn.title = '朗读标题（英音）';
+    titleBtn.innerHTML = SVG;
+    titleBtn.addEventListener('click', function(){ toggleTitleAudio(titleBtn); });
+    label.appendChild(titleBtn);
+  }
+  // 「听全文」开关（放在标题喇叭右侧）
+  var loop = document.createElement('button');
+  loop.className = 'pa-loop' + (paChain ? ' on' : '');
+  loop.type = 'button'; loop.textContent = '听全文';
+  loop.title = '听全文：从当前位置按顺序播完整篇';
+  loop.setAttribute('aria-pressed', String(paChain));
+  loop.addEventListener('click', function(){
+    paChain = !paChain;
+    loop.classList.toggle('on', paChain);
+    loop.setAttribute('aria-pressed', String(paChain));
+    try{ localStorage.setItem('pa-chain', paChain ? '1' : '0'); }catch(e){}
+  });
+  label.appendChild(loop);
+
+  // 播放序列：标题 → 各段（DOM 顺序；排除标题区自身——它的 class 也含 paragraph）
+  paOrder = [titleBtn];
+  document.querySelectorAll('section.paragraph').forEach(function(s2){
+    if(!/^p\d+$/.test(s2.id || '')) return;
+    var b = s2.querySelector('.p-audio');
+    if(b) paOrder.push(b);
+  });
+
+  // 捕获阶段监听任意喇叭点击：记录听全文起点 / 滚动跟随 / 预载下一段
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('.p-audio') : null;
+    if(!b) return;
+    paCur = paOrder.indexOf(b);
+    setTimeout(paAttachWatch, 0);               // paraAudioEl 可能刚由 v3 创建
+    if(paChain){
+      var s2 = b.closest('section');
+      if(s2 && s2.scrollIntoView) s2.scrollIntoView({behavior:'smooth', block:'center'});
+      paPreload(paCur);
+    }
+  }, true);
+})();
+</script>
+<script id="search-jump">
+/* 搜全文跳转：?q=关键词 → 定位到该句并橙色高亮（#ffc078，与列表页黄色区分） */
+(function(){
+  try{
+    var q=(new URLSearchParams(location.search)).get('q');
+    if(!q||!q.trim())return;
+    var parts=q.trim().split(/\s+/).map(function(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')});
+    var re=new RegExp(parts.join('\\s+'),'i');
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,
+      {acceptNode:function(n){return n.nodeValue.trim()?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
+    var nodes=[],nd;while((nd=walker.nextNode()))nodes.push(nd);
+    var full='',spans=[];
+    nodes.forEach(function(x){spans.push([full.length,full.length+x.nodeValue.length,x]);full+=x.nodeValue});
+    var m=full.match(re);
+    function toView(el){try{el.scrollIntoView({behavior:'smooth',block:'center'})}catch(e){el.scrollIntoView()}}
+    if(m){
+      var s=m.index,e=s+m[0].length,done=null;
+      spans.forEach(function(sp){
+        var a=sp[0],b=sp[1],x=sp[2];
+        if(b<=s||a>=e)return;
+        try{
+          var rng=document.createRange();
+          rng.setStart(x,Math.max(s,a)-a);rng.setEnd(x,Math.min(e,b)-a);
+          var mk=document.createElement('mark');
+          mk.style.background='#ffc078';mk.style.color='inherit';
+          rng.surroundContents(mk);
+          if(!done)done=mk;
+        }catch(err){}
+      });
+      if(done)toView(done);
+    }else{
+      /* 关键词跨标签拼接无法整体匹配时：退而定位到包含它的最小块级元素，橙框提示 */
+      var els=document.querySelectorAll('div,p,h1,h2,h3,li');
+      for(var i=0;i<els.length;i++){var el=els[i];
+        if(el.querySelector('div,p,li'))continue;
+        if(re.test(el.textContent)){
+          el.style.outline='3px solid #ffc078';el.style.outlineOffset='2px';
+          toView(el);break;
+        }
+      }
+    }
+  }catch(e){}
+})();
+</script></body>
+</html>
