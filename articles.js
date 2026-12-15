@@ -1,6 +1,13 @@
 // ===== 文章数据库（独立静态资源；正文全文见 search-index.js） =====
     const ARTICLES = [
       {
+        title: "Five Takeaways From the First Day of the G-20 Summit",
+        publishDate: "2026-12-16",
+        fileKey: "2026-12-16_001",
+        readingPath: "/outward-reading/articles/2026/12/2026-12-16_001.reading.html",
+        source: "The Wall Street Journal"
+      },
+      {
         title: "Jacky Liang’s 11-year-old son, now in the US, awaits his father’s funeral",
         publishDate: "2026-12-15",
         fileKey: "2026-12-15_001",
