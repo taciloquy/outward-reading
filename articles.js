@@ -1,6 +1,13 @@
 // ===== 文章数据库（独立静态资源；正文全文见 search-index.js） =====
     const ARTICLES = [
       {
+        title: "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.",
+        publishDate: "2026-12-17",
+        fileKey: "2026-12-17_001",
+        readingPath: "/outward-reading/articles/2026/12/2026-12-17_001.reading.html",
+        source: "The New York Times"
+      },
+      {
         title: "Five Takeaways From the First Day of the G-20 Summit",
         publishDate: "2026-12-16",
         fileKey: "2026-12-16_001",
