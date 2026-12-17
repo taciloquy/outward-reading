@@ -1,6 +1,13 @@
 // ===== 文章数据库（独立静态资源；正文全文见 search-index.js） =====
     const ARTICLES = [
       {
+        title: "Meet the New Movie Supervillain. His Power Is Money, and His Lair Is Silicon Valley.",
+        publishDate: "2026-12-18",
+        fileKey: "2026-12-18_001",
+        readingPath: "/outward-reading/articles/2026/12/2026-12-18_001.reading.html",
+        source: "The New York Times"
+      },
+      {
         title: "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.",
         publishDate: "2026-12-17",
         fileKey: "2026-12-17_001",
