@@ -264,11 +264,14 @@ def split_lead_cards(cards, head_text):
     版面上一整页的词卡都排在编号段之前，但其中一部分注释的是标题
     （valuation / blockbuster / IPO），另一部分注释的是导语句
     （PBC / fully diluted valuation / in a bid to），必须按实际词形归位。
+    撇号按等价类匹配：词卡常写直撇号 '（U+0027），PDF 标题用弯引号 ’（U+2019）。
     """
+    quote_class = "['’‘ʼ]"
     head, body = [], []
     for c in cards:
         base = c['w'].split(' / ')[0]
         pat = r'\s+'.join(re.escape(t) for t in base.split())
+        pat = re.sub(r"['’‘ʼ]", lambda _m: quote_class, pat)
         (head if re.search(pat, head_text or '', re.I) else body).append(c)
     return head, body
 

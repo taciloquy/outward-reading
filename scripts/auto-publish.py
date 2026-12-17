@@ -264,10 +264,17 @@ def token_variants(tok):
     return [v for v in out if v]
 
 
+# 词卡撇号多写成直撇号 '（U+0027），但 PDF 正文/标题常用弯引号 ’/‘/ʼ，
+# 匹配时视为等价，否则 didn't forget 无法在 Didn’t Forget 上定位。
+QUOTE_CLASS = "['’‘ʼ]"
+
+
 def regex_for_tokens(toks):
     parts = []
     for t in toks:
-        parts.append(r"\s+".join(re.escape(x) for x in t.split()))
+        seg = r"\s+".join(re.escape(x) for x in t.split())
+        seg = re.sub(r"['’‘ʼ]", lambda _m: QUOTE_CLASS, seg)
+        parts.append(seg)
     return r"(?<!\w)" + r"\s+".join(parts) + r"(?!\w)"
 
 
