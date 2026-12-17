@@ -1,87 +1,822 @@
 {
  "date": "2026-12-17",
- "title_tag": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries. —— 美国《纽约时报》外刊讲解第1261天",
- "h1": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.",
+ "title_tag": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will —— 美国《纽约时报》外刊讲解第1261天",
+ "h1": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
  "source_label": "纽约时报",
  "category": "美国《纽约时报》外刊讲解 第1261天",
- "read_minutes": 9,
- "nav_hint": "沃伦·巴菲特的遗嘱里，没有忘记员工、记者和一位桥牌搭档。",
- "audio": false,
+ "read_minutes": 12,
+ "nav_hint": "巴菲特遗嘱曝光：助理获300万美元，员工每人10万，连记者和牌友都有份",
  "headline": {
-  "en_html": "",
-  "zh": "",
-  "notes": []
+  "en_html": "<span>Warren Buffett <mark class=\"voc\">Didn’t Forget</mark> Employees, Journalists and a Bridge Partner in His <mark class=\"voc\">Will</mark></span><span class=\"headline-sub\">Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.</span>",
+  "zh": "巴菲特遗嘱曝光：助理获300万美元，员工每人10万，连记者和牌友都有份这位亿万富翁的大部分财富——以及他名下的全部伯克希尔·哈撒韦股票——都捐给了慈善事业。但他的遗嘱，也逐项列明了一长串受益人。巴菲特遗嘱曝光：助理获300万美元，员工每人10万，连记者和牌友都有份美国纽约时报外刊讲解第1261天",
+  "notes": [
+   {
+    "w": "didn't forget",
+    "ipa": "/ˌdɪdnt fərˈɡet/",
+    "pos": "phrase",
+    "en": "didn‘t forget (phrase) means did not fail to remember someone or something; here it means no one was left out",
+    "zh": "“没有忘记”（forget 的过去时否定式），遗嘱语境核心义为没有漏掉、心里记着",
+    "ctx": "标题不说left，不说 gave，更不用法律词bequeath，偏偏用“没忘”——把“分钱”写成了“记得”。否定式比remembered 轻，却更暖：本来是可以忘的，他没忘。顺手记一个考点：forget to do 是忘了该做的事，forget doing 是忘了自己做过。",
+    "ex1": "Don't forget to call me when you land.落地了别忘了给我打电话。",
+    "ex2": "He never forgot the people who helped him when he had nothing. 他从未忘记那些在他一无所有时帮过他的人。"
+   },
+   {
+    "w": "will",
+    "ipa": "/wɪl/",
+    "pos": "n. & v.",
+    "en": "a will (n.) is a legal document in which a person states who should receive their property after their death; as a verb, to will (v.) means to leave something to someone in a will",
+    "zh": "“意愿、意志”（古英语willan，想要），法律语境核心义为遗嘱；动词义为遗赠",
+    "ctx": "全文钥匙词。will 既是那张纸，也是“我愿意”——遗嘱的本质，是一个人最后一次表达意愿。作者通篇都在提醒你：这张纸上的话有软有硬，不是每句都算命令。",
+    "ex1": "She made a will leaving her flat to her niece.她立了遗嘱，把公寓留给了侄女。",
+    "ex2": "He willed his book collection to the local library. 他把自己的藏书遗赠给了当地图书馆。"
+   }
+  ]
  },
  "paragraphs": [
   {
-   "en_html": "The bulk of Warren Buffett’s fortune went to charity, but there was still a good amount left over for family, longtime employees, his former bridge partner and a CNBC anchor, according to his will filed in state court on Friday.",
-   "zh": "",
-   "notes": []
+   "en_html": "Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to <mark class=\"voc\">charity</mark>. But his will also <mark class=\"voc\">spells out</mark> a range of <mark class=\"voc\">beneficiaries</mark>.",
+   "zh": "这位亿万富翁的大部分财富——以及他名下的全部伯克希尔·哈撒韦股票——都捐给了慈善事业。但他的遗嘱，也逐项列明了一长串受益人。",
+   "notes": [
+    {
+     "w": "charity",
+     "ipa": "/ˈtʃærəti/",
+     "pos": "n.",
+     "en": "charity (n.) means the giving of money or help to people in need; a charity is also an organization that does this work",
+     "zh": "“仁爱、施予”（拉丁语caritas，爱、珍视），语境核心义为慈善（事业）；可数时指慈善机构",
+     "ctx": "go to charity 里的charity 不可数，指“慈善这件事”，前面不加the、不加a。作者用抽象名词，是让钱“流向一个方向”，而不是“捐给几家机构”。谈富豪大额捐赠，更正式的词是philanthropy。",
+     "ex1": "Most of his fortune went to charity, and only a small part went to his family. 他的大部分财产都捐给了慈善事业，留给家人的只是一小部分。",
+     "ex2": "The concert raised £2 million for children's charities. 这场音乐会为多家儿童慈善机构筹得200万英镑。"
+    },
+    {
+     "w": "spell out",
+     "ipa": "/spel aʊt/",
+     "pos": "phrasal v.",
+     "en": "to spell out means to explain something in detail and in a way that is very clear",
+     "zh": "“一个字母一个字母拼出来”（spell 拼写+ out 出来），语境核心义为逐项说明、说清楚、一一列明",
+     "ctx": "",
+     "ex1": "The contract spells out exactly who gets paid and when. 合同逐条写明了谁在什么时候拿多少钱。",
+     "ex2": "She spelled out her reasons for leaving, one by one. 她把自己的离职理由一条一条讲清楚了。"
+    },
+    {
+     "w": "beneficiary",
+     "ipa": "/ˌbenɪˈfɪʃəri/",
+     "pos": "n.",
+     "en": "a beneficiary is a person or organization that receives money or property from a will, a trust or an insurance policy",
+     "zh": "“被行了好处的人”（bene- 好+ fic 做+ -ary 人；拉丁bene = well、facere = do），语境核心义为受益人",
+     "ctx": "本文的题眼。它不问你跟死者什么关系，只问你有没有被写在那张纸上——桥牌搭档、主播、主编按“继承人”算一个都不是，却全是beneficiary。作者选这个词，是把“谁是我的人”从血缘换成了“我给不给”。",
+     "ex1": "The 28 beneficiaries include two CNBC staff and his longtime bridge partner. 28名受益人中有两位CNBC员工和他的多年桥牌搭档。",
+     "ex2": "Her children were named as the main beneficiaries of the estate. 她的子女被列为遗产的主要受益人。"
+    }
+   ]
   },
   {
-   "en_html": "According to the will, Mr. Buffett left $100 million in a trust for his wife, Astrid Menks Buffett, and $20 million to each of his three children. Mr. Buffett also established a $20 million trust to 28 beneficiaries, to be paid out in the event of emergency medical expenses or personal financial disasters. Among those beneficiaries: Sharon Osberg, his longtime bridge partner; Carol Loomis, a friend and veteran journalist for Fortune magazine who helped him write his annual letter to shareholders; and Becky Quick, the CNBC anchor.",
-   "zh": "",
-   "notes": []
+   "en_html": "<mark class=\"voc\">The bulk of</mark> Warren Buffett’s <mark class=\"voc\">fortune</mark> went to charity, but there was still <mark class=\"voc\">a good amount</mark> <mark class=\"voc\">left over</mark> for family, longtime employees, his former bridge partner and a CNBC <mark class=\"voc\">anchor</mark>, according to his will <mark class=\"voc\">filed</mark> in state court on Friday.",
+   "zh": "据周五提交至州法院的遗嘱，沃伦·巴菲特的绝大部分财产捐给了慈善事业；但即便如此，仍有一笔相当可观的数目，留给了他的家人、多年老员工、他昔日的桥牌搭档，以及一位CNBC主播。",
+   "notes": [
+    {
+     "w": "the bulk of",
+     "ipa": "/ðə bʌlk əv/",
+     "pos": "phrase",
+     "en": "the bulk of something is the main or largest part of it",
+     "zh": "“船上的大宗货物”（bulk 源自古诺斯语bulki，本义船货、堆货），语境核心义为绝大部分、主体",
+     "ctx": "",
+     "ex1": "The bulk of his fortune went to charity, but a good amount was left over for the people around him. 他的绝大部分身家都去了慈善，但仍有一笔可观的钱留给了身边的人。",
+     "ex2": "Buying in bulk is cheaper, but only if you will actually use it all. 大批量买更便宜，前提是你真的用得完。"
+    },
+    {
+     "w": "fortune",
+     "ipa": "/ˈfɔːrtʃuːn/",
+     "pos": "n.",
+     "en": "a fortune is a very large amount of money; fortune also means luck or chance",
+     "zh": "“命运女神的安排”（拉丁语Fortuna，罗马神话中的命运女神），语境核心义为身家、巨额财产",
+     "ctx": "副标题用wealth，这里用fortune——同一件东西换着说，是新闻写作的避复；但味道变了：wealth 冷，是统计口径；fortune 带着“命里带来的”，像说这笔钱是运气给的，最后也要被收回去。",
+     "ex1": "He made a fortune in insurance and then gave most of it away. 他靠保险业发家，随后把大部分身家捐了出去。",
+     "ex2": "That watch costs a fortune, and it isn't even very accurate. 那块表贵得离谱，走得还不准。"
+    },
+    {
+     "w": "a good amount",
+     "ipa": "/ə ɡʊd əˈmaʊnt/",
+     "pos": "phrase",
+     "en": "a good amount means a fairly large amount",
+     "zh": "“足足的一笔”（good 放在数量词前意为“相当多的、足足的”），语境核心义为相当可观的一笔",
+     "ctx": "",
+     "ex1": "It takes a good hour to drive there from the city. 从市区开车过去要整整一个小时。",
+     "ex2": "There is still a good amount of snow on the roof. 屋顶上还积着厚厚一层雪。"
+    },
+    {
+     "w": "left over",
+     "ipa": "/left ˈoʊvər/",
+     "pos": "phrase",
+     "en": "left over means remaining after the rest has been used or given away",
+     "zh": "“被留在外面剩下的”（leave 留下+ over 余下），语境核心义为剩下的、剩余的",
+     "ctx": "文中是过去分词短语作后置定语，修饰a good amount，等于which was left over。注意那个still：在大头都捐完之后，还有——这个副词替读者“咦”了那一声。",
+     "ex1": "Anything left over after the funeral was given to the hospital. 葬礼结束后剩下的一切都捐给了医院。",
+     "ex2": "We ate the leftovers for lunch the next day. 第二天中午我们把剩菜吃了。"
+    },
+    {
+     "w": "anchor",
+     "ipa": "/ˈæŋkər/",
+     "pos": "n. & v.",
+     "en": "an anchor is a person who presents a news broadcast and holds the programme together; as a verb, to anchor means to present such a programme",
+     "zh": "“锚”（拉丁ancora，把船固定在海床上的铁钩），语境核心义为新闻主播；动词义为主持（新闻节目）",
+     "ctx": "",
+     "ex1": "She anchors the morning business programme and has interviewed him more than twenty times. 她主持早间财经节目，采访过他二十多次。",
+     "ex2": "The network brought in a veteran anchor to steady its evening news. 这家电视网请来一位资深主播，稳住晚间新闻。"
+    },
+    {
+     "w": "file",
+     "ipa": "/faɪl/",
+     "pos": "v. & n.",
+     "en": "to file (v.) means to officially submit a document to a court or an authority; a file (n.) is a folder or a collection of documents",
+     "zh": "“把纸页穿在一根线上”（拉丁filum，线；原指把文件穿线归档），法律语境核心义为正式提交、呈递；名词义为文件、档案",
+     "ctx": "",
+     "ex1": "The will was filed in state court on Friday, ten days after his death. 这份遗嘱在他去世十天后，于周五提交至州法院。",
+     "ex2": "The company filed a lawsuit against its former supplier. 公司对前供应商提起了诉讼。"
+    }
+   ]
   },
   {
-   "en_html": "Ms. Quick, who initially broke the news of Mr. Buffett’s death, had a longstanding relationship with the billionaire. She frequently hosted exclusive interviews with Mr. Buffett and played an integral role at the Berkshire Hathaway annual meetings, where she would curate questions.",
-   "zh": "",
-   "notes": []
+   "en_html": "According to the will, Mr. Buffett left $100 million in a <mark class=\"voc\">trust</mark> for his wife, Astrid Menks Buffett, and $20 million to each of his three children. Mr. Buffett also established a $20 million trust to 28 beneficiaries, to be <mark class=\"voc\">paid out</mark> <mark class=\"voc\">in the event of</mark> emergency medical expenses or personal financial disasters. Among those beneficiaries: Sharon Osberg, his longtime bridge partner; Carol Loomis, a friend and <mark class=\"voc\">veteran</mark> journalist for Fortune magazine who helped him write his annual letter to shareholders; and Becky Quick, the CNBC anchor.",
+   "zh": "据遗嘱，巴菲特先生将1亿美元置入信托，留予妻子阿斯特丽德·门克斯·巴菲特，另给三个子女各2000万美元。他还设立了一笔2000万美元的信托，惠及28位受益人：一旦出现紧急医疗费用或个人财务灾难，即可从中支取。受益人中有他多年的桥牌搭档莎伦·奥斯伯格，《财富》杂志资深记者、曾协助他撰写年度致股东信的老友卡罗尔·卢米斯，以及CNBC主播贝基·奎克。2%，他赢了。本文中的意思：全文的收尾。一个给全世界出了六十年主意的人，给妻子留的方案，是“一只或多只低成本的标普500指数基金”——最简单的办法，也是他一辈子推荐给别人的那个。U.S.Treasurybills/short-termgovernmentsecurities（短期美国国债）简要介绍：美国财政部发行的短期债券，期限通常在一年以内，被称为国库券（T-bills），被视为全球最接近“无风险”的资产之一。它与指数基金正形成对照：一个几乎不动，一个上下波动。本文中的意思：那10%。作者用thebalance（其余部分）指代它，是为了让句子轻——九成买指数，其余买国债。这10%的意义在于：股市暴跌时，它是那个能立刻变现、让持有人永远不必在最低点卖股票的部分。IRS（美国国税局）简要介绍：InternalRevenueService，美国联邦税务机构。在美国，报税资料通常要保存至少三年（国税局倒查期限一般为三年；少报比例较大时可达六年；未申报或涉欺诈则无期限）。本文中的意思：第11段那句“报税所需期间”的实际长度。巴菲特没写“三年”也没写“六年”，只写“报税所需期间”——他把期限交给了法律，自己一个字不写死。巴菲特遗嘱曝光：助理获300万美元，员工每人10万，连记者和牌友都有份",
+   "notes": [
+    {
+     "w": "trust",
+     "ipa": "/trʌst/",
+     "pos": "n. & v.",
+     "en": "a trust (n.) is a legal arrangement in which one person or company holds and manages money for the benefit of someone else; trust (v.) also means to believe someone is honest",
+     "zh": "“信任、托付”（古诺斯语traust，依靠），法律语境核心义为信托；动词义为信任",
+     "ctx": "注意冠词——trust 作“信任”不可数（I trust you），作“信托”可数（a trust）。给妻子的1亿为什么放进信托？不是不信任她，是给这笔钱加个保险箱：谁能拿、什么时候拿，白纸黑字定死，骗不走也乱花不掉。",
+     "ex1": "He left the money in a trust rather than giving it to her as cash. 他把这笔钱放进了信托，而不是直接给她现金。",
+     "ex2": "The assets are held in trust for his children until they turn 30. 这些资产由信托代管，直到他的孩子满30岁。"
+    },
+    {
+     "w": "pay out",
+     "ipa": "/peɪ aʊt/",
+     "pos": "phrasal v.",
+     "en": "to pay out means to give money to someone, especially a large sum from a fund or an insurance policy",
+     "zh": "“往外掏钱”（pay 付+ out 向外），金融语境核心义为拨付、支付、赔付",
+     "ctx": "",
+     "ex1": "The trust will pay out only when one of the 28 faces a medical emergency. 这笔信托只在28人中的某一人遇到医疗急难时才会拨款。",
+     "ex2": "The insurer paid out more than $10 million after the flood. 洪水过后，保险公司赔付了一千多万美元。"
+    },
+    {
+     "w": "in the event of",
+     "ipa": "/ɪn ði ɪˈvent əv/",
+     "pos": "phrase",
+     "en": "in the event of something means if something happens, especially something unusual or serious",
+     "zh": "“在……这件事发生的情况下”（event 事件），语境核心义为一旦发生……、万一……（比if 正式，多用于合同、条款、法律文本）",
+     "ctx": "作者不用if，用in the event of——因为它自带“这是条款，不是聊天”的分量。搭上emergency medical expenses 和personal financial disasters 两个重词，这句话就从“温暖”变成了“机制”：一个只在事故发生时才开盖的池子。",
+     "ex1": "In the event of a breach of contract, the buyer may demand a refund. 一旦发生违约，买方可要求退款。",
+     "ex2": "The money is only released in the event of an emergency. 这笔钱只在发生紧急情况时才会放出来。"
+    },
+    {
+     "w": "veteran",
+     "ipa": "/ˈvetərən/",
+     "pos": "n. & adj.",
+     "en": "a veteran is a person with a lot of experience in a particular activity; it also means a former member of the armed forces",
+     "zh": "“老兵”（拉丁vetus，老的），语境核心义为资深人士；作定语a veteran journalist 即资深记者",
+     "ctx": "",
+     "ex1": "Carol Loomis was a veteran journalist who helped him write his annual letters.卡罗尔·卢米斯是一位资深记者，曾帮他撰写年度致股东信。",
+     "ex2": "She is a veteran of three decades in financial journalism. 她在财经新闻这一行干了三十年，是位老手。"
+    }
+   ]
   },
   {
-   "en_html": "In the will, Mr. Buffett also suggests, but does not direct, that Ms. Quick be considered as a backup executor for the will. That role would pay a maximum of $1 million for family members and $250,000 yearly for nonfamily members. “I am touched that Warren thought of me in his will,” Ms. Quick said in a statement provided by CNBC. “I have no intention of drawing on the trust.”",
-   "zh": "",
-   "notes": []
+   "en_html": "Ms. Quick, who <mark class=\"voc\">initially</mark> <mark class=\"voc\">broke the news</mark> of Mr. Buffett’s death, had a <mark class=\"voc\">longstanding</mark> relationship with the billionaire. She frequently hosted <mark class=\"voc\">exclusive</mark> interviews with Mr. Buffett and played an <mark class=\"voc\">integral</mark> role at the Berkshire Hathaway annual meetings, where she would <mark class=\"voc\">curate</mark> questions.",
+   "zh": "奎克女士是最早报道巴菲特去世消息的人，她与这位亿万富翁相交已久。她曾多次主持对巴菲特的独家专访，在伯克希尔·哈撒韦的年度股东大会上更是举足轻重，负责遴选提问。",
+   "notes": [
+    {
+     "w": "initially",
+     "ipa": "/ɪˈnɪʃəli/",
+     "pos": "adv.",
+     "en": "initially means at the beginning",
+     "zh": "“在开头”（拉丁initium，开始；同根initial 最初的、initiate 发起），语境核心义为最初、最先",
+     "ctx": "",
+     "ex1": "The plan was initially reported as a tax cut. 这个计划最初被报道为一项减税措施。",
+     "ex2": "She initially said nothing, then wrote a short statement. 她起初一言不发，后来写了一份简短的声明。"
+    },
+    {
+     "w": "break the news",
+     "ipa": "/breɪk ðə nuːz/",
+     "pos": "phrase",
+     "en": "to break the news means to tell someone about something important, especially bad news; in journalism, it also means to be the first to report a story",
+     "zh": "“把消息打个口子”（break 打破+ news 消息），语境核心义为最先报出；也指把（坏）消息告诉别人",
+     "ctx": "千万别译成“打破消息”。这个词有两层，正好叠在Quick 身上：一层是记者行话“抢先报道”（break the story），一层是朋友意义上的“报丧”。她既是第一个报出死讯的记者，也是那位老友。",
+     "ex1": "Ms. Quick was the first to break the news of his death. 奎克女士是最早报出他去世消息的人。",
+     "ex2": "She sat him down gently to break the news about his father. 她让他坐下，轻声把父亲的事告诉了他。"
+    },
+    {
+     "w": "longstanding",
+     "ipa": "/ˌlɔːŋˈstændɪŋ/",
+     "pos": "adj.",
+     "en": "longstanding means having existed or continued for a long time",
+     "zh": "“站了很久的”（long 长+ standing 站立，stand 的现在分词构成形容词），语境核心义为由来已久的、长期存在的",
+     "ctx": "",
+     "ex1": "She had a longstanding relationship with the billionaire. 她与这位亿万富翁相交已久。",
+     "ex2": "The two countries have a longstanding dispute over the border. 两国在边界问题上长期存在争议。"
+    },
+    {
+     "w": "exclusive",
+     "ipa": "/ɪkˈskluːsɪv/",
+     "pos": "adj. & n.",
+     "en": "exclusive (adj.) means limited to one person or group and not shared with others; as a noun, an exclusive is a story reported by only one news organization",
+     "zh": "“把别人关在门外”（ex- 出+ claudere 关；同根exclude 排除、exclusion 排斥、exclusively 仅仅），语境核心义为独家的；名词an exclusive 即独家报道",
+     "ctx": "",
+     "ex1": "She landed an exclusive interview with him after the announcement. 公告发布后，她拿下了一次对他的独家专访。",
+     "ex2": "The club is exclusive, and membership costs a fortune. 这家俱乐部很排外，入会费高得离谱。"
+    },
+    {
+     "w": "integral",
+     "ipa": "/ˈɪntɪɡrəl/",
+     "pos": "adj.",
+     "en": "integral means necessary and important as a part of something",
+     "zh": "“完整的、没被动过的”（in- 否定+ tangere 触碰；同根integer 整数、 integrate 整合），语境核心义为不可或缺的、构成整体一部分的",
+     "ctx": "",
+     "ex1": "She played an integral role at the annual meetings. 她在年度股东大会上扮演着不可或缺的角色。",
+     "ex2": "Music is an integral part of the film, not just background. 音乐是这部电影的有机组成部分，不是背景音。"
+    },
+    {
+     "w": "curate",
+     "ipa": "/ˈkjʊreɪt/",
+     "pos": "v.",
+     "en": "to curate means to carefully select and organize a collection of things, especially for an exhibition or a public programme",
+     "zh": "“照管”（拉丁cura，care 照看；curator 策展人、馆长），语境核心义为精心挑选并编排（像策展一样）",
+     "ctx": "全段最毒的一个词。作者不写select，也不写organize——curate 的重点不在“挑”，在“挑完还要按一条线摆好”。六小时问答环节，问题成堆，她挑哪几个递到巴菲特嘴边、先问哪个，这叫定议程：一个记者能决定股神今天回答什么。",
+     "ex1": "At the annual meetings, she would curate the questions. 在年度股东大会上，由她来挑选并编排提问。",
+     "ex2": "The museum's new show was curated by a young scholar. 博物馆的这场新展由一位年轻学者策展。"
+    }
+   ]
   },
   {
-   "en_html": "Mr. Buffett also left $100,000 to Lacy O’Toole, the managing editor at CNBC, who had helped oversee the network’s productions with Mr. Buffett. “I was surprised and deeply touched to learn today that Warren Buffett had included me in his will,” Ms. O’Toole said in a statement provided by CNBC on Monday. “I will donate anything I receive to foundations whose work is close to my heart.”",
-   "zh": "",
-   "notes": []
+   "en_html": "In the will, Mr. Buffett also suggests, but does not <mark class=\"voc\">direct</mark>, that Ms. Quick be considered as a backup <mark class=\"voc\">executor</mark> for the will. That role would pay a maximum of $1 million for family members and $250,000 yearly for nonfamily members. “I am <mark class=\"voc\">touched</mark> that Warren thought of me in his will,” Ms. Quick said in a statement provided by CNBC. “I <mark class=\"voc\">have no intention of</mark> <mark class=\"voc\">drawing on</mark> the trust.”",
+   "zh": "巴菲特先生还在遗嘱中建议——但并未指令——考虑由奎克女士出任该遗嘱的备选执行人。该职务的报酬，亲属最高为100万美元，非亲属则为每年25万美元。“沃伦在遗嘱里想到了我，我很感动，”奎克女士在CNBC提供的一份声明中表示，“但我无意动用这笔信托。”",
+   "notes": [
+    {
+     "w": "direct",
+     "ipa": "/dəˈrekt/",
+     "pos": "v. & adj.",
+     "en": "to direct (v.) in a legal document means to order or instruct someone officially and with binding force",
+     "zh": "“对齐、指引”（di- 分开+ regere 引导、统治），法律语境核心义为指令、命令（有约束力）",
+     "ctx": "",
+     "ex1": "The will suggests, but does not direct, that she be considered. 遗嘱只是建议、并未指令考虑她。",
+     "ex2": "The court directed that the estate be divided equally among the children. 法院指令将遗产在子女间平均分配。"
+    },
+    {
+     "w": "executor",
+     "ipa": "/ɪɡˈzekjətər/",
+     "pos": "n.",
+     "en": "an executor is the person named in a will to carry out the instructions in it",
+     "zh": "“执行的人”（execute 执行+ -or 人），语境核心义为遗嘱执行人",
+     "ctx": "人走了，清点、报税、过户、分钱，全得这个人跑。它有个双胞胎 executioner（行刑者）——一个帮你分遗产，一个帮你分脑袋，同一个execute 既能“执行”也能“处决”。backup executor 即备选：他选的那位干不了，就由这个顶上。",
+     "ex1": "The will names her as a backup executor. 遗嘱指定她为备选执行人。",
+     "ex2": "The executor is responsible for filing the estate's taxes. 执行人负责申报遗产的税务。"
+    },
+    {
+     "w": "touched",
+     "ipa": "/tʌtʃt/",
+     "pos": "adj.",
+     "en": "touched means feeling grateful and emotionally affected by something kind that someone has done",
+     "zh": "“被轻轻碰了一下”（touch 触碰+ -ed），语境核心义为感动的",
+     "ctx": "不是happy，也不是excited——touched 是“心里被碰了一下”的那种软。对比moved（更深）、grateful（感激）、honored（荣幸）。她只说touched，一句多的辩解都没有，这是镜头前的分寸。",
+     "ex1": "I am touched that he thought of me in his will. 他在遗嘱里想到了我，我很感动。",
+     "ex2": "She was deeply touched by the letters from her former students. 她收到昔日学生的来信，深受感动。"
+    },
+    {
+     "w": "have no intention of",
+     "ipa": "/hæv noʊ ɪnˈtenʃn əv/",
+     "pos": "phrase",
+     "en": "have no intention of means do not plan or want to do something",
+     "zh": "“没有这个打算”（intention 意图← intend 打算；of 后接动名词），语境核心义为无意、不打算",
+     "ctx": "比I won't 客气，也比I don't want to 正式——它把话收在“打算”上，而不是“拒绝”上。这是英文里最体面的一种“我不干”，分寸刚好落在“我不但不拿，我连想都没想过”之间。",
+     "ex1": "I have no intention of drawing on the trust.我无意动用这笔信托。",
+     "ex2": "He has no intention of selling the shares, whatever the price. 不管什么价钱，他都没打算卖出这些股票。"
+    },
+    {
+     "w": "draw on",
+     "ipa": "/drɔː ɑːn/",
+     "pos": "phrasal v.",
+     "en": "to draw on something means to take money from a fund or supply, or to use something you have as a resource",
+     "zh": "“从里面拉出来”（draw 拉、取+ on/from 从……上），语境核心义为动用、支取；引申为凭借、利用",
+     "ctx": "重点在the trust 指哪一笔——不是妻子的1亿，是上一段那口2000万、 28人共用的池子；她本人就是28人之一。所以“无意动用”不是推掉1亿，是“我不会去那口池子里舀水”。别与draw up（起草）搞混。",
+     "ex1": "She said she had no intention of drawing on the trust. 她说自己无意动用那笔信托。",
+     "ex2": "He drew on decades of experience to answer the question. 他凭借几十年的经验回答了这个问题。"
+    }
+   ]
   },
   {
-   "en_html": "The disclosures raised questions about the potential of conflict of interest, given that journalists are traditionally not supposed to accept money from those whom they cover, in order to maintain journalistic independence.",
-   "zh": "",
-   "notes": []
+   "en_html": "Mr. Buffett also left $100,000 to Lacy O’Toole, the managing editor at CNBC, who had helped <mark class=\"voc\">oversee</mark> the <mark class=\"voc\">network</mark>’s <mark class=\"voc\">productions</mark> with Mr. Buffett. “I was surprised and deeply touched to learn today that Warren Buffett had included me in his will,” Ms. O’Toole said in a statement provided by CNBC on Monday. “I will donate anything I receive to <mark class=\"voc\">foundations</mark> whose work is close to my heart.”",
+   "zh": "巴菲特先生还给CNBC执行主编莱西·奥图尔留下了10万美元。她曾协助统筹CNBC与巴菲特相关的节目制作。“今天得知巴菲特先生把我写进了遗嘱，我既意外，又深受感动，”奥图尔女士在CNBC于周一提供的一份声明中说，“我收到的任何款项，都会捐给那些我真心看重的基金会。”",
+   "notes": [
+    {
+     "w": "oversee",
+     "ipa": "/ˌoʊvərˈsiː/",
+     "pos": "v.",
+     "en": "to oversee means to watch over a project or a process and be responsible for it",
+     "zh": "“从上面看着”（over 在上+ see 看），语境核心义为监督、统管、统筹",
+     "ctx": "与supervise（监管）、monitor（监测）的差别在口气： oversee 是“大方向我盯着，细活你们干”。文中had helped oversee 又是过去完成时：她帮忙做节目，发生在他把她写进遗嘱之前——先发生的事，用had done。",
+     "ex1": "She had helped oversee the network's productions with Mr. Buffett. 她曾协助统筹这家电视网与巴菲特相关的节目制作。",
+     "ex2": "A committee was set up to oversee the spending of the fund. 成立了一个委员会来监督这笔基金的使用。"
+    },
+    {
+     "w": "network",
+     "ipa": "/ˈnetwɜːrk/",
+     "pos": "n.",
+     "en": "a network in broadcasting is a group of radio or television stations that broadcast the same programmes",
+     "zh": "“编成的网”（net 网+ work 工作），语境核心义为电视网、广播网（不是“网络”）",
+     "ctx": "",
+     "ex1": "The network's productions with Mr. Buffett were enormously popular. 这家电视网与巴菲特合作制作的节目极受欢迎。",
+     "ex2": "She works for a cable news network in New Jersey. 她在一家位于新泽西的有线新闻电视网工作。"
+    },
+    {
+     "w": "production",
+     "ipa": "/prəˈdʌkʃn/",
+     "pos": "n.",
+     "en": "a production is a film, play or broadcast programme; it also means the process of making things （本文特指：熟词僻义。在媒体里production 是“节目制作”：television production 电视制作、a production team 制作团队。作者用the network's productions，把这些年CNBC 跟巴菲特有关的节目全收了进去。）",
+     "zh": "",
+     "ctx": "",
+     "ex1": "She helped oversee the network's productions with Mr. Buffett. 她曾协助统筹这家电视网与巴菲特相关的节目制作。",
+     "ex2": "The documentary was three years in production. 这部纪录片制作了三年。"
+    },
+    {
+     "w": "foundation",
+     "ipa": "/faʊnˈdeɪʃn/",
+     "pos": "n.",
+     "en": "a foundation is an organization that gives money for research, charity or education; it also means the base of a building or an idea",
+     "zh": "“地基”（拉丁fundus 底部；同根found 建立、fund 基金），语境核心义为基金会；另义为基础、地基",
+     "ctx": "",
+     "ex1": "She said she would donate the money to foundations whose work is close to her heart. 她说会把钱捐给那些她真心看重的基金会。",
+     "ex2": "Education is the foundation of everything else. 教育是其他一切的基础。"
+    }
+   ]
   },
   {
-   "en_html": "Journalist ethics experts said it could complicate coverage going forward. “It’s difficult to cover anything related to Berkshire Hathaway, or its companies, if the public knows you’ve received a gift from Warren Buffett,” said Stephen Adler, the founder and director of the Ethics and Journalism Initiative at N.Y.U. and former editor in chief of Reuters. “I know everybody currently involved has said they’re giving the money away, or they don’t intend to draw from it, which is helpful, but I think that it still puts them in a problematic situation.”",
-   "zh": "",
-   "notes": []
+   "en_html": "The <mark class=\"voc\">disclosures</mark> <mark class=\"voc\">raised questions about</mark> the potential of <mark class=\"voc\">conflict of interest</mark>, given that journalists <mark class=\"voc\">are</mark> traditionally not supposed to accept money from those whom they cover, in order to maintain journalistic independence.",
+   "zh": "这些披露引起了人们对潜在利益冲突的质疑。按传统，记者不应收受自己所报道对象的钱财，以维系新闻的独立。",
+   "notes": [
+    {
+     "w": "disclosure",
+     "ipa": "/dɪsˈkloʊʒər/",
+     "pos": "n.",
+     "en": "a disclosure is the act of making information public, or a fact that is made public",
+     "zh": "“把盖着的东西掀开”（dis- 拿走+ close 关；disclose 揭开），语境核心义为披露、公开；披露出来的信息",
+     "ctx": "",
+     "ex1": "The disclosures raised questions about a potential conflict of interest. 这些披露引发了人们对潜在利益冲突的质疑。",
+     "ex2": "The company was fined for failing to make full disclosure. 这家公司因未作全面披露而被罚款。"
+    },
+    {
+     "w": "raise questions about",
+     "ipa": "/reɪz ˈkwestʃənz əˈbaʊt/",
+     "pos": "phrase",
+     "en": "to raise questions about something means to cause people to doubt or ask questions about it",
+     "zh": "“把问题举起来”（raise 举起+ questions 问题），语境核心义为引起质疑、让人对……产生疑问",
+     "ctx": "",
+     "ex1": "The arrangement raised questions about whether the journalists could stay independent.这一安排让人质疑这些记者是否还能保持独立。",
+     "ex2": "His remarks raised doubts about the future of the project. 他的话让人对这个项目的未来产生了怀疑。"
+    },
+    {
+     "w": "conflict of interest",
+     "ipa": "/ˈkɑːnflɪkt əv ˈɪntrəst/",
+     "pos": "n. phrase",
+     "en": "a conflict of interest is a situation in which someone's personal interest could affect how they do their job",
+     "zh": "“利益相互撞车”（con- 一起+ fligere 撞；interest 此处不是“兴趣”，是“利益、好处”），语境核心义为利益冲突",
+     "ctx": "医生推自家药厂的药、评委给自家学生打满分、记者收了报道对象的钱——三个场景，一个公式：该替别人拿主意的人，手里多了一份自己的好处。interest 表“利益”时常用复数：one's best interests、vested interests。",
+     "ex1": "A gift from a source is a textbook conflict of interest for a reporter. 消息源给的礼物，对记者来说是教科书级的利益冲突。",
+     "ex2": "He declared a conflict of interest and stepped out of the meeting. 他申报了利益冲突，然后退出了会议。"
+    },
+    {
+     "w": "be supposed to",
+     "ipa": "/bi səˈpoʊzd tə/",
+     "pos": "phrase",
+     "en": "be supposed to means to be expected or required to do something according to a rule or custom",
+     "zh": "“被假定为”（sup- 在上+ ponere 放置→ suppose 假定），语境核心义为按理应当、按理要",
+     "ctx": "",
+     "ex1": "Journalists are traditionally not supposed to accept money from those they cover.按传统，记者不应收受自己所报道对象的钱。",
+     "ex2": "You are supposed to disclose any gift over $50. 超过50美元的礼物，按规矩应当申报。"
+    }
+   ]
   },
   {
-   "en_html": "Mr. Buffett is donating $10 million in cash and all of his Berkshire Hathaway shares to the Buffett Family Foundation, which is to be run by his three children, Howard, Susan and Peter. He states in the will that it would be Mr. Buffett’s “general preference” for all of the assets of that foundation to be distributed within 20 years of his passing. The estate held $153 billion in Berkshire Hathaway shares as of Friday.",
-   "zh": "",
-   "notes": []
+   "en_html": "Journalist <mark class=\"voc\">ethics</mark> experts said it could complicate coverage <mark class=\"voc\">going forward</mark>. “It’s difficult to cover anything related to Berkshire Hathaway, or its companies, if the public knows you’ve received a gift from Warren Buffett,” said Stephen Adler, the founder and director of the Ethics and Journalism Initiative at N.Y.U. and former editor in chief of Reuters. “I know everybody currently involved has said they’re <mark class=\"voc\">giving</mark> the money away, or they don’t intend to draw from it, which is helpful, but I think that it still puts them in a <mark class=\"voc\">problematic</mark> situation.”",
+   "zh": "新闻伦理学者指出，今后这可能会让相关报道变得棘手。“一旦公众知道，你曾接受沃伦·巴菲特的一笔馈赠，那么任何涉及伯克希尔·哈撒韦或其旗下公司的报道，都将很难做，”纽约大学新闻伦理计划创办人兼主任、路透社前总编辑斯蒂芬·阿德勒说。“我知道眼下牵涉其中的每一位都表示，会把这笔钱送出去，或无意动用它，这当然是好事，但我认为，他们仍然处在一种难堪的处境之中。”",
+   "notes": [
+    {
+     "w": "ethics",
+     "ipa": "/ˈeθɪks/",
+     "pos": "n.",
+     "en": "ethics means moral rules or principles about what is right and wrong, especially in a profession",
+     "zh": "“风俗、品性”（希腊语ēthikos，源自ethos 品性；同根ethical 伦理的），语境核心义为伦理、职业道德",
+     "ctx": "长得像复数，说“伦理学”这门学科时是单数；说“一套伦理准则”也常写作单数ethics。作定语直接摆前面：ethics experts、ethics rules。这里的ethics experts 不是教道德的老师，是研究新闻业该守什么规矩的人。",
+     "ex1": "Journalist ethics experts say the gifts could complicate coverage. 新闻伦理专家说，这些馈赠可能会让报道变得复杂。",
+     "ex2": "The code of ethics is taught in the first week of journalism school. 这套职业伦理准则，新闻学院第一周就教。"
+    },
+    {
+     "w": "going forward",
+     "ipa": "/ˈɡoʊɪŋ ˈfɔːrwərd/",
+     "pos": "phrase",
+     "en": "going forward means from now on, in the future",
+     "zh": "“往前走”（go 走+ forward 向前），语境核心义为今后、往后",
+     "ctx": "",
+     "ex1": "It could complicate coverage going forward. 今后，这可能会让相关报道变得更麻烦。",
+     "ex2": "The team will focus on cost control going forward. 团队往后会把重点放在成本控制上。"
+    },
+    {
+     "w": "give away",
+     "ipa": "/ɡɪv əˈweɪ/",
+     "pos": "phrasal v.",
+     "en": "to give away means to give something to someone for free; it can also mean to reveal a secret",
+     "zh": "“往外送”（give 给+ away 离开），语境核心义为捐掉、送掉；另义为说漏嘴、剧透",
+     "ctx": "平淡的“送”字在这里其实有分量：这些记者的回应是“钱我不会留在手里”，give away 就是“转手送干净”。它那个坏义（说漏嘴）也值得记：don't give away the ending 就是“别剧透”。",
+     "ex1": "They said they are giving the money away. 他们说自己会把钱都捐出去。",
+     "ex2": "Don't give away the ending; I haven't watched it yet. 别剧透结局，我还没看。"
+    },
+    {
+     "w": "problematic",
+     "ipa": "/ˌprɑːbləˈmætɪk/",
+     "pos": "adj.",
+     "en": "problematic means involving problems or difficult to deal with",
+     "zh": "“摆在面前的难题”（希腊语problēma，pro- 前+ ballein 扔；同根 problem），语境核心义为成问题的、难堪的、有麻烦的",
+     "ctx": "",
+     "ex1": "I think it still puts them in a problematic situation. 我认为，这仍然让他们处在一种很难堪的处境里。",
+     "ex2": "The data are problematic because the sample is too small. 这些数据有问题，因为样本太小。"
+    }
+   ]
   },
   {
-   "en_html": "“I tell the three children that it is theirs and it’s their responsibility to get it done well,” Mr. Buffett said in an interview in July with Ms. Quick about his decision to leave his money to his children, rather than the Gates Foundation, as he had originally envisioned. Peter Buffett wrote about the responsibility to efficiently use the money his father left him and his siblings in an opinion story shortly after his father’s passing. “Too many with wealth want their legacy to last as opposed to their wealth creating options for others,” Peter Buffett wrote. “Now nearly all of my father’s estate will be returned to the society that allowed him to do what he loved.”",
-   "zh": "",
-   "notes": []
+   "en_html": "Mr. Buffett is donating $10 million in cash and all of his Berkshire Hathaway shares to the Buffett Family Foundation, which <mark class=\"voc\">is to</mark> be run by his three children, Howard, Susan and Peter. He states in the will that it would be Mr. Buffett’s “<mark class=\"voc\">general preference</mark>” for all of the assets of that foundation to be <mark class=\"voc\">distributed</mark> within 20 years of his <mark class=\"voc\">passing</mark>. The <mark class=\"voc\">estate</mark> held $153 billion in Berkshire Hathaway shares <mark class=\"voc\">as of</mark> Friday.",
+   "zh": "巴菲特先生将1000万美元现金及名下全部伯克希尔·哈撒韦股票，捐给巴菲特家族基金会；该基金会将由他的三个孩子霍华德、苏珊和彼得负责管理。他在遗嘱中写明，其“总体意愿”是让该基金会的全部资产在他去世后20年之内分配完毕。截至周五，这份遗产名下持有的伯克希尔·哈撒韦股票价值1530亿美元。",
+   "notes": [
+    {
+     "w": "be to do",
+     "ipa": "/bi tə duː/",
+     "pos": "phrase",
+     "en": "be to do something means be arranged or expected to do it, especially officially",
+     "zh": "“被安排要……”（be + 不定式，表计划、安排、命令），语境核心义为将要、按计划要",
+     "ctx": "which is to be run by his three children——is to be 是两个东西叠在一起：be to do（表安排）+ 被动（to be run）。翻成人话就是“这个基金会，将来归三个孩子管”。法条、遗嘱、公告都爱用它：不是“可能会”，是“定下来要”。",
+     "ex1": "The foundation is to be run by his three children. 这家基金会将由他的三个孩子管理。",
+     "ex2": "The president is to visit the region next month. 总统定于下月访问该地区。"
+    },
+    {
+     "w": "general preference",
+     "ipa": "/ˈdʒenrəl ˈprefrəns/",
+     "pos": "n. phrase",
+     "en": "a general preference is a general wish or inclination rather than a strict instruction",
+     "zh": "“总体上的偏好”（general 总体的+ preference 偏好← prefer 更喜欢），语境核心义为总体意愿",
+     "ctx": "",
+     "ex1": "His “general preference” is that the assets be distributed within 20 years. 他的“总体意愿”是这些资产在20年内分配完毕。",
+     "ex2": "She has a general preference for quiet hotels.她总体上更偏好安静的酒店。"
+    },
+    {
+     "w": "distribute",
+     "ipa": "/dɪˈstrɪbjuːt/",
+     "pos": "v.",
+     "en": "to distribute means to give or share something out among a number of people or places",
+     "zh": "“分开给”（dis- 分开+ tribuere 给；同根tribute 贡品、contribute 贡献、 retribution 报应），语境核心义为分配、分发",
+     "ctx": "与hand out（发实物）、allocate（划拨预算）、disburse（付款，法律味最正）相比，distribute 最中性、最常用。文中all of the assets be distributed——注意又是be 原形，虚拟语气第三次露面。",
+     "ex1": "He wants all of the foundation's assets to be distributed within 20 years. 他希望这家基金会的全部资产在20年内分配完毕。",
+     "ex2": "Aid was distributed among the villages worst hit by the flood. 援助物资分发给了受洪水冲击最重的村庄。"
+    },
+    {
+     "w": "passing",
+     "ipa": "/ˈpæsɪŋ/",
+     "pos": "n.",
+     "en": "passing is a polite word for death",
+     "zh": "“走过、离去”（pass 经过+ -ing），语境核心义为去世（比death 委婉）",
+     "ctx": "",
+     "ex1": "He wants the money distributed within 20 years of his passing. 他希望这笔钱在他去世后20年内分配完毕。",
+     "ex2": "The company lowered its flag on the day of his passing. 他去世那天，公司降了半旗。"
+    },
+    {
+     "w": "estate",
+     "ipa": "/ɪˈsteɪt/",
+     "pos": "n.",
+     "en": "an estate is everything a person owns, especially land and property, at the time of their death",
+     "zh": "“地位、身家”（拉丁status，站立的状况；后指一个人全部的家当），法律语境核心义为遗产总额；另义为庄园、地产",
+     "ctx": "",
+     "ex1": "The estate held $153 billion in Berkshire Hathaway shares as of Friday. 截至周五，这份遗产名下持有的伯克希尔股票价值1530亿美元。",
+     "ex2": "He left an estate worth more than $2 billion. 他留下的遗产价值逾20亿美元。"
+    },
+    {
+     "w": "as of",
+     "ipa": "/æz əv/",
+     "pos": "prep. phrase",
+     "en": "as of a particular date means starting from or on that date",
+     "zh": "“自……起、截至”（as 到+ of 属于），语境核心义为截至（某日）；财经文体里的固定搭法",
+     "ctx": "为什么非要写“截至周五”？因为股价天天动，这个数字是一张快照，不是刻在石头上。他捐的不是1530亿“美元现金”，是“1530亿的股票”，会涨会跌，所以必须写明按哪天的价算。",
+     "ex1": "The estate held $153 billion in shares as of Friday. 截至周五，这份遗产持有价值1530亿美元的股票。",
+     "ex2": "As of this morning, no company had responded to the notice. 截至今天上午，还没有任何公司回应这份通知。"
+    }
+   ]
   },
   {
-   "en_html": "The will leaves $100,000 to each Berkshire Hathaway employee who did work traditionally performed at its 14th floor headquarters in Omaha, provided they have been working at least three days a week for the company for at least six months. It also leaves $3 million to Debra Bosanek, his longtime assistant.",
-   "zh": "",
-   "notes": []
+   "en_html": "“I tell the three children that it is theirs and it’s their responsibility to get it done well,” Mr. Buffett said in an interview in July with Ms. Quick about his decision to leave his money to his children, rather than the Gates Foundation, as he had originally <mark class=\"voc\">envisioned</mark>. Peter Buffett wrote about the responsibility to efficiently use the money his father left him and his <mark class=\"voc\">siblings</mark> in an <mark class=\"voc\">opinion story</mark> shortly after his father’s passing. “Too many with wealth want their <mark class=\"voc\">legacy</mark> to last <mark class=\"voc\">as opposed to</mark> their wealth creating options for others,” Peter Buffett wrote. “Now nearly all of my father’s estate will be returned to the society that allowed him to do what he loved.”",
+   "zh": "“我告诉三个孩子，这已经是他们的了，把它做好是他们的责任，”巴菲特先生在七月接受奎克女士采访时说道，他谈的是自己把钱留给孩子、而不给盖茨基金会的决定——后者本是他最初的设想。父亲去世后不久，彼得·巴菲特在一篇评论文章中写道，自己有责任把父亲留给他与兄妹们的钱用得高效。“太多有钱人希望自己的声名能够长久，而不是让财富去为别人创造选择，”彼得·巴菲特写道。“如今，父亲几乎全部遗产都将归还给那个让他得以做他所爱之事的社会。”",
+   "notes": [
+    {
+     "w": "envision",
+     "ipa": "/ɪnˈvɪʒn/",
+     "pos": "v.",
+     "en": "to envision means to imagine something as a future possibility or plan",
+     "zh": "“使看见”（en- 使+ vision 视界；字面“在心里先看见那个画面”），语境核心义为设想、构想",
+     "ctx": "比imagine 高级——imagine 是随便想，envision 是“心里先有一张图，再照着去规划”。as he had originally envisioned 是过去完成时：比他改遗嘱还早，那是他原来的图。",
+     "ex1": "He had originally envisioned giving most of his wealth to the Gates Foundation. 他最初的设想是把大部分财富给盖茨基金会。",
+     "ex2": "She envisions a city with no private cars in the centre. 她设想的城市，市中心没有私家车。"
+    },
+    {
+     "w": "sibling",
+     "ipa": "/ˈsɪblɪŋ/",
+     "pos": "n.",
+     "en": "a sibling is a brother or sister",
+     "zh": "“兄弟姐妹中的一员”（古英语sibling，原意“亲戚、同族”），语境核心义为兄弟姐妹",
+     "ctx": "",
+     "ex1": "The money his father left him and his siblings is a trust to be used well. 父亲留给他和兄妹的钱，是一笔要用好的托付。",
+     "ex2": "She has two siblings and both live abroad. 她有两个兄弟姐妹，都在国外生活。"
+    },
+    {
+     "w": "opinion story",
+     "ipa": "/əˈpɪnjən ˈstɔːri/",
+     "pos": "n. phrase",
+     "en": "an opinion story is an article that expresses a personal view rather than reporting news",
+     "zh": "“观点文章”（opinion 观点+ story 稿件），语境核心义为评论文章（美式报纸常称op-ed）",
+     "ctx": "op-ed 这个词的来历——opposite the editorial page，社论版对面那一页。报纸中间是社论（代表报社立场），对面那页印评论（代表个人观点）。所以作者写 opinion story，是在告诉你：这不是报道，是观点，是他自己的话。",
+     "ex1": "Peter Buffett wrote about it in an opinion story after his father's passing. 彼得·巴菲特在父亲去世后的一篇评论文章里写了这件事。",
+     "ex2": "The paper ran an op-ed arguing against the new tax. 这份报纸刊登了一篇反对新税的评论文章。"
+    },
+    {
+     "w": "legacy",
+     "ipa": "/ˈleɡəsi/",
+     "pos": "n.",
+     "en": "a legacy is something important that a person leaves behind after they die, such as an idea, an influence or property",
+     "zh": "“遗嘱里赠予的东西”（拉丁legatum，遗赠物；同根legal 法律的、legate 公使），语境核心义为精神遗产、名声与影响",
+     "ctx": "",
+     "ex1": "Too many with wealth want their legacy to last. 太多有钱人，想让自己的名声长久延续。",
+     "ex2": "He left a legacy of generosity that the city still remembers. 他留下的那种慷慨风气，这座城市至今还记得。"
+    },
+    {
+     "w": "as opposed to",
+     "ipa": "/æz əˈpoʊzd tu/",
+     "pos": "phrase",
+     "en": "as opposed to means rather than, or in contrast with",
+     "zh": "“被摆在对面”（oppose 反对、对立← ob- 对着+ ponere 放），语境核心义为而不是（强调强烈对照）",
+     "ctx": "比rather than 更“对立”一点，两样东西像被拉到台子两边摆着。这里对的是：legacy to last（要让名声留下来）vs wealth creating options for others（让钱去给别人创造选择）。一个是碑，一个是门。",
+     "ex1": "They want a monument, as opposed to money that creates options for others. 他们想要的是一座纪念碑，而不是能为别人创造选择权的钱。",
+     "ex2": "The course is practical, as opposed to purely theoretical. 这门课重实践，而非纯理论。"
+    }
+   ]
   },
   {
-   "en_html": "Mr. Buffett noted in his will that he believed it “desirable that all of my personal files be destroyed, except for those files needed for income tax purposes during such time as needed.” He left some leeway for his daughter to decide what counted as a personal file, but his directive could foreclose more intimate insights into his life.",
-   "zh": "",
-   "notes": []
+   "en_html": "The will leaves $100,000 to each Berkshire Hathaway employee who did work <mark class=\"voc\">traditionally</mark> performed at its 14th floor headquarters in Omaha, <mark class=\"voc\">provided</mark> they have been working at least three days a week for the company for at least six months. It also leaves $3 million to Debra Bosanek, his longtime assistant.",
+   "zh": "这份遗嘱给每一位在伯克希尔·哈撒韦奥马哈总部从事该处传统事务的员工留下10万美元，前提是他们每周为公司工作至少三天，且已满六个月。遗嘱还留给与他共事多年的助理黛比·博萨内克300万美元。",
+   "notes": [
+    {
+     "w": "traditionally",
+     "ipa": "/trəˈdɪʃənəli/",
+     "pos": "adv.",
+     "en": "traditionally means according to what has been done for a long time, rather than by rule or law",
+     "zh": "“按传统传下来的”（tradition 传统← trans- 过去+ dare 交），语境核心义为按传统、习惯上",
+     "ctx": "",
+     "ex1": "The will covers work traditionally performed at its 14th floor headquarters. 遗嘱涵盖的是传统上在总部14楼完成的工作。",
+     "ex2": "Traditionally, the youngest child carries the name. 按传统，最小的孩子承袭这个名字。"
+    },
+    {
+     "w": "provided",
+     "ipa": "/prəˈvaɪdɪd/",
+     "pos": "conj.",
+     "en": "provided (that) means if, or on condition that",
+     "zh": "“事先供给好条件”（provide 提供+ that 从句），语境核心义为前提是、只要",
+     "ctx": "比if 硬——if 是“如果”，provided (that) 是“前提是”。口语里说if 就够了，写合同、遗嘱、条款，就用provided。后面跟三道门槛：在总部干、每周至少三天、满六个月。",
+     "ex1": "He left $100,000 to each employee, provided they have worked there for six months. 他给每位员工留了10万美元，前提是他们已在那里工作满六个月。",
+     "ex2": "You may borrow the car, provided you fill it up afterwards. 车可以借你，前提是还的时候加满油。"
+    }
+   ]
   },
   {
-   "en_html": "His will also reflected his trademark investing style. As to the trust set up for his wife, Mr. Buffett recommended that 90 percent of it be invested in “one or more low-cost S&P 500 index funds,” and the balance in short-term U.S. government securities.",
-   "zh": "",
-   "notes": []
+   "en_html": "Mr. Buffett noted in his will that he believed it “<mark class=\"voc\">desirable</mark> that all of my personal files be destroyed, <mark class=\"voc\">except for</mark> those files needed for income tax purposes during such time as needed.” He left some <mark class=\"voc\">leeway</mark> for his daughter to decide what counted as a personal file, but his <mark class=\"voc\">directive</mark> could <mark class=\"voc\">foreclose</mark> more <mark class=\"voc\">intimate</mark> insights into his life.",
+   "zh": "巴菲特先生在遗嘱中提到，他认为“所有私人文件均宜销毁，唯报税所需者，可于其所需期间内保留”。至于何者算作私人文件，他给女儿留了余地，由她裁断；然而这一指令，也可能就此封死了外界更深入地窥见他一生的可能。",
+   "notes": [
+    {
+     "w": "desirable",
+     "ipa": "/dɪˈzaɪərəbl/",
+     "pos": "adj.",
+     "en": "desirable means worth having or doing, and likely to be wanted or approved of",
+     "zh": "“值得被想要的”（desire 欲望+ -able 能……的），语境核心义为可取的、合乎理想的、为宜的",
+     "ctx": "写的是it is desirable that...，翻成中文最贴切的是“宜……”。注意结构： it 是形式宾语，真正的宾语是后面的that 从句，desirable 作宾语补足语。考研、雅思写作里想替换good，这个词很好用，只是别用多了。",
+     "ex1": "He believed it “desirable that all of my personal files be destroyed”. 他认为“本人全部私人文件均宜销毁”。",
+     "ex2": "It is desirable that all applicants submit the form in person. 所有申请人最好亲自递交表格。"
+    },
+    {
+     "w": "except for",
+     "ipa": "/ɪkˈsept fɔːr/",
+     "pos": "prep. phrase",
+     "en": "except for means not including a particular thing or person",
+     "zh": "“把某一个拿出去”（ex- 出+ capere 拿），语境核心义为除……之外（从整体里摘出例外）",
+     "ctx": "",
+     "ex1": "All the files are to be destroyed except for those needed for tax purposes. 除了报税所需的文件，其余档案一概销毁。",
+     "ex2": "The room is empty except for two chairs. 房间里除了两把椅子，什么也没有。"
+    },
+    {
+     "w": "leeway",
+     "ipa": "/ˈliːweɪ/",
+     "pos": "n.",
+     "en": "leeway is the freedom to do something in the way you choose, or the amount of flexibility you are allowed",
+     "zh": "“船被风吹偏航的余量”（lee 背风面+ way 航程；航海术语：船偏离航线的允许幅度），语境核心义为余地、回旋空间、自由裁量的范围",
+     "ctx": "本段王牌词。这个词天生带一句潜台词：允许你偏，但别偏太多。作者说he left some leeway for his daughter to decide——判断权在女儿手里；前面刚冒出三个孩子，这里单写女儿，是把这杆秤交给了她一个人。",
+     "ex1": "He left some leeway for his daughter to decide what counted as a personal file. 关于什么算私人文件，他给女儿留了一些余地，由她来定。",
+     "ex2": "The rules give local offices plenty of leeway. 这些规定给地方办事处留了大把回旋余地。"
+    },
+    {
+     "w": "directive",
+     "ipa": "/dəˈrektɪv/",
+     "pos": "n.",
+     "en": "a directive is an official instruction that must be obeyed",
+     "zh": "“指明方向的命令”（direct 指引+ -ive 名词后缀），语境核心义为指令、命令（比instruction 硬，比order 正式）",
+     "ctx": "",
+     "ex1": "But his directive could foreclose more intimate insights into his life. 但他这条指令，可能封死外界更深入了解他一生的可能。",
+     "ex2": "The government issued a directive ordering the plants to shut down. 政府下达指令，责令这些工厂停产。"
+    },
+    {
+     "w": "foreclose",
+     "ipa": "/fɔːrˈkloʊz/",
+     "pos": "v.",
+     "en": "to foreclose means to prevent or rule out something from happening; in law, it means to take away a borrower's right to redeem a mortgaged property",
+     "zh": "“提前把门关上”（fore- 在前+ close 关闭），法律语境核心义为取消（抵押物的）赎回权→ 引申为封死、排除",
+     "ctx": "本段王牌词。它原本是银行的动作：你月月不还房贷，银行就“提前把你还房贷的那扇门焊死”，房子进foreclosure，也就是新闻里说的“法拍”。今天这个词的宾语换成了insights——封死的不是房子，是“更深入了解他”的那条路。",
+     "ex1": "His directive could foreclose more intimate insights into his life. 这一指令可能就此封死外界更深入了解他一生的可能。",
+     "ex2": "The ruling forecloses any chance of an appeal. 这项裁定把上诉的可能性彻底堵死了。"
+    },
+    {
+     "w": "intimate",
+     "ipa": "/ˈɪntɪmət/",
+     "pos": "adj.",
+     "en": "intimate (adj.) means private, personal and closely related",
+     "zh": "“最里面的”（拉丁intimus，最内的；同根intimacy 亲密），语境核心义为私密的、亲密无间的",
+     "ctx": "",
+     "ex1": "His rules could foreclose more intimate insights into his life. 他的规矩可能封死外界更深入了解他私生活的路。",
+     "ex2": "She has an intimate knowledge of the town's history. 她对这座小镇的历史了如指掌。"
+    }
+   ]
+  },
+  {
+   "en_html": "His will also reflected his <mark class=\"voc\">trademark</mark> investing style. <mark class=\"voc\">As to</mark> the trust set up for his wife, Mr. Buffett recommended that 90 percent of it be invested in “one or more low-cost S&P 500 index funds,” and <mark class=\"voc\">the balance</mark> in short-term U.S. government <mark class=\"voc\">securities</mark>.",
+   "zh": "他的遗嘱也映照出他标志性的投资风格。至于为妻子设立的那笔信托，巴菲特先生建议将其中的九成投入“一只或多只低成本的标普500指数基金”，其余则投入短期美国政府证券。",
+   "notes": [
+    {
+     "w": "trademark",
+     "ipa": "/ˈtreɪdmɑːrk/",
+     "pos": "n. & adj.",
+     "en": "a trademark is a name or symbol that a company uses to identify its products; it can also mean a very typical feature of a person",
+     "zh": "“商标”（trade 行业+ mark 记号），语境核心义为商标；作定语trademark style 即招牌式的、标志性的",
+     "ctx": "这个词选得聪明。说“他的投资风格”，是普通描述；说trademark，你大脑里立刻浮出一个签过名的logo。巴菲特这个名字本身就是一块商标，作者用商标的词形容他，等于说：他那套打法，已经有了品牌辨识度。比较：signature 更强调“这是你的”， brand 商业味更重。",
+     "ex1": "His will also reflected his trademark investing style. 他的遗嘱也映照出他那标志性的投资风格。",
+     "ex2": "The trademark filing was approved last month. 商标申请上个月获批了。"
+    },
+    {
+     "w": "as to",
+     "ipa": "/æz tuː/",
+     "pos": "prep. phrase",
+     "en": "as to means on the subject of, or about",
+     "zh": "“至于”（as 到+ to 对），语境核心义为至于、关于（比about 正式）",
+     "ctx": "",
+     "ex1": "As to the trust set up for his wife, he recommended a simple split. 至于为妻子设立的那笔信托，他建议了一个简单的搭配。",
+     "ex2": "There is some doubt as to whether the plan will work. 这个计划是否行得通，还有些疑问。"
+    },
+    {
+     "w": "the balance",
+     "ipa": "/ðə ˈbæləns/",
+     "pos": "n. phrase",
+     "en": "the balance means the amount of money that remains from a total; it can also mean a state of equality",
+     "zh": "“天平的两边”（拉丁bilanx，两个秤盘），语境核心义为其余部分、余额；另义为平衡",
+     "ctx": "",
+     "ex1": "He put the balance in short-term U.S. government securities. 他把其余部分投在短期美国政府证券上。",
+     "ex2": "The balance of the estate went to the family foundation. 遗产的其余部分都进了家族基金会。"
+    },
+    {
+     "w": "securities",
+     "ipa": "/sɪˈkjʊrətiz/",
+     "pos": "n.",
+     "en": "securities are financial assets such as shares, bonds and notes that can be bought and sold",
+     "zh": "“能让你放心的东西”（拉丁securus，se- 无+ cura 忧虑；security 先指担保物、抵押品，后专指有价凭证），金融语境核心义为证券",
+     "ctx": "最大的假朋友。你看到securities 第一反应是secure（安全的）——错，它在这儿是“证券”：股票、债券、票据，凡是能买卖的有价凭证。短期美国政府证券说白了就是短期美国国债（一年以内，行话叫T-bills）。另记：美国证监会叫SEC，全称 Securities and Exchange Commission。",
+     "ex1": "The balance went into short-term U.S. government securities. 其余部分投在了短期美国政府证券上。",
+     "ex2": "Heavy selling pushed securities prices sharply lower. 大量抛售让证券价格大幅走低。"
+    }
+   ]
   }
  ],
- "proper": [],
+ "proper": [
+  {
+   "name": "Warren Buffett",
+   "def": "简要介绍：1930年8月30日生于内布拉斯加州奥马哈，1965年接管伯克希尔·哈撒韦，把一家日趋衰落的纺织厂经营成横跨保险、铁路、能源、消费品的投资集团，长期被称为“奥马哈先知”（Oracle of Omaha）。他生活极简，几十年住奥马哈同一栋老房子，公开承"
+  },
+  {
+   "name": "诺捐出99%以上财富。2026年12月1日去世，享年96岁；这份遗嘱于12月11日",
+   "def": "提交内布拉斯加州法院，14日（周一）公开。<br>本文中的意思：全文主角。文章不写他生平，只写他最后一张纸——谁拿了多少、条款怎么写、他用什么语气。第12段作者用一个词点题：他的遗嘱和他的投资风格，是同一个人写的（trademark）。"
+  },
+  {
+   "name": "Berkshire Hathaway",
+   "def": "简要介绍：名字本是两家快倒闭的纺织厂——Berkshire（英国伯克郡）与Hathaway（人名），1955年合并。1965年巴菲特接手后停掉纺织业务，把它当成一个“壳”，用来买保险公司、铁路、糖果厂、冰淇淋店。如今是市值万亿级的巨无霸，总部却只有几十个人；A类股是全球股价最高的股票之一，一股数十万美元。<br>本文中的意思：遗嘱里那一串天文数字的载体。他捐的不是现金，是“all of hisBerkshire Hathaway shares”——1530亿美元的股票。理解这一点，才明白为什么每一项金额都要写“as of Friday”：股价天天在动。"
+  },
+  {
+   "name": "Astrid Menks Buffett",
+   "def": "简要介绍：巴菲特第二任妻子。早年是奥马哈一家餐馆的女侍，与巴菲特夫妇相识多年；1978年起与巴菲特共同生活（当时苏珊已搬往旧金山），2006年8月30日——巴菲特76岁生日当天——两人低调完婚，仪式极其私密。公开资料里她极少露面。<br>本文中的意思：遗嘱排在第一位的受益人——1亿美元信托。注意她的名字保留了Menks：嫁进首富家，她没把自己的姓去掉。作者写下全名，是法律文本的必须，也是这个名字背后那段不寻常故事的注脚。"
+  },
+  {
+   "name": "Howard, Susan and Peter Buffett",
+   "def": "简要介绍：巴菲特长子霍华德（Howard）务农、经营农业相关企业并长期做慈善；女儿苏珊（Susie，家中也叫Susie）长期在奥马哈做社区公益；小儿子彼得（Peter）是音乐人，与妻子经营自己的慈善基金会，也是三个孩子里唯一没进伯克希尔工作的。按文中安排，三人都将参与管理巴菲特家族基金会。<br>本文中的意思：第2段里，他们各拿2000万，作者连名字都没给；第8段，名字全出来了——身份从“拿钱的”变成“管钱的”（1530亿）。这个身份转换，是全文最厉害的一笔对比。"
+  },
+  {
+   "name": "Buffett Family Foundation",
+   "def": "简要介绍：文中遗嘱指定的善款承接者：1000万美元现金加上巴菲特名下全部伯克希尔股票，由三个孩子共同管理。据2024年6月巴菲特接受《财富》采访时透露的安排，他修订遗嘱后，绝大部分财富将流向由三个孩子监管的慈善基金会，而不再是盖茨基金会。<br>本文中的意思：1530亿美元的最终口袋。作者用加引号的“general preference”点明：这笔钱怎么用、何时分完，写的是“意愿”，不是“命令”。"
+  },
+  {
+   "name": "Gates Foundation",
+   "def": "简要介绍：比尔·盖茨夫妇创办的全球最大私人慈善机构之一，专注公共卫生、疫苗、教育与发展；2025年正式更名为Gates Foundation。巴菲特从2006年起逐年捐出伯克希尔股票给盖茨基金会等机构，累计以百亿美元计。2024年他公开表示，不再把大部分财富给盖茨基金会，而交给孩子们管理的基金会。<br>本文中的意思：全文最大的“原本”。第9段那句rather than the Gates Foundation, as he had originally envisioned——原本要给的人，如今不是了；这层背景不补，那个“设想”就悬空。"
+  },
+  {
+   "name": "Giving Pledge",
+   "def": "简要介绍：2010年由巴菲特与比尔·盖茨夫妇发起的倡议，邀请全球富豪公开承诺捐出至少一半财富。巴菲特本人的承诺是99%以上，并第一个签署。如今已有两百余位亿万富翁签署。<br>本文中的意思：理解“为什么大钱都去了慈善”的前提。副标题most of the billionaire'swealth went to charity 不是这条新闻的新鲜部分——这是他十五年前就签下的承诺；新鲜的是：剩下的那一小部分给了谁。"
+  },
+  {
+   "name": "probate",
+   "def": "简要介绍：美国继承制度的核心程序：人去世后，遗嘱须提交所在州的法院认证，清点遗产、偿还债务、通知债权人、分配财产。一旦立案，遗嘱本身即成公开档案，任何人都能查阅、复印。<br>本文中的意思：为什么一份私人遗嘱会被《纽约时报》逐条念出来——不是谁泄密，是程序公开。时间线也对得上：12月1日去世，12月11日（周五）提交法院。"
+  },
+  {
+   "name": "CNBC",
+   "def": "简要介绍：美国财经电视台，全称Consumer News and Business Channel，1989年开播，隶属NBCUniversal，是财经新闻的主力频道之一。巴菲特多年来定期上这个频道谈市场与公司。<br>本文中的意思：全文“争议线”的关键词。遗嘱里拿到钱的两位媒体人（主播BeckyQuick、执行主编Lacy O'Toole）都在CNBC 工作——作者连着两次写a statementprovided by CNBC，是要你记住这个“同一家公司”。"
+  },
+  {
+   "name": "Becky Quick",
+   "def": "简要介绍：CNBC 主播，长期主持财经节目，采访巴菲特数十次，也是每年伯克希尔股东大会转播的核心主持人之一。据本文报道，巴菲特去世的消息就是她第一个报出来的。<br>本文中的意思：遗嘱里最“意外”的名字之一。是她第一个报死讯，是她主持专访，是她在股东大会上挑问题——如今她也是28人信托的受益人之一，还被他“建议”当备选执行人。作者让她接连出场三段，是要把“亲近”这面墙垒高。"
+  },
+  {
+   "name": "Lacy O'Toole",
+   "def": "简要介绍：据本文报道，她是CNBC 的执行主编（managing editor），协助统筹该电视台与巴菲特相关的节目制作。除此之外，公开资料极少。<br>本文中的意思：同样是“意外名单”上的人：10万美元。她不是主播，不出镜，是幕后把节目一期期做出来的人——她说自己surprised，说明她事先毫不知情。"
+  },
+  {
+   "name": "Carol Loomis",
+   "def": "简要介绍：《财富》杂志资深记者、编辑，在《财富》工作逾六十年，2016年退休。从1977年起，她一直是巴菲特年度致股东信的编辑——那封被全球投资人当经典读的信，每一句都经她的手。她与巴菲特是几十年老友。<br>本文中的意思：遗嘱里“感谢”的对象：28人信托的成员之一。作者只用一句who helpedhim write his annual letter to shareholders，就把她的位置写明白了：他写给全世界看的话，是这个人一句一句帮他捋顺的。"
+  },
+  {
+   "name": "Fortune",
+   "def": "简要介绍：美国老牌商业杂志，1929年由亨利·卢斯创办，以深度商业报道和“财富500强”榜单闻名。巴菲特的年度致股东信常年由该刊资深编辑审读润色。<br>本文中的意思：一个细节：帮他改稿几十年的人，是《财富》的编辑，不是伯克希尔的员工。所以遗嘱里给她的那一份，是“朋友”的分量。"
+  },
+  {
+   "name": "Sharon Osberg",
+   "def": "简要介绍：世界级桥牌选手，曾获世界桥牌冠军；早年在银行业任职，曾任富国银行高管。与巴菲特因桥牌结缘，做了几十年的牌搭子，两人也常在网上打牌。<br>本文中的意思：标题里那个a bridge partner。她不是华尔街大佬，是牌桌上的人；遗嘱却把她写进28人信托名单——作者拿她当全文第一个笑点，也是第一个“人味”。"
+  },
+  {
+   "name": "Stephen Adler",
+   "def": "简要介绍：路透社前总编辑（editor in chief），此前长期在《华尔街日报》等机构任职；现任纽约大学“伦理与新闻计划”的创办人兼主任，专讲新闻伦理。<br>本文中的意思：全文的“裁判”。作者挑他说话，是因为他既管过记者、又在大学里教规矩——他一开口，“利益冲突”这顶帽子就由专家的语气盖下来。"
+  },
+  {
+   "name": "Ethics and Journalism Initiative at N.Y.U.",
+   "def": "简要介绍：纽约大学设立的新闻伦理研究与教育项目，由前路透社总编辑Stephen Adler创办并主持，关注新闻业面临的新伦理问题：数字时代、社交平台、利益关系等。<br>本文中的意思：给“质疑”披上机构外衣。有这一串头衔垫底，专家的话就不是路人的闲话。"
+  },
+  {
+   "name": "Reuters",
+   "def": "简要介绍：1851年由保罗·朱利叶斯·路透在伦敦创办的全球性通讯社，以财经与突发新闻见长，是全球三大通讯社之一。<br>本文中的意思：Adler 的“前东家”。文章把“前路透总编”放在他所有头衔的最后，是因为这个名字本身就有分量。"
+  },
+  {
+   "name": "Society of Professional Journalists / SPJ",
+   "def": "简要介绍：美国规模最大的新闻从业者组织，前身为1909年成立的Sigma Delta Chi。其《伦理准则》（Code of Ethics）是现代新闻业最有影响的行业规范之一，明确要求记者“避免实际或潜在的报道利益冲突”（avoid conflicts of interest, real or perceived）。<br>本文中的意思：第6段那条“传统”的出处。作者不引条文，只用given that 一句带过，但懂行的人都听得出他在指哪本册子。"
+  },
+  {
+   "name": "Debra Bosanek",
+   "def": "简要介绍：巴菲特的长期助理（文中称longtime assistant）。据公开报道，她十几岁就进入伯克希尔，在巴菲特身边工作了几十年。2012年，美国总统奥巴马发表国情咨文时，把她请到第一夫人包厢——因为巴菲特公开说自己的税率（约17%）比她的（约36%）还低，并以此推动税制讨论。<br>本文中的意思：全文最暖、也最“反差”的一个数字：300万。总部28人各拿10万，加起来约280万，她一个人拿得比整层楼还多——把两个数放在一起念，你立刻明白作者不是随手写的。"
+  },
+  {
+   "name": "Omaha / the 14th floor headquarters",
+   "def": "简要介绍：伯克希尔的总部设在奥马哈一栋叫Kiewit Plaza 的大厦14层，据媒体长期报道，办公室里只有几十个人。巴菲特自1962年起就在那里办公，办公室不大，桌上没有电脑，他长年自己接电话。与麾下全球数十万员工、数千亿资产形成荒诞的反差。<br>本文中的意思：遗嘱里那句绕口的限定——“做传统上在14楼做的工作的人”。作者要把范围锁死，才不至于让几十万员工每人一份；被锁进来的，只有那28个人。"
+  },
+  {
+   "name": "S&P 500 index fund",
+   "def": "简要介绍：追踪标准普尔500指数（美国500家最大上市公司的指数）的基金，费率低、不需选股。巴菲特多年公开推荐普通人买低成本的标普500指数基金：2013年致股东信里给出过“90%指数基金+ 10%短期国债”的建议；2007年他与一家对冲基金打赌，十年内一只标普500指数基金将跑赢五只成分基金，2017年揭晓：指数基金年化约7.1%，对手约2.2%，他赢了。<br>本文中的意思：全文的收尾。一个给全世界出了六十年主意的人，给妻子留的方案，是“一只或多只低成本的标普500指数基金”——最简单的办法，也是他一辈子推荐给别人的那个。"
+  },
+  {
+   "name": "U.S. Treasury bills / short-term government securities",
+   "def": "简要介绍：美国财政部发行的短期债券，期限通常在一年以内，被称为国库券（T-bills），被视为全球最接近“无风险”的资产之一。它与指数基金正形成对照：一个几乎不动，一个上下波动。<br>本文中的意思：那10%。作者用the balance（其余部分）指代它，是为了让句子轻——九成买指数，其余买国债。这10%的意义在于：股市暴跌时，它是那个能立刻变现、让持有人永远不必在最低点卖股票的部分。"
+  },
+  {
+   "name": "IRS",
+   "def": "简要介绍：Internal Revenue Service，美国联邦税务机构。在美国，报税资料通常要保存至少三年（国税局倒查期限一般为三年；少报比例较大时可达六年；未申报或涉欺诈则无期限）。<br>本文中的意思：第11段那句“报税所需期间”的实际长度。巴菲特没写“三年”也没写“六年”，只写“报税所需期间”——他把期限交给了法律，自己一个字不写死。巴菲特遗嘱曝光：助理获300万美元，员工每人10万，连记者和牌友都有份"
+  }
+ ],
  "sources_note": "依据《纽约时报》2026-12-17 报道。",
- "practice": {},
+ "practice": {
+  "intro": "",
+  "items": [],
+  "critical_en": "",
+  "critical_zh": "",
+  "answer": "",
+  "exercise_verbatim": "巴菲特遗嘱曝光：助理获300万美元，员工每人10万，连记者和牌友都有份请将以下中文句子翻译为英文（参考答案见后）1. 这位亿万富翁的绝大部分财富——以及他名下的全部伯克希尔·哈撒韦股票——都捐给了慈善事业。但他的遗嘱，还逐项列明了一长串受益人。2. 巴菲特先生还设立了一笔2000万美元的信托，指定28位受益人，一旦出现紧急医疗开支或个人财务灾难，即予拨付。3. 她多次主持对巴菲特先生的独家专访，并在伯克希尔·哈撒韦的年度股东大会上扮演着不可或缺的角色，由她来遴选提问。4. 在遗嘱里，巴菲特先生还建议——但并未指令——考虑让奎克女士出任这份遗嘱的备选执行人。5. 这些披露引起了人们对潜在利益冲突的质疑。按传统，记者不应收受自己所报道对象的钱财，以维系新闻的独立。6. 太多有钱人希望自己的名声能够长存，而不是让财富去为别人创造选择。",
+  "answer_verbatim": "参考答案<br><br>1. Most of the billionaire's wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries. 2. Mr. Buffett also established a $20 million trust to 28 beneficiaries, to be paid out in the event of emergency medical expenses or personal financial disasters. 3. She frequently hosted exclusive interviews with Mr. Buffett and played an integral role at the Berkshire Hathaway annual meetings, where she would curate questions. 4. In the will, Mr. Buffett also suggests, but does not direct, that Ms. Quick be considered as a backup executor for the will. 5. The disclosures raised questions about the potential of conflict of interest, given that journalists are traditionally not supposed to accept money from those whom they cover, in order to maintain journalistic independence. 6. Too many with wealth want their legacy to last as opposed to their wealth creating options for others."
+ },
  "mindmap": {
   "aria": "",
   "alt": "",
   "svg": "",
   "img": ""
  },
+ "audio": true,
+ "print_compact": true,
  "print_compact_dense": true
 }
