@@ -122,6 +122,8 @@ MARK_SURFACE_OVERRIDE = {
     "as...as ever": "as ever",
     # on...grounds：正文写作 on security grounds，取特质词 grounds。20261213 案例。
     "on...grounds": "grounds",
+    # mistake A for B：正文用被动式 be mistaken for a rich man，取 mistaken for。20261218 案例。
+    "mistake A for B": "mistaken for",
 }
 
 
@@ -329,7 +331,8 @@ def sort_cards_by_position(cards, text):
     游标倒退会让后卡定位失败，必须在生成 marks 前排好。"""
     hits = []
     for c in cards:
-        s = find_card_surface(c["w"], text)
+        w = MARK_SURFACE_OVERRIDE.get(c["w"], c["w"])
+        s = find_card_surface(w, text)
         hits.append(text.lower().find(s.lower()) if s else -1)
     found = [i for i, h in enumerate(hits) if h >= 0]
     missing = [i for i, h in enumerate(hits) if h < 0]
@@ -579,9 +582,9 @@ def find_verbatim_pages(pdf_path):
     mdate = re.search(r"(\d{8})", pdf_path.name)
     date_prefix = mdate.group(1) if mdate else ""
     texts = []
-    for p in doc:
+    for i, p in enumerate(doc):
         lines = [l for l in p.get_text().splitlines()
-                 if not re.fullmatch(r"\d{1,2}", l.strip())
+                 if not (re.fullmatch(r"\d{1,3}", l.strip()) and int(l.strip()) == i + 1)
                  and not (date_prefix and l.strip().startswith(date_prefix))
                  and not re.search(r"早安英|Morning English", l)]
         texts.append("\n".join(lines))
