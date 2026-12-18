@@ -1,6 +1,13 @@
 // ===== 文章数据库（独立静态资源；正文全文见 search-index.js） =====
     const ARTICLES = [
       {
+        title: "TikTok Hit by Record $2 Billion EU Fine The penalty is the largest so far under the bloc's Digital Services Act and shows a willingness to take on Beijing",
+        publishDate: "2026-12-19",
+        fileKey: "2026-12-19_001",
+        readingPath: "/outward-reading/articles/2026/12/2026-12-19_001.reading.html",
+        source: "The Economist"
+      },
+      {
         title: "Meet the New Movie Supervillain. His Power Is Money, and His Lair Is Silicon Valley.",
         publishDate: "2026-12-18",
         fileKey: "2026-12-18_001",
