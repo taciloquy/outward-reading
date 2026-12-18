@@ -5,67 +5,1098 @@
  "source_label": "纽约时报",
  "category": "美国《纽约时报》外刊讲解 第1262天",
  "read_minutes": 12,
- "nav_hint": "从全民偶像到全民公敌：硅谷科技富豪为何成了好莱坞的新反派？",
- "audio": false,
+ "nav_hint": "从时代偶像到电影反派：马斯克们为何突然人人喊打？",
  "headline": {
-  "en_html": "",
-  "zh": "",
-  "notes": []
+  "en_html": "<span>Meet the New Movie <mark class=\"voc\">Supervillain</mark>. His Power Is Money, and His <mark class=\"voc\">Lair</mark> Is Silicon Valley.</span><span class=\"headline-sub\">1.When Robert Pattinson was anointed the new James Bond, my first thought was, OK, but who will the bad guy be? In popular entertainment, archetypal heroes rarely change, though their faces occasionally do. The antagonists are a different story. They tend to reflect the obsessions, the rages, the collective animus of their time: the Russians in peak decades of the Cold War, maniacs and “radicals” in reactionary ’70s in a couple of years? In 2026, the preferred nemesis is clear. If you couldn’t identify him before, the congressional hearings during which Democrats and Republicans united — in fact, competed — to eviscerate Jensen Huang made it unmistakable. We have met the enemy, and he is a tech bro.</span>",
+  "zh": "从时代偶像到电影反派：马斯克们为何突然人人喊打？当罗伯特·帕丁森被选定为新一任詹姆斯·邦德时，我的第一反应是：好吧，但反派会是谁呢？在大众娱乐作品中，具有典型特征的英雄人物很少发生变化，尽管他们的面孔偶尔会变。反派角色却是另一回事。他们往往反映出所处时代的执念、愤怒与集体敌意：冷战最激烈的几十年间的俄罗斯人，20世纪70年代带有反动色彩的警匪片中的疯子和“激进分子”，以及“9·11”事件之后被刻画得凶神恶煞的刻板化阿拉伯人形象。几年后，当007重返银幕时，他将与谁展开较量？在2026年，最受青睐的反派人选已经十分明确。如果你之前还无法辨认出这个人，那么民主党人与共和党人在国会听证会上联手——事实上甚至争先恐后地——猛烈抨击黄仁勋的场面，已经让答案变得再清楚不过了。我们已经见到了敌人，而他就是一个硅谷科技男。",
+  "notes": [
+   {
+    "w": "supervillain",
+    "ipa": "/ˈsuːpərˌvɪlən/",
+    "pos": "n.",
+    "en": "a fictional villain who possesses extraordinary powers, abilities or resources",
+    "zh": "超级反派；拥有非凡能力或资源的虚构反派人物",
+    "ctx": "以巨额财富和科技权力为武器的新一代电影反派，影射现实中的硅谷科技富豪",
+    "ex1": "Unlike traditional criminals, a supervillain often seeks to control the entire world. 与传统罪犯不同，超级反派往往试图控制整个世界。",
+    "ex2": "The film presents the billionaire as a modern supervillain whose greatest weapon is money. 这部电影将这位亿万富豪塑造成一个现代超级反派，而他最强大的武器就是金钱。"
+   },
+   {
+    "w": "lair",
+    "ipa": "/ler/",
+    "pos": "n.",
+    "en": "a place where a wild animal lives or where a dangerous person hides",
+    "zh": "野兽的巢穴；藏身处；秘密据点",
+    "ctx": "将硅谷比作超级反派的巢穴或大本营，带有明显的讽刺意味",
+    "ex1": "The hero finally discovered the villain's secret lair beneath the city. 英雄最终发现了反派隐藏在城市地下的秘密巢穴。",
+    "ex2": "The journalist described the billionaire's private island as the lair of a modern- day emperor. 这名记者将这位亿万富豪的私人岛屿描述为一位现代帝王的秘密据点。"
+   }
+  ]
  },
  "paragraphs": [
   {
-   "en_html": "When Robert Pattinson was anointed the new James Bond, my first thought was, OK, but who will the bad guy be? In popular entertainment, archetypal heroes rarely change, though their faces occasionally do. The antagonists are a different story. They tend to reflect the obsessions, the rages, the collective animus of their time: the Russians in peak decades of the Cold War, maniacs and “radicals” in reactionary ’70s cop movies, snarling Arab stereotypes after 9/11. Who will 007 fight when he returns in a couple of years? In 2026, the preferred nemesis is clear. We have met the enemy, and he is a tech bro.",
-   "zh": "",
-   "notes": []
+   "en_html": "When Robert Pattinson was <mark class=\"voc\">anointed</mark> the new James Bond, my first thought was, OK, but who will the bad guy be? In popular entertainment, <mark class=\"voc\">archetypal</mark> heroes rarely change, though their faces occasionally do. The <mark class=\"voc\">antagonists</mark> are a different story. They tend to reflect the obsessions, the <mark class=\"voc\">rages</mark>, the collective <mark class=\"voc\">animus</mark> of their time: the Russians in peak decades of the Cold War, <mark class=\"voc\">maniacs</mark> and “<mark class=\"voc\">radicals</mark>” in <mark class=\"voc\">reactionary</mark> ’70s cop movies, <mark class=\"voc\">snarling</mark> Arab <mark class=\"voc\">stereotypes</mark> after 9/11. Who will 007 fight when he returns in a couple of years? In 2026, the preferred <mark class=\"voc\">nemesis</mark> is clear. If you couldn’t identify him before, the congressional hearings during which Democrats and Republicans united — in fact, competed — to <mark class=\"voc\">eviscerate</mark> Jensen Huang made it unmistakable. We have met the enemy, and he is a <mark class=\"voc\">tech bro</mark>.",
+   "zh": "当罗伯特·帕丁森被选定为新一任詹姆斯·邦德时，我的第一反应是：好吧，但反派会是谁呢？在大众娱乐作品中，具有典型特征的英雄人物很少发生变化，尽管他们的面孔偶尔会变。反派角色却是另一回事。他们往往反映出所处时代的执念、愤怒与集体敌意：冷战最激烈的几十年间的俄罗斯人，20世纪70年代带有反动色彩的警匪片中的疯子和“激进分子”，以及“9·11”事件之后被刻画得凶神恶煞的刻板化阿拉伯人形象。几年后，当007重返银幕时，他将与谁展开较量？在2026年，最受青睐的反派人选已经十分明确。如果你之前还无法辨认出这个人，那么民主党人与共和党人在国会听证会上联手——事实上甚至争先恐后地——猛烈抨击黄仁勋的场面，已经让答案变得再清楚不过了。我们已经见到了敌人，而他就是一个硅谷科技男。",
+   "notes": [
+    {
+     "w": "anoint",
+     "ipa": "/əˈnɔɪnt/",
+     "pos": "v.",
+     "en": "to officially or publicly choose someone for an important position or role, or to put holy oil on someone in a religious ceremony",
+     "zh": "任命；选定；册封；涂圣油",
+     "ctx": "被选定为新一任詹姆斯·邦德，带有一种正式册封的意味",
+     "ex1": "The young actor was anointed the next great star of Hollywood. 这位年轻演员被视为好莱坞下一位超级巨星。",
+     "ex2": "For years, the media anointed Silicon Valley entrepreneurs as the visionaries of our age. 多年来，媒体一直将硅谷创业者奉为我们这个时代的远见者。"
+    },
+    {
+     "w": "archetypal",
+     "ipa": "/ˌɑːrkɪˈtaɪpəl/",
+     "pos": "adj.",
+     "en": "representing the most typical or perfect example of a particular kind of person or thing",
+     "zh": "典型的；原型的；具有代表性的",
+     "ctx": "具有固定、经典人物特征的英雄形象",
+     "ex1": "James Bond is the archetypal action hero: confident, intelligent and fearless. 詹姆斯·邦德是典型的动作片英雄：自信、聪明且无所畏惧。",
+     "ex2": "The story follows an archetypal journey from innocence to experience. 这个故事遵循了一种从天真走向成熟的经典叙事模式。"
+    },
+    {
+     "w": "antagonist",
+     "ipa": "/ænˈtæɡənɪst/",
+     "pos": "n.",
+     "en": "a person who opposes someone, especially the character who opposes the main character in a story",
+     "zh": "对手；敌手；反面角色",
+     "ctx": "电影中与主人公形成对立关系的反派人物",
+     "ex1": "A compelling antagonist can make a simple story unforgettable. 一个引人入胜的反派可以让一个简单的故事令人难忘。",
+     "ex2": "In some novels, society itself becomes the antagonist rather than any individual character. 在一些小说中，社会本身成为了主人公的对立面，而不是某个具体人物。"
+    },
+    {
+     "w": "rage",
+     "ipa": "/reɪdʒ/",
+     "pos": "n.",
+     "en": "a feeling of extremely strong anger",
+     "zh": "愤怒；暴怒；狂怒",
+     "ctx": "社会公众在特定时代积累的强烈愤怒情绪",
+     "ex1": "Public rage grew as more details of the scandal emerged. 随着丑闻的更多细节浮出水面，公众的愤怒不断加剧。",
+     "ex2": "Beneath her apparent calm was a deep sense of rage at the injustice she had experienced. 在她表面的平静之下，是对自己所遭遇的不公的深深愤怒。"
+    },
+    {
+     "w": "animus",
+     "ipa": "/ˈænɪməs/",
+     "pos": "n.",
+     "en": "a strong feeling of dislike, hostility or opposition toward someone or something",
+     "zh": "敌意；憎恶；强烈的反感",
+     "ctx": "社会公众针对特定群体或人物产生的集体敌意",
+     "ex1": "His criticism seemed to be motivated more by personal animus than by genuine concern. 他的批评似乎更多源于个人敌意，而非真正的关切。",
+     "ex2": "Growing public animus toward the wealthy reflects deeper concerns about economic inequality. 公众对富人的敌意日益加深，反映出人们对经济不平等更深层次的担忧。"
+    },
+    {
+     "w": "maniac",
+     "ipa": "/ˈmeɪniæk/",
+     "pos": "n.",
+     "en": "a person who behaves in an extremely wild, dangerous or uncontrolled way",
+     "zh": "疯子；狂人；行为极端的人",
+     "ctx": "20世纪70年代警匪电影中行为疯狂、具有危险性的反派人物",
+     "ex1": "The film portrays its villain as a power-hungry maniac. 这部电影将反派塑造成一个极度渴望权力的疯子。",
+     "ex2": "The driver was behaving like a maniac, ignoring every traffic rule. 那名司机的行为简直像个疯子，无视所有交通规则。"
+    },
+    {
+     "w": "radical",
+     "ipa": "/ˈrædɪkəl/",
+     "pos": "n.",
+     "en": "a person who supports extreme or fundamental political or social change",
+     "zh": "激进分子；激进主义者",
+     "ctx": "在20世纪70年代部分警匪电影中被塑造成社会威胁的激进政治人物",
+     "ex1": "The government regarded the young activist as a political radical. 政府将这位年轻的活动人士视为政治激进分子。",
+     "ex2": "People once dismissed as radicals sometimes become celebrated reformers. 曾经被斥为激进分子的人，有时后来会成为备受赞誉的改革者。"
+    },
+    {
+     "w": "reactionary",
+     "ipa": "/riˈækʃəneri/",
+     "pos": "adj.",
+     "en": "strongly opposed to political or social progress or change, often favoring a return to traditional conditions",
+     "zh": "反动的；极端保守的；反对社会变革的",
+     "ctx": "带有强烈保守主义倾向、反对社会变革的警匪电影",
+     "ex1": "The film was criticized for promoting reactionary attitudes toward social change. 这部电影因宣扬反对社会变革的保守态度而受到批评。",
+     "ex2": "Periods of rapid social transformation can provoke reactionary movements. 社会快速转型的时期可能会引发反对变革的保守主义运动。"
+    },
+    {
+     "w": "snarl",
+     "ipa": "/snɑːrl/",
+     "pos": "v.",
+     "en": "to make an angry sound while showing one's teeth, or to speak in a harsh and angry manner",
+     "zh": "龇牙低吼；咆哮；怒气冲冲地说",
+     "ctx": "snarling 形容电影中被刻意塑造成凶神恶煞、充满攻击性的阿拉伯人形象",
+     "ex1": "The frightened dog snarled at anyone who came near it. 那只受到惊吓的狗对任何靠近它的人龇牙低吼。",
+     "ex2": "“Leave me alone,” he snarled, slamming the door behind him. “别来烦我。”他怒气冲冲地说道，随后重重地关上了门。"
+    },
+    {
+     "w": "stereotype",
+     "ipa": "/ˈsteriətaɪp/",
+     "pos": "n.",
+     "en": "a fixed and oversimplified belief or image about a particular group of people",
+     "zh": "刻板印象；模式化形象",
+     "ctx": "电影中对阿拉伯人进行简单化、负面化塑造的固定人物形象",
+     "ex1": "Films can either challenge cultural stereotypes or reinforce them. 电影既可以挑战文化刻板印象，也可以强化这些印象。",
+     "ex2": "Reducing an entire generation to a single stereotype prevents us from understanding its diversity. 用一种刻板印象来概括整整一代人，会阻碍我们理解这一代人的多样性。"
+    },
+    {
+     "w": "nemesis",
+     "ipa": "/ˈneməsɪs/",
+     "pos": "n.",
+     "en": "a long-standing enemy or rival, especially one who is difficult to defeat",
+     "zh": "宿敌；劲敌；克星",
+     "ctx": "詹姆斯·邦德在新时代所面对的主要敌人或反派",
+     "ex1": "Every great superhero seems to have an equally memorable nemesis. 每一个伟大的超级英雄似乎都有一个同样令人难忘的宿敌。",
+     "ex2": "Ironically, the ambition that made him successful eventually became his nemesis. 具有讽刺意味的是，曾经让他获得成功的野心，最终成了他的克星。"
+    },
+    {
+     "w": "eviscerate",
+     "ipa": "/ɪˈvɪsəreɪt/",
+     "pos": "v.",
+     "en": "to remove the internal organs of a body, or figuratively, to criticize someone extremely severely or deprive something of its essential substance",
+     "zh": "取出内脏；猛烈抨击；彻底摧毁；掏空",
+     "ctx": "国会议员对黄仁勋展开极其严厉、毫不留情的批评和质询",
+     "ex1": "The critic eviscerated the film in a brutally honest review. 这位评论家在一篇毫不留情的影评中将这部电影批得体无完肤。",
+     "ex2": "The proposed budget cuts could eviscerate essential public services. 拟议中的预算削减可能会严重削弱基本公共服务。"
+    },
+    {
+     "w": "tech bro",
+     "ipa": "/ˈtek broʊ/",
+     "pos": "n.",
+     "en": "an informal and often disapproving term for a man associated with the technology industry, especially one perceived as arrogant, excessively confident or socially insensitive",
+     "zh": "科技男；硅谷科技圈男性精英（常含贬义或讽刺意味）",
+     "ctx": "对硅谷科技富豪及其所代表的男性主导、过度自信、掌握巨大资本与技术权力的科技精英群体的讽刺性称呼",
+     "ex1": "The series satirizes the culture of tech bros who believe every social problem can be solved with an app. 这部电视剧讽刺了那些认为所有社会问题都可以通过一个应用程序解决的科技男文化。",
+     "ex2": "The term tech bro has become associated with a particular combination of wealth, ambition and overconfidence. “科技男”这一称呼逐渐与财富、野心和过度自信的特定组合联系在一起。"
+    }
+   ]
   },
   {
-   "en_html": "In movies and on television, the current relentless focus on Silicon Valley’s miscreants hasn’t required any special inventiveness. Aaron Sorkin’s “The Social Reckoning” depicts Facebook’s Mark Zuckerberg as an arrogant creep with nothing left behind his dead eyes but greed. Andrew Garfield portrays Sam Altman, the chief executive of OpenAI, in “Artificial” as a needy, wheedling, aren’t-I-adorbs neurotic with a terrifying streak of utter ruthlessness. Elon Musk is the subject of Alex Gibney’s doggedly prosecutorial documentary “Musk,” which spends almost four hours delineating the case against him and still leaves a lot out.",
-   "zh": "",
-   "notes": []
+   "en_html": "In movies and on television, the current <mark class=\"voc\">relentless</mark> focus on Silicon Valley’s <mark class=\"voc\">miscreants</mark> hasn’t required any special inventiveness. Aaron Sorkin’s “The Social Reckoning” <mark class=\"voc\">depicts</mark> Facebook’s Mark Zuckerberg as an arrogant <mark class=\"voc\">creep</mark> with nothing left behind his <mark class=\"voc\">dead eyes</mark> but <mark class=\"voc\">greed</mark>. Andrew Garfield portrays Sam Altman, the chief executive of OpenAI, in “Artificial” as a <mark class=\"voc\">needy</mark>, <mark class=\"voc\">wheedling</mark>, aren’t-I-<mark class=\"voc\">adorbs</mark> <mark class=\"voc\">neurotic</mark> with a terrifying <mark class=\"voc\">streak</mark> of <mark class=\"voc\">utter</mark> <mark class=\"voc\">ruthlessness</mark>. Elon Musk is the subject of Alex Gibney’s <mark class=\"voc\">doggedly</mark> <mark class=\"voc\">prosecutorial</mark> documentary “Musk,” which spends almost four hours <mark class=\"voc\">delineating</mark> the case against him and still <mark class=\"voc\">leaves</mark> a lot out.",
+   "zh": "在电影和电视作品中，如今对硅谷那些品行不端者持续不断的关注，并不需要什么特别的创造力。艾伦·索金的《社交清算》将脸书创始人马克·扎克伯格描绘成一个傲慢而令人厌恶的家伙，他那毫无生气的双眼背后，除了贪婪之外什么也不剩。安德鲁·加菲尔德在《人工智能》中饰演OpenAI首席执行官萨姆·奥尔特曼，将他塑造成一个渴望他人关注、善于讨好别人、总是一副“难道我不可爱吗”模样的神经质人物，而其性格中又带有一种令人恐惧的、彻底冷酷无情的特质。埃隆·马斯克则是亚历克斯·吉布尼那部以锲而不舍的检察官式姿态展开调查的纪录片《马斯克》的主角。这部纪录片花了将近四个小时详细陈述针对他的种种指控，却仍然遗漏了许多内容。",
+   "notes": [
+    {
+     "w": "relentless",
+     "ipa": "/rɪˈlentləs/",
+     "pos": "adj.",
+     "en": "continuing without stopping or becoming less intense, often in a way that causes pressure or suffering",
+     "zh": "持续不断的；毫不松懈的；无休止的；毫不留情的",
+     "ctx": "影视作品对硅谷科技富豪持续不断、毫不松懈的关注与批判",
+     "ex1": "The relentless pursuit of success can sometimes come at the expense of personal happiness. 对成功无休止的追求，有时会以个人幸福为代价。",
+     "ex2": "The company has faced relentless criticism over its handling of users' personal data. 这家公司因处理用户个人数据的方式而持续受到批评。"
+    },
+    {
+     "w": "miscreant",
+     "ipa": "/ˈmɪskriənt/",
+     "pos": "n.",
+     "en": "a person who behaves badly, breaks rules or does something morally wrong",
+     "zh": "恶棍；不法之徒；品行不端的人",
+     "ctx": "作者以带有强烈贬义和讽刺色彩的称呼，指代受到批评的硅谷科技富豪",
+     "ex1": "The novel tells the story of a charming miscreant who repeatedly escapes the consequences of his actions. 这部小说讲述了一个颇具魅力的恶棍屡次逃脱行为后果的故事。",
+     "ex2": "The columnist described the executives involved in the scandal as corporate miscreants. 这位专栏作家将卷入丑闻的高管称为企业界的恶棍。"
+    },
+    {
+     "w": "depict A as B",
+     "ipa": "/dɪˈpɪkt eɪ æz biː/",
+     "pos": "phr.",
+     "en": "to represent someone or something as having a particular identity, quality or characteristic",
+     "zh": "将A描绘成B；把A刻画为B",
+     "ctx": "将扎克伯格刻画成一个傲慢、贪婪且令人厌恶的人",
+     "ex1": "The media often depicts successful women as either exceptionally ambitious or emotionally distant. 媒体常常将成功女性描绘成要么极具野心，要么情感疏离的人。",
+     "ex2": "The documentary depicts the billionaire as a man torn between his public image and private ambitions. 这部纪录片将这位亿万富豪描绘成一个在公众形象与个人野心之间挣扎的人。"
+    },
+    {
+     "w": "creep",
+     "ipa": "/kriːp/",
+     "pos": "n.",
+     "en": "an unpleasant person whose behavior makes other people feel uncomfortable or frightened",
+     "zh": "令人厌恶的人；令人不适的家伙；让人毛⻣悚然的人",
+     "ctx": "电影将扎克伯格塑造成一个令人反感、让人感到不适的人物",
+     "ex1": "She thought the man was a creep because he refused to respect her personal boundaries. 她觉得那个男人令人厌恶，因为他不愿尊重她的个人界限。",
+     "ex2": "The character initially appears charming but gradually reveals himself to be a manipulative creep. 这个角色起初看起来颇具魅力，却逐渐暴露出自己是一个善于操纵他人的讨厌鬼。"
+    },
+    {
+     "w": "dead eyes",
+     "ipa": "/ded aɪz/",
+     "pos": "phr.",
+     "en": "eyes that appear empty, lifeless or lacking emotion and warmth",
+     "zh": "毫无生气的双眼；空洞的眼神；冷漠无神的目光",
+     "ctx": "通过描写扎克伯格缺乏情感与温度的眼神，强化其冷漠、贪婪的人物形象",
+     "ex1": "He smiled politely, but his dead eyes revealed no genuine happiness. 他礼貌地微笑着，但那双毫无生气的眼睛没有流露出任何真正的快乐。",
+     "ex2": "The actor conveyed the character's emotional emptiness through his dead eyes and expressionless face. 这位演员通过空洞的眼神和毫无表情的面孔，表现出角色内心的情感空虚。"
+    },
+    {
+     "w": "greed",
+     "ipa": "/ɡriːd/",
+     "pos": "n.",
+     "en": "an excessive desire to obtain more money, power, possessions or other things than one needs",
+     "zh": "贪婪；贪心；对财富或权力的过度渴望",
+     "ctx": "电影所呈现的扎克伯格对财富与利益近乎无止境的追求",
+     "ex1": "Ambition becomes dangerous when it is driven entirely by greed. 当野心完全由贪婪驱动时，它就会变得危险。",
+     "ex2": "The financial crisis exposed the consequences of unchecked corporate greed. 这场金融危机暴露了企业贪婪不受约束所带来的后果。"
+    },
+    {
+     "w": "needy",
+     "ipa": "/ˈniːdi/",
+     "pos": "adj.",
+     "en": "requiring excessive attention, affection, emotional support or reassurance from other people",
+     "zh": "过度需要他人关注的；情感依赖性强的；缺乏安全感的；贫困的",
+     "ctx": "电影中的奥尔特曼渴望得到他人的关注、认可和情感上的肯定",
+     "ex1": "People who appear extremely confident in public can sometimes be emotionally needy in private. 在公众面前表现得极其自信的人，有时在私下里却十分依赖他人的情感支持。",
+     "ex2": "He became increasingly needy, constantly seeking reassurance that others still admired him. 他变得越来越渴望他人的关注，不断寻求别人依然欣赏他的确认。"
+    },
+    {
+     "w": "wheedling",
+     "ipa": "/ˈwiːdlɪŋ/",
+     "pos": "adj.",
+     "en": "using flattering, gentle or persuasive language to obtain something from someone, often in an insincere way",
+     "zh": "哄骗式的；花言巧语的；讨好式的；软磨硬泡的",
+     "ctx": "电影中的奥尔特曼善于通过讨好、奉承或具有诱导性的言辞影响他人",
+     "ex1": "The child adopted a wheedling tone in an attempt to persuade his parents to buy him a new toy. 那个孩子用撒娇央求的语气，试图说服父母给他买一个新玩具。",
+     "ex2": "Behind his wheedling manner was a calculated desire to win the investor's trust. 在他讨好的态度背后，是经过精心算计的、想要赢得投资者信任的意图。"
+    },
+    {
+     "w": "adorbs",
+     "ipa": "/əˈdɔːrbz/",
+     "pos": "adj.",
+     "en": "an informal, playful shortened form of adorable, meaning extremely cute or lovable",
+     "zh": "超可爱的；萌萌的；惹人喜爱的（非正式网络用语）",
+     "ctx": "aren’t-I-adorbs 是作者创造的带有讽刺意味的复合修饰语，意为“难道我不可爱吗”，形容电影中的奥尔特曼刻意表现得讨人喜欢",
+     "ex1": "That tiny puppy is absolutely adorbs! 那只小狗简直太可爱了！",
+     "ex2": "She posted another carefully staged selfie with an aren't-I-adorbs expression on her face. 她又发布了一张精心摆拍的自拍照，脸上带着一副“难道我不可爱吗”的表情。"
+    },
+    {
+     "w": "neurotic",
+     "ipa": "/nʊˈrɑːtɪk/",
+     "pos": "n.",
+     "en": "a person who is excessively anxious, worried or emotionally insecure",
+     "zh": "神经质的人；过度焦虑的人；情绪不安的人",
+     "ctx": "电影中被塑造成过度焦虑、缺乏安全感且渴望他人认可的奥尔特曼",
+     "ex1": "The comedy follows a lovable neurotic who overthinks every decision in his life. 这部喜剧讲述了一个可爱的神经质人物，他对生活中的每一个决定都思虑过多。",
+     "ex2": "The novelist portrays his protagonist as an ambitious neurotic obsessed with other people's opinions. 这位小说家将主人公塑造成一个野心勃勃、过度在意他人看法的神经质人物。"
+    },
+    {
+     "w": "streak",
+     "ipa": "/striːk/",
+     "pos": "n.",
+     "en": "a particular quality or characteristic in someone's personality, especially one that is not always obvious",
+     "zh": "性格特征；个性倾向；某种特质；条纹；连续的一段时期",
+     "ctx": "电影中的奥尔特曼看似渴望他人喜爱，性格中却隐藏着冷酷无情的一面",
+     "ex1": "Despite her gentle appearance, she has a surprisingly rebellious streak. 尽管外表温柔，她的性格中却有着令人意外的叛逆一面。",
+     "ex2": "His charming personality concealed a ruthless streak that emerged whenever his authority was challenged. 他迷人的个性掩盖了冷酷无情的一面，而每当他的权威受到挑战时，这一面就会显露出来。"
+    },
+    {
+     "w": "utter",
+     "ipa": "/ˈʌtər/",
+     "pos": "adj.",
+     "en": "complete or absolute, used to emphasize the degree of a particular quality or condition",
+     "zh": "完全的；彻底的；十足的；绝对的",
+     "ctx": "强调电影中奥尔特曼所表现出的冷酷无情达到了极端程度",
+     "ex1": "The announcement was met with utter disbelief. 人们对这一公告感到完全难以置信。",
+     "ex2": "What shocked the employees most was the company's utter disregard for their well-being. 最令员工震惊的是，公司完全不顾他们的福祉。"
+    },
+    {
+     "w": "ruthlessness",
+     "ipa": "/ˈruːθləsnəs/",
+     "pos": "n.",
+     "en": "the quality of being determined to achieve one's goals without caring about the pain or suffering caused to others",
+     "zh": "冷酷无情；残忍；毫不留情；不择手段",
+     "ctx": "电影中的奥尔特曼为了实现自身目标而不顾他人感受或利益的冷酷特质",
+     "ex1": "The businessman's rise to power was marked by both extraordinary intelligence and remarkable ruthlessness. 这位商人的崛起既伴随着非凡的智慧，也伴随着惊人的冷酷无情。",
+     "ex2": "A culture that rewards ruthlessness may eventually drive compassionate people away. 一种奖励冷酷无情的文化，最终可能会将富有同情心的人赶走。"
+    },
+    {
+     "w": "doggedly",
+     "ipa": "/ˈdɔːɡɪdli/",
+     "pos": "adv.",
+     "en": "in a determined and persistent manner, despite difficulties or opposition",
+     "zh": "坚持不懈地；锲而不舍地；顽强地；执着地",
+     "ctx": "纪录片导演以坚定、持续且不轻易放弃的态度调查和批判马斯克",
+     "ex1": "The journalist doggedly pursued the truth despite repeated attempts to silence her. 尽管有人一再试图让她保持沉默，这位记者仍然锲而不舍地追寻真相。",
+     "ex2": "He doggedly refused to abandon his dream, even after years of failure. 即使经历了多年的失败，他依然执着地拒绝放弃自己的梦想。"
+    },
+    {
+     "w": "prosecutorial",
+     "ipa": "/ˌprɑːsɪkjuˈtɔːriəl/",
+     "pos": "adj.",
+     "en": "relating to the work of a prosecutor, or resembling the manner of someone presenting evidence against an accused person",
+     "zh": "检察官的；公诉方的；具有控诉性质的；检察官式的",
+     "ctx": "形容纪录片采用类似检察官搜集证据、陈述指控的方式对马斯克展开批判",
+     "ex1": "The interviewer adopted a prosecutorial tone, repeatedly challenging the politician's explanations. 采访者采用了检察官式的质询语气，反复挑战这位政治人物的解释。",
+     "ex2": "The documentary takes an almost prosecutorial approach to examining corporate misconduct. 这部纪录片采用了一种近乎检察官式的方法来审视企业的不当行为。"
+    },
+    {
+     "w": "delineate",
+     "ipa": "/dɪˈlɪnieɪt/",
+     "pos": "v.",
+     "en": "to describe, explain or represent something clearly and in detail",
+     "zh": "详细描述；清晰阐明；勾勒；界定",
+     "ctx": "纪录片详细梳理并陈述针对马斯克的种种批评、指控和相关论据",
+     "ex1": "The report delineates the risks associated with the rapid development of artificial intelligence. 这份报告详细阐述了人工智能快速发展所伴随的风险。",
+     "ex2": "The agreement clearly delineates the responsibilities of each party. 这份协议清楚地界定了各方的责任。"
+    },
+    {
+     "w": "leave out",
+     "ipa": "/liːv aʊt/",
+     "pos": "phr.",
+     "en": "to omit, exclude or fail to include someone or something",
+     "zh": "遗漏；省略；排除；未将……包括在内",
+     "ctx": "尽管纪录片时长接近四个小时，却仍然有许多与马斯克有关的批评和争议没有被纳入其中",
+     "ex1": "When telling the story, he deliberately left out the details that made him look bad. 在讲述这个故事时，他故意省略了那些有损自己形象的细节。",
+     "ex2": "Even the most comprehensive biography inevitably leaves out certain aspects of a person's life. 即使是最全面的传记，也不可避免地会遗漏一个人生命中的某些方面。"
+    }
+   ]
   },
   {
-   "en_html": "For most of Hollywood’s history, its relationship with the extremely wealthy was more love-hate than the hate-hate it has now become. In the escapist screwball comedies of the Depression, a poor man might suddenly be mistaken for a rich man, a millionaire might find himself stranded among the commoners, or someone from the 1 percent might fall in love with a member of the other 99. As wealth disparity grew over the decades and became more associated with rapacity and corruption, movies tried to mix a little finger-wagging in with their enthrallment. Oliver Stone’s 1987 drama “Wall Street” may have ended with the Carl Icahn-esque corporate raider Gordon Gekko (Michael Douglas) facing prison, but it was his “Greed is good” mantra, not his comeuppance, that audiences remembered.",
-   "zh": "",
-   "notes": []
+   "en_html": "For most of Hollywood’s history, its relationship with the extremely wealthy was more <mark class=\"voc\">love-hate</mark> than the hate-hate it has now become. In the escapist <mark class=\"voc\">screwball comedies</mark> of the Depression, a poor man might suddenly be <mark class=\"voc\">mistaken for</mark> a rich man, a millionaire might find himself <mark class=\"voc\">stranded</mark> among the <mark class=\"voc\">commoners</mark>, or someone from <mark class=\"voc\">the 1 percent</mark> might fall in love with a member of the other 99. As <mark class=\"voc\">wealth disparity</mark> grew over the decades and became more associated with <mark class=\"voc\">rapacity</mark> and corruption, movies tried to mix a little <mark class=\"voc\">finger-wagging</mark> in with their <mark class=\"voc\">enthrallment</mark>. Oliver Stone’s 1987 drama “Wall Street” may have ended with the Carl Icahn-esque <mark class=\"voc\">corporate raider</mark> Gordon Gekko (Michael Douglas) facing prison, but it was his “Greed is good” <mark class=\"voc\">mantra</mark>, not his <mark class=\"voc\">comeuppance</mark>, that audiences remembered.",
+   "zh": "在好莱坞历史上的大部分时期，它与超级富豪之间的关系更多是爱恨交织，而不像如今这样只剩下厌恶。在美国经济大萧条时期那些让人暂时逃避现实的荒诞喜剧中，一个穷人可能突然被误认为是富人，一位百万富翁可能发现自己被困在普通百姓之中，又或者属于最富有的1%阶层的人可能爱上其余99%人口中的某个人。随着几十年来贫富差距不断扩大，财富越来越多地与贪婪和腐败联系在一起，电影开始试图在对财富的迷恋中掺入一点道德批评。奥利弗·斯通1987年执导的剧情片《华尔街》，或许最终让颇具卡尔·伊坎风格的企业掠夺者戈登·盖柯（由迈克尔·道格拉斯饰演）面临牢狱之灾，但观众真正记住的，却是他那句“贪婪是好的”的信条，而不是他最终受到的惩罚。",
+   "notes": [
+    {
+     "w": "love-hate",
+     "ipa": "/ˌlʌv ˈheɪt/",
+     "pos": "adj.",
+     "en": "involving strong feelings of both affection and dislike toward the same person or thing",
+     "zh": "爱恨交织的；又爱又恨的；既喜欢又厌恶的",
+     "ctx": "好莱坞过去对超级富豪既充满羡慕和迷恋，又带有批判和反感的矛盾态度",
+     "ex1": "Many people have a love-hate relationship with social media: they enjoy the connection but dislike the constant pressure. 许多人对社交媒体又爱又恨：他们享受人与人之间的联系，却厌恶持续不断的压力。",
+     "ex2": "She has a love-hate relationship with the city that gave her both her greatest opportunities and her deepest disappointments. 她对这座城市爱恨交织，因为它既给了她最大的机遇，也带给她最深的失望。"
+    },
+    {
+     "w": "screwball comedy",
+     "ipa": "/ˈskruːbɔːl ˌkɑːmədi/",
+     "pos": "n.",
+     "en": "a type of comedy characterized by absurd situations, eccentric characters, fast-paced dialogue and often romantic conflict",
+     "zh": "荒诞喜剧；神经喜剧；怪诞浪漫喜剧",
+     "ctx": "20世纪30年代好莱坞流行的一种喜剧类型，常通过身份错位、阶级差异和爱情冲突制造幽默效果",
+     "ex1": "The screwball comedy follows two unlikely lovers who constantly misunderstand each other. 这部荒诞喜剧讲述了两个看似不可能相爱的恋人不断误解彼此的故事。",
+     "ex2": "Classic screwball comedies often used romance and humor to explore differences between social classes. 经典荒诞喜剧经常通过爱情和幽默来探讨不同社会阶层之间的差异。"
+    },
+    {
+     "w": "mistake A for B",
+     "ipa": "/mɪˈsteɪk eɪ fər biː/",
+     "pos": "phr.",
+     "en": "to incorrectly believe that one person or thing is another person or thing",
+     "zh": "将A误认为B；把A错当成B",
+     "ctx": "喜剧电影中的穷人由于某种误会而被其他人当成富人",
+     "ex1": "People often mistake kindness for weakness, without realizing how much strength it requires. 人们常常将善良误认为软弱，却没有意识到善良需要多么强大的内心。",
+     "ex2": "Do not mistake someone's silence for agreement; they may simply be unwilling to argue. 不要把某人的沉默误认为赞同，他们可能只是不愿意争论。"
+    },
+    {
+     "w": "stranded",
+     "ipa": "/ˈstrændɪd/",
+     "pos": "adj.",
+     "en": "unable to leave a place or situation because of a lack of transportation, resources or available options",
+     "zh": "滞留的；被困的；陷入困境而无法脱身的",
+     "ctx": "富翁意外脱离自己熟悉的富裕阶层，被困在普通百姓的生活环境之中",
+     "ex1": "Hundreds of passengers were left stranded at the airport after their flights were canceled. 航班取消后，数百名乘客被困在机场。",
+     "ex2": "Without money or local connections, the young traveler found herself stranded in an unfamiliar city. 由于没有钱，也不认识当地人，这位年轻旅行者发现自己被困在了一座陌生的城市。"
+    },
+    {
+     "w": "commoner",
+     "ipa": "/ˈkɑːmənər/",
+     "pos": "n.",
+     "en": "an ordinary person who does not belong to the nobility or a privileged social class",
+     "zh": "平民；普通百姓；非贵族人士",
+     "ctx": "与百万富翁等富裕阶层相对的普通社会大众，带有一定的阶级对比意味",
+     "ex1": "The prince caused a national sensation when he announced his intention to marry a commoner. 王子宣布打算迎娶一位平民时，在全国引起了轰动。",
+     "ex2": "The palace was once a place that ordinary commoners were forbidden to enter. 这座宫殿曾经是普通平民禁止进入的地方。"
+    },
+    {
+     "w": "the 1 percent",
+     "ipa": "/ðə wʌn pərˈsent/",
+     "pos": "n.",
+     "en": "the wealthiest or highest-earning one percent of a population, often regarded as a symbol of economic inequality",
+     "zh": "最富有的1%人口；顶层富裕阶层",
+     "ctx": "掌握大量财富和社会资源、与其余99%人口形成鲜明对比的富裕群体",
+     "ex1": "The growing political influence of the 1 percent has become a subject of public debate. 最富有的1%人口日益增长的政治影响力已经成为公众讨论的话题。",
+     "ex2": "The documentary explores how the lifestyles of the 1 percent differ from those of ordinary workers. 这部纪录片探讨了最富有的1%人口的生活方式与普通劳动者有何不同。"
+    },
+    {
+     "w": "wealth disparity",
+     "ipa": "/welθ dɪˈspærəti/",
+     "pos": "n.",
+     "en": "a significant difference in the amount of wealth possessed by different individuals or groups within a society",
+     "zh": "财富差距；贫富差距；财富分配不均",
+     "ctx": "随着时间推移不断扩大的富裕阶层与普通大众之间的经济差距",
+     "ex1": "Rising property prices have contributed to the widening wealth disparity between generations. 不断上涨的房价加剧了不同世代之间的财富差距。",
+     "ex2": "Extreme wealth disparity can weaken people's belief that hard work leads to a better life. 极端的贫富差距可能会削弱人们对努力工作能够带来更好生活的信念。"
+    },
+    {
+     "w": "rapacity",
+     "ipa": "/rəˈpæsəti/",
+     "pos": "n.",
+     "en": "extreme greed and an aggressive desire to acquire money, possessions or power, often at the expense of others",
+     "zh": "极度贪婪；掠夺性贪欲；贪得无厌",
+     "ctx": "富裕阶层为了积累更多财富而表现出的掠夺性、侵略性的贪婪",
+     "ex1": "The novel exposes the rapacity of businessmen who place profit above human dignity. 这部小说揭露了那些将利润置于人类尊严之上的商人的掠夺性贪婪。",
+     "ex2": "The environmental destruction was driven not by necessity but by corporate rapacity. 造成环境破坏的并非生存需要，而是企业贪得无厌的欲望。"
+    },
+    {
+     "w": "finger-wagging",
+     "ipa": "/ˈfɪŋɡər ˌwæɡɪŋ/",
+     "pos": "n.",
+     "en": "the act of expressing moral disapproval or criticizing someone in a scolding or self-righteous manner",
+     "zh": "指责；训斥；说教式批评；道德谴责",
+     "ctx": "电影在展示富豪奢华生活的同时，对其贪婪和不道德行为进行一定程度的批判",
+     "ex1": "Young people are more likely to respond to genuine understanding than to moral finger-wagging. 相比道德说教，年轻人更容易对真正的理解作出积极回应。",
+     "ex2": "The documentary avoids unnecessary finger-wagging and allows the audience to draw its own conclusions. 这部纪录片避免了不必要的说教，让观众自行得出结论。"
+    },
+    {
+     "w": "enthrallment",
+     "ipa": "/ɪnˈθrɔːlmənt/",
+     "pos": "n.",
+     "en": "a state of being completely fascinated, captivated or absorbed by someone or something",
+     "zh": "着迷；迷恋；被深深吸引的状态",
+     "ctx": "好莱坞长期以来对巨额财富、奢华生活和商业成功的强烈迷恋",
+     "ex1": "Society's enthrallment with celebrity culture often obscures the realities behind fame. 社会对名人文化的迷恋，往往掩盖了名声背后的真实情况。",
+     "ex2": "The audience's enthrallment with the villain revealed the complicated appeal of power and ambition. 观众对反派角色的着迷，揭示了权力与野心复杂的吸引力。"
+    },
+    {
+     "w": "corporate raider",
+     "ipa": "/ˌkɔːrpərət ˈreɪdər/",
+     "pos": "n.",
+     "en": "an investor who acquires a substantial interest in a company in order to gain control, force changes or generate profits from restructuring or selling its assets",
+     "zh": "企业掠夺者；公司狙击手；通过收购企业谋取利益的投资者",
+     "ctx": "《华尔街》中的戈登·盖柯所代表的激进金融投资者，通过收购、控制和重组企业追求巨额利润",
+     "ex1": "The corporate raider acquired a large stake in the struggling company and demanded major changes to its management. 这位公司狙击手收购了这家陷入困境的企业的大量股份，并要求对其管理层进行重大调整。",
+     "ex2": "Corporate raiders are sometimes praised for improving efficiency and criticized for sacrificing long-term stability for short-term profits. 企业掠夺者有时因提高效率而受到赞扬，也会因牺牲长期稳定来换取短期利润而受到批评。"
+    },
+    {
+     "w": "mantra",
+     "ipa": "/ˈmæntrə/",
+     "pos": "n.",
+     "en": "a word, phrase or belief that is repeatedly expressed and serves as a guiding principle",
+     "zh": "信条；座右铭；反复强调的口号；咒语",
+     "ctx": "戈登·盖柯那句广为流传的“Greed is good”，体现了其崇尚财富与利益最大化的价值观",
+     "ex1": "“Progress, not perfection” has become her personal mantra whenever she feels overwhelmed. 每当她感到不堪重负时，“追求进步，而非完美”就成了她的个人信条。",
+     "ex2": "For decades, maximizing shareholder value was the dominant mantra of corporate America. 几十年来，实现股东价值最大化一直是美国企业界占主导地位的信条。"
+    },
+    {
+     "w": "comeuppance",
+     "ipa": "/kʌmˈʌpəns/",
+     "pos": "n.",
+     "en": "a punishment, failure or unpleasant consequence that someone deserves because of their previous bad behavior",
+     "zh": "应得的惩罚；应有的报应；自食其果",
+     "ctx": "戈登·盖柯最终因自己的贪婪和不法行为而面临的惩罚，体现电影试图传达的道德警示",
+     "ex1": "After years of exploiting his employees, the dishonest businessman finally got his comeuppance. 在多年剥削员工之后，这位不诚实的商人终于得到了应有的惩罚。",
+     "ex2": "Audiences often find satisfaction in watching arrogant characters receive their comeuppance. 观众在看到傲慢的角色最终自食其果时，往往会感到一种满足感。"
+    }
+   ]
   },
   {
-   "en_html": "That was then. The cult of personality that had grown around chilly, monomaniacal business titans since the Steve Jobs era has largely given way to revulsion. Even the 2023 film “ Wonka ” had to make its case for a neurodivergent tycoon by reframing him as a little guy fighting a cartel — and at least he made something we like to eat! Musk and Altman do not, and audiences don’t necessarily want to see them humanized; many want to see them taken down.",
-   "zh": "",
-   "notes": []
+   "en_html": "<mark class=\"voc\">That was then</mark>. The <mark class=\"voc\">cult of personality</mark> that had grown around chilly, <mark class=\"voc\">monomaniacal</mark> business titans since the Steve Jobs era has largely given way to <mark class=\"voc\">revulsion</mark>. Even the 2023 film “Wonka” had to make its case for a <mark class=\"voc\">neurodivergent</mark> tycoon by <mark class=\"voc\">reframing</mark> him as a little guy fighting a <mark class=\"voc\">cartel</mark> — and at least he made something we like to eat! Musk and Altman do not, and audiences don’t necessarily want to see them humanized; many want to see them taken down.",
+   "zh": "但那已经是过去的事了。自史蒂夫·乔布斯时代以来，围绕那些冷漠、偏执的商业巨头逐渐形成的个人崇拜，如今在很大程度上已经被强烈的厌恶所取代。甚至连2023年的电影《旺卡》，也不得不通过将这位具有神经多样性特征的商业大亨重新塑造成一个对抗商业垄断联盟的小人物，来让观众接受并支持他——而且至少他制作的是我们爱吃的东西！马斯克和奥尔特曼可不是这样，观众也未必希望看到他们被赋予更具人情味的形象；许多人反而希望看到他们被拉下神坛。",
+   "notes": [
+    {
+     "w": "that was then",
+     "ipa": "/ðæt wəz ðen/",
+     "pos": "phr.",
+     "en": "an expression used to emphasize that a past situation is no longer true or relevant because circumstances have changed",
+     "zh": "那是过去的事了；今非昔比；此一时彼一时",
+     "ctx": "强调过去好莱坞对富豪既迷恋又批判的时代已经结束，如今公众的态度发生了根本性变化",
+     "ex1": "People once believed that a university degree guaranteed a comfortable life. But that was then. 人们曾经相信大学文凭能够保证舒适的生活，但那已经是过去的事了。",
+     "ex2": "We used to talk for hours without looking at our phones. That was then, before technology changed the way we connected. 我们曾经可以连续聊上几个小时而不看手机。那是科技改变我们交流方式之前的事了。"
+    },
+    {
+     "w": "cult of personality",
+     "ipa": "/ˌkʌlt əv ˌpɜːrsəˈnæləti/",
+     "pos": "n.",
+     "en": "a situation in which a public figure becomes the object of excessive admiration, devotion or idealization",
+     "zh": "个人崇拜；对某个人物的过度推崇与神化",
+     "ctx": "公众和媒体曾经将乔布斯等科技商业领袖塑造成具有非凡智慧、能够改变世界的传奇人物",
+     "ex1": "The company's success gradually created a cult of personality around its charismatic founder. 公司的成功逐渐使其富有个人魅力的创始人成为个人崇拜的对象。",
+     "ex2": "A cult of personality can make it difficult for employees to question their leader's decisions. 个人崇拜可能使员工难以质疑领导者的决策。"
+    },
+    {
+     "w": "monomaniacal",
+     "ipa": "/ˌmɑːnoʊməˈnaɪəkəl/",
+     "pos": "adj.",
+     "en": "showing an extreme and unreasonable obsession with a single idea, interest or objective",
+     "zh": "偏执的；近乎疯狂地执着于某一目标的；对单一事物过度痴迷的",
+     "ctx": "形容商业巨头对事业、技术、财富或某种个人目标表现出的极端专注与偏执",
+     "ex1": "His monomaniacal pursuit of perfection left little room for happiness in his personal life. 他对完美近乎偏执的追求，让个人生活中的幸福几乎没有了容身之地。",
+     "ex2": "The founder's monomaniacal focus on innovation helped transform the industry but exhausted many of his employees. 这位创始人对创新近乎偏执的专注推动了行业变革，却也让许多员工精疲力竭。"
+    },
+    {
+     "w": "revulsion",
+     "ipa": "/rɪˈvʌlʃən/",
+     "pos": "n.",
+     "en": "a strong feeling of disgust, horror or intense dislike toward someone or something",
+     "zh": "强烈的厌恶；反感；憎恶；令人作呕的感觉",
+     "ctx": "公众对科技富豪的态度由曾经的崇拜和欣赏转变为强烈的反感与厌恶",
+     "ex1": "The revelations of widespread corruption were met with public revulsion. 大规模腐败行为被揭露后，引起了公众的强烈厌恶。",
+     "ex2": "She felt a sense of revulsion at the idea that human suffering could be treated as a business opportunity. 一想到人类的苦难竟然可以被当作商业机会，她就感到强烈的厌恶。"
+    },
+    {
+     "w": "neurodivergent",
+     "ipa": "/ˌnʊroʊdaɪˈvɜːrdʒənt/",
+     "pos": "adj.",
+     "en": "having patterns of thinking, learning, processing information or behaving that differ from what is considered neurologically typical",
+     "zh": "神经认知方式与典型人群不同的；具有神经多样性特征的",
+     "ctx": "作者用来描述旺卡这一虚构人物与众不同的思维方式、行为特征和认知模式，并非对该角色作出正式的医学诊断",
+     "ex1": "Some neurodivergent individuals may benefit from more flexible working environments. 一些具有神经多样性特征的人可能会从更加灵活的工作环境中受益。",
+     "ex2": "The school is developing new teaching methods to better support neurodivergent students. 这所学校正在开发新的教学方法，以便更好地支持具有不同神经认知特征的学生。"
+    },
+    {
+     "w": "reframe A as B",
+     "ipa": "/ˌriːˈfreɪm eɪ æz biː/",
+     "pos": "phr.",
+     "en": "to present or interpret someone or something from a different perspective in order to change how it is understood",
+     "zh": "从新的角度将A理解为B；将A重新定义为B；将A重新塑造成B",
+     "ctx": "电影不再将旺卡单纯塑造成一位商业大亨，而是将他重新刻画成一个对抗强大商业势力的小人物，以赢得观众的同情",
+     "ex1": "Instead of viewing failure as a personal weakness, try to reframe it as an opportunity to learn. 与其将失败视为个人的弱点，不如尝试将其重新理解为一次学习的机会。",
+     "ex2": "The company attempted to reframe its controversial decision as a necessary step toward long-term sustainability. 这家公司试图将其备受争议的决定重新解释为实现长期可持续发展的必要举措。"
+    },
+    {
+     "w": "cartel",
+     "ipa": "/kɑːrˈtel/",
+     "pos": "n.",
+     "en": "a group of independent businesses or organizations that cooperate to control prices, limit competition or dominate a market",
+     "zh": "卡特尔；企业垄断联盟；通过联合控制市场的商业组织",
+     "ctx": "《旺卡》中试图控制巧克力市场、排斥竞争者并阻碍旺卡创业的商业垄断联盟",
+     "ex1": "Several companies were accused of forming a cartel to artificially raise the price of essential goods. 多家公司被指控组成垄断联盟，人为抬高生活必需品的价格。",
+     "ex2": "By limiting competition, a cartel can force consumers to pay more for products that would otherwise be cheaper. 通过限制竞争，垄断联盟可以迫使消费者为原本价格更低的商品支付更多费用。"
+    }
+   ]
   },
   {
-   "en_html": "But there’s no denying that these guys make excellent villains. They are the modern debauched aristocracy — men with no taste, no charisma and no compass who have nonetheless captured the very culture they are openly looting. They have immense control over our lives, but their weirdness makes our lives weirder. They allow people to hate them from above and below at once, for both what they do and who they are. Plus, there’s the money. So much money.",
-   "zh": "",
-   "notes": []
+   "en_html": "But there’s no denying that these guys make excellent villains. They are the modern <mark class=\"voc\">debauched</mark> <mark class=\"voc\">aristocracy</mark> — men with no taste, no <mark class=\"voc\">charisma</mark> and no <mark class=\"voc\">compass</mark> who have nonetheless captured the very culture they are openly <mark class=\"voc\">looting</mark>. They have immense control over our lives, but their weirdness makes our lives weirder. They allow people to hate them <mark class=\"voc\">from above and below</mark> at once, for both what they do and who they are. Plus, there’s the money. So much money.",
+   "zh": "但不可否认的是，这些家伙确实是绝佳的反派人选。他们是现代社会中堕落的贵族阶层——一群没有品位、没有个人魅力、也没有道德准则的男人，却偏偏掌控了那个他们正在公然掠夺的文化世界。他们对我们的生活拥有巨大的控制力，而他们自身的古怪又让我们的生活变得更加怪异。人们既可以居高临下地鄙视他们，也可以从弱势者的角度憎恨他们；既可以因为他们的所作所为而厌恶他们，也可以因为他们本身是什么样的人而厌恶他们。更何况，还有金钱。多得惊人的金钱。",
+   "notes": [
+    {
+     "w": "debauched",
+     "ipa": "/dɪˈbɔːtʃt/",
+     "pos": "adj.",
+     "en": "morally corrupt or excessively devoted to physical pleasures, luxury and self- indulgence",
+     "zh": "堕落的；放荡的；道德败坏的；纵情享乐的",
+     "ctx": "作者将当代科技富豪比作历史上享有巨大特权却缺乏道德约束的堕落贵族",
+     "ex1": "The novel portrays a debauched aristocracy that indulges in luxury while ordinary people struggle to survive. 这部小说描绘了一个堕落的贵族阶层，他们纵情享受奢华生活，而普通人却在为生存苦苦挣扎。",
+     "ex2": "Behind the glamorous parties lay a debauched world of excess, corruption and moral indifference. 在光鲜亮丽的派对背后，是一个充斥着过度享乐、腐败和道德冷漠的堕落世界。"
+    },
+    {
+     "w": "aristocracy",
+     "ipa": "/ˌærɪˈstɑːkrəsi/",
+     "pos": "n.",
+     "en": "the highest social class in a society, traditionally consisting of people with inherited wealth, noble titles or special privileges",
+     "zh": "贵族阶层；贵族统治集团；享有特权的上层社会",
+     "ctx": "作者以隐喻的方式将掌握巨额财富和社会权力的科技富豪称为现代贵族阶层，强调他们拥有类似传统贵族的特权与影响力",
+     "ex1": "For centuries, much of Europe's land and political power was controlled by the aristocracy. 几个世纪以来，欧洲的大量土地和政治权力都掌握在贵族阶层手中。",
+     "ex2": "Some critics argue that extreme concentrations of wealth are creating a new economic aristocracy. 一些批评者认为，财富的极端集中正在催生一个新的经济贵族阶层。"
+    },
+    {
+     "w": "charisma",
+     "ipa": "/kəˈrɪzmə/",
+     "pos": "n.",
+     "en": "a special personal quality that attracts, inspires or influences other people",
+     "zh": "个人魅力；感召力；能够吸引和影响他人的特殊气质",
+     "ctx": "作者认为这些科技富豪虽然拥有巨大的社会影响力，却缺乏真正能够吸引他人的人格魅力",
+     "ex1": "True charisma comes not from demanding attention but from making other people feel seen and valued. 真正的个人魅力并不来自要求别人关注自己，而是来自让他人感到被看见、被重视。",
+     "ex2": "The leader's charisma initially inspired millions, but it could not compensate for his poor judgment. 这位领导者的个人魅力最初鼓舞了数百万人，却无法弥补他判断力上的不足。"
+    },
+    {
+     "w": "compass",
+     "ipa": "/ˈkʌmpəs/",
+     "pos": "n.",
+     "en": "an instrument used to determine direction, or figuratively, a set of principles that guides someone's decisions and behavior",
+     "zh": "指南针；罗盘；行为准则；道德指引",
+     "ctx": "此处省略了moral，指道德指南针，即帮助一个人判断是非、约束自身行为的道德准则",
+     "ex1": "Without a moral compass, intelligence and ambition can become dangerous tools. 如果缺乏道德准则，智慧与野心就可能成为危险的工具。",
+     "ex2": "Her sense of justice served as a compass throughout her career, guiding her through difficult decisions. 在整个职业生涯中，她的正义感就像一枚指南针，指引她作出艰难的决定。"
+    },
+    {
+     "w": "loot",
+     "ipa": "/luːt/",
+     "pos": "v.",
+     "en": "to steal money, goods or valuable resources, especially during a period of disorder, or to exploit resources for personal gain",
+     "zh": "抢劫；掠夺；洗劫；侵吞资源",
+     "ctx": "作者以掠夺这一强烈的隐喻批评科技富豪对文化资源的占有、利用和商业化，并非指实际发生的抢劫行为",
+     "ex1": "During the conflict, many historical buildings were damaged and their valuable collections were looted. 在冲突期间，许多历史建筑遭到破坏，其中珍贵的收藏品也被洗劫一空。",
+     "ex2": "Critics accused the company of looting public resources for private profit. 批评者指责这家公司为了私人利益而掠夺公共资源。"
+    },
+    {
+     "w": "from above and below",
+     "ipa": "/frəm əˈbʌv ənd bɪˈloʊ/",
+     "pos": "phr.",
+     "en": "from both a position of superiority and a position of inferiority, or from different levels of a social hierarchy",
+     "zh": "从上层和下层两个角度；既从优越者的角度，也从弱势者的角度",
+     "ctx": "作者用具有社会阶层意味的表达，指出人们既可以在道德、审美和文化层面居高临下地鄙视科技富豪，也可以作为财富与权力相对弱势的一方憎恨他们",
+     "ex1": "The institution faced criticism from above and below, with senior officials and ordinary workers both demanding reform. 这个机构同时面临来自上层和下层的批评，高级官员与普通员工都要求进行改革。",
+     "ex2": "Social change can come from above and below, through government reforms as well as grassroots movements. 社会变革既可以自上而下发生，也可以自下而上发生，既可以通过政府改革，也可以通过基层社会运动实现。"
+    }
+   ]
   },
   {
-   "en_html": "“The Social Reckoning” was an instant box-office failure. And “Musk,” despite a great deal of media attention, was not a hit either. It ’ s hard to persuade moviegoers to pay to spend time with these vexed creatures who already occupy too much psychic space in our lives. It doesn’t help that in most of these movies, the suspects, so to speak, are still at large. Perhaps that’s why the Sam Bankman-Fried stories go down a little easier; once the main characters are behind bars, their narratives read more as morality plays than as screams into the void.",
-   "zh": "",
-   "notes": []
+   "en_html": "“The Social Reckoning” was an instant <mark class=\"voc\">box-office failure</mark>. And “Musk,” despite a great deal of media attention, was not a <mark class=\"voc\">hit</mark> either. It’s hard to persuade <mark class=\"voc\">moviegoers</mark> to pay to spend time with these <mark class=\"voc\">vexed</mark> creatures who al<mark class=\"voc\">read</mark>y occupy too much <mark class=\"voc\">psychic space</mark> in our lives. It doesn’t help that in most of these movies, the suspects, <mark class=\"voc\">so to speak</mark>, are still <mark class=\"voc\">at large</mark>. Perhaps that’s why the Sam Bankman-Fried stories go down a little easier; once the main characters are behind bars, their narratives read more as morality plays than as <mark class=\"voc\">screams into the void</mark>.",
+   "zh": "《社交清算》一上映便遭遇了票房惨败。而《马斯克》尽管获得了大量媒体关注，却也未能成为热门影片。要说服电影观众花钱与这些令人烦恼的家伙共度时光并不容易，因为他们已经在我们的生活中占据了太多的心理空间。更不利的是，在大多数这类电影中，那些姑且可以称之为“嫌疑人”的人物，至今仍然逍遥在外。或许这就是为什么有关萨姆·班克曼-弗里德的故事更容易让人接受；一旦故事中的主要人物已经身陷囹圄，他们的故事读起来就更像是具有道德警示意义的寓言，而不是对着虚空发出的、无人回应的呐喊。",
+   "notes": [
+    {
+     "w": "box-office failure",
+     "ipa": "/ˈbɑːks ˌɔːfɪs ˈfeɪljər/",
+     "pos": "n.",
+     "en": "a film that performs poorly in cinemas and fails to generate the expected amount of ticket revenue",
+     "zh": "票房失败；票房惨败；票房表现不佳的电影",
+     "ctx": "《社交清算》虽然以具有社会争议性的科技富豪为主角，却未能在商业上取得预期的票房成绩",
+     "ex1": "Although the film received excellent reviews from critics, it turned out to be a box-office failure. 尽管这部电影获得了影评人的高度评价，最终却遭遇了票房失败。",
+     "ex2": "A box-office failure does not necessarily mean that a film lacks artistic value. 票房失败并不一定意味着一部电影缺乏艺术价值。"
+    },
+    {
+     "w": "hit",
+     "ipa": "/hɪt/",
+     "pos": "n.",
+     "en": "a film, song, book, product or performance that becomes very popular and successful",
+     "zh": "热门作品；成功之作；轰动一时的事物；畅销产品",
+     "ctx": "在电影市场上受到广大观众欢迎并取得成功的影片",
+     "ex1": "The low-budget romantic comedy unexpectedly became a worldwide hit. 这部低成本浪漫喜剧出人意料地成为了风靡全球的热门影片。",
+     "ex2": "The novel was an instant hit because it captured the loneliness and uncertainty of an entire generation. 这部小说迅速走红，因为它捕捉到了整整一代人的孤独与不确定感。"
+    },
+    {
+     "w": "moviegoer",
+     "ipa": "/ˈmuːviˌɡoʊər/",
+     "pos": "n.",
+     "en": "a person who goes to a cinema to watch films, especially someone who does so regularly",
+     "zh": "电影观众；影院观众；经常去电影院看电影的人",
+     "ctx": "需要购买电影票、进入电影院观看相关科技富豪题材影片的普通观众",
+     "ex1": "Many moviegoers prefer films that allow them to escape from the pressures of everyday life. 许多电影观众更喜欢那些能够让他们暂时逃离日常生活压力的电影。",
+     "ex2": "Modern moviegoers have more entertainment options than ever before, making it harder for cinemas to attract audiences. 如今的电影观众拥有比以往任何时候都更多的娱乐选择，这使电影院更难吸引观众。"
+    },
+    {
+     "w": "vexed",
+     "ipa": "/vekst/",
+     "pos": "adj.",
+     "en": "annoyed, worried or troubled, or involving difficult and controversial problems",
+     "zh": "烦恼的；恼怒的；令人困扰的；棘手而有争议的",
+     "ctx": "作者以带有讽刺意味的方式形容这些自身存在诸多问题、又给公众带来烦恼和争议的科技富豪",
+     "ex1": "The relationship between technological progress and human happiness remains a vexed question. 科技进步与人类幸福之间的关系仍然是一个棘手且充满争议的问题。",
+     "ex2": "She looked increasingly vexed as the conversation returned to the same unresolved argument. 当谈话再次回到那个尚未解决的争论时，她显得越来越烦躁。"
+    },
+    {
+     "w": "read as",
+     "ipa": "/riːd æz/",
+     "pos": "phr.",
+     "en": "to be understood, interpreted or perceived as a particular type of message, story or expression",
+     "zh": "被理解为……；读起来像……；给人的感觉是……",
+     "ctx": "当故事中的反派已经受到惩罚时，整个叙事更容易被观众理解为具有明确道德意义的警示故事",
+     "ex1": "What was intended as a sincere apology read as an attempt to avoid responsibility. 原本想表达真诚歉意的话，却让人感觉是在试图逃避责任。",
+     "ex2": "The novel reads as both a love story and a criticism of the society in which its characters live. 这部小说读起来既像一个爱情故事，也是对人物所处社会的一种批判。"
+    },
+    {
+     "w": "psychic space",
+     "ipa": "/ˈsaɪkɪk speɪs/",
+     "pos": "n.",
+     "en": "the mental and emotional capacity occupied by particular thoughts, concerns, experiences or people",
+     "zh": "心理空间；精神空间；思想与情绪所占据的空间",
+     "ctx": "科技富豪频繁出现在新闻、社交媒体和公众讨论中，已经消耗了人们过多的心理注意力与情绪资源",
+     "ex1": "Constant comparison with others can occupy so much psychic space that we lose sight of our own desires. 不断与他人比较可能占据过多的心理空间，以至于我们忽视了自己真正的愿望。",
+     "ex2": "She realized that people who had hurt her were still taking up too much psychic space in her life. 她意识到，那些曾经伤害过她的人仍然在她的生活中占据着太多的心理空间。"
+    },
+    {
+     "w": "so to speak",
+     "ipa": "/soʊ tə spiːk/",
+     "pos": "phr.",
+     "en": "used to indicate that an expression is figurative, unusual or not intended to be understood literally",
+     "zh": "可以这么说；姑且这么说；打个比方；所谓的",
+     "ctx": "提醒读者suspects在此处是一种讽刺性、比喻性的称呼，而非严格意义上的法律身份",
+     "ex1": "Social media has become a public stage on which everyone is performing, so to speak. 可以这么说，社交媒体已经成为一个人人都在表演的公共舞台。",
+     "ex2": "After years of working for others, she finally became the architect of her own life, so to speak. 在为他人工作多年之后，可以这么说，她终于成为了自己人生的建筑师。"
+    },
+    {
+     "w": "at large",
+     "ipa": "/æt lɑːrdʒ/",
+     "pos": "phr.",
+     "en": "not captured, imprisoned or under the control of the authorities, especially when referring to someone suspected of a crime",
+     "zh": "在逃的；尚未被捕的；逍遥在外的；未受到拘束的",
+     "ctx": "作者延续司法领域的隐喻，强调许多受到电影批判的科技富豪在现实中仍然拥有自由和影响力，并没有迎来观众期待的惩罚或失败",
+     "ex1": "The authorities warned that the suspect was still at large. 有关部门警告称，该嫌疑人仍然在逃。",
+     "ex2": "The documentary ends with an unsettling reminder that the people responsible for the fraud are still at large. 这部纪录片在结尾令人不安地提醒观众，那些应对欺诈行为负责的人仍然逍遥在外。"
+    },
+    {
+     "w": "scream into the void",
+     "ipa": "/skriːm ˈɪntuː ðə vɔɪd/",
+     "pos": "phr.",
+     "en": "to express anger, frustration or desperation without receiving any meaningful response or producing any noticeable change",
+     "zh": "对着虚空呐喊；发出无人回应的呼喊；徒劳地表达愤怒与不满",
+     "ctx": "作者将某些批判科技富豪的电影比作对着虚空发出的呐喊，因为即使电影揭露了种种问题，现实中的权力结构和相关人物的处境也未必会因此发生改变",
+     "ex1": "Complaining about injustice without being heard can feel like screaming into the void. 在无人倾听的情况下抱怨不公，就像是在对着虚空呐喊。",
+     "ex2": "For years, environmental activists felt as though they were screaming into the void while governments continued to ignore their warnings. 多年来，环保活动人士感觉自己仿佛一直在对着虚空呐喊，而各国政府却依然无视他们的警告。"
+    }
+   ]
   },
   {
-   "en_html": "The biggest divide in these movies and shows resides in their approach: If you view these men as threats to the entire globe, is withering social comedy — the “ You are not serious people ” tone taken in the savage 2025 satire “Mountainhead,” about the arrested nature of four tech billionaires jousting with one another while the world burns — the best way to cut them down to size? Or is the task better accomplished with smirk-free earnestness? That approach, exemplified by “Musk” and “The Social Reckoning,” is showing its limitations, not because earnestness is illegitimate but because there are only so many ways that a filmmaker can say, Can you believe what these guys are doing? to a populace that has, in fact, watched them do it for years.",
-   "zh": "",
-   "notes": []
+   "en_html": "The biggest divide in these movies and shows <mark class=\"voc\">resides in</mark> their approach: If you view these men as threats to the entire globe, is <mark class=\"voc\">withering</mark> social comedy — the “You are not serious people” tone taken in the <mark class=\"voc\">savage</mark> 2025 <mark class=\"voc\">satire</mark> “Mountainhead,” about the <mark class=\"voc\">arrested</mark> nature of four tech billionaires <mark class=\"voc\">jousting with</mark> one another while the world burns — the best way to <mark class=\"voc\">cut</mark> them down to size? Or is the task better accomplished with <mark class=\"voc\">smirk-free</mark> <mark class=\"voc\">earnestness</mark>? That approach, exemplified by “Musk” and “The Social Reckoning,” is showing its limitations, not because earnestness is illegitimate but because there are only so many ways that a <mark class=\"voc\">filmmaker</mark> can say, Can you believe what these guys are doing? to a <mark class=\"voc\">populace</mark> that has, in fact, watched them do it for years.",
+   "zh": "这些电影和电视剧之间最大的分歧在于它们所采用的表现方式：如果你认为这些人对整个世界构成了威胁，那么，尖刻的社会讽刺喜剧是否是挫败他们的傲气、让他们认清自己真实分量的最佳方式？例如，2025年那部辛辣的讽刺作品《山巅》，就采用了一种“你们根本不是一群正经可靠的人”的基调，讲述四位心智发展停滞的科技亿万富豪在世界陷入灾难之际，仍然彼此争斗的故事。还是说，以一种不带任何讥笑、严肃认真的态度，能够更好地完成这一任务？以《马斯克》和《社交清算》为代表的后一种方式，正在逐渐显露出自身的局限性。这并不是因为严肃认真的态度不合理，而是因为面对一群事实上已经亲眼看着这些家伙这样行事多年的民众，电影制作人能够用来表达“你们敢相信这些家伙正在做什么吗？”的方式终究是有限的。",
+   "notes": [
+    {
+     "w": "reside in",
+     "ipa": "/rɪˈzaɪd ɪn/",
+     "pos": "phr.",
+     "en": "to exist or be found in a particular quality, feature, place or aspect of something",
+     "zh": "存在于……之中；在于……；寓于……",
+     "ctx": "这些影视作品之间最主要的区别在于它们所采用的叙事与批判方式",
+     "ex1": "The beauty of literature resides in its ability to give language to feelings we cannot otherwise express. 文学的美在于它能够用语言表达那些我们原本无法诉说的情感。",
+     "ex2": "The real danger resides not in technological progress itself but in the absence of effective oversight. 真正的危险并不在于科技进步本身，而在于缺乏有效的监管。"
+    },
+    {
+     "w": "withering",
+     "ipa": "/ˈwɪðərɪŋ/",
+     "pos": "adj.",
+     "en": "extremely critical, contemptuous or severe in a way that makes someone feel embarrassed, insignificant or foolish",
+     "zh": "尖刻的；严厉的；毫不留情的；令人难堪的",
+     "ctx": "形容社会讽刺喜剧通过极其尖锐、辛辣的方式揭露科技富豪的荒谬、傲慢与自负",
+     "ex1": "The journalist delivered a withering critique of the government's failure to address the housing crisis. 这位记者对政府未能解决住房危机进行了毫不留情的批评。",
+     "ex2": "Her withering look was enough to make him immediately regret his arrogant remark. 她那充满鄙夷的眼神，足以让他立刻后悔自己刚才傲慢的言论。"
+    },
+    {
+     "w": "savage",
+     "ipa": "/ˈsævɪdʒ/",
+     "pos": "adj.",
+     "en": "extremely fierce, cruel, violent or severe, especially when describing criticism or an attack",
+     "zh": "猛烈的；残酷的；尖刻的；毫不留情的",
+     "ctx": "形容电影《山巅》对科技亿万富豪展开的极其辛辣、尖锐且毫不留情的讽刺",
+     "ex1": "The film offers a savage criticism of a society that measures human worth entirely in financial terms. 这部电影对一个完全用金钱衡量个人价值的社会进行了毫不留情的批判。",
+     "ex2": "Beneath its elegant language, the novel contains a savage attack on social hypocrisy. 在优雅的语言之下，这部小说隐藏着对社会虚伪的猛烈抨击。"
+    },
+    {
+     "w": "satire",
+     "ipa": "/ˈsætaɪər/",
+     "pos": "n.",
+     "en": "the use of humor, irony, exaggeration or ridicule to expose and criticize human weaknesses, foolishness or social problems",
+     "zh": "讽刺；讽刺文学；讽刺作品；讽刺艺术",
+     "ctx": "电影《山巅》通过荒诞情节和人物之间的争斗，揭露科技亿万富豪的自负、幼稚与社会责任感的缺失",
+     "ex1": "Effective satire makes people laugh before forcing them to confront an uncomfortable truth. 有效的讽刺作品先让人发笑，然后迫使人们直面一个令人不安的真相。",
+     "ex2": "The television series is a brilliant satire of modern society's obsession with wealth, fame and status. 这部电视剧对现代社会迷恋财富、名声和地位的现象进行了精彩的讽刺。"
+    },
+    {
+     "w": "arrested",
+     "ipa": "/əˈrestɪd/",
+     "pos": "adj.",
+     "en": "stopped or prevented from developing, progressing or continuing normally",
+     "zh": "停滞的；受阻的；发展中断的",
+     "ctx": "arrested nature 指这些科技亿万富豪在情感、心理或人格成熟方面表现出的发展停滞，并不是指他们遭到警方逮捕",
+     "ex1": "The character's arrested emotional development prevents him from forming meaningful relationships. 这个角色停滞的情感发展使他无法建立有意义的人际关系。",
+     "ex2": "The novel explores how childhood trauma can contribute to arrested psychological development. 这部小说探讨了童年创伤如何导致心理发展停滞。"
+    },
+    {
+     "w": "joust with",
+     "ipa": "/dʒaʊst wɪð/",
+     "pos": "phr.",
+     "en": "to compete, argue or struggle with someone, originally referring to knights fighting each other with lances on horseback",
+     "zh": "与……交锋；与……争斗；与……展开较量；进行骑士比武",
+     "ctx": "四位科技亿万富豪在全球危机发生之际，仍然忙于相互竞争、争夺地位和证明自己的优越性",
+     "ex1": "The two executives frequently jousted with each other over the company's future direction. 这两位高管经常围绕公司的未来发展方向展开较量。",
+     "ex2": "While ordinary citizens struggled with rising living costs, politicians continued to joust with one another on television. 当普通民众艰难应对不断上涨的生活成本时，政治人物仍然在电视上相互交锋。"
+    },
+    {
+     "w": "cut sb. down to size",
+     "ipa": "/kʌt ˈsʌmbədi daʊn tə saɪz/",
+     "pos": "phr.",
+     "en": "to make someone who is excessively proud or self-important realize that they are less powerful, important or impressive than they believe",
+     "zh": "挫败某人的傲气；打击某人的嚣张气焰；让某人认清自己的真实分量",
+     "ctx": "通过讽刺喜剧消解科技富豪被神化的公众形象，使他们不再显得高高在上、不可挑战",
+     "ex1": "The unexpected failure cut the arrogant executive down to size. 这场出乎意料的失败让那位傲慢的高管认清了自己的真实分量。",
+     "ex2": "One of the traditional functions of political satire is to cut powerful people down to size. 政治讽刺艺术的传统功能之一，就是挫败掌权者的傲气，让他们不再显得高不可攀。"
+    },
+    {
+     "w": "smirk-free",
+     "ipa": "/ˈsmɜːrk friː/",
+     "pos": "adj.",
+     "en": "free from mocking, smug or self-satisfied expressions of amusement",
+     "zh": "不带讥笑的；没有嘲弄意味的；不含得意冷笑的",
+     "ctx": "作者通过smirk与后缀-free构成的修饰语，形容一种不借助嘲讽和冷笑，而是以严肃、直接的方式展开批判的创作态度",
+     "ex1": "The interviewer maintained a smirk-free expression throughout the difficult conversation. 在这场艰难的谈话中，采访者始终保持着不带任何讥笑的表情。",
+     "ex2": "The documentary adopts a smirk-free approach, treating its controversial subject with complete seriousness. 这部纪录片采用了一种不带讥讽的方式，以完全严肃的态度对待其备受争议的主题。"
+    },
+    {
+     "w": "earnestness",
+     "ipa": "/ˈɜːrnɪstnəs/",
+     "pos": "n.",
+     "en": "the quality of being serious, sincere and deeply committed to what one says or does",
+     "zh": "认真；严肃；诚恳；真挚",
+     "ctx": "电影制作人不依赖幽默和讽刺，而是以严肃、认真的态度调查、揭露和批评科技富豪的创作方式",
+     "ex1": "There was an earnestness in her voice that made even the most skeptical listeners pay attention. 她的声音中带着一种真挚与认真，甚至让最持怀疑态度的听众也开始认真倾听。",
+     "ex2": "The film's earnestness is admirable, but its message sometimes feels overly predictable. 这部电影严肃认真的态度值得赞赏，但它所传达的信息有时显得过于容易预料。"
+    },
+    {
+     "w": "filmmaker",
+     "ipa": "/ˈfɪlmˌmeɪkər/",
+     "pos": "n.",
+     "en": "a person involved in creating films, especially a director, producer or someone responsible for a film's artistic development",
+     "zh": "电影制作人；电影创作者；电影导演",
+     "ctx": "通过影视作品对科技富豪及其社会影响展开调查、批判或讽刺的创作者",
+     "ex1": "A talented filmmaker can transform an ordinary personal experience into a story with universal emotional appeal. 一位有才华的电影创作者能够将普通的个人经历转化为具有普遍情感感染力的故事。",
+     "ex2": "The filmmaker challenges audiences to question the assumptions they bring into the cinema. 这位电影创作者促使观众质疑自己带进电影院的那些固有观念。"
+    },
+    {
+     "w": "populace",
+     "ipa": "/ˈpɑːpjələs/",
+     "pos": "n.",
+     "en": "the ordinary people living in a particular country, region or society, considered as a whole",
+     "zh": "民众；大众；全体居民；普通百姓",
+     "ctx": "多年来已经通过新闻报道、社交媒体和日常生活目睹科技富豪相关行为的广大社会公众",
+     "ex1": "A well-informed populace is essential to the functioning of a healthy democracy. 充分了解公共事务的民众对于健康民主制度的运行至关重要。",
+     "ex2": "Years of economic uncertainty had left much of the populace frustrated and distrustful of traditional institutions. 多年的经济不确定性让许多民众感到沮丧，并对传统社会机构失去了信任。"
+    }
+   ]
   },
   {
-   "en_html": "The alternative — seething comic contempt — may be no more effective, but it’s undeniably cathartic. The ultrarich are often obsessed with popular culture and even try to control it. Amazon dropped “Artificial” after it entered into a partnership with OpenAI.",
-   "zh": "",
-   "notes": []
+   "en_html": "The alternative — seething comic <mark class=\"voc\">contempt</mark> — may be no more effective, but it’s undeniably <mark class=\"voc\">cathartic</mark>. The ultrarich are often obsessed with popular culture and even try to control it. Amazon <mark class=\"voc\">dropped</mark> “Artificial” after it entered into a partnership with OpenAI.",
+   "zh": "另一种方式——通过喜剧表达强烈而愤怒的鄙夷——或许也不会更加有效，但不可否认的是，它能够让人宣泄情绪。超级富豪们往往对大众文化极为着迷，甚至试图控制它。亚马逊在与OpenAI建立合作伙伴关系之后，放弃了电影《Artificial》项目。",
+   "notes": [
+    {
+     "w": "contempt",
+     "ipa": "/kənˈtempt/",
+     "pos": "n.",
+     "en": "a strong feeling that someone or something is unworthy of respect, admiration or consideration",
+     "zh": "轻蔑；鄙视；蔑视；不屑",
+     "ctx": "作者所说的讽刺喜剧并不仅仅是为了制造笑声，而是通过幽默表达对科技富豪的强烈鄙夷和不屑",
+     "ex1": "She had nothing but contempt for people who used their wealth and influence to humiliate others. 对于那些利用财富和影响力羞辱他人的人，她只有鄙视。",
+     "ex2": "When political leaders treat ordinary citizens with contempt, public trust gradually begins to disappear. 当政治领导人以轻蔑的态度对待普通民众时，公众的信任就会逐渐消失。"
+    },
+    {
+     "w": "cathartic",
+     "ipa": "/kəˈθɑːrtɪk/",
+     "pos": "adj.",
+     "en": "providing emotional relief by allowing someone to express or release strong, painful or previously suppressed feelings",
+     "zh": "能够宣泄情绪的；具有情感释放作用的；使人获得心理解脱的",
+     "ctx": "通过观看科技富豪被嘲讽、被揭露其荒谬之处，观众能够释放现实生活中积累的愤怒、不满和无力感，从而获得一定程度的心理满足",
+     "ex1": "Crying can be a deeply cathartic experience, especially after a long period of suppressing one's emotions. 哭泣可以是一种让情绪得到深度释放的体验，尤其是在长期压抑自己的情感之后。",
+     "ex2": "Political satire can be cathartic for people who feel powerless in the face of social injustice. 对于那些面对社会不公感到无能为力的人来说，政治讽刺作品能够帮助他们宣泄情绪。"
+    },
+    {
+     "w": "drop",
+     "ipa": "/drɑːp/",
+     "pos": "v.",
+     "en": "to stop supporting, developing, producing or being involved in a particular plan, project or activity",
+     "zh": "放弃；取消；终止；停止参与或支持某个项目",
+     "ctx": "根据文章的叙述，亚马逊放弃了电影《Artificial》项目，此处drop并非指物体掉落，而是指终止对影视项目的参与或支持",
+     "ex1": "The studio decided to drop the project after months of unsuccessful negotiations. 在经历了数月未能取得成果的谈判之后，这家电影制片公司决定放弃该项目。",
+     "ex2": "Several major advertisers dropped their sponsorship of the program following public criticism. 在受到公众批评之后，几家大型广告商取消了对该节目的赞助。"
+    }
+   ]
   },
   {
-   "en_html": "Unable to make unflattering portraits of themselves go away, the tech emperors are now trying the next best thing: halfhearted stabs at image rehab. Altman said on a Vanity Fair podcast that he had nothing to do with Amazon’s dropping “Artificial” and claimed that the prospect of the film’s release “doesn’t bother me,” adding, “Maybe it will be good as a movie.” Does that mean these suzerains of Silicon Valley have begun to understand their own shortcomings — and maybe, as a result, correct them? In that case, the movies have hit their mark. Or perhaps these interviews should be seen in a more cynical way, as the fulfillment of the prophecy made by decades of science-fiction Cassandras: Finally, the machines are becoming self-aware.",
-   "zh": "",
-   "notes": []
+   "en_html": "Un<mark class=\"voc\">a</mark>ble to make <mark class=\"voc\">unflattering</mark> <mark class=\"voc\">portraits</mark> of themselves go away, the tech emperors are now trying <mark class=\"voc\">the next best thing</mark>: <mark class=\"voc\">halfhearted</mark> stabs at <mark class=\"voc\">image rehab</mark>. Altman said on a Vanity Fair podcast that he <mark class=\"voc\">had nothing to do with</mark> Amazon’s dropping “Artificial” and claimed that the prospect of the film’s release “doesn’t bother me,” adding, “Maybe it will be good as a movie.” Does that mean these <mark class=\"voc\">suzerains</mark> of Silicon Valley have begun to understand their own shortcomings — and maybe, as a result, correct them? In that case, the movies have <mark class=\"voc\">hit</mark> their mark. Or perhaps these interviews should be seen in a more <mark class=\"voc\">cynical</mark> way, as the fulfillment of the <mark class=\"voc\">prophecy</mark> made by decades of science-fiction <mark class=\"voc\">Cassandras</mark>: Finally, the machines are becoming self-aware.",
+   "zh": "既然无法让那些对自己不利的人物刻画消失，这些科技帝王们如今正在尝试退而求其次的办法：不怎么用心地试图修复自己的公众形象。奥尔特曼在《名利场》的一档播客节目中表示，亚马逊放弃电影《Artificial》项目与他毫无关系，并声称这部电影未来上映的可能性“并不会让我感到困扰”，他还补充道：“也许单从电影本身来看，它会是一部不错的作品。”这是否意味着，这些硅谷的霸主们已经开始意识到自身的缺点，并且或许会因此加以改正？如果真是这样，那么这些电影就达到了预期的目的。又或者，我们应该以一种更加怀疑和讽刺的眼光来看待这些采访，将其视为几十年来科幻作品中那些不被人相信的预言家所作预言的应验：终于，机器开始拥有自我意识了。",
+   "notes": [
+    {
+     "w": "a stab at sth.",
+     "ipa": "/ə stæb æt/",
+     "pos": "phr.",
+     "en": "an attempt to do or achieve something, especially when success is uncertain or the attempt is relatively informal",
+     "zh": "对某事的尝试；试着做某事；一次不确定能否成功的努力",
+     "ctx": "科技富豪为了改善公众形象而进行的尝试，halfhearted stabs进一步强调这些努力可能缺乏足够的诚意和投入",
+     "ex1": "After years of working in finance, she decided to take a stab at writing her first novel. 在金融行业工作多年之后，她决定尝试创作自己的第一部小说。",
+     "ex2": "The interview was the company's latest stab at restoring its damaged reputation. 这次采访是该公司为恢复受损声誉所作出的最新尝试。"
+    },
+    {
+     "w": "unflattering",
+     "ipa": "/ʌnˈflætərɪŋ/",
+     "pos": "adj.",
+     "en": "making someone or something appear less attractive, admirable or impressive than they would like to appear",
+     "zh": "不讨好的；有损形象的；使人显得不光彩的；不恭维的",
+     "ctx": "指电影中对科技富豪的负面人物刻画，揭露他们不愿意让公众看到的性格缺陷与争议行为",
+     "ex1": "A good biography should not avoid unflattering details simply to protect its subject's reputation. 一部优秀的传记不应该仅仅为了保护传主的声誉，就回避那些有损其形象的细节。",
+     "ex2": "Sometimes the people who offer us the most unflattering opinions are the ones who help us grow the most. 有时候，那些对我们提出最不中听的意见的人，恰恰是最能帮助我们成长的人。"
+    },
+    {
+     "w": "portrait",
+     "ipa": "/ˈpɔːrtrət/",
+     "pos": "n.",
+     "en": "a painting, photograph or description that represents the appearance, personality or character of a person",
+     "zh": "肖像；人物画像；人物描写；人物刻画",
+     "ctx": "电影和纪录片通过情节、语言和人物行为所呈现出的科技富豪形象，并非单纯指绘画或照片",
+     "ex1": "The novel offers an intimate portrait of a woman struggling to reconcile her ambitions with her responsibilities. 这部小说细腻地刻画了一位努力协调个人抱负与自身责任的女性。",
+     "ex2": "The documentary presents an unflattering portrait of an industry driven almost entirely by profit. 这部纪录片揭示了一个几乎完全由利润驱动的行业不光彩的一面。"
+    },
+    {
+     "w": "the next best thing",
+     "ipa": "/ðə nekst best θɪŋ/",
+     "pos": "phr.",
+     "en": "the most satisfactory alternative available when the ideal or preferred option is impossible to obtain",
+     "zh": "退而求其次的选择；仅次于最佳方案的办法；最理想的替代方案",
+     "ctx": "既然科技富豪无法彻底消除对自己不利的影视作品，他们便转而尝试通过公开采访等方式修复自己的公众形象",
+     "ex1": "If we cannot travel to Japan this year, spending a weekend in a traditional Japanese-style hotel might be the next best thing. 如果今年无法去日本旅行，那么在一家传统日式酒店度过周末，或许就是退而求其次的最佳选择。",
+     "ex2": "When changing the circumstances is impossible, changing the way we respond to them may be the next best thing. 当我们无法改变外部环境时，改变自己应对环境的方式，或许就是最好的替代方案。"
+    },
+    {
+     "w": "halfhearted",
+     "ipa": "/ˌhæfˈhɑːrtɪd/",
+     "pos": "adj.",
+     "en": "done without genuine enthusiasm, determination, interest or commitment",
+     "zh": "不热心的；敷衍的；三心二意的；缺乏诚意的",
+     "ctx": "作者认为科技富豪试图改善自身公众形象的行为显得不够认真，也未必体现出真正的反省与改变",
+     "ex1": "A halfhearted apology can sometimes do more damage to a relationship than silence. 一句缺乏诚意的道歉，有时比沉默更容易伤害一段关系。",
+     "ex2": "The government's halfhearted efforts to address the housing crisis failed to restore public confidence. 政府在解决住房危机方面敷衍了事的努力，未能恢复公众的信心。"
+    },
+    {
+     "w": "image rehab",
+     "ipa": "/ˈɪmɪdʒ ˈriːhæb/",
+     "pos": "n.",
+     "en": "the process of attempting to repair or improve a person's or organization's damaged public reputation",
+     "zh": "公众形象修复；声誉修复；形象重塑",
+     "ctx": "科技富豪通过接受采访、公开回应争议等方式，试图改善自己在大众文化和公众舆论中的负面形象",
+     "ex1": "The celebrity embarked on a carefully planned image rehab campaign following a series of public controversies. 在经历了一系列公众争议之后，这位名人展开了一场精心策划的公众形象修复活动。",
+     "ex2": "Without genuine changes in behavior, image rehab can easily be dismissed as a public relations exercise. 如果没有真正的行为改变，形象修复很容易被视为一场公关活动。"
+    },
+    {
+     "w": "have nothing to do with",
+     "ipa": "/hæv ˈnʌθɪŋ tə duː wɪð/",
+     "pos": "phr.",
+     "en": "to have no connection, involvement or relationship with a particular person, event or situation",
+     "zh": "与……毫无关系；与……无关；没有参与……",
+     "ctx": "奥尔特曼否认自己参与或影响了亚马逊放弃电影《Artificial》项目的决定",
+     "ex1": "Your value as a person has nothing to do with how much money you earn. 你作为一个人的价值，与你赚多少钱毫无关系。",
+     "ex2": "The executive insisted that his resignation had nothing to do with the ongoing investigation. 这位高管坚称，他的辞职与正在进行的调查毫无关系。"
+    },
+    {
+     "w": "suzerain",
+     "ipa": "/ˈsuːzəreɪn/",
+     "pos": "n.",
+     "en": "a ruler or state that exercises political authority over another territory or state that retains some degree of independence",
+     "zh": "宗主；宗主国；拥有支配权的统治者；霸主",
+     "ctx": "作者借用历史与政治领域中的宗主权概念，将硅谷科技富豪比作拥有巨大支配权的霸主，讽刺他们对现代社会的影响力",
+     "ex1": "The smaller kingdom retained control over its domestic affairs but recognized the neighboring empire as its suzerain. 这个较小的王国保留了对内部事务的控制权，但承认邻近帝国为其宗主。",
+     "ex2": "In the novel, wealthy industrialists behave like modern suzerains, exercising influence far beyond their own businesses. 在这部小说中，富有的实业家表现得像现代霸主一样，其影响力远远超出了自身企业的范围。"
+    },
+    {
+     "w": "hit one's mark",
+     "ipa": "/hɪt wʌnz mɑːrk/",
+     "pos": "phr.",
+     "en": "to successfully achieve an intended purpose, produce the desired effect or reach a particular target",
+     "zh": "达到预期目的；取得预期效果；命中目标；切中要害",
+     "ctx": "如果电影能够促使科技富豪进行真正的自我反省和行为改变，那么电影的社会批判便达到了预期目的",
+     "ex1": "The advertisement hit its mark by addressing the emotional concerns of its target audience. 这则广告通过回应目标受众的情感需求，成功达到了预期效果。",
+     "ex2": "A piece of satire truly hits its mark when the people being criticized begin to question their own behavior. 当受到批评的人开始反思自己的行为时，一部讽刺作品才真正达到了预期目的。"
+    },
+    {
+     "w": "cynical",
+     "ipa": "/ˈsɪnɪkəl/",
+     "pos": "adj.",
+     "en": "believing that people are primarily motivated by self-interest rather than honesty, sincerity or genuine moral principles",
+     "zh": "愤世嫉俗的；怀疑他人动机的；不相信他人诚意的；冷嘲热讽的",
+     "ctx": "作者提出一种更加怀疑的解读，即科技富豪的公开回应未必源于真正的自我反省，而可能只是为了维护自身利益和公众形象",
+     "ex1": "After years of broken promises, many voters have become increasingly cynical about political leaders. 在经历了多年的失信承诺之后，许多选民越来越不相信政治领导人的诚意。",
+     "ex2": "There is a difference between being realistic about human nature and becoming so cynical that you no longer believe in kindness. 对人性保持清醒的认识，与变得愤世嫉俗到不再相信善良，二者之间是有区别的。"
+    },
+    {
+     "w": "prophecy",
+     "ipa": "/ˈprɑːfəsi/",
+     "pos": "n.",
+     "en": "a prediction or statement about what will happen in the future, often associated with religious belief, supernatural insight or imaginative speculation",
+     "zh": "预言；预告；对未来事件的预测",
+     "ctx": "几十年来科幻作品反复提出的关于机器发展出自我意识、逐渐获得独立认知能力的预言",
+     "ex1": "Many technological developments that once seemed like science-fiction prophecies have become part of everyday life. 许多曾经看起来像科幻预言的技术发展，如今已经成为日常生活的一部分。",
+     "ex2": "A self-fulfilling prophecy occurs when a person's belief about the future influences their behavior in a way that makes the belief come true. 自我实现的预言是指一个人对未来的信念影响了其行为，并最终使这一信念成为现实。"
+    },
+    {
+     "w": "Cassandra",
+     "ipa": "/kəˈsændrə/",
+     "pos": "n.",
+     "en": "a person who predicts future disasters or warns of serious dangers but whose warnings are ignored or disbelieved",
+     "zh": "卡珊德拉；预言灾难却不被相信的人；发出警告却无人理会的预言者",
+     "ctx": "源自古希腊神话中特洛伊公主卡珊德拉的故事，她拥有预知未来的能力，却受到诅咒，无人相信她的预言。作者借此指代几十年来通过科幻作品警告人类警惕技术失控、机器产生自我意识等潜在风险的创作者",
+     "ex1": "For years, scientists who warned about the environmental consequences of industrial expansion were dismissed as Cassandras. 多年来，那些警告工业扩张可能带来环境后果的科学家，被当作危言耸听、不值得相信的预言者。",
+     "ex2": "The economist was regarded as a Cassandra until the financial crisis proved that many of her warnings had been justified. 这位经济学家一直被视为一个不被相信的灾难预言者，直到金融危机证明她的许多警告是有道理的。"
+    }
+   ]
   }
  ],
- "proper": [],
+ "proper": [
+  {
+   "name": "Robert Pattinson / 罗伯特·帕丁森",
+   "def": "英国演员，1986年出生，因《暮光之城》系列电影中的爱德华一角而走红，随后通过《灯塔》《信条》《新蝙蝠侠》等作品逐渐摆脱青春偶像的形象。文章以他成为新一任詹姆斯·邦德的消息为切入点，但作者真正关心的不是英雄由谁扮演，而是当今时代会选择什么样的人作为反派。"
+  },
+  {
+   "name": "James Bond / 007 / 詹姆斯·邦德",
+   "def": "英国作家伊恩·弗莱明于1953年创作的虚构特工人物，隶属于英国秘密情报局（MI6），代号 007。邦德电影中的反派往往具有鲜明的时代特征，从冷战时期的苏联势力，到核战争狂人、国际犯罪集团和科技巨头。邦德系列电影不仅是娱乐作品，也可以被视为观察西方社会政治焦虑与文化变迁的一扇窗口。"
+  },
+  {
+   "name": "The Cold War & 9/11 / 冷战与“9·11”事件",
+   "def": "冷战通常指1947年至1991年以美国和苏联为首的两大阵营之间的政治、军事、经济与意识形态对抗。在这一时期，苏联特工经常成为西方电影中的反派。2001年“9·11”恐怖袭击事件之后，反恐成为美国社会的重要议题，好莱坞也出现了大量将阿拉伯人或穆斯林刻板化为反派的作品。文章借此说明，电影反派的变化往往反映特定时代的社会恐惧，也可能强化社会偏见。"
+  },
+  {
+   "name": "Tech Bro / 科技圈兄弟文化",
+   "def": "Tech bro是一个通常带有贬义和讽刺意味的非正式表达，用来形容科技行业中某些自信甚至自负、崇尚财富与技术力量、相信科技能够解决一切问题的男性从业者或创业者。这个词也常与硅谷的男性主导文化、精英主义、过度竞争以及技术乐观主义联系在一起。它并非泛指所有科技从业者，而是一种具有特定文化含义的标签。"
+  },
+  {
+   "name": "Silicon Valley / 硅谷",
+   "def": "位于美国加利福尼亚州旧金山湾区南部，是全球最重要的科技创新与风险投资中心之一。其名称中的silicon来源于制造半导体芯片的重要材料——硅。苹果、谷歌、Meta、英伟达等科技企业均与这一地区有密切联系。硅谷曾经象征创新、创业精神和美国梦，但随着科技企业在数据、舆论、人工智能和经济领域的影响力不断扩大，其权力也成为公众讨论和批评的对象。"
+  },
+  {
+   "name": "Aaron Sorkin & The Social Reckoning / 艾伦·索金与《社交清算》",
+   "def": "艾伦·索金是美国著名编剧、导演，以节奏紧凑的对白和对政治、商业、媒体权力的刻画而闻名。他曾凭借2010年电影《社交网络》（The Social Network）获得奥斯卡最佳改编剧本奖。该片讲述Facebook的创立过程及其背后的人际冲突。《社交清算》延续了对社交媒体企业及其社会影响的关注。本文作者将两类时代形象进行对照：曾经令人着迷的年轻科技创业者，如今成为受到严厉审视的权力人物。"
+  },
+  {
+   "name": "Sam Altman & Artificial / 萨姆·奥尔特曼与《Artificial》",
+   "def": "萨姆·奥尔特曼是美国科技创业者，曾担任创业孵化机构Y Combinator的负责人，后来成为OpenAI的首席执行官。2023年11月，他曾被OpenAI董事会解除首席执行官职务，并在数日后复职，引发外界对人工智能企业治理结构的广泛讨论。电影《Artificial》由导演卢卡·瓜达尼诺执导，安德鲁·加菲尔德饰演奥尔特曼，聚焦OpenAI内部的权力冲突及其相关人物。"
+  },
+  {
+   "name": "Elon Musk & Alex Gibney / 埃隆·马斯克与亚历克斯·吉布尼",
+   "def": "埃隆·马斯克是与Tesla、SpaceX、X和xAI等企业密切相关的科技企业家，其商业活动涉及新能源汽车、航天、社交媒体及人工智能。亚历克斯·吉布尼是美国著名纪录片导演，擅长通过调查性纪录片揭露企业丑闻、政治腐败与权力滥用，其代表作包括《安然：房间里最聪明的人》和《走向清醒》。文章将他的《马斯克》纪录片视为严肃调查式批判的代表。"
+  },
+  {
+   "name": "The Great Depression & Screwball Comedy / 大萧条与神经喜剧",
+   "def": "大萧条始于1929年美国股市崩盘，并在20世纪30年代造成大规模失业、企业倒闭与经济衰退。在这一背景下，好莱坞兴起了screwball comedy，即以荒诞情节、快速对白、身份错位和浪漫冲突为特色的喜剧类型。这类电影经常让富人与穷人发生身份互换或跨阶层爱情，为现实生活中承受经济压力的观众提供暂时逃离现实的机会。代表作品包括《一夜风流》《育婴奇谭》和《费城故事》。"
+  },
+  {
+   "name": "The 1 Percent / 最富有的1%",
+   "def": "The 1 percent通常指按照收入或财富计算，位于社会经济分布最顶端的1%人口。这一表达在2011年美国“占领华尔街”运动中广泛流行，当时抗议者提出“We are the 99%”（我们是那99%），以表达对财富集中、金融资本权力和经济不平等的不满。文章使用这一表达，体现了好莱坞电影长期以来对社会阶层差异的关注。"
+  },
+  {
+   "name": "Wall Street & Gordon Gekko / 《华尔街》与戈登·盖柯",
+   "def": "《华尔街》是奥利弗·斯通于1987年执导的电影，迈克尔·道格拉斯饰演金融投机者戈登·盖柯，并凭借这一角色获得奥斯卡最佳男主角奖。盖柯的经典台词“Greed is good”（贪婪是好的）成为20世纪80年代美国金融资本主义文化的象征。电影本意是批判贪婪与金融犯罪，但部分观众反而被盖柯的财富、权力和个人魅力所吸引，甚至将他视为成功人士的典范。这正是作者所指出的好莱坞对财富爱恨交织的矛盾。"
+  },
+  {
+   "name": "Carl Icahn & Corporate Raiders / 卡尔·伊坎与企业掠夺者",
+   "def": "卡尔·伊坎是美国著名投资者，也是20世纪80年代最具代表性的激进投资者之一。 Corporate raider通常指通过大量购买目标公司的股票、取得控制权或施加压力，推动企业重组、出售资产等行为以获取利润的投资者。支持者认为这类投资者能够提高企业经营效率，批评者则认为其过度追求短期利益，可能损害员工和企业的长期发展。戈登·盖柯这一虚构角色借鉴了包括伊坎在内的华尔街金融人物的特征。"
+  },
+  {
+   "name": "Steve Jobs & Cult of Personality / 史蒂夫·乔布斯与个人崇拜",
+   "def": "史蒂夫·乔布斯是苹果公司的联合创始人，也是现代消费电子产业最具影响力的人物之一。他以极致的产品理念、鲜明的个人风格和富有感染力的演讲而闻名。乔布斯的成功推动了一种科技创始人文化，即将企业的成功与创始人的天才、远见甚至独特性格紧密联系起来。Cult of personality原本常用于政治领域，指围绕某位领导人形成的高度个人崇拜，本文则将其延伸至商业与科技领域。"
+  },
+  {
+   "name": "Wonka & Neurodivergence / 《旺卡》与神经多样性",
+   "def": "《旺卡》是2023年上映的奇幻音乐电影，由提莫西·查拉梅主演，讲述年轻的威利·旺卡如何克服困难、建立自己的巧克力事业。影片将这位古怪的天才塑造成挑战大型巧克力商业联盟的小人物。Neurodivergence指个体在认知、学习、注意力或信息处理方式上与通常所说的神经典型模式存在差异。文章借用这一概念描述旺卡这一虚构人物的独特性，并非对现实科技富豪作出医学诊断。"
+  },
+  {
+   "name": "Modern Aristocracy / 现代贵族阶层",
+   "def": "传统意义上的aristocracy指凭借血统、土地、世袭身份与政治特权获得社会地位的贵族阶层。在现代资本主义社会中，一些评论者借用这一概念描述拥有巨额财富、社会资源和政治影响力的经济精英。本文中的modern debauched aristocracy是一种具有强烈批判色彩的比喻，作者认为部分科技富豪虽然缺乏传统贵族所标榜的文化修养与社会责任，却拥有足以影响整个社会的巨大权力。"
+  },
+  {
+   "name": "Sam Bankman-Fried & FTX / 萨姆·班克曼-弗里德与FTX交易所",
+   "def": "萨姆·班克曼-弗里德，简称SBF，是加密货币交易平台FTX的联合创始人，曾被视为加密货币行业的年轻商业天才。2022年11月，FTX因严重的资金危机申请破产。2023年，班克曼-弗里德被判多项欺诈及共谋罪名成立，并于2024年被判处25年监禁。他的故事具有从商业天才到身陷囹圄的戏剧性反转。作者认为，与那些现实中依然掌握巨大权力的科技富豪相比，已经受到法律惩罚的人物更容易为影视作品提供一个完整的故事结局。"
+  },
+  {
+   "name": "Morality Play / 道德剧",
+   "def": "道德剧起源于欧洲中世纪，是一种通过戏剧形式传达宗教与道德观念的艺术类型。剧中的人物经常象征贪婪、诱惑、善良、死亡等抽象概念，代表作品包括《每个人》（Everyman）。现代语境中的morality play也可以指具有明确善恶冲突和道德结局的故事。本文通过这一概念解释观众的心理需求：人们不仅希望看到反派的错误被揭露，也希望看到反派最终为自己的行为付出代价。"
+  },
+  {
+   "name": "Mountainhead & Satire / 《Mountainhead》与讽刺艺术",
+   "def": "《Mountainhead》是2025年推出的讽刺电影，由热门美剧《继承之战》的创作者杰西·阿姆斯特朗编剧并执导。影片讲述四位科技亿万富豪聚集在一处豪华私人住所，而外部世界正经历由技术等因素引发的混乱与危机。电影通过黑色幽默、荒诞对白和人物之间的权力竞争，讽刺科技精英的自负与不成熟。Satire的核心功能并非单纯逗笑观众，而是通过幽默、夸张与反讽揭露社会问题，削弱权威人物的神圣感。"
+  },
+  {
+   "name": "Catharsis / 情绪宣泄与净化",
+   "def": "Catharsis源于古希腊语，意为净化或清除。古希腊哲学家亚里士多德在《诗学》中使用这一概念，讨论悲剧如何通过唤起观众的怜悯与恐惧，产生某种情感净化效果。在现代心理学和艺术评论中，它也常用于描述积压情绪得到释放的过程。本文中的cathartic强调，即使讽刺电影无法真正改变科技富豪的行为，它仍然能够帮助观众释放面对社会不公、权力失衡和现实压力时产生的愤怒与无力感。早安英文 MORNING ENGLISH 20261216"
+  },
+  {
+   "name": "Cassandra & Machine Self-awareness / 卡珊德拉与机器自我意识",
+   "def": "卡珊德拉是古希腊神话中的特洛伊公主。相传太阳神阿波罗赋予她预知未来的能力，却又诅咒她的预言永远不会被人相信。后来，Cassandra成为英语中指代那些能够预见灾难、却无人听取其警告的人物的文化典故。几十年来，《2001太空漫游》《终结者》《黑客帝国》《机械姬》等科幻作品不断探讨机器意识、人工智能失控以及人类与技术之间的权力关系。本文结尾“Finally, the machines are becoming self-aware”具有双重反讽：表面上呼应科幻作品中机器产生自我意识的经典预言，实际上却将科技富豪比作缺乏自我反省能力的机器，讽刺他们终于开始意识到自己的问题，或者至少意识到了自己的公众形象存在问题。早安英文 MORNING ENGLISH 20261127"
+  }
+ ],
  "sources_note": "依据《纽约时报》2026-12-18 报道。",
- "practice": {},
+ "practice": {
+  "intro": "",
+  "items": [],
+  "critical_en": "",
+  "critical_zh": "",
+  "answer": "",
+  "exercise_verbatim": "请根据今天学习的文章，用 80–100个英文单词复述文章内容。<br><br>1. 电影中的反派往往反映一个时代的社会恐惧与集体情绪，如今硅谷科技富豪成为了好莱坞的新反派。（参考词汇：antagonist, reflect, collective animus, tech bro）<br><br>2. 过去，好莱坞对富豪的态度是爱恨交织的，但随着贫富差距不断扩大，公众对商业巨头的个人崇拜逐渐被厌恶所取代。（参考词汇：love-hate relationship, wealth disparity, cult of personality,give way to, revulsion）<br><br>3. 尽管科技富豪拥有巨大的财富和社会影响力，但以他们为主题的电影并不一定能够取得票房成功。（参考词汇：immense, have control over, box-office failure）<br><br>4. 与严肃的批判相比，讽刺喜剧虽然未必更加有效，却能够帮助观众宣泄情绪。（参考词汇：satire,earnestness, cathartic）<br><br>5. 面对负面的人物刻画，科技富豪开始尝试修复公众形象，但他们是否真正认识到了自身的缺点，仍然值得怀疑。（参考词汇：unflattering portraits, image rehab, shortcoming, cynical）<br><br>思考题<br><br>Do you think films and television shows can genuinely change the behavior of powerful people, or do they simply provide audiences with emotional relief? Why?<br><br>你认为电影和电视剧真的能够改变掌权者的行为，还是仅仅为观众提供了一种情绪宣泄的方式？为什么？<br><br>（参考词汇：social criticism, public opinion, satire, cathartic, self-aware, accountability, hitone’s mark, scream into the void）",
+  "answer_verbatim": "参考答案：<br><br>Movie villains often reflect society’s collective fears. Today, Silicon Valley’s tech billionaires have become Hollywood’s new antagonists. Hollywood once had a love-hate relationship with the wealthy, but growing wealth disparity has caused the cult of personality surrounding business titans to give way to revulsion. Despite their immense influence, films about these billionaires have struggled at the box office. Satire may not be more effective than earnest criticism, but it is cathartic. Meanwhile, tech leaders are attempting image rehab, leaving the author questioning whether they genuinely recognize their own shortcomings.<br><br>电影中的反派往往反映社会的集体恐惧。如今，硅谷的科技亿万富豪已经成为好莱坞的新反派。好莱坞曾经对富裕阶层爱恨交织，但不断扩大的贫富差距使围绕商业巨头形成的个人崇拜逐渐被厌恶所取代。尽管这些亿万富豪拥有巨大的影响力，以他们为主题的电影却在票房上表现不佳。讽刺作品未必比严肃批判更加有效，但它能够帮助人们宣泄情绪。与此同时，科技领袖们正在尝试修复公众形象，这也让作者质疑，他们是否真正认识到了自身的缺点。<br><br>思考题参考答案（选做）<br><br>I believe films can influence powerful people, but their ability to bring about genuine change is limited. Satire can be cathartic and encourage audiences to question authority. However, changing public opinion does not necessarily change the behavior of those in power. Without meaningful accountability, social criticism may become little more than a scream into the void. A film truly hits its mark when it inspires reflection and leads to real action.<br><br>我认为电影能够影响掌权者，但它们促成真正改变的能力是有限的。讽刺作品能够帮助人们宣泄情绪，并鼓励观众质疑权威。然而，改变公众舆论并不一定能够改变掌权者的行为。如果缺乏真正有效的问责机制，社会批判可能不过是对着虚空发出的呐喊。一部电影只有在能够引发反思并促成实际行动时，才真正达到了它的目的。"
+ },
  "mindmap": {
   "aria": "",
   "alt": "",
   "svg": "",
   "img": ""
- }
+ },
+ "audio": true,
+ "print_compact": true,
+ "print_compact_dense": true
 }
