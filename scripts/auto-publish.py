@@ -53,7 +53,7 @@ SOURCE_EN = {
     "时代周刊": "TIME", "大西洋月刊": "The Atlantic",
     "斯坦福日报": "The Stanford Daily", "美联社": "AP", "AP美联社": "AP", "路透社": "Reuters",
     "世界报": "Le Monde", "南华早报": "South China Morning Post",
-    "边缘": "The Verge",
+    "边缘": "The Verge", "美国《商业内幕》": "Business Insider",
 }
 UI_WORDS = ["朗读", "连播", "译文", "翻译练习", "生词", "导图", "返回日历", "下一篇"]
 # 媒体所属国家/地区。之前只有 7 条，其余一律落到默认值「英国」，把《华尔街日报》
@@ -64,6 +64,7 @@ COUNTRY = {
     "国家报": "西班牙", "华尔街日报": "美国", "时代周刊": "美国",
     "大西洋月刊": "美国", "斯坦福日报": "美国", "美联社": "美国", "AP美联社": "美国", "边缘": "美国",
     "路透社": "英国", "BBC": "英国", "世界报": "法国", "南华早报": "中国香港",
+    "美国《商业内幕》": "美国",
 }
 
 # 不规则动词/名词变形；用于把词卡自动定位到正文里的实际写法。
@@ -104,7 +105,8 @@ IRREGULAR = {
     "hear": ["heard", "hearing"], "mean": ["meant", "meaning"],
     "ride": ["rode", "ridden", "riding"], "rise": ["rose", "risen", "rising"],
     "sing": ["sang", "sung", "singing"], "sleep": ["slept", "sleeping"],
-    "spend": ["spent", "spending"], "steal": ["stole", "stolen", "stealing"],
+    "spend": ["spent", "spending"], "spin": ["spun", "spinning"],
+    "steal": ["stole", "stolen", "stealing"],
     "stick": ["stuck", "sticking"], "swim": ["swam", "swum", "swimming"],
     "tear": ["tore", "torn", "tearing"], "wake": ["woke", "woken", "waking"],
     "wear": ["wore", "worn", "wearing"], "weave": ["wove", "woven", "weaving"],
@@ -172,17 +174,24 @@ def join_en(lines):
 
 # ---------------- 源 PDF 判定与闸门 ----------------
 
-def find_pdfs(date):
+def find_pdfs(date, pdf_name=None):
     folder = PDF_ROOT / (date[:4] + date[5:7])
     if not folder.exists():
         raise PublishError(f"源目录不存在或外接盘未挂载：{folder}")
     pre, notes = [], []
-    for p in folder.glob(f"{date.replace('-', '')}*.pdf"):
+    for p in sorted(folder.glob(f"{date.replace('-', '')}*.pdf"), key=lambda p: p.name):
         n = p.name
         if "预习" in n or "原文预习" in n:
             pre.append(p)
         elif "完整笔记" in n:
             notes.append(p)
+    # 同日多篇预习：--pdf-name 指定文件名子串（须唯一命中），逐篇按 slot 发布
+    if pdf_name:
+        hit = [p for p in pre + notes if pdf_name in p.name]
+        if len(hit) != 1:
+            raise PublishError(f"{date} --pdf-name={pdf_name} 命中 {len(hit)} 份，须唯一")
+        p = hit[0]
+        return (p, None) if p in pre else (None, p)
     if len(pre) > 1 or len(notes) > 1:
         raise PublishError(f"{date} 同日同类 PDF 多于 1 份，需人工判定，脚本停止")
     return (pre[0] if pre else None), (notes[0] if notes else None)
@@ -841,10 +850,13 @@ def stage_preview(date, pdf, stage):
 
 def apply_to_repo(item, no_push=False):
     date = item["date"]
+    slot = item.get("slot", 1)
+    stem = f"{date}_00{slot}"                    # 第 1 篇沿用 <date>_001，与历史一致
+    content_stem = date if slot == 1 else stem   # 第 2 篇起 content JSON 用 <date>_00N
     ym = f"{date[:4]}/{date[5:7]}"
-    page_path = ROOT / "articles" / ym / f"{date}_001.reading.html"
-    content_path = ROOT / "scripts/content" / f"{date}.json"
-    issue_path = ROOT / "scripts/content/issues" / f"{date}.json"
+    page_path = ROOT / "articles" / ym / f"{stem}.reading.html"
+    content_path = ROOT / "scripts/content" / f"{content_stem}.json"
+    issue_path = ROOT / "scripts/content/issues" / f"{content_stem}.json"
     files = [page_path, content_path]
     # 跨月首期时目标月份目录尚不存在，先补齐 articles/YYYY/MM 及 audio 父目录
     page_path.parent.mkdir(parents=True, exist_ok=True)
@@ -861,17 +873,17 @@ def apply_to_repo(item, no_push=False):
     # articles.js 登记
     art = ROOT / "articles.js"
     src = art.read_text(encoding="utf-8")
-    if f'publishDate: "{date}"' not in src:
+    if f'fileKey: "{stem}"' not in src:
         entry = (f"      {{\n        title: {json.dumps(item['title'], ensure_ascii=False)},\n"
-                 f"        publishDate: \"{date}\",\n        fileKey: \"{date}_001\",\n"
-                 f"        readingPath: \"/outward-reading/articles/{ym}/{date}_001.reading.html\",\n"
+                 f"        publishDate: \"{date}\",\n        fileKey: \"{stem}\",\n"
+                 f"        readingPath: \"/outward-reading/articles/{ym}/{stem}.reading.html\",\n"
                  f"        source: {json.dumps(item['source_en'], ensure_ascii=False)}\n      }},\n")
         marker = "const ARTICLES = [\n"
         if marker not in src:
             raise PublishError("articles.js 找不到 ARTICLES 数组")
         src = src.replace(marker, marker + entry, 1)
         art.write_text(src, encoding="utf-8")
-        log(f"articles.js 新增 {date} 条目")
+        log(f"articles.js 新增 {stem} 条目")
     files.append(art)
 
     shutil.copyfile(item["stage_content"], content_path)
@@ -889,7 +901,8 @@ def apply_to_repo(item, no_push=False):
     py(ROOT / "scripts/inject-seq-nav.py", date)
     py(ROOT / "scripts/patch-back-cal.py", page_path)
     # 跨月首期时上一期在另一月份目录，必须全局查找，否则线上翻页链断在本期
-    all_pages = sorted((ROOT / "articles").glob("*/*/*_001.reading.html"), key=lambda p: p.stem[:10])
+    all_pages = sorted((ROOT / "articles").glob("*/*/*.reading.html"),
+                       key=lambda p: (p.stem[:10], p.stem))
     earlier = [p for p in all_pages if p.stem[:10] < date]
     if earlier:
         prev_page = earlier[-1]
@@ -905,7 +918,8 @@ def apply_to_repo(item, no_push=False):
 
     kind_cn = "完整笔记" if item["kind"] == "NOTES" else "预习原文"
     audio_cn = "含音频" if item["kind"] == "NOTES" else "无音频"
-    msg = (f"{date} {kind_cn}上线：{item['title'][:48]}，{item['paras']}段/"
+    slot_cn = f" 第{slot}篇" if slot > 1 else ""
+    msg = (f"{date}{slot_cn} {kind_cn}上线：{item['title'][:48]}，{item['paras']}段/"
            f"{item['cards']}词卡/{item['proper']}专名，{audio_cn}（无人值守脚本）")
     run(["git", "add", *[str(f) for f in files]])
     r = run(["git", "commit", "-m", msg], check=False)
@@ -930,7 +944,7 @@ def apply_to_repo(item, no_push=False):
     if not pushed:
         return {"committed": True, "pushed": False, "error": "推送失败，提交已保留"}
     time.sleep(65)
-    online = "https://taciloquy.github.io/outward-reading/articles/" + f"{ym}/{date}_001.reading.html"
+    online = "https://taciloquy.github.io/outward-reading/articles/" + f"{ym}/{stem}.reading.html"
     r = subprocess.run([CHROME, "--headless", "--no-sandbox", "--disable-gpu",
                         "--dump-dom", "--virtual-time-budget=15000", online],
                        capture_output=True, text=True)
@@ -961,6 +975,8 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--apply", action="store_true", help="正式写仓库并提交推送；默认只 dry-run")
     ap.add_argument("--force-date", help="演练/强制处理指定日期（跳过 daily-check 清单）")
+    ap.add_argument("--slot", type=int, default=1, help="同日多篇时的页面序号（_001/_002…），默认 1")
+    ap.add_argument("--pdf-name", help="同日多篇时指定源 PDF 文件名子串（须唯一命中）")
     ap.add_argument("--no-push", action="store_true", help="提交但不推送（演练用）")
     ap.add_argument("--status-file", default=str(STATUS_PATH))
     args = ap.parse_args()
@@ -985,7 +1001,7 @@ def main():
             dates = parse_todo(r.stdout or "")
         log("待处理：" + (", ".join(f"{d}:{t}" for d, t in dates) or "无"))
         for date, todo in dates:
-            preview_pdf, notes_pdf = find_pdfs(date)
+            preview_pdf, notes_pdf = find_pdfs(date, pdf_name=args.pdf_name)
             kind, why = decide_type(date, notes_pdf, preview_pdf, forced=bool(args.force_date))
             if kind == "SKIP":
                 log(f"{date} 已发布且 PDF 未更新，跳过")
@@ -998,6 +1014,7 @@ def main():
             with tempfile.TemporaryDirectory(prefix="auto-publish-") as td:
                 stage = Path(td)
                 item = stage_notes(date, pdf, stage) if kind == "NOTES" else stage_preview(date, pdf, stage)
+                item["slot"] = args.slot
                 item["why"] = why.strip().splitlines()[-1] if why.strip() else ""
                 if args.apply:
                     item.update(apply_to_repo(item, no_push=args.no_push))
