@@ -1,6 +1,13 @@
 // ===== 文章数据库（独立静态资源；正文全文见 search-index.js） =====
     const ARTICLES = [
       {
+        title: "The $200,000 woman: How donors’ tissue is turned into boob jobs and butt lifts",
+        publishDate: "2026-12-20",
+        fileKey: "2026-12-20_001",
+        readingPath: "/outward-reading/articles/2026/12/2026-12-20_001.reading.html",
+        source: "Business Insider"
+      },
+      {
         title: "TikTok Hit by Record $2 Billion EU Fine The penalty is the largest so far under the bloc's Digital Services Act and shows a willingness to take on Beijing",
         publishDate: "2026-12-19",
         fileKey: "2026-12-19_001",
