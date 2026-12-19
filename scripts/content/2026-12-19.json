@@ -1,76 +1,844 @@
 {
- "date": "2026-12-19",
- "title_tag": "TikTok Hit by Record $2 Billion EU Fine The penalty is the largest so far under the bloc's Digital Services Act and shows a willingness to take on Beijing —— 英国《经济学人》外刊讲解第1263天",
- "h1": "TikTok Hit by Record $2 Billion EU Fine The penalty is the largest so far under the bloc's Digital Services Act and shows a willingness to take on Beijing",
- "source_label": "经济学人",
- "category": "英国《经济学人》外刊讲解 第1263天",
- "read_minutes": 12,
- "nav_hint": "",
- "audio": false,
- "headline": {
-  "en_html": "",
-  "zh": "",
-  "notes": []
- },
- "paragraphs": [
-  {
-   "en_html": "The European Union slapped Chinese social-media platform TikTok with a record $2 billion fine, cementing its position as one of the world's top tech regulators and showing a willingness to take on Beijing. The penalty of 1.91 billion euros, equivalent to about $2.04 billion, is the largest fine the bloc has issued under its Digital Services Act. The law, enacted in 2022, set new requirements for big online platforms to respond to risks such as hate speech and sales of counterfeit goods. It ranks among the EU's biggest penalties ever, exceeded only by the bloc's antitrust fines against Google.",
-   "zh": "",
-   "notes": []
+  "date": "2026-12-19",
+  "title_tag": "TikTok Hit by Record $2 Billion EU Fine —— 美国《纽约时报》外刊讲解第1263天",
+  "h1": "TikTok Hit by Record $2 Billion EU Fine",
+  "source_label": "纽约时报",
+  "category": "美国《纽约时报》外刊讲解 第1263天",
+  "read_minutes": 12,
+  "nav_hint": "为什么短视频一刷就停不下来？TikTok为“上瘾设计”付出20亿美元",
+  "headline": {
+    "en_html": "<span>TikTok <mark class=\"voc\">Hit</mark> by <mark class=\"voc\">Record</mark> $2 Billion EU <mark class=\"voc\">Fine</mark></span><span class=\"headline-sub\">The <mark class=\"voc\">penalty</mark> is the largest so far under the <mark class=\"voc\">bloc</mark>'s Digital Services Act and shows a <mark class=\"voc\">willingness</mark> to <mark class=\"voc\">take on</mark> Beijing</span>",
+    "zh": "为什么短视频一刷就停不下来？TikTok为“上瘾设计”付出20亿美元这笔罚单，是欧盟《数字服务法》下迄今金额最高的一笔，也透出欧盟愿意与北京正面过招的姿态。为什么短视频一刷就停不下来？TikTok为“上瘾设计”付出20亿美元美国华尔街日报外刊讲解第1263天",
+    "notes": [
+      {
+        "w": "hit",
+        "ipa": "/hɪt/",
+        "pos": "v.",
+        "en": "hit (v.) means to strike someone or something hard, or to cause someone to suffer something bad",
+        "zh": "“打中、击中”（源自古诺尔斯语hitta“碰见、遇上”，先有“碰上”，再有“打中”），新闻语境核心义为使遭受、被……砸中",
+        "ctx": "标题用hit 不用fined：hit 是“挨了一下”，承受者站主语位置，天生带“被打”的委屈；正文第一段才换slapped，交代是谁动的手",
+        "ex1": "The region was hit by its worst drought in decades. 该地区遭遇了数十年来最严重的旱灾。",
+        "ex2": "The airline was hit with a record fine for misleading passengers. 这家航空公司因误导乘客被处以创纪录的罚款。"
+      },
+      {
+        "w": "record",
+        "ipa": "/ˈrekərd/",
+        "pos": "adj.",
+        "en": "record (adj.) means higher or greater than any previous level",
+        "zh": "：record 作名词是“记录”（re- 再+ cor- 心，拉丁recordari“再记回心上、回想”），作形容词即“破纪录的”、核心义创纪录的、空前的",
+        "ctx": "",
+        "ex1": "Sales hit a record level last quarter. 上个季度销售额创下历史新高。",
+        "ex2": "The company posted record profits despite the slowdown. 尽管经济放缓，该公司仍公布了创纪录的利润。"
+      },
+      {
+        "w": "fine",
+        "ipa": "/faɪn/",
+        "pos": "n.",
+        "en": "fine (n.) means a sum of money that must be paid as punishment for breaking a law or rule",
+        "zh": "：源自拉丁finis“终点、了结”（同根生出final、finish、finance），中世纪指“为把案子了结而付的钱”，核心义罚款、罚金",
+        "ctx": "标题的fine 是名词，也能当动词，句型是fine sb. + 金额（+ for sth.）；本文先fine 后penalty 有分工：fine 只说“钱”，penalty 是处罚总称，副标题用上位词才能盖住后文所有执法处罚",
+        "ex1": "The regulator imposed a $2 billion fine on the company. 监管机构对该公司开出了20 亿美元罚单。",
+        "ex2": "He was fined $200 for speeding. 他因超速被罚了200 美元。"
+      },
+      {
+        "w": "penalty",
+        "ipa": "/ˈpenəlti/",
+        "pos": "n.",
+        "en": "penalty (n.) means a punishment imposed for breaking a law or rule",
+        "zh": "：源自拉丁poena“惩罚、代价”（与pain“疼痛”同源），核心义处罚、惩罚",
+        "ctx": "",
+        "ex1": "The penalty for late payment is 5% of the bill. 逾期付款的罚金是账单金额的5%。",
+        "ex2": "Companies face heavy penalties for data breaches. 公司若泄露数据将面临严厉处罚。"
+      },
+      {
+        "w": "bloc",
+        "ipa": "/blɒk/",
+        "pos": "n.",
+        "en": "bloc (n.) means a group of countries that act together, especially in politics or trade",
+        "zh": "：借自法语bloc“一整块”（同源block），把一群国家看成一整块，核心义集团、联盟",
+        "ctx": "",
+        "ex1": "The 27-nation bloc agreed on new rules. 这个由27 国组成的集团就新规达成了共识。",
+        "ex2": "The two blocs have been negotiating for months. 两大集团已经谈判了数月。"
+      },
+      {
+        "w": "willingness",
+        "ipa": "/ˈwɪlɪŋnəs/",
+        "pos": "n.",
+        "en": "willingness (n.) means the quality of being ready and happy to do something",
+        "zh": "：will（意愿）+ -ing + -ness，核心义意愿、乐意",
+        "ctx": "副标题shows a willingness to take on Beijing：罚单已经落地，态度却写成“表现出愿意”——记者没说EU is taking on Beijing，只说它“摆出了姿态”，一个词留足余地，也点明这张罚单还有地缘政治的潜台词",
+        "ex1": "The talks showed a willingness on both sides to compromise. 会谈显示双方都有妥协的意愿。",
+        "ex2": "There is little willingness to raise taxes this year. 今年几乎没有加税的意愿。"
+      },
+      {
+        "w": "take on",
+        "ipa": "/teɪk ɒn/",
+        "pos": "phrasal v.",
+        "en": "take on (phrasal v.) means to fight, oppose or compete against someone or something powerful",
+        "zh": "：take（拿）+ on（在……之上），把担子接到自己身上，核心义承担、迎战、硬碰",
+        "ctx": "副标题的take on Beijing 是政治义“跟北京硬碰”，不是“雇佣”（take on staff），也不是“呈现某种样子”（take on a new look）；比confront 主动，又比fight 克制，一个词组写出“敢碰但还没撕破”",
+        "ex1": "The regulator is taking on the world's biggest tech companies. 这家监管机构正在向全球最大的几家科技公司叫板。",
+        "ex2": "She took on her critics in a televised debate. 她在电视辩论中正面迎战批评者。"
+      }
+    ]
   },
-  {
-   "en_html": "Officials said Thursday that the short-form video platform's addictive design was harmful to users and that TikTok didn't do enough to assess or address risks to their well-being. The European Commission, the EU's executive arm, said the fine reflected the \"nature and gravity\" of the violations and the fact that a significant share of the app's 189 million users in the bloc are minors.",
-   "zh": "",
-   "notes": []
+  "paragraphs": [
+    {
+      "en_html": "The European Union <mark class=\"voc\">slapped</mark> Chinese social-media platform TikTok with a record $2 billion fine, <mark class=\"voc\">cementing</mark> its position as one of the world's top tech regulators and showing a willingness to take on Beijing. The penalty of 1.91 billion euros, <mark class=\"voc\">equivalent to</mark> about $2.04 billion, is the largest fine the bloc has issued under its Digital Services Act. The law, <mark class=\"voc\">enacted</mark> in 2022, set new requirements for big online platforms to respond to risks such as <mark class=\"voc\">hate speech</mark> and sales of <mark class=\"voc\">counterfeit</mark> goods. It ranks among the EU's biggest penalties ever, <mark class=\"voc\">exceeded</mark> only by the bloc's <mark class=\"voc\">antitrust</mark> fines against Google.",
+      "zh": "欧盟向中国社交媒体平台TikTok开出20亿美元的创纪录罚单，坐实了其全球顶级科技监管者之一的地位，也显露出它愿意与北京正面过招的姿态。这笔19.1亿欧元的罚款约合20.4亿美元，是欧盟《数字服务法》项下开出的最高一笔。该法于2022年通过，为大型网络平台立下新规，要求它们应对仇恨言论、假货销售等风险。这张罚单足以跻身欧盟史上最高罚单之列，能压过它的，只有欧盟对谷歌开出的反垄断罚单。",
+      "notes": [
+        {
+          "w": "slap",
+          "ipa": "/slæp/",
+          "pos": "v.",
+          "en": "slap (v.) means to hit someone or something with the flat part of your hand, making a loud noise",
+          "zh": "：拟声词，啪的一声，核心义扇巴掌、啪地拍下",
+          "ctx": "",
+          "ex1": "The regulator slapped the bank with a record fine. 监管机构毫不客气地给这家银行开了一张创纪录的罚单。",
+          "ex2": "Critics called the new tax a slap in the face for small businesses. 批评者称这项新税是对小企业的一记耳光。"
+        },
+        {
+          "w": "cement",
+          "ipa": "/sɪˈment/",
+          "pos": "v.",
+          "en": "cement (v.) means to make a relationship, position or agreement stronger and harder to change",
+          "zh": "：源自拉丁caementum“碎石、石料”，加石灰水一浇就是水泥；名词“水泥”，动词“浇牢、巩固”，核心义巩固、锁定",
+          "ctx": "作者不用strengthened：cement 有画面——水泥一浇，干了撬不动，比strengthen 多出“从此定死、拔不掉”的意味；也带一点讽刺：欧洲靠罚一家外国公司来浇牢自己“全球顶级监管者”的名声",
+          "ex1": "The victory cemented her reputation as the party's strongest campaigner. 这场胜利巩固了她作为该党最强竞选者的声望。",
+          "ex2": "The two firms hope the deal will cement their partnership. 两家公司希望这笔交易能巩固它们的合作关系。"
+        },
+        {
+          "w": "equivalent to",
+          "ipa": "/ɪˈkwɪvələnt tuː/",
+          "pos": "adj. phr.",
+          "en": "equivalent to (adj. phr.) means equal in value, amount or meaning to something else",
+          "zh": "：equi-（相等）+ val（价值，拉丁valere“值得”）+ -ent，价值对等，核心义相当于、折合",
+          "ctx": "文中作插入语：The penalty of 1.91 billion euros, equivalent to about $2.04 billion, is...，去掉它主干依然完整；写作时用它顺手交代币种换算，是最省字的写法",
+          "ex1": "The fine is equivalent to about 1% of the company's annual revenue. 这笔罚款约相当于该公司年营收的1%。",
+          "ex2": "One euro is roughly equivalent to 1.07 dollars. 一欧元大致相当于1.07 美元。"
+        },
+        {
+          "w": "enact",
+          "ipa": "/ɪˈnækt/",
+          "pos": "v.",
+          "en": "enact (v.) means to pass a law and make it official",
+          "zh": "：en-（使）+ act（法令、行为），使成为正式法令，核心义通过（法律）、颁布",
+          "ctx": "",
+          "ex1": "The DSA was enacted in 2022 and fully applied in 2024. 《数字服务法》于2022 年通过，2024 年全面适用。",
+          "ex2": "Congress enacted the bill with bipartisan support. 国会以两党支持通过了这项法案。"
+        },
+        {
+          "w": "hate speech",
+          "ipa": "/heɪt spiːtʃ/",
+          "pos": "n.",
+          "en": "hate speech (n.) means speech or writing that attacks or insults people because of their race, religion, gender or similar traits",
+          "zh": "：hate（憎恨）+ speech（言论），核心义仇恨言论",
+          "ctx": "",
+          "ex1": "The platform was accused of failing to remove hate speech quickly. 该平台被指未能及时删除仇恨言论。",
+          "ex2": "New rules require social media sites to take down hate speech within hours. 新规要求社交网站须在数小时内下架仇恨言论。"
+        },
+        {
+          "w": "counterfeit",
+          "ipa": "/ˈkaʊntərfɪt/",
+          "pos": "adj.",
+          "en": "counterfeit (adj.) means made in exact imitation of something valuable in order to deceive or cheat",
+          "zh": "：contra-（对着、反）+ facere（做），照着做一份假的，核心义伪造的、假冒的",
+          "ctx": "counterfeit goods 是假货、仿冒品（假包、假表、假药）；fake 口语最泛，forge 多指伪造文件签名，pirated 专指盗版；欧委会把“卖假货”列为平台要管的系统性风险之一",
+          "ex1": "Customs officers seized millions of dollars' worth of counterfeit goods. 海关人员查获了价值数百万美元的假冒商品。",
+          "ex2": "The market is flooded with counterfeit luxury handbags. 市场上充斥着假冒的奢侈手袋。"
+        },
+        {
+          "w": "exceed",
+          "ipa": "/ɪkˈsiːd/",
+          "pos": "v.",
+          "en": "exceed (v.) means to be greater than a particular number, amount or limit",
+          "zh": "：ex-（向外）+ cedere（走），走出界限，核心义超过、超出",
+          "ctx": "",
+          "ex1": "The fine far exceeded analysts' expectations. 这笔罚金远超分析师的预期。",
+          "ex2": "Do not exceed the recommended dose. 请勿超过推荐剂量。"
+        },
+        {
+          "w": "antitrust",
+          "ipa": "/ˌæntiˈtrʌst/",
+          "pos": "adj.",
+          "en": "antitrust (adj.) means relating to laws that prevent companies from limiting competition or forming monopolies",
+          "zh": "：anti-（反）+ trust（托拉斯），19 世纪末美国大企业用“信托”方式把同行并到一起、合伙抬价，所以“反垄断”在英语里叫“反托拉斯”",
+          "ctx": "文中antitrust fines against Google 指欧盟对谷歌的三笔反垄断罚单： 2017 年购物案24.2 亿欧元、2018 年安卓案43.4 亿欧元、2019 年广告案14.9 亿欧元；前两笔高于TikTok 这张19.1 亿，所以它排在欧盟史上第三",
+          "ex1": "The commission has fined Google billions in antitrust cases. 欧委会已在多起反垄断案中对谷歌开出数十亿欧元罚单。",
+          "ex2": "Antitrust regulators blocked the merger on competition grounds. 反垄断监管机构以竞争为由阻止了这桩合并。"
+        }
+      ]
+    },
+    {
+      "en_html": "Officials said Thursday that the short-form video platform's <mark class=\"voc\">addictive</mark> design was harmful to users and that TikTok didn't do enough to <mark class=\"voc\">assess</mark> or <mark class=\"voc\">address</mark> risks to their <mark class=\"voc\">well-being</mark>. The European Commission, the EU's <mark class=\"voc\">executive arm</mark>, said the fine reflected the \"nature and <mark class=\"voc\">gravity</mark>\" of the <mark class=\"voc\">violations</mark> and the fact that a significant share of the app's 189 million users in the bloc are <mark class=\"voc\">minors</mark>.",
+      "zh": "官员们周四表示，这个短视频平台的成瘾性设计对用户有害，而TikTok在评估并应对这些风险、守护用户身心福祉方面做得不够。欧盟委员会——欧盟的行政机构——表示，这笔罚款反映了这些违规行为的\"性质与严重程度\"，也反映了一个事实：该应用在欧盟的1.89亿用户中，有相当大一部分是未成年人。",
+      "notes": [
+        {
+          "w": "addictive",
+          "ipa": "/əˈdɪktɪv/",
+          "pos": "adj.",
+          "en": "addictive (adj.) means causing a strong need to keep using something, such as a drug or an app",
+          "zh": "：源自拉丁addicere（ad- 向+ dicere 判、说）“判给”：古罗马法庭把债务人“判给”债主，addictus 就是“被判给别人的”，后来变成“把自己整个交给一样东西”→ 成瘾，核心义使人上瘾的",
+          "ctx": "",
+          "ex1": "Critics say the app's infinite scroll is deliberately addictive. 批评者称这款App 的无限滚动是刻意设计成让人上瘾的。",
+          "ex2": "He became addicted to his phone within weeks. 没几周他就对手机上瘾了。"
+        },
+        {
+          "w": "assess",
+          "ipa": "/əˈses/",
+          "pos": "v.",
+          "en": "assess (v.) means to carefully examine a situation or person in order to make a judgment",
+          "zh": "：ad-（靠近）+ sedere（坐），原指法官或估税官“坐在你旁边”估价定税，核心义评估、判断",
+          "ctx": "",
+          "ex1": "The regulator said the company had failed to assess the risks to young users. 监管机构称该公司未能评估其产品对年轻用户的风险。",
+          "ex2": "Experts are still assessing the damage caused by the storm. 专家仍在评估这场风暴造成的损失。"
+        },
+        {
+          "w": "address",
+          "ipa": "/əˈdres/",
+          "pos": "v.",
+          "en": "address (v.) means to deal with a problem or issue",
+          "zh": "：源自拉丁ad-（向）+ directus（直的），把话直接送到；一词三义：地址（n.）、演说（v.）、处理（v.），核心义处理、应对",
+          "ctx": "address risks 是“动手处理风险”，不是“写地址”也不是“演讲”；记者把assess 和address 并排：先看后动，两个都没做到，节奏感极强",
+          "ex1": "The company has promised to address the concerns raised by regulators. 该公司已承诺处理监管机构提出的关切。",
+          "ex2": "The report addresses the impact of social media on teenagers. 这份报告探讨了社交媒体对青少年的影响。"
+        },
+        {
+          "w": "well-being",
+          "ipa": "/ˈwel biːɪŋ/",
+          "pos": "n.",
+          "en": "well-being (n.) means the state of being healthy, happy and comfortable",
+          "zh": "：well（好）+ being（存在、生活），核心义福祉、身心健康",
+          "ctx": "",
+          "ex1": "The law requires platforms to protect users' mental well-being. 这部法律要求平台保护用户的心理健康。",
+          "ex2": "Parents are increasingly worried about their children's well-being online. 家长越来越担心孩子在网络上的身心状态。"
+        },
+        {
+          "w": "executive arm",
+          "ipa": "/ɪɡˈzekjətɪv ɑːrm/",
+          "pos": "n.",
+          "en": "executive arm (n.) means the part of a government or organization that carries out decisions and implements policy",
+          "zh": "：arm 是“手臂”，引申为“分支、部门”（the political arm、the military arm），executive 是“执行的”，核心义执行机构",
+          "ctx": "",
+          "ex1": "The European Commission is the executive arm of the EU. 欧盟委员会是欧盟的执行机构。",
+          "ex2": "The unit is the enforcement arm of the financial regulator. 该部门是金融监管机构的执法臂膀。"
+        },
+        {
+          "w": "gravity",
+          "ipa": "/ˈɡrævəti/",
+          "pos": "n.",
+          "en": "gravity (n.) means the seriousness or importance of a situation",
+          "zh": "：源自拉丁gravis“重的”（gravitas“重量、庄重”），物理里是“重力”，法律与新闻里是“事态的严重性”；同根grave（严重的/坟墓）、aggravate（加重）、 grieve（悲痛）",
+          "ctx": "文中the nature and gravity of the violations 引号里是欧委会原话： nature 说“性质”，gravity 说“分量”；法律里说罪责轻重常用the gravity of the offence，不能说weightiness",
+          "ex1": "The commission said the fine reflected the gravity of the breaches. 欧委会表示，这笔罚款反映了违规行为的严重程度。",
+          "ex2": "She didn't seem to grasp the gravity of her mistake. 她似乎并没有意识到自己错误的严重性。"
+        },
+        {
+          "w": "violation",
+          "ipa": "/ˌvaɪəˈleɪʃn/",
+          "pos": "n.",
+          "en": "violation (n.) means an action that breaks or goes against a law, rule or right",
+          "zh": "：源自拉丁violare“施暴、践踏、亵渎”，核心义违反、违规行为",
+          "ctx": "文中the violations 指DSA 项下的违规；violation 偏“触犯法条/权利”，breach 偏“撕开一个口子、没守住承诺”，infringement 偏“侵犯权利”，三者常考辨析",
+          "ex1": "The decision found the company in violation of the DSA. 该决定认定该公司违反了《数字服务法》。",
+          "ex2": "Driving without a licence is a serious violation. 无证驾驶是严重的违法行为。"
+        },
+        {
+          "w": "minor",
+          "ipa": "/ˈmaɪnər/",
+          "pos": "n.",
+          "en": "minor (n.) means a person who is not yet legally an adult",
+          "zh": "：拉丁minor“更小的”（parvus 的比较级），核心义未成年人",
+          "ctx": "法律文本说未成年人用minor 不用child、teenager：minor 是中性法律身份（未满 18 岁），child 带情感，teenager 是年龄口语；文中minors 与前面的children 交替出现，指同一群人",
+          "ex1": "The law prohibits the sale of energy drinks to minors. 法律禁止向未成年人出售能量饮料。",
+          "ex2": "Platforms must obtain parental consent for minors' accounts. 平台为未成年人开户须取得家长同意。"
+        }
+      ]
+    },
+    {
+      "en_html": "Features such as <mark class=\"voc\">infinite scroll</mark>, auto-playing videos and the <mark class=\"voc\">algorithmic</mark> \"For You\" <mark class=\"voc\">feed</mark> <mark class=\"voc\">entice</mark> children and vulnerable users into <mark class=\"voc\">compulsive</mark> use, the commission said, making it extremely difficult for many to <mark class=\"voc\">disengage</mark>. Its findings pointed out that users can easily watch more than 500 videos a day, and that 15% of children spend more than four hours daily on the platform, with effects including <mark class=\"voc\">sleep deprivation</mark>, reduced attention span and poor mental health. \"The app functions like a <mark class=\"voc\">slot machine</mark>, that even minors can access <mark class=\"voc\">24/7</mark>,\" said Henna Virkkunen, the commission's tech chief. The commission also said TikTok's own tools for <mark class=\"voc\">curbing</mark> use, such as <mark class=\"voc\">screen-time limits</mark>, don't effectively help users manage their time.",
+      "zh": "“无限滚动、视频自动播放、算法驱动的‘为你推荐’信息流等功能，诱使儿童和易受影响的用户陷入强迫性使用，令许多人极难抽身。”欧盟委员会表示。其调查认定指出，用户一天轻松就能刷到500条以上视频，15%的儿童每天在该平台上耗时超过四小时，带来的影响包括睡眠不足、注意力持续时间缩短，以及心理健康状况欠佳。“这款应用运转起来就像一台老虎机，连未成年人都能24小时随时使用，”欧盟委员会技术负责人汉娜·维尔库宁说。委员会还表示，TikTok自带的时长管控工具，如屏幕时间限制，并未有效帮助用户管理自己的时间。",
+      "notes": [
+        {
+          "w": "infinite scroll",
+          "ipa": "/ˈɪnfɪnət skroʊl/",
+          "pos": "n.",
+          "en": "infinite scroll (n.) means a design feature that keeps loading more content as the user moves down the screen, with no end page",
+          "zh": "：infinite 来自拉丁in-（无）+ finis（界限、终点）；scroll 原指“卷轴”，后来指“滚动屏幕”，核心义无限滚动、永无止境的下拉",
+          "ctx": "欧委会要求disable 的就是它：页面不设“到底了”，手指一划下一条就来；infinite 与limit 同一个finis 词根，一正一反，记住这个词根能带出一串词",
+          "ex1": "Infinite scroll is designed to keep users engaged for hours. 无限滚动就是为让人一刷好几个小时而设计的。",
+          "ex2": "The regulator ordered the company to switch off infinite scroll by default. 监管机构责令该公司默认关闭无限滚动。"
+        },
+        {
+          "w": "algorithmic",
+          "ipa": "/ˌælɡəˈrɪðmɪk/",
+          "pos": "adj.",
+          "en": "algorithmic (adj.) means relating to a set of rules or steps a computer follows to solve a problem or rank content",
+          "zh": "：algorithm 源自9 世纪波斯数学家al-Khwarizmi（花拉子米）名字的拉丁化 Algorismi——你天天说的“算法”，其实是在叫一个人的名字",
+          "ctx": "",
+          "ex1": "Critics blame the algorithmic feed for amplifying harmful content. 批评者把有害内容的扩散归咎于算法推荐的信息流。",
+          "ex2": "The algorithmic recommendations keep showing me the same videos. 算法推荐老是给我推同样的视频。"
+        },
+        {
+          "w": "feed",
+          "ipa": "/fiːd/",
+          "pos": "n.",
+          "en": "feed (n.) means a constantly updated stream of content shown to a user on a website or app",
+          "zh": "：原义“喂养”（food 的同源动词），信息时代的feed 是把内容像饲料一样源源不断送上来，核心义信息流、推送流",
+          "ctx": "",
+          "ex1": "The company said it would redesign its recommendation feed. 该公司表示将重新设计其推荐信息流。",
+          "ex2": "My feed is full of cooking videos.我的信息流里全是做饭视频。"
+        },
+        {
+          "w": "entice",
+          "ipa": "/ɪnˈtaɪs/",
+          "pos": "v.",
+          "en": "entice (v.) means to attract someone by offering them something pleasant or appealing",
+          "zh": "：一般认为来自拉丁titillare“挠痒”（同源titillate），一挠你就笑着凑过来，所以这词带甜、带诱惑，不带强迫",
+          "ctx": "文中entice children and vulnerable users into compulsive use：比tempt 轻（tempt 多一层“明知不该”），比lure 正（lure 是鱼饵、带骗），比attract 多出“用甜头勾引”；欧盟用entice 不用lure，是留了分寸——说“勾人”，没说“骗人”",
+          "ex1": "The app uses bright colours and rewards to entice children into staying longer.这款App 用鲜艳的颜色和奖励诱使孩子多待一会儿。",
+          "ex2": "Retailers entice shoppers with deep discounts on Black Friday. 零售商在黑色星期五用大折扣吸引顾客。"
+        },
+        {
+          "w": "compulsive",
+          "ipa": "/kəmˈpʌlsɪv/",
+          "pos": "adj.",
+          "en": "compulsive (adj.) means impossible to stop doing, or done repeatedly and beyond one's control",
+          "zh": "：拉丁com-（一起）+ pellere（推、驱赶），被一股力量推着动，核心义强迫性的、停不下来的",
+          "ctx": "",
+          "ex1": "Regulators said the designs encourage compulsive use among minors. 监管机构称这些设计助长了未成年人的强迫性使用。",
+          "ex2": "He's a compulsive gambler who can't walk past a betting shop. 他是个强迫性赌徒，路过投注店就走不动道。"
+        },
+        {
+          "w": "disengage",
+          "ipa": "/ˌdɪsɪnˈɡeɪdʒ/",
+          "pos": "v.",
+          "en": "disengage (v.) means to stop being involved in something, or to stop paying attention to it",
+          "zh": "：dis-（分离）+ engage（咬合、卷入，原指两齿轮扣住），把咬合脱开，核心义脱离、抽身、停下来",
+          "ctx": "文中making it extremely difficult for many to disengage：disengage 就是“抽身”——不是不想停，是停不下来、脱不开；和 engage 相对，反义最干净",
+          "ex1": "Many users find it hard to disengage once they start scrolling. 许多用户一旦开始刷就很难停下来。",
+          "ex2": "The company disengaged from the negotiations last month. 该公司上个月退出了谈判。"
+        },
+        {
+          "w": "sleep deprivation",
+          "ipa": "/sliːp ˌdeprɪˈveɪʃn/",
+          "pos": "n.",
+          "en": "sleep deprivation (n.) means the condition of not getting enough sleep",
+          "zh": "：deprivation 来自拉丁de-（彻底）+ privare（剥夺、伐去），核心义剥夺、缺乏；sleep deprivation 睡眠剥夺、长期缺觉",
+          "ctx": "文中effects including sleep deprivation, reduced attention span and poor mental health 是官方列的三大伤害；deprive sb. of sth. 是高频双宾句型（宾语是人，被剥夺的东西跟of）",
+          "ex1": "Sleep deprivation can seriously affect a teenager's mood and grades. 长期缺觉会严重影响青少年的情绪和成绩。",
+          "ex2": "The study links late-night scrolling with chronic sleep deprivation. 这项研究把深夜刷手机与长期睡眠不足联系了起来。"
+        },
+        {
+          "w": "slot machine",
+          "ipa": "/slɒt məˈʃiːn/",
+          "pos": "n.",
+          "en": "slot machine (n.) means a gambling machine on which players put in coins and win or lose money when symbols line up",
+          "zh": "：slot 是“投币口、槽”，machine 是机器；美国俚语管它叫one-armed bandit（独臂强盗）——一根拉杆，专偷你钱还叮当响（本文特指：文中The app functions like a slot machine, that even minors can access 24/7：把播放下一条视频比成拉老虎机——每次滑动都是一次不确定的中奖（下一条好不好看？），机制叫“可变奖励”，是成瘾研究的经典诱因） ・The design works like a slot machine, rewarding users with unpredictable content.这种设计就像老虎机，用无法预测的内容给用户发奖励。 ・He lost a week's wages playing the slot machines.他玩老虎机输掉了一周的工资",
+          "ctx": "",
+          "ex1": "The design works like a slot machine, rewarding users with unpredictable content.这种设计就像老虎机，用无法预测的内容给用户发奖励。",
+          "ex2": "He lost a week's wages playing the slot machines.他玩老虎机输掉了一周的工资。"
+        },
+        {
+          "w": "24/7",
+          "ipa": "/ˌtwenti fɔːr ˈsevən/",
+          "pos": "adv.",
+          "en": "24/7 (adv.) means twenty-four hours a day, seven days a week; all the time",
+          "zh": "：24 小时× 7 天，美式口语缩写，核心义全天候、全年无休",
+          "ctx": "文中even minors can access 24/7：引号里这句是官员的原话，说的是一个孩子随时能打开的赌场；写作中24/7 作状语，也可写around the clock",
+          "ex1": "The app is accessible 24/7, with no gate for children. 这款App 全天候可访问，对未成年人也不设门槛。",
+          "ex2": "The helpline operates 24/7.这条求助热线全天候开通。"
+        },
+        {
+          "w": "curb",
+          "ipa": "/kɜːrb/",
+          "pos": "v.",
+          "en": "curb (v.) means to limit or control something harmful or unwanted",
+          "zh": "：curb 最早是马嚼子上的链条（拉丁curvus“弯的”，与curve 同源），骑手一拉缰绳马就慢下来，核心义勒住、抑制",
+          "ctx": "文中tools for curbing use 指平台自己设的“防沉迷工具”；curb 是勒缰绳（力度温和、带牵制），limit 是划上限，restrict 是明文限制，ban 是彻底禁——官方用curb 是说“你没勒住”，不是“你没禁”",
+          "ex1": "The commission said the platform's own tools had failed to curb excessive use.欧委会称该平台自己的工具未能遏制过度使用。",
+          "ex2": "New rules aim to curb the power of big tech. 新规旨在约束科技巨头的权力。"
+        },
+        {
+          "w": "screen-time limit",
+          "ipa": "/ˈskriːn taɪm ˈlɪmɪt/",
+          "pos": "n.",
+          "en": "screen-time limit (n.) means a cap on how long a person is allowed to spend looking at a screen or using an app",
+          "zh": "：screen（屏幕）+ time（时间）+ limit（上限，拉丁limes“田埂、地界”），核心义屏幕使用时长上限",
+          "ctx": "文中TikTok's own tools for curbing use, such as screen-time limits, don't effectively help...：平台自己给的“时长提醒/上限”被认定不管用，下一段欧盟就要求它换成“有效的休息打断”",
+          "ex1": "Parents can set a daily screen-time limit on the app. 家长可以在该App 上设置每日屏幕时长上限。",
+          "ex2": "The study found that screen-time limits alone rarely work. 研究发现，仅靠屏幕时长上限很少奏效。"
+        }
+      ]
+    },
+    {
+      "en_html": "As part of its decision, the commission told TikTok to <mark class=\"voc\">disable</mark> features such as infinite scroll—where users are continuously fed one video after the other—and to <mark class=\"voc\">implement</mark> effective <mark class=\"voc\">screen-time breaks</mark> for users and keep minors from using the service at night. TikTok has until the end of May to submit a plan addressing the concerns. Failure to <mark class=\"voc\">comply</mark> could <mark class=\"voc\">result in</mark> <mark class=\"voc\">periodic penalty payments</mark>.",
+      "zh": "作为决定的一部分，欧盟委员会责令TikTok关闭无限滚动——即用户被一条接一条地投喂视频的功能——并为用户落实有效的屏幕时间休息机制，同时阻止未成年人在夜间使用该服务。TikTok必须在明年5月底前提交一份回应上述关切的方案。若不遵行，可能面临按日计算的罚款。",
+      "notes": [
+        {
+          "w": "disable",
+          "ipa": "/dɪsˈeɪbl/",
+          "pos": "v.",
+          "en": "disable (v.) means to make a device, function or feature unable to work",
+          "zh": "：dis-（去掉）+ able（能够），使不能，核心义关闭、使失效",
+          "ctx": "文中to disable features such as infinite scroll：不是“删掉”，是“关掉、停用”这个功能；和unable（be unable to）、disabled（残疾的/被禁用的）同根，别把disabled 一律译成“残疾人”",
+          "ex1": "The regulator ordered the company to disable infinite scroll for all users. 监管机构责令该公司为所有用户关闭无限滚动。",
+          "ex2": "You can disable autoplay in the settings. 你可以在设置里关掉自动播放。"
+        },
+        {
+          "w": "implement",
+          "ipa": "/ˈɪmplɪment/",
+          "pos": "v.",
+          "en": "implement (v.) means to put a plan, decision or system into effect",
+          "zh": "：拉丁in-（进入）+ plere（填满），把方案填进去、落到实处，核心义实施、落实",
+          "ctx": "文中to implement effective screen-time breaks：implement 的宾语是“方案、措施、决定”，不是“功能”（那用introduce/enable）；它和 comply 同根plere，一个是把方案装进产品，一个是把要求一条条填满",
+          "ex1": "The company has until the end of May to implement the changes. 该公司须在5 月底前落实这些整改。",
+          "ex2": "The new rules will be implemented early next year. 新规将于明年初开始实施。"
+        },
+        {
+          "w": "screen-time break",
+          "ipa": "/ˈskriːn taɪm breɪk/",
+          "pos": "n.",
+          "en": "screen-time break (n.) means a pause or interruption built into an app to make users stop and rest",
+          "zh": "：break 作名词是“间歇、课间”（不是“打碎”），核心义屏幕休息、强制间歇",
+          "ctx": "文中effective screen-time breaks：不是“限制总时长”，是“中途打断”——要它跳出来挡一下；effective 是欧盟特意加的，因为上一段它已认定平台自己的工具“不管用”",
+          "ex1": "The commission wants the app to introduce effective screen-time breaks for users.欧委会希望这款App 为用户设置真正有效的屏幕休息提醒。",
+          "ex2": "The design nudges users to take a screen break every 20 minutes. 这一设计会提示用户每20 分钟休息一下眼睛。"
+        },
+        {
+          "w": "comply",
+          "ipa": "/kəmˈplaɪ/",
+          "pos": "v.",
+          "en": "comply (v.) means to act according to a law, rule, order or request",
+          "zh": "：拉丁com-（完全）+ plere（填满），把要求一条条填满，核心义遵守、照办",
+          "ctx": "文中Failure to comply could result in...：comply 是不及物动词，要跟with（comply with the decision / the rules）；名词compliance，合规部门叫 compliance department；它和implement 同根，一个“填要求”，一个“填方案”",
+          "ex1": "Companies that fail to comply could face daily fines. 不遵守规定的公司将面临按日罚款。",
+          "ex2": "The platform said it would comply with the decision while appealing. 该平台表示会上诉，同时遵守该决定。"
+        },
+        {
+          "w": "result in",
+          "ipa": "/rɪˈzʌlt ɪn/",
+          "pos": "phrasal v.",
+          "en": "result in (phrasal v.) means to cause something to happen",
+          "zh": "：result 来自拉丁resultare“跳回来”，原指“反弹出的结果”，核心义导致、结果是",
+          "ctx": "",
+          "ex1": "Failure to act could result in daily penalty payments. 不采取行动可能导致按日累加的罚款。",
+          "ex2": "The delay resulted from a technical error. 这次延误源于一个技术故障。"
+        },
+        {
+          "w": "periodic penalty payments",
+          "ipa": "/ˌpɪriˈɑːdɪk ˈpenəlti ˈpeɪmənts/",
+          "pos": "n.",
+          "en": "periodic penalty payments (n.) means fines charged repeatedly, for example every day, until a person or company obeys an order",
+          "zh": "：periodic 来自希腊periodos（peri- 周围+ hodos 路），绕一圈又回来，核心义周期的、定期的；payment 是“支付的一笔钱”，合起来即“按周期累加的罚款”",
+          "ctx": "文中Failure to comply could result in periodic penalty payments：不是一次性再罚，是像停车费一样累计，直到你照办；DSA 里这类罚款以上一财年全球日均营业额的5% 封顶计算一天",
+          "ex1": "The commission can impose periodic penalty payments until the company complies.欧委会可以按周期加罚，直到该公司照办为止。",
+          "ex2": "The fines will accrue daily until the changes are made. 在完成整改之前，罚款将按日累计。"
+        }
+      ]
+    },
+    {
+      "en_html": "The requirements to change TikTok's design <mark class=\"voc\">are limited to</mark> the EU and three other European countries that share many of the bloc's rules. They don't <mark class=\"voc\">apply to</mark> the platform's operations in the U.S. or other regions. Still, some analysts say the impact could <mark class=\"voc\">travel</mark>. Matt Navarra, a social-media expert, said that if TikTok has to rebuild its feed for 189 million Europeans, \"there's a real chance some of those changes quietly <mark class=\"voc\">roll out</mark> everywhere else, simply because it's easier.\"",
+      "zh": "要求TikTok改动设计的这些规定，仅限于欧盟以及另外三个与欧盟共用大部分规则的欧洲国家。这些要求不适用于该平台在美国或其他地区的业务。不过，一些分析人士认为，这种影响可能会传导开来。社交媒体专家马特·纳瓦拉说，如果TikTok不得不为1.89亿欧洲用户重构信息流，“其中一些改动很有可能悄悄推广到其他所有地方，只是因为这更省事。”",
+      "notes": [
+        {
+          "w": "be limited to",
+          "ipa": "/biː ˈlɪmɪtɪd tuː/",
+          "pos": "phr.",
+          "en": "be limited to (phr.) means to apply only to a particular area, group or amount",
+          "zh": "：limit 来自拉丁limes“田埂、地界”（limen 门槛），划界；核心义仅限于",
+          "ctx": "",
+          "ex1": "The new rules are limited to the EU and three neighbouring countries. 新规仅限于欧盟和三个邻国。",
+          "ex2": "The offer is limited to the first 100 customers. 这项优惠仅限前100 名顾客。"
+        },
+        {
+          "w": "apply to",
+          "ipa": "/əˈplaɪ tuː/",
+          "pos": "phrasal v.",
+          "en": "apply to (phrasal v.) means to affect or be relevant to a particular person, group or situation",
+          "zh": "：ap-（向）+ plicare（折、贴），贴上去→ 适用于，核心义适用于、对……生效",
+          "ctx": "文中They don't apply to the platform's operations in the U.S. or other regions：apply to 是“对……适用”；别和apply for（申请）搞混——一个接“对象”，一个接“想要的东西”",
+          "ex1": "The requirements do not apply to the platform's operations in the U.S. 这些要求不适用于该平台在美国的业务。",
+          "ex2": "These rules apply to all companies operating in the EU. 这些规则适用于所有在欧盟经营的公司。"
+        },
+        {
+          "w": "travel",
+          "ipa": "/ˈtrævl/",
+          "pos": "v.",
+          "en": "travel (v.) means to move or spread from one place to another, or to be passed on to other people or places",
+          "zh": "：来自古法语travailler“劳作、奔波”（原义是“辛苦地走”），核心义传播、传导（影响、声音、光）",
+          "ctx": "",
+          "ex1": "Analysts say the impact of the EU decision could travel beyond its borders. 分析人士称，欧盟这一决定的影响可能传导到其边界之外。",
+          "ex2": "Good ideas travel faster than regulations. 好点子传播得比法规快。"
+        },
+        {
+          "w": "roll out",
+          "ipa": "/roʊl aʊt/",
+          "pos": "phrasal v.",
+          "en": "roll out (phrasal v.) means to make a new product, service or change available to the public",
+          "zh": "：原义“把卷着的东西铺开、擀开”，从中心往外推，核心义推出、铺开",
+          "ctx": "文中some of those changes quietly roll out everywhere else：悄悄铺到全球；对比launch（发布新产品）、release（发行）、deploy（部署），roll out 最强调“从一个点往一大片推”的过程",
+          "ex1": "Some of the changes may quietly roll out to users outside Europe. 其中一些改动可能会悄悄铺到欧洲以外的用户那里。",
+          "ex2": "The company rolled out the update to all users last week. 该公司上周向所有用户推送了这次更新。"
+        }
+      ]
+    },
+    {
+      "en_html": "TikTok, owned by Beijing-based ByteDance, said it strongly disagreed with the decision and would <mark class=\"voc\">appeal</mark>. The EU's investigation was opened before ByteDance changed the structure of its U.S. business, which has since been <mark class=\"voc\">spun off</mark> into a <mark class=\"voc\">joint venture</mark>. \"We engaged in <mark class=\"voc\">good faith</mark> and <mark class=\"voc\">put forward</mark> meaningful proposals to address their concerns, yet they chose to <mark class=\"voc\">disregard</mark> them and issue a decision based on political reasons rather than objective evidence,\" a TikTok spokesperson said. The company also argued that regulators were <mark class=\"voc\">faulting</mark> it for failing to <mark class=\"voc\">mitigate</mark> a new category of <mark class=\"voc\">systemic</mark> risk that isn't <mark class=\"voc\">spelled out</mark> in the DSA or in formal guidance and has no recognized clinical meaning.",
+      "zh": "TikTok由总部位于北京的字节跳动持有，该公司表示强烈反对这一决定，并将提起上诉。欧盟的调查早在字节跳动调整其美国业务结构之前就已启动，而这块业务后来被剥离出来，装入了一家合资公司。“我们本着诚意参与沟通，并提出了有实质内容的方案来回应他们的关切，可他们却选择对这些方案视而不见，依据政治理由而非客观证据作出决定，”TikTok的一位发言人说。该公司还辩称，监管机构是在指责它未能缓解一种新型系统性风险——而这种风险在《数字服务法》条文和正式指引中都没有写明，在临床上也并无公认含义。",
+      "notes": [
+        {
+          "w": "appeal",
+          "ipa": "/əˈpiːl/",
+          "pos": "v.",
+          "en": "appeal (v.) means to formally ask a higher court to change a decision made by a lower court",
+          "zh": "：拉丁ap-（向）+ pellere（推），把自己“往上推”、把案子往上递，核心义上诉",
+          "ctx": "文中said it strongly disagreed with the decision and would appeal：上诉在英式英语里常说appeal against the ruling，美式直接appeal the decision；appeal 还有“吸引”义（appeal to young users），两个义项都常考",
+          "ex1": "The company said it would appeal the decision.该公司表示将对该决定提起上诉。",
+          "ex2": "The ruling was overturned on appeal.该裁决在上诉后被推翻。"
+        },
+        {
+          "w": "spin off",
+          "ipa": "/spɪn ɔːf/",
+          "pos": "phrasal v.",
+          "en": "spin off (phrasal v.) means to separate a part of a company or organization and turn it into an independent business",
+          "zh": "：spin（旋转）+ off（离开），转着转着一甩，一块业务自己转出去，核心义剥离、分拆",
+          "ctx": "文中which has since been spun off into a joint venture：过去分词表被动完成（已经被剥离）；过去式/过去分词是spun，不是spinned； spin-off 作名词就是“衍生公司、衍生剧”",
+          "ex1": "The U.S. business has since been spun off into a joint venture. 美国业务此后被剥离，成立了一家合资公司。",
+          "ex2": "The studio spun off the streaming unit into a separate company. 该制片厂把流媒体部门分拆成一家独立公司。"
+        },
+        {
+          "w": "joint venture",
+          "ipa": "/ˌdʒɔɪnt ˈventʃər/",
+          "pos": "n.",
+          "en": "joint venture (n.) means a business project or company owned and operated by two or more companies together",
+          "zh": "：joint（连在一起的，来自拉丁iunctus“连接”）+ venture（冒险、投资，来自aventure），核心义合资企业、合资项目",
+          "ctx": "文中a joint venture 就是TikTok 2026 年1 月把美国业务剥离后成立的合资公司（甲骨文、银湖、MGX 各15%，字节保留19.9% 但不再控股）；记者用这个词极简，一句带过，信息量全压在背景里",
+          "ex1": "The U.S. business was spun off into a joint venture with U.S. investors. 美国业务被剥离，与多家美国投资者成立了合资公司。",
+          "ex2": "The two automakers set up a joint venture to build batteries. 两家汽车制造商成立合资公司生产电池。"
+        },
+        {
+          "w": "good faith",
+          "ipa": "/ˌɡʊd ˈfeɪθ/",
+          "pos": "n.",
+          "en": "good faith (n.) means honest and sincere intention to behave fairly and do the right thing",
+          "zh": "：good（善）+ faith（信任、诚意，拉丁fides），法律术语，核心义善意、诚意、诚信",
+          "ctx": "",
+          "ex1": "We negotiated in good faith and offered meaningful proposals. 我们本着诚意谈判，并提出了有实质内容的方案。",
+          "ex2": "The offer was made in good faith.这个提议是出于诚意提出的。"
+        },
+        {
+          "w": "put forward",
+          "ipa": "/pʊt ˈfɔːrwərd/",
+          "pos": "phrasal v.",
+          "en": "put forward (phrasal v.) means to suggest an idea, plan or proposal for other people to consider",
+          "zh": "：put（放）+ forward（向前），把东西推到桌面上来，核心义提出（建议、方案）",
+          "ctx": "",
+          "ex1": "We put forward meaningful proposals to address their concerns. 我们提出了有实质内容的方案来解决他们的关切。",
+          "ex2": "The committee put forward a set of recommendations last week. 委员会上周提出了一套建议。"
+        },
+        {
+          "w": "disregard",
+          "ipa": "/ˌdɪsrɪˈɡɑːrd/",
+          "pos": "v.",
+          "en": "disregard (v.) means to ignore or pay no attention to something",
+          "zh": "：dis-（不）+ regard（看、注意），不去看它，核心义无视、置之不理",
+          "ctx": "文中they chose to disregard them：注意chose to——不是没看见，是“看见了选择不理”，带意图；对比ignore（中性忽视）、neglect（该管的没管）、 overlook（疏忽漏掉）、dismiss（轻蔑打发），disregard 最像“故意当没看见”",
+          "ex1": "They chose to disregard our proposals, the company said. 该公司称，他们选择无视我们的方案。",
+          "ex2": "Critics accused the regulator of showing disregard for due process. 批评者指责监管机构无视正当程序。"
+        },
+        {
+          "w": "fault sb. for sth.",
+          "ipa": "/fɔːlt ... fɔːr/",
+          "pos": "v. phr.",
+          "en": "fault sb. for sth. (v. phr.) means to say that someone is responsible for a mistake or problem",
+          "zh": "：fault 来自拉丁fallere“欺骗、失误”，本义“过错、缺点”，作动词是“挑错、归咎”，核心义把……归罪于、怪罪",
+          "ctx": "文中regulators were faulting it for failing to mitigate...：fault 的“归罪”比blame 轻，偏“挑毛病、说你不该”；句型是fault sb. for (doing) sth.，比blame 更书面、更有法律味",
+          "ex1": "The company argued that regulators were faulting it for failing to mitigate a risk.该公司辩称，监管机构是在怪它未能缓解某类风险。",
+          "ex2": "You can't fault them for trying.他们肯去尝试，你挑不出毛病。"
+        },
+        {
+          "w": "mitigate",
+          "ipa": "/ˈmɪtɪɡeɪt/",
+          "pos": "v.",
+          "en": "mitigate (v.) means to make something bad less serious, harmful or severe",
+          "zh": "：拉丁mitigare（mitis“温和的”+ agere 使），使变温和、减轻，核心义缓解、减轻",
+          "ctx": "",
+          "ex1": "The regulator said the company had failed to mitigate a new category of risk. 监管机构称，该公司未能缓解一类新的风险。",
+          "ex2": "Screening procedures help mitigate the risk of fraud.筛查程序有助于降低欺诈风险。"
+        },
+        {
+          "w": "systemic",
+          "ipa": "/sɪˈstemɪk/",
+          "pos": "adj.",
+          "en": "systemic (adj.) means relating to the whole system, rather than to a single part of it",
+          "zh": "：希腊systēma（syn- 一起+ histanai 站立），站在一起的一套体系，核心义系统性的、整体的",
+          "ctx": "",
+          "ex1": "Officials described the problem as a new category of systemic risk. 官员称这一问题属于一类新的系统性风险。",
+          "ex2": "The report found systemic failures in the regulator's oversight. 报告发现该监管机构的监督存在系统性失灵。"
+        },
+        {
+          "w": "spell out",
+          "ipa": "/spel aʊt/",
+          "pos": "phrasal v.",
+          "en": "spell out (phrasal v.) means to explain or state something in clear and exact detail",
+          "zh": "：spell 原义“逐个字母拼出来”，把一个词一字一字拼给你听，引申为“讲清每一项”，核心义明文规定、逐条说清",
+          "ctx": "文中isn't spelled out in the DSA or in formal guidance：法律文本里没有“逐条写明”这个东西——TikTok 的论点是“你罚的这类风险，法条和官方指南都没写清楚”；它比explain 多一层“掰开揉碎、一条条列出来”",
+          "ex1": "The risk isn't spelled out in the DSA or in formal guidance, the company argued.该公司辩称，这类风险在《数字服务法》和正式指南中都没有明文规定。",
+          "ex2": "The contract spells out exactly who pays for what. 合同清清楚楚写明了谁付哪笔钱。"
+        }
+      ]
+    },
+    {
+      "en_html": "The decision also reflects a shift in how regulators <mark class=\"voc\">frame</mark> the problem. Mr. Navarra said the debate over social-media addiction has long been <mark class=\"voc\">cast as</mark> a children's issue, which <mark class=\"voc\">conveniently</mark> left the fix to parents and users. \"You can't <mark class=\"voc\">age-gate</mark> a design pattern problem,\" he said, adding that the approach shifts responsibility to the platforms' product teams.",
+      "zh": "这项决定还反映出，监管者界定问题的方式已经变了。纳瓦拉先生说，围绕社交媒体成瘾的争论，长期以来一直被定性为儿童问题，而这恰好把解决办法留给了家长和用户。“你不能靠设置年龄门槛，去解决一个设计模式层面的问题，”他说，并补充道，这种思路把责任推给了各平台的产品团队。儿童安全组织5Rights基金会称，这张罚单是追究平台责任的重要一步——平台必须为其设计选择所造成的伤害负责。",
+      "notes": [
+        {
+          "w": "frame",
+          "ipa": "/freɪm/",
+          "pos": "v.",
+          "en": "frame (v.) means to describe or present a situation in a particular way so that people understand it that way",
+          "zh": "：frame 作名词是“框架、画框”，作动词是“把……放进一个框里、定调”，核心义给问题定框、建构",
+          "ctx": "",
+          "ex1": "The decision reflects a shift in how regulators frame the problem. 这一决定反映出监管机构界定问题的方式发生了转变。",
+          "ex2": "Critics say the media framed the protest as a riot. 批评者称媒体把这场抗议定性成了骚乱。"
+        },
+        {
+          "w": "cast as",
+          "ipa": "/kæst æz/",
+          "pos": "phr.",
+          "en": "cast sb./sth. as sth. (phr.) means to describe or present someone or something in a particular role or character",
+          "zh": "：cast 原义“投、掷”（古诺尔斯语kasta），后来指“分配角色”（cast a play）、演员阵容（the cast），核心义把……定成（某个角色）",
+          "ctx": "",
+          "ex1": "The debate over social-media addiction has long been cast as a children's issue. 关于社交媒体成瘾的争论，长期被定性为儿童问题。",
+          "ex2": "The company has been cast as the villain in the debate. 在这场争论中，该公司被推到了反派的位置。"
+        },
+        {
+          "w": "conveniently",
+          "ipa": "/kənˈviːniəntli/",
+          "pos": "adv.",
+          "en": "conveniently (adv.) means in a way that is easy or useful for someone, often suggesting that this is too convenient to be a coincidence",
+          "zh": "：convenient 来自拉丁con-（一起）+ venire（来），凑到一块儿、顺手，核心义恰好、方便地（常带反讽）",
+          "ctx": "文中which conveniently left the fix to parents and users：评论句里conveniently 十有八九不是夸人方便，而是“你瞧瞧，多巧啊”——把问题派给孩子，正好把责任推给家长，平台一页代码不用动",
+          "ex1": "The framing conveniently left the fix to parents and users. 这种定性恰好把解决办法推给了家长和用户。",
+          "ex2": "He conveniently forgot to mention that he had been warned twice. 他“恰好”忘了提自己已经被警告过两次。"
+        },
+        {
+          "w": "age-gate",
+          "ipa": "/ˈeɪdʒ ɡeɪt/",
+          "pos": "v.",
+          "en": "age-gate (v.) means to block or restrict access to a website or app based on the user's age, usually by asking for a date of birth",
+          "zh": "：age（年龄）+ gate（门、闸），在门口设一道年龄闸，核心义设年龄门槛、年龄核验",
+          "ctx": "",
+          "ex1": "You can't age-gate a design pattern problem. 你不能靠设一道年龄门，来解决一个设计套路的问题。",
+          "ex2": "The law requires platforms to age-gate their services for minors. 法律要求平台对未成年人设置年龄门槛。"
+        }
+      ]
+    },
+    {
+      "en_html": "The fine <mark class=\"voc\">comes as</mark> the EU is taking a more <mark class=\"voc\">assertive</mark> approach to economic relations with China. EU officials last week proposed a so-called <mark class=\"voc\">kill switch</mark> that could quickly curb Chinese companies' access to the bloc's market under certain circumstances, as they try to <mark class=\"voc\">push back against</mark> a flood of low-cost imports.",
+      "zh": "这张罚单出炉之际，欧盟正对与中国的经济关系摆出更强硬的姿态。欧盟官员上周提出了一项所谓“紧急切断开关”——在特定情况下，它能够迅速限制中国企业进入欧盟市场；而他们之所以要装这一道闸，是为了顶住潮水般涌入的低成本进口商品。",
+      "notes": [
+        {
+          "w": "come as",
+          "ipa": "/kʌm æz/",
+          "pos": "phr.",
+          "en": "come as (phr.) means to happen at the same time as something else, especially in news reports",
+          "zh": "：come（来）+ as（当……之时），某件事到来的时候，另一件事正在发生，核心义正值、恰逢",
+          "ctx": "",
+          "ex1": "The fine comes as the EU takes a tougher line on Chinese tech companies. 这张罚单恰逢欧盟对中国科技公司摆出更强硬的姿态。",
+          "ex2": "The announcement came as negotiations were entering their final stage. 这一宣布正值谈判进入最后阶段。"
+        },
+        {
+          "w": "assertive",
+          "ipa": "/əˈsɜːrtɪv/",
+          "pos": "adj.",
+          "en": "assertive (adj.) means expressing opinions or intentions firmly and confidently, without being aggressive",
+          "zh": "：assert 来自拉丁ad-（向）+ serere（连接、排列），把主张一条条摆出来，核心义强硬的、有魄力的、敢于主张的",
+          "ctx": "文中a more assertive approach：比aggressive 温和（aggressive 带攻击性），比confident 强硬（confident 只是自信）；记者说欧盟“更敢出手了”，但没说它“咄咄逼人”",
+          "ex1": "The EU is taking a more assertive approach to trade with China. 欧盟正以更强硬的姿态处理对华贸易。",
+          "ex2": "She has become more assertive in meetings since her promotion. 升职以来，她在会上变得更敢说话了。"
+        },
+        {
+          "w": "kill switch",
+          "ipa": "/ˈkɪl swɪtʃ/",
+          "pos": "n.",
+          "en": "kill switch (n.) means a safety device or mechanism that immediately stops a machine or service from operating",
+          "zh": "：kill（杀死、关掉）+ switch（开关，源自中古荷兰语swijch“细枝、棍”，早期开关就是一根棍），核心义急停开关、一键切断",
+          "ctx": "文中a so-called kill switch：跑步机上的磁力扣、割草机的熄火柄、手机的远程锁死键都是它；记者借这个画面，说的是一个能“一键掐断”中国企业进入欧盟市场资格的机制——欧盟 2026 年12 月9 日公布的DiversifyEU 里的快速反应工具",
+          "ex1": "The proposal includes a so-called kill switch to cut off access to the EU market.该提案包含一个所谓的“急停开关”，可切断进入欧盟市场的通道。",
+          "ex2": "The device has a kill switch that cuts power instantly. 这台设备有一个能瞬间断电的急停开关。"
+        },
+        {
+          "w": "push back against",
+          "ipa": "/pʊʃ bæk əˈɡenst/",
+          "pos": "phrasal v.",
+          "en": "push back against (phrasal v.) means to resist or oppose something, especially by arguing or acting against it",
+          "zh": "：push（推）+ back（往后），把伸过来的东西顶回去，核心义顶回去、反击、抵制",
+          "ctx": "",
+          "ex1": "The EU is trying to push back against a flood of cheap imports. 欧盟正试图顶住一波廉价进口商品的冲击。",
+          "ex2": "The plan drew immediate pushback from industry groups. 该计划立刻遭到行业团体的抵制。"
+        }
+      ]
+    },
+    {
+      "en_html": "Thursday's decision marks a shift from the EU's previous penalties under the law, which have been smaller and more focused on specific <mark class=\"voc\">breaches</mark>. The commission fined Elon Musk's X $140 million under the DSA late last year, the first penalty under the rules. TikTok has also faced earlier DSA actions, including a finding that it hadn't done enough to give independent researchers access to its data, and a warning over <mark class=\"voc\">scam</mark> advertisements, a case it eventually settled.",
+      "zh": "周四的这项决定也标志着，欧盟依据这部法律作出的处罚正出现转折：此前的罚单金额更小，也更集中于具体的违规行为。欧委会去年年底就曾依据DSA对马斯克旗下的X处以1.4亿美元罚款，这是该法下的首张罚单。TikTok此前也遭遇过DSA的执法行动，包括一项认定——它未能为独立研究者获取平台数据提供足够的便利；外加一次关于诈骗广告的警告，而那桩案子最终以和解了结。",
+      "notes": [
+        {
+          "w": "breach",
+          "ipa": "/briːtʃ/",
+          "pos": "n.",
+          "en": "breach (n.) means an act of breaking a law, rule, agreement or promise",
+          "zh": "：与break 同源（古英语brǣc“破裂”），撕开的口子，核心义违反、破坏； data breach 数据泄露",
+          "ctx": "文中focused on specific breaches：指一条一条具体的违规行为（某条义务没做到）；对比violation（触犯法条、权利，正式）、 infringement（侵权）、offence（罪行），breach 最强调“本该守的没守住”",
+          "ex1": "Earlier penalties focused on specific breaches of the rules. 此前的处罚针对的是一条条具体的违规行为。",
+          "ex2": "The leak was a serious breach of data protection law. 这次泄露严重违反了数据保护法。"
+        },
+        {
+          "w": "scam",
+          "ipa": "/skæm/",
+          "pos": "n.",
+          "en": "scam (n.) means a dishonest scheme for making money, especially one that tricks people",
+          "zh": "：19 世纪美国俚语，一般认为源自scamper“匆忙跑开”，核心义骗局、诈骗",
+          "ctx": "",
+          "ex1": "The platform received a warning over scam advertisements last year. 该平台去年因诈骗广告问题收到了警告。",
+          "ex2": "The ad turned out to be a scam that stole users' bank details. 这则广告原来是个骗局，专门盗取用户的银行信息。"
+        }
+      ]
+    },
+    {
+      "en_html": "Earlier this year, the EU also issued <mark class=\"voc\">preliminary</mark> findings under the DSA <mark class=\"voc\">alleging</mark> Meta Platforms isn't doing enough to protect users from the addictive designs of Instagram and Facebook. Zach Meyers, director of research at the Center on Regulation in Europe, a Brussels-based <mark class=\"voc\">think tank</mark>, said the TikTok fine will put \"a lot of pressure on Meta to offer more changes to its own <mark class=\"voc\">design features</mark>.\"",
+      "zh": "今年早些时候，欧盟还依据DSA发布了初步认定，指称Meta平台公司做得不够，未能保护用户免受Instagram和Facebook成瘾性设计的侵害。布鲁塞尔一家智库——欧洲监管中心的研究总监扎克·迈耶斯说，TikTok这张罚单会给Meta带来很大压力，让它对自己的设计功能再拿出更多改动。",
+      "notes": [
+        {
+          "w": "preliminary",
+          "ipa": "/prɪˈlɪmɪneri/",
+          "pos": "adj.",
+          "en": "preliminary (adj.) means coming before a more important or final action, especially as preparation",
+          "zh": "：拉丁prae-（在前）+ limen（门槛；同根limit），门槛前的，核心义初步的、预备的",
+          "ctx": "",
+          "ex1": "The EU issued preliminary findings against Meta earlier this year. 欧盟今年早些时候对Meta 发出了初步认定。",
+          "ex2": "Preliminary results suggest the reforms are working. 初步结果显示改革正在见效。"
+        },
+        {
+          "w": "allege",
+          "ipa": "/əˈledʒ/",
+          "pos": "v.",
+          "en": "allege (v.) means to say that something is true or that someone has done something wrong, without proving it yet",
+          "zh": "：拉丁ad-（向）+ legare（派出、举证，legate“使节”同根），派出去指控，核心义指称、指控（尚未证实）",
+          "ctx": "",
+          "ex1": "The EU alleged that Meta had failed to protect users from addictive designs. 欧盟指称Meta 未能保护用户免受成瘾性设计之害。",
+          "ex2": "He is alleged to have misled investors. 他被指误导了投资者。"
+        },
+        {
+          "w": "think tank",
+          "ipa": "/ˈθɪŋk tæŋk/",
+          "pos": "n.",
+          "en": "think tank (n.) means an organization that does research and gives advice on political, economic or social issues",
+          "zh": "：think（思考）+ tank（水箱、池子），二战时期军事术语，把专家集中在一个“池子”里出主意，核心义智库、智囊团",
+          "ctx": "",
+          "ex1": "She is a senior fellow at a Brussels-based think tank. 她是布鲁塞尔一家智库的高级研究员。",
+          "ex2": "The report was published by a leading climate think tank. 这份报告由一家知名气候智库发布。"
+        },
+        {
+          "w": "design feature",
+          "ipa": "/dɪˈzaɪn ˈfiːtʃər/",
+          "pos": "n.",
+          "en": "design feature (n.) means a particular part or element of how a product is designed",
+          "zh": "：feature 来自拉丁facere“做、造”（facture 制作），原义“面貌、特征”，核心义设计功能、设计特性",
+          "ctx": "文中its own design features：记者把开头第一段的design 和结尾的 design features 首尾一合——罚的是设计，最后压的还是设计；feature 在科技新闻里常指“功能项”（a new feature），不只是“特色”",
+          "ex1": "Meta will be under pressure to change its own design features. Meta 将面临修改自身设计功能的压力。",
+          "ex2": "Autoplay is a design feature that keeps viewers watching. 自动播放是一项让观众一直看下去的设计功能。"
+        }
+      ]
+    }
+  ],
+  "proper": [
+    {
+      "name": "TikTok",
+      "def": "简要介绍：字节跳动旗下的短视频平台，2017 年以TikTok 之名推向海外，2018 年与Musical.ly 合并，现为全球使用时长最高的社交应用之一。它以竖屏短视频为主，核心入口是“For You”推荐信息流，靠算法推荐而非关注关系分发内容。在欧盟，它拥有约1.89 亿用户（文中数字）。<br>本文中的意思：全文主角。欧盟罚的是它在欧洲的“设计”，不是某条视频；它一边说“强烈不同意、要上诉”，一边让这张罚单成了DSA 生效以来最硬的一次执法。"
+    },
+    {
+      "name": "ByteDance",
+      "def": "简要介绍：2012 年由张一鸣创办于北京，旗下有抖音、今日头条、TikTok、飞书等产品，是全球估值最高的未上市科技公司之一。2026 年1 月，其美国业务完成剥离，成立合资公司TikTok USDS：甲骨文、银湖资本、MGX 各持15%，字节跳动保留19.9%，为最大单一股东但不再控股；算法知识产权仍留在字节，授权合资公司使用。<br>本文中的意思：TikTok 的母公司。文中“owned by Beijing-based ByteDance”这个同位短语既交代归属，又给后文“对华姿态”埋线；第6 段专门说“调查启动早于美国业务重组”，就是防止读者把两件事连成因果。"
+    },
+    {
+      "name": "European Union / EU",
+      "def": "简要介绍：1993 年《马斯特里赫特条约》生效后成立的政治经济联盟，现有27 个成员国、约4.5 亿人口，总部在布鲁塞尔。它拥有单一市场、统一竞争规则和部分超国家立法权，执行机构是欧盟委员会，立法由欧洲议会与理事会共同完成。<br>本文中的意思：罚单的发出者，也是导语里“the bloc”的所指。它靠单一市场这张王牌，把自家规则变成全球企业的“必答题”。"
+    },
+    {
+      "name": "Digital Services Act / DSA",
+      "def": "简要介绍：欧盟2022 年通过、2024 年2 月17 日起全面适用的平台监管法。它要求“超大型在线平台”（欧盟月活超4500 万）评估并降低“系统性风险”（第34、35 条），涵盖仇恨言论、假货、未成年人保护、身心健康等；违规罚款上限为全球年营业额的6%，另有按日累加的周期性罚款（第77 条，日均全球营业额5% 封顶）。序言第83 段提到“可能刺激行为成瘾的在线界面设计”，但正文没有“成瘾性设计”字样。<br>本文中的意思：整张罚单的法律依据。它很“年轻”，所以这次处罚被看成欧盟新法长出牙齿的标志；而它正文没写“成瘾”，又成了TikTok 反击的抓手。"
+    },
+    {
+      "name": "European Commission",
+      "def": "简要介绍：欧盟的执行机构，由27 名委员组成，主席乌尔苏拉·冯德莱恩，总部在布鲁塞尔贝尔莱蒙大楼。它负责起草立法、执行欧盟法、调查并处罚违规企业；在竞争法和DSA案件中，它既是调查者也是“一审裁决者”，企业不服只能上诉到欧盟普通法院。<br>本文中的意思：开罚单的那只手。文中所有officials said、the commission said、told TikTokto... 的主体都是它。"
+    },
+    {
+      "name": "Henna Virkkunen",
+      "def": "简要介绍：芬兰政治家，2014 年起任欧洲议会议员，2024 年12 月出任欧盟委员会执行副主席，分管技术主权、安全与民主事务，是欧盟数字监管的实际牵头人。文中“thecommission's tech chief”是记者的口语化称呼，不是正式职衔。<br>本文中的意思：把“老虎机”这个比喻送进新闻标题的人——官员开口不用法条术语而用赌场画面，这句话本身就是传播设计。"
+    },
+    {
+      "name": "“For You” feed",
+      "def": "简要介绍：TikTok 的核心页面，打开App 默认进入；由推荐算法根据你的停留、点赞、评论实时决定下一条推什么，不需要你关注任何人。它的设计目标是“下一条更想看”，也是监管者认定“无限滚动+ 精准推送”让人停不下来的核心部件。文中加引号，是因为这是平台自己的产品名。<br>本文中的意思：官方口中“成瘾性设计”的集大成者——名字叫“为你”，算法算的其实是“怎么让你别走”。"
+    },
+    {
+      "name": "European Economic Area / EEA",
+      "def": "简要介绍：由欧盟27 国加冰岛、列支敦士登、挪威组成的单一市场区。三国不是欧盟成员，但通过《欧洲经济区协定》把欧盟的市场规则纳入本国法律，以换取进入单一市场的资格。DSA 属于EEA 相关立法，通过EEA 联合委员会机制陆续并入三国法律，进度各有快慢。<br>本文中的意思：第5 段那个限定从句“three other European countries that sharemany of the bloc's rules”的答案——所以这份整改令实际覆盖27+3，共30 个国家。"
+    },
+    {
+      "name": "TikTok's U.S. joint venture",
+      "def": "简要介绍：2026 年1 月22 日成立的TikTok USDS，负责美国用户的数据安全与内容审核。股权结构：甲骨文、银湖资本、MGX 各15%，字节跳动保留19.9%，为最大单一股东但不再控股。电商与广告业务放在字节全资的另一家美国公司；推荐算法知识产权不过户，仍由字节授权使用。<br>本文中的意思：第6 段“which has since been spun off into ajoint venture”的所指。记者把时间线摆清：调查2024 年2 月立案在前，拆分2026 年1 月落地在后——免得读者以为欧盟是因为拆分才开罚。"
+    },
+    {
+      "name": "X",
+      "def": "简要介绍：2006 年成立的Twitter，2022 年被马斯克以440 亿美元收购，2023 年7 月改名X。2025 年12 月5 日，欧盟委员会依据DSA 对其开出首张“不合规决定”：罚款1.2 亿欧元（约1.4 亿美元），由三笔构成——蓝标认证4500 万、广告数据库3500 万、研究者数据访问4000 万；并要求按时限整改。X 已于2026 年2 月向欧盟普通法院提起上诉。<br>本文中的意思：第9 段的参照系。“the first penalty under the rules”说明DSA 的第一张罚单就是它，而TikTok 这张是第二张、金额是它的14 倍多。"
+    },
+    {
+      "name": "Elon Musk",
+      "def": "简要介绍：特斯拉、SpaceX 与X 的所有者。2025 年12 月X 被罚后，他在社交平台发帖称应“废除欧盟”（abolish the EU），引发欧洲政界强烈回应。（仅陈述事实。）<br>本文中的意思：文中“Elon Musk's X”这个所有格写法本身就是新闻立场——罚的不是某家公司，是“马斯克的X”。"
+    },
+    {
+      "name": "Meta Platforms",
+      "def": "简要介绍：前身Facebook，2021 年10 月改名Meta，旗下有Facebook、Instagram、WhatsApp 等，2025 年全年营收约2009.66 亿美元。欧盟委员会2024 年5 月16 日对其立案，2026 年7 月10 日发出初步认定，指其Instagram 与Facebook 的成瘾性设计违反DSA，涉及无限滚动、自动播放、推送通知与个性化推荐四项功能，最高可罚全球年营业额6%（约120 亿美元）。2026 年4 月还另有一份关于“13 岁以下用户年龄核验”的初步认定。<br>本文中的意思：最后一段的“下一家”。欧盟用TikTok 这张罚单给Meta 算好了账——同样的法条、同样的设计、更大的盘子。"
+    },
+    {
+      "name": "Instagram and Facebook",
+      "def": "简要介绍：Facebook 2004 年由扎克伯格在哈佛创办，Instagram 2010 年上线、2012年被Facebook 以10 亿美元收购。两者合计月活超30 亿，是欧美监管者眼中“参与度优先”设计的典型：无限刷新、点赞通知、算法排序。2021 年Facebook 公司改名Meta，两个App 成为其旗下产品。<br>本文中的意思：第10 段“addictive designs”的载体。记者不用Meta 而写两个App名，是把抽象公司还原成你手机里的两个图标。"
+    },
+    {
+      "name": "Zach Meyers",
+      "def": "简要介绍：欧洲监管中心（CERRE）研究总监，2025 年2 月上任；此前在伦敦智库“欧洲改革中心”（CER）任高级研究员。澳大利亚墨尔本大学法学出身，曾在澳、美、英做十余年监管律师，专攻数字监管、竞争法与科技政策。<br>本文中的意思：最后一句引语的出处。他说罚单会给Meta “很大压力”——不是文人式的评论，是算过账的判断。"
+    },
+    {
+      "name": "Center on Regulation in Europe / CERRE",
+      "def": "简要介绍：2010 年由布鲁诺·利布哈贝格（Bruno Liebhaberg）在布鲁塞尔创办的独立智库，专注监管政策研究，成员包括近60 家企业、监管机构与高校，内容覆盖能源、数字、金融、交通等领域的监管设计。（注：机构官方英文拼写为Centre on Regulation inEurope，文中用美式Center。）<br>本文中的意思：文章给观点盖的“专业章”——一个研究监管的机构，来评价监管者的这一手。"
+    },
+    {
+      "name": "Brussels",
+      "def": "简要介绍：比利时首都，欧盟委员会、欧盟理事会与欧洲议会主要办公地所在地，因此常被当作“欧盟”的代称（Brussels said...）。哥伦比亚大学法学教授阿努·布拉德福德（Anu Bradford）2012 年提出、后写成专著的“布鲁塞尔效应”（Brussels Effect）说的就是：欧盟靠单一市场的体量，把自家规则变成全球企业的默认标准——GDPR 之后的全球Cookie 弹窗、欧盟统一USB-C 后苹果iPhone 15 换接口，都是例子。<br>本文中的意思：第5 段“影响会自己走出去”的学理名字。法规管到哪儿是边界，影响传到哪儿是成本——为1.89 亿欧洲人改一套、全球再改一套，不划算，于是全球都跟着改。"
+    },
+    {
+      "name": "Google",
+      "def": "简要介绍：Alphabet 旗下公司。欧盟对它的反垄断罚单至今仍是欧洲史上的天花板：2017 年购物比价案24.2 亿欧元、2018 年安卓案43.4 亿欧元、2019 年广告中介案14.9 亿欧元。本文说TikTok 这张“只被谷歌的反垄断罚单超过”，指的就是前两笔——所以TikTok 的19.1 亿欧元在欧盟史上排第三。<br>本文中的意思：第1 段的“参照物”。没有它，读者不知道20 亿美元到底算多大。为什么短视频一刷就停不下来？TikTok为“上瘾设计”付出20亿美元"
+    }
+  ],
+  "sources_note": "依据《纽约时报》2026-12-19 报道。",
+  "practice": {
+    "intro": "",
+    "items": [],
+    "critical_en": "",
+    "critical_zh": "",
+    "answer": "",
+    "exercise_verbatim": "为什么短视频一刷就停不下来？TikTok为“上瘾设计”付出20亿美元请将以下中文句子翻译为英文（参考答案见后）1. 欧盟向中国社交媒体平台TikTok 开出一张创纪录的20 亿美元罚单，既坐实了自己全球顶尖科技监管者之一的地位，也摆出了愿意跟北京正面较量的姿态。2. 欧委会称，无限滚动、视频自动播放以及算法驱动的“为你推荐”信息流等功能，会把儿童和易受伤害的用户一步步勾进停不下来的使用状态，让许多人极难抽身。3. 如果不照办，罚款可能会按周期不断累加。4. 社交媒体专家马特·纳瓦拉说，如果TikTok 不得不为1.89 亿欧洲用户重建信息流，“其中一些改动很有可能悄悄推广到其他所有地方，纯粹是因为这样更省事。”5. 纳瓦拉说，关于社交媒体成瘾的这场争论，长期以来都被定调为儿童问题，这样恰好把解决办法推给了家长和用户。6. 他说：“你不能靠设一道年龄门槛来解决设计套路的问题。”并补充说，这种思路把责任转到了平台的产品团队身上。",
+    "answer_verbatim": "参考答案<br><br>1. The European Union slapped Chinese social-media platform TikTok with a record $2 billion fine, cementing its position as one of the world's top tech regulators and showing a willingness to take on Beijing. 2. Features such as infinite scroll, auto-playing videos and the algorithmic “For You” feed entice children and vulnerable users into compulsive use, the commission said, making it extremely difficult for many to disengage. 3. Failure to comply could result in periodic penalty payments. 4. Matt Navarra, a social-media expert, said that if TikTok has to rebuild its feed for 189 million Europeans, “there's a real chance some of those changes quietly roll out everywhere else, simply because it's easier.” 5. Mr. Navarra said the debate over social-media addiction has long been cast as a children's issue, which conveniently left the fix to parents and users. 6. “You can't age-gate a design pattern problem,” he said, adding that the approach shifts responsibility to the platforms' product teams."
   },
-  {
-   "en_html": "Features such as infinite scroll, auto-playing videos and the algorithmic \"For You\" feed entice children and vulnerable users into compulsive use, the commission said, making it extremely difficult for many to disengage. Its findings pointed out that users can easily watch more than 500 videos a day, and that 15% of children spend more than four hours daily on the platform, with effects including sleep deprivation, reduced attention span and poor mental health. \"The app functions like a slot machine, that even minors can access 24/7,\" said Henna Virkkunen, the commission's tech chief. The commission also said TikTok's own tools for curbing use, such as screen-time limits, don't effectively help users manage their time.",
-   "zh": "",
-   "notes": []
+  "mindmap": {
+    "aria": "",
+    "alt": "",
+    "svg": "",
+    "img": ""
   },
-  {
-   "en_html": "As part of its decision, the commission told TikTok to disable features such as infinite scroll—where users are continuously fed one video after the other—and to implement effective screen-time breaks for users and keep minors from using the service at night. TikTok has until the end of May to submit a plan addressing the concerns. Failure to comply could result in periodic penalty payments.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "The requirements to change TikTok's design are limited to the EU and three other European countries that share many of the bloc's rules. They don't apply to the platform's operations in the U.S. or other regions. Still, some analysts say the impact could travel. Matt Navarra, a social-media expert, said that if TikTok has to rebuild its feed for 189 million Europeans, \"there's a real chance some of those changes quietly roll out everywhere else, simply because it's easier.\"",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "TikTok, owned by Beijing-based ByteDance, said it strongly disagreed with the decision and would appeal. The EU's investigation was opened before ByteDance changed the structure of its U.S. business, which has since been spun off into a joint venture. \"We engaged in good faith and put forward meaningful proposals to address their concerns, yet they chose to disregard them and issue a decision based on political reasons rather than objective evidence,\" a TikTok spokesperson said. The company also argued that regulators were faulting it for failing to mitigate a new category of systemic risk that isn't spelled out in the DSA or in formal guidance and has no recognized clinical meaning.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "The decision also reflects a shift in how regulators frame the problem. Mr. Navarra said the debate over social-media addiction has long been cast as a children's issue, which conveniently left the fix to parents and users. \"You can't age-gate a design pattern problem,\" he said, adding that the approach shifts responsibility to the platforms' product teams.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "The fine comes as the EU is taking a more assertive approach to economic relations with China. EU officials last week proposed a so-called kill switch that could quickly curb Chinese companies' access to the bloc's market under certain circumstances, as they try to push back against a flood of low-cost imports.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "Thursday's decision marks a shift from the EU's previous penalties under the law, which have been smaller and more focused on specific breaches. The commission fined Elon Musk's X $140 million under the DSA late last year, the first penalty under the rules. TikTok has also faced earlier DSA actions, including a finding that it hadn't done enough to give independent researchers access to its data, and a warning over scam advertisements, a case it eventually settled.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "Earlier this year, the EU also issued preliminary findings under the DSA alleging Meta Platforms isn't doing enough to protect users from the addictive designs of Instagram and Facebook. Zach Meyers, director of research at the Center on Regulation in Europe, a Brussels-based think tank, said the TikTok fine will put \"a lot of pressure on Meta to offer more changes to its own design features.\"",
-   "zh": "",
-   "notes": []
-  }
- ],
- "proper": [],
- "sources_note": "依据《经济学人》2026-12-19 报道。",
- "practice": {},
- "mindmap": {
-  "aria": "",
-  "alt": "",
-  "svg": "",
-  "img": ""
- }
+  "audio": true
 }
