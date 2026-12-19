@@ -1,6 +1,13 @@
 // ===== 文章数据库（独立静态资源；正文全文见 search-index.js） =====
     const ARTICLES = [
       {
+        title: "Chinese chef who was fatally beaten in NYC subway mourned as family man striving for American dream",
+        publishDate: "2026-12-20",
+        fileKey: "2026-12-20_002",
+        readingPath: "/outward-reading/articles/2026/12/2026-12-20_002.reading.html",
+        source: "AP"
+      },
+      {
         title: "The $200,000 woman: How donors’ tissue is turned into boob jobs and butt lifts",
         publishDate: "2026-12-20",
         fileKey: "2026-12-20_001",
