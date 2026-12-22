@@ -1,0 +1,1503 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How a Tearful Chinese SUV Review Became a Symbol of Europe's Auto Industry Crisis —— 美国《华尔街日报》外刊讲解第1266天</title>
+<style>
+/* ========== 全局变量：改这里即可换配色 ========== */
+:root{
+  --bg: #f7f5f0;
+  --paper: #ffffff;
+  --paper-trans: #f0ede6;
+  --ink: #3d3a34;
+  --ink-light: #8a857c;
+  --accent: #6b8f71;
+  --accent-light: #e6efe7;
+  --line: #e2ddd3;
+  --hl: #f5e6a8;
+  --voc: #eef3d8;          /* 正文中「有注释的单词」底色 */
+  --voc-line: #c3d19b;
+  --radius: 10px;
+  --side-w: clamp(288px,30%,404px); /* 侧栏宽度 */
+  --header-h: 116px;       /* 顶部固定栏高度，JS 会实时校准 */
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  line-height:1.75;
+}
+.en, .mono{font-family:Menlo, Monaco, "Courier New", monospace}
+
+/* ========== 页面头部 ========== */
+/* 顶部标题栏：固定在页面顶端，滚动时不动 */
+header{
+  position:sticky; top:0; z-index:60;
+  max-width:1400px;margin:0 auto;
+  padding:0 clamp(36px,5vw,80px); /* header-gutter-v5：可见栏占满内容区整宽，左缘对正文、右缘对查询面板 */
+}
+.head-inner{
+  max-width:100%;
+  padding:14px 20px 12px; /* header-inner-gutter-v1：与 headline 卡片内边距对齐，页头两头不顶格 */
+  background:rgba(255,255,255,.95);
+  -webkit-backdrop-filter:saturate(180%) blur(10px);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.meta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:baseline}
+h1{font-size:22px;font-weight:700}
+.meta{color:var(--ink-light);font-size:13px}
+.meta span{margin-right:14px}
+.tool-row{display:flex;align-items:center;gap:10px;margin-top:10px}
+.anchors{display:flex;flex-wrap:wrap;gap:8px;flex:1;min-width:0}
+.anchors a{
+  text-decoration:none;font-size:13px;color:var(--accent);
+  background:var(--accent-light);padding:4px 12px;border-radius:999px;
+}
+.anchors a:hover{filter:brightness(.96)}
+
+/* ========== 左右分栏 ========== */
+.layout{
+  display:flex;gap:24px;align-items:flex-start;
+  max-width:1400px;margin:0 auto;padding:24px clamp(36px,5vw,80px);
+}
+.main{flex:7;min-width:0}
+/* 右侧面板：固定悬浮，高度不超一屏 */
+.side{
+  flex:0 0 var(--side-w);min-width:0;
+  position:sticky; top:calc(var(--header-h) + 12px);
+  height:calc(100vh - var(--header-h) - 24px);
+  display:flex;
+}
+
+/* ========== 左侧主阅读区 ========== */
+.mindmap{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 14px 16px;color:var(--ink-light);font-size:14px;margin-bottom:24px;
+}
+.mindmap img{max-width:100%;border-radius:8px}
+/* 导图双版本切换 */
+.mm-switch{display:flex;justify-content:flex-end;gap:8px;margin-bottom:10px}
+.mm-btn{
+  font-size:13.5px;padding:4px 14px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-light);
+}
+.mm-btn:hover{border-color:var(--accent)}
+.mm-btn.active{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:600}
+.mm-view img{width:100%;display:block;border-radius:8px}
+/* 矢量导图交互：分支可点击折叠 */
+.mm-branch rect,.mm-branch text,.mm-arrow{cursor:pointer}
+.mm-branch:hover rect{stroke-width:2.5}
+.mm-children.collapsed{display:none}
+.mm-arrow{font-size:12.5px;user-select:none}
+
+.headline-block{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;margin-bottom:22px;
+}
+.headline-en{font-size:19.5px;font-weight:700;line-height:1.6;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+.headline-sub{display:block;font-size:15px;font-weight:400;color:var(--ink-light);margin-top:6px}
+
+.paragraph{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;margin-bottom:22px;
+}
+.p-label{
+  font-size:12.5px;color:var(--ink-light);letter-spacing:.08em;
+  margin-bottom:8px;text-transform:uppercase;
+}
+.en-block{
+  background:var(--paper);border-radius:6px;padding:4px 0;
+  font-size:17px;line-height:1.9;white-space:pre-wrap;
+}
+.zh-block{
+  background:var(--paper-trans);border-radius:8px;padding:12px 16px;
+  margin-top:10px;font-size:15.5px;color:#55524b;white-space:pre-wrap;
+}
+mark.hl{background:var(--hl);border-radius:3px;padding:0 1px}
+/* 正文中「有注释的单词」：淡绿底 + 虚线下划线，点击跳到该词注释 */
+mark.voc{
+  background:var(--voc);border-bottom:1px dashed var(--voc-line);
+  border-radius:3px;padding:0 1px;cursor:pointer;color:inherit;
+}
+mark.voc:hover{background:#e0eabf;border-bottom-color:var(--accent)}
+.note-item.flash{background:#fdf6db;border-radius:6px;box-shadow:0 0 0 6px #fdf6db}
+
+/* —— 本段注释组（默认收起） —— */
+.notes-toggle{
+  margin-top:12px;font-size:13.5px;color:var(--accent);background:none;
+  border:1px solid var(--accent);border-radius:6px;padding:4px 12px;cursor:pointer;
+}
+.notes-group{display:none;margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}
+.notes-group.open{display:block}
+.note-item{font-size:15px;margin-bottom:14px;line-height:1.8}
+.note-item b{color:var(--accent)}
+
+/* 锚点跳转补偿：不被固定标题栏挡住 */
+.paragraph,.headline-block,#practice,#main-reading,.mindmap,#side-panel{
+  scroll-margin-top:calc(var(--header-h) + 16px);
+}
+
+/* ========== 右侧查询面板（固定悬浮 + 分页） ========== */
+.side-inner{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px;display:flex;flex-direction:column;width:100%;height:100%;overflow:hidden;
+}
+.side-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;flex:none}
+.side-head h2{font-size:15px}
+.side-collapse{font-size:12px;color:var(--accent);background:var(--accent-light);border:none;border-radius:6px;padding:4px 10px;cursor:pointer}
+.side-body{display:flex;flex-direction:column;flex:1;min-height:0}
+.side-body.hidden{display:none}
+
+.search-box{margin-bottom:10px;flex:none}
+.search-box input{
+  width:100%;border:1px solid var(--line);border-radius:8px;
+  padding:9px 12px;font-size:15.5px;background:var(--bg);color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--accent-light);border-color:var(--accent)}
+.search-result{font-size:13.5px;color:var(--ink-light);margin-top:6px;line-height:1.9}
+.search-result a{color:var(--accent);text-decoration:none;margin-right:10px}
+
+/* 分页内容区：只有这一块滚动，搜索框与分页按钮固定 */
+.tab-panes{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;padding-right:2px}
+.tab-pane{display:none}
+.tab-pane.active{display:block}
+.tab-list{display:flex;flex-direction:column}
+.row{padding:7px 8px;border-radius:7px;border-bottom:1px solid var(--bg)}
+.row.row-hit{background:var(--hl)}
+.row:hover{background:#faf8f3}
+.row-top{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.row-top .w{font-weight:700;font-size:15px;color:var(--ink)}
+.row-top .ph{font-size:12.5px;color:var(--ink-light)}
+.row-top .src{
+  margin-left:auto;font-size:11.5px;color:var(--accent);text-decoration:none;
+  background:var(--accent-light);padding:1px 7px;border-radius:5px;white-space:nowrap;
+}
+.row .def{font-size:13.5px;color:#55524b;line-height:1.76;margin-top:4px}
+.row .def.role{color:var(--ink-light);border-left:2px solid var(--accent-light);padding-left:8px;margin-top:6px}
+
+/* 段落导航（第 3 页） */
+.p-nav{display:flex;flex-direction:column;gap:2px}
+.p-nav a{
+  display:block;padding:7px 10px;border-radius:6px;text-decoration:none;
+  color:var(--ink);font-size:14px;border-left:2px solid transparent;
+}
+.p-nav a:hover{background:var(--accent-light);border-left-color:var(--accent)}
+.p-nav a.sub{font-size:13.5px;color:var(--ink-light);padding-left:22px}
+.p-nav a .hint{display:block;font-size:12px;color:var(--ink-light);margin-top:1px;font-family:Menlo,monospace}
+
+/* 底部分页按钮 1 / 2 / 3 */
+.tab-bar{
+  flex:none;display:flex;gap:6px;margin-top:10px;padding-top:10px;
+  border-top:1px solid var(--line);
+}
+.tab-btn{
+  flex:1;font-size:12.5px;padding:8px 4px;border-radius:7px;cursor:pointer;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-light);
+  font-family:inherit;white-space:nowrap;
+}
+.tab-btn:hover{border-color:var(--accent);color:var(--accent)}
+.tab-btn.active{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:600}
+
+/* ========== 底部：翻译练习 ========== */
+.practice{
+  max-width:1400px;margin:0 auto;padding:0 clamp(36px,5vw,80px) 40px;
+}
+.practice h2{font-size:18px;margin-bottom:12px}
+.fold{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:12px;overflow:hidden;
+}
+.fold-head{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:12px 18px;font-size:14.5px;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;
+}
+.fold-body{display:none;padding:0 18px 16px;font-size:14.5px;white-space:pre-wrap}
+.fold.open .fold-body{display:block}
+.fold.open .fold-head .arrow{transform:rotate(90deg)}
+.fold-head .arrow{color:var(--ink-light);font-size:12px;transition:transform .2s}
+
+/* ========== 移动端自适应 ========== */
+@media (max-width:767px){
+  header{padding:0 clamp(24px,5.5vw,40px)}
+  header .head-inner{max-width:none}
+  .layout{flex-direction:column}
+  .main{flex:none;width:100%}
+  /* 窄屏：面板下沉页面底部，不再固定高度 */
+  .side{flex:none;width:100%;position:static;order:2;height:auto;display:block}
+  .side-inner{height:auto}
+  .tab-panes{max-height:56vh}
+  .practice{order:3}
+  header{padding:12px clamp(24px,5.5vw,40px) 10px}
+  .layout,.practice{padding-left:clamp(24px,5.5vw,40px);padding-right:clamp(24px,5.5vw,40px)}
+}
+
+/* ========== 手机（≤700px）：头部不再固定，压缩高度，把屏幕留给正文 ========== */
+@media (max-width:700px){
+  header{position:static;padding:12px clamp(24px,5.5vw,40px) 10px}
+  h1{font-size:17px;line-height:1.45}
+  .meta-row{display:block}
+  .meta{font-size:12px;margin-top:5px}
+  .meta span{margin-right:10px}
+  .tool-row{margin-top:8px;gap:8px}
+  .anchors{flex-wrap:nowrap;overflow-x:auto;gap:6px;padding-bottom:2px;-webkit-overflow-scrolling:touch}
+  .anchors::-webkit-scrollbar{display:none}
+  .anchors a{flex:none;font-size:12.5px;padding:4px 10px}
+  .print-btn{font-size:15px;padding:5px 9px;border-radius:999px}
+  .paragraph,.headline-block,#practice,#main-reading,.mindmap,#side-panel{scroll-margin-top:10px}
+  .layout{padding-top:14px}
+  .mindmap{padding:10px;margin-bottom:16px}
+  .paragraph,.headline-block{padding:14px}
+  header .head-inner{padding:14px}
+}
+
+/* ========== 打印按钮（屏幕显示） ========== */
+.print-btn{
+  flex:none;
+  border:1px solid var(--line);background:var(--paper);color:var(--ink-light);
+  font-size:15px;line-height:1;border-radius:8px;padding:6px 10px;cursor:pointer;
+  font-family:inherit;white-space:nowrap;
+}
+.print-btn:hover{color:var(--accent);border-color:var(--accent)}
+
+/* ========== 打印提示条：手机 / 微信内兜底 ========== */
+.print-tip{
+  position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));
+  transform:translate(-50%,10px);
+  max-width:min(92vw,460px);width:max-content;
+  background:rgba(28,32,38,.94);color:#f5f2ec;
+  font-size:13px;line-height:1.6;letter-spacing:.01em;
+  padding:10px 14px;border-radius:12px;
+  box-shadow:0 8px 24px rgba(0,0,0,.22);
+  z-index:9999;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;
+  text-align:center;
+}
+.print-tip.show{opacity:1;transform:translate(-50%,0)}
+
+/* ========== 打印引导卡片：iPhone / 微信内 ========== */
+.pg-mask{
+  position:fixed;inset:0;z-index:10000;
+  background:rgba(28,24,20,.44);
+  display:flex;align-items:flex-end;justify-content:center;
+  opacity:0;transition:opacity .22s ease;
+}
+.pg-mask.show{opacity:1}
+.pg-card{
+  width:100%;max-width:480px;
+  background:var(--paper,#fbf8f2);color:var(--ink,#2b2622);
+  border-radius:18px 18px 0 0;
+  padding:20px 20px calc(20px + env(safe-area-inset-bottom));
+  box-shadow:0 -10px 34px rgba(0,0,0,.2);
+  transform:translateY(16px);transition:transform .26s ease;
+  font-family:-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;
+}
+.pg-mask.show .pg-card{transform:translateY(0)}
+.pg-card h3{margin:0 0 6px;font-size:16px;font-weight:600;letter-spacing:.01em}
+.pg-card p{margin:0 0 12px;font-size:13px;line-height:1.7;color:var(--ink-light,#6b6259)}
+.pg-card ol{margin:0 0 16px;padding-left:20px;font-size:13.5px;line-height:1.85}
+.pg-card ol li{margin-bottom:2px}
+.pg-acts{display:flex;gap:10px}
+.pg-acts button{
+  flex:1;font-size:14px;padding:11px 0;border-radius:10px;cursor:pointer;
+  font-family:inherit;-webkit-tap-highlight-color:transparent;
+}
+.pg-primary{border:1px solid var(--accent,#8a6b4f);background:var(--accent,#8a6b4f);color:#fff}
+.pg-ghost{border:1px solid var(--line,#e2dad0);background:transparent;color:var(--ink-light,#6b6259)}
+@media print{.print-tip{display:none !important}.pg-mask{display:none !important}}
+
+/* ========== 打印样式：A4，仅标题 + 英文正文（v3 / Safari 兼容） ========== */
+@page{size:A4 portrait;margin:14mm 13mm}
+
+@media print{
+  html,body{
+    width:auto !important;max-width:none !important;
+    margin:0 !important;padding:0 !important;
+    background:#fff !important;color:#111 !important;
+    -webkit-text-size-adjust:100% !important;text-size-adjust:100% !important;
+  }
+  /* 一律不打印：导航 / 元信息 / 按钮 / 导图 / 侧栏 / 译文 / 注释 / 练习 / 提示层 */
+  .anchors,.meta,.tool-row,.print-btn,.mindmap,.side,.practice,
+  .zh-block,.notes-toggle,.notes-group,.mm-switch,
+  .print-tip,.pg-mask{display:none !important}
+  .meta-row{display:block !important;margin:0 !important}
+  header{
+    position:static !important;display:block !important;
+    background:#fff !important;border:none !important;box-shadow:none !important;
+    padding:0 0 6pt !important;margin:0 !important;
+  }
+  h1{font-size:17pt !important;line-height:1.35 !important;margin:0 0 5pt !important;color:#111 !important}
+  .layout{
+    display:block !important;max-width:none !important;
+    padding:0 !important;margin:0 !important;gap:0 !important;
+  }
+  .main,main{width:100% !important;max-width:none !important;flex:none !important;min-width:0 !important}
+  .paragraph,.headline-block{
+    background:#fff !important;border:none !important;border-radius:0 !important;
+    box-shadow:none !important;padding:0 !important;margin:0 0 8pt !important;
+  }
+  .p-label{font-size:8.5pt !important;color:#777 !important;letter-spacing:.06em !important;margin:0 0 3pt !important}
+  .en-block{
+    background:#fff !important;border:none !important;border-left:2px solid #ccc !important;
+    border-radius:0 !important;box-shadow:none !important;
+    padding:1pt 0 1pt 8pt !important;
+    font-size:10pt !important;line-height:1.55 !important;color:#111 !important;
+  }
+  mark.voc{
+    background:transparent !important;border-bottom:none !important;
+    padding:0 !important;color:inherit !important;font-weight:600 !important;
+  }
+  .headline-en{font-size:12pt !important;line-height:1.45 !important;color:#111 !important}
+  .headline-sub{font-size:9.5pt !important;color:#444 !important;font-style:italic !important;margin-top:3pt !important}
+  h2,h3{page-break-after:avoid}
+  a{color:#111 !important;text-decoration:none !important}
+}
+
+/* 紧凑打印：段落数较多（≥11）时启用，把打印从 3 页压回 2 页，只改间距不改内容 */
+@media print{
+  body.print-compact .paragraph,body.print-compact .headline-block{margin:0 0 4pt !important}
+  body.print-compact .p-label{margin:0 0 2pt !important}
+  body.print-compact .en-block{line-height:1.44 !important;padding:1pt 0 1pt 7pt !important}
+  body.print-compact h1{margin:0 0 4pt !important}
+}
+
+
+/* ========== 打印视图兜底：body.print-sheet（普通规则，任何 WebKit 都生效） ========== */
+body.print-sheet{background:#fff !important;margin:0 !important;padding:0 !important}
+body.print-sheet .layout{display:block !important}
+body.print-sheet .side,body.print-sheet .mindmap,body.print-sheet .practice,
+body.print-sheet .zh-block,body.print-sheet .notes-toggle,body.print-sheet .notes-group,
+body.print-sheet .mm-switch,body.print-sheet .anchors,body.print-sheet .tool-row,
+body.print-sheet .meta,body.print-sheet .print-tip,body.print-sheet .pg-mask{display:none !important}
+body.print-sheet .meta-row{display:block !important}
+body.print-sheet .main{width:100% !important;max-width:100% !important;margin:0 !important;padding:0 !important}
+body.print-sheet header,body.print-sheet .headline-block{background:none !important;border:none !important;box-shadow:none !important;padding:0 0 5pt !important;margin:0 0 8pt !important}
+body.print-sheet .paragraph{background:none !important;border:none !important;border-radius:0 !important;box-shadow:none !important;padding:0 0 8pt !important;color:#000 !important}
+body.print-sheet .paragraph .en-block{font-size:10pt !important;line-height:1.55 !important;color:#000 !important}
+body.print-sheet mark,body.print-sheet mark.voc{background:none !important;color:inherit !important}
+body.print-sheet .p-label{color:#555 !important}
+
+/* 打印分页控制：段落序号 / 标题不孤悬页底 */
+.p-label{break-after:avoid !important;page-break-after:avoid !important}
+h1,.headline-block{break-after:avoid !important;page-break-after:avoid !important}
+
+/* 返回日历入口：文章页独立打开时（首页点击直达），顶部提供回日历链接 */
+.back-cal{display:inline-block;font-size:13px;color:#4a6fa5;text-decoration:none;padding:0 0 8px}
+.back-cal:hover{color:#2c4a7c}
+.back-cal:active{opacity:.55}
+/* 上一篇 / 下一篇 跳转 */
+.seq-nav{display:flex;gap:14px;margin:2px 0 8px;font-size:13px;flex-wrap:wrap}
+.seq-nav a{display:inline-flex;flex-direction:column;max-width:48%;text-decoration:none;color:#4a6fa5;padding:5px 12px;border:1px solid #d8e0ec;border-radius:9px;background:#f7f9fc;transition:.15s}
+.seq-nav a:hover{color:#2c4a7c;border-color:#9fb6d6;background:#eef3fa}
+.seq-nav .seq-l{font-weight:600;font-size:12px;color:#6b7d97;letter-spacing:.5px}
+.seq-nav .seq-t{font-size:13px;color:#33475f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;margin-top:1px}
+.seq-nav .seq-next{text-align:right;align-items:flex-end;margin-left:auto}
+@media print{.back-cal,.seq-nav{display:none !important}}
+body.print-sheet .back-cal,body.print-sheet .seq-nav{display:none !important}
+
+/* ===== print-hardened-v1：WebKit / Safari 打印分页加固，勿删 ===== */
+@media print{
+  html,body{height:auto !important;min-height:0 !important;overflow:visible !important}
+  /* 非正文块彻底移出流：固定定位 / 视口高元素是 Safari 空白页的头号来源 */
+  .side,.mindmap,.mm-switch,.mm-legend,.practice,.anchors,.tool-row,.meta,
+  .zh-block,.notes-toggle,.notes-group,.print-tip,.pg-mask,.back-cal,.print-btn{
+    display:none !important;position:static !important;
+    height:0 !important;min-height:0 !important;max-height:0 !important;
+    margin:0 !important;padding:0 !important;border:0 !important;
+    overflow:hidden !important;
+  }
+  /* flex 容器分页在 WebKit 上不可靠，一律摊成块级文档流 */
+  .layout,.main,main,.paragraph,.headline-block,header,section,.en-block{
+    display:block !important;float:none !important;
+    width:auto !important;max-width:none !important;
+  }
+  header{
+    position:static !important;
+    -webkit-backdrop-filter:none !important;backdrop-filter:none !important;
+  }
+  header .head-inner{
+    position:static !important;max-width:none !important;margin:0 !important;padding:0 !important;
+    background:none !important;border:0 !important;
+    -webkit-backdrop-filter:none !important;backdrop-filter:none !important;
+  }
+  /* 分页控制：只留低风险的 avoid，高块不 avoid */
+  h1{break-after:avoid !important;page-break-after:avoid !important}
+  .headline-block{break-after:auto !important;page-break-after:auto !important;
+                   break-inside:auto !important;page-break-inside:auto !important}
+  .paragraph,.en-block{break-inside:auto !important;page-break-inside:auto !important}
+  .p-label{break-after:avoid !important;page-break-after:avoid !important}
+  p{orphans:2 !important;widows:2 !important}
+}
+body.print-sheet header{position:static !important;
+  -webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+body.print-sheet .head-inner{background:none!important;border:0!important;padding:0!important;max-width:none!important}
+body.print-sheet .layout,body.print-sheet .main{display:block !important}
+/* ========== 右侧查询面板：宽屏默认收成竖条，点击展开（side-rail-v1） ========== */
+/* 平板（768–1080）：展开态是右侧抽屉浮层，正文宽度不变、不重排，只盖住右侧一小条 */
+@media (min-width:768px) and (max-width:1080px){
+  body:not(.side-collapsed) .side{
+    position:fixed;z-index:70;right:12px;
+    top:calc(var(--header-h) + 12px);
+    width:min(360px,64vw);height:calc(100vh - var(--header-h) - 24px);
+    flex:none;min-width:0;
+  }
+  body:not(.side-collapsed) .side-inner{
+    box-shadow:0 16px 40px rgba(24,25,28,.22),0 2px 8px rgba(24,25,28,.10);
+  }
+  body:not(.side-collapsed) .side-collapse{font-size:12.5px;padding:4px 8px}
+  header .head-inner{max-width:none}
+}
+@media (min-width:768px){
+  body.side-collapsed .layout{gap:14px}
+  body.side-collapsed .side{flex:0 0 60px;width:60px;min-width:0;height:auto}
+  body.side-collapsed .side-inner{
+    background:transparent;border:0;padding:0;height:auto;display:block;overflow:visible;
+  }
+  body.side-collapsed .side-head{margin:0;padding:0;display:block}
+  body.side-collapsed .side-head h2{display:none}
+  body.side-collapsed .side-collapse{
+    writing-mode:vertical-rl;-webkit-writing-mode:vertical-rl;
+    display:block;margin:0 auto;width:38px;height:auto;padding:18px 0;
+    border-radius:999px;border:1px solid var(--line);
+    background:var(--accent-light);color:var(--accent);
+    font-size:13px;letter-spacing:.2em;line-height:1;
+  }
+  body.side-collapsed .side-collapse:hover{border-color:var(--accent);filter:brightness(.98)}
+  body.side-collapsed .side-body{display:none}
+}
+/* ===== 逐段朗读 para-audio-v3 ===== */
+.p-label{display:flex;align-items:center;gap:8px}
+.p-label .p-label-text{flex:none}
+.p-audio{appearance:none;border:none;background:transparent;cursor:pointer;
+  padding:3px;line-height:0;color:var(--ink-light);border-radius:6px;
+  transition:color .15s,background .15s}
+.p-audio:hover{color:#0F6E56;background:rgba(15,110,86,.08)}
+.p-audio:focus-visible{outline:2px solid #0F6E56;outline-offset:1px}
+.p-audio svg{width:16px;height:16px;display:block}
+.p-audio .pa-w1,.p-audio .pa-w2{opacity:.45;transition:opacity .15s}
+.p-audio:hover .pa-w1,.p-audio:hover .pa-w2{opacity:.75}
+.p-audio.playing{color:#0F6E56}
+.p-audio.playing .pa-w1{opacity:1;animation:paWave 1.2s ease-in-out infinite}
+.p-audio.playing .pa-w2{opacity:1;animation:paWave 1.2s ease-in-out infinite reverse}
+@keyframes paWave{0%,100%{opacity:.2}50%{opacity:1}}
+.p-audio.error{color:#b3543e}
+@media print{.p-audio{display:none !important}}
+/* ===== 连续播放 para-audio-title-v2 ===== */
+.pa-loop{appearance:none;border:1px solid rgba(24,25,28,.25);background:transparent;cursor:pointer;
+  font:inherit;font-size:12px;line-height:1;color:var(--ink-light);
+  padding:4px 9px;border-radius:999px;transition:color .15s,background .15s,border-color .15s;
+  white-space:nowrap;flex:none}
+.pa-loop:hover{color:#0F6E56;border-color:#0F6E56;background:rgba(15,110,86,.08)}
+.pa-loop.on{color:#fff;background:#0F6E56;border-color:#0F6E56}
+.pa-loop:focus-visible{outline:2px solid #0F6E56;outline-offset:1px}
+@media print{.pa-loop{display:none !important}}
+</style>
+<style id="pager-css">
+/* 上一篇 / 下一篇：与「返回日历」同行，右侧双箭头，悬停出字 */
+.head-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.pager{display:flex;align-items:center;gap:6px;flex:none;margin:0}
+.pg-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;
+  width:30px;height:30px;border-radius:50%;flex:none;
+  color:#4a6fa5;background:rgba(74,111,165,.10);text-decoration:none;
+  font:600 15px/1 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-tap-highlight-color:transparent;transition:background .15s,color .15s,transform .15s}
+.pg-btn:hover,.pg-btn:focus-visible{background:#4a6fa5;color:#fff;transform:translateY(-1px)}
+.pg-btn:active{transform:translateY(0)}
+.pg-btn.is-off{background:transparent;color:#cfc9bd;pointer-events:none;cursor:default}
+.pg-tip{position:absolute;top:calc(100% + 7px);left:50%;
+  transform:translateX(-50%) translateY(-4px);
+  padding:4px 9px;border-radius:6px;background:#3d3a34;color:#fff;
+  font:500 12px/1.3 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  white-space:nowrap;opacity:0;visibility:hidden;pointer-events:none;z-index:90;
+  transition:opacity .15s,visibility .15s,transform .15s}
+.pg-tip:before{content:"";position:absolute;bottom:100%;left:50%;transform:translateX(-50%);
+  border:5px solid transparent;border-bottom-color:#3d3a34}
+.pg-btn:hover .pg-tip,.pg-btn:focus-visible .pg-tip{opacity:1;visibility:visible;
+  transform:translateX(-50%) translateY(0)}
+@media print{.pager{display:none !important}}
+body.print-sheet .pager{display:none !important}
+</style>
+</head>
+<body>
+
+<!-- ==================== 页面头部 ==================== -->
+<header>
+  <div class="head-inner">
+  <div class="head-top"><a class="back-cal" href="../../../index.html?d=2026-12-22" onclick="try{var h=new URL(this.href,location.href),r=document.referrer?new URL(document.referrer):null,f=function(p){return p.replace(/index\.html$/,'').replace(/\/$/,'')};if(history.length-1&&r&&r.origin===location.origin&&f(r.pathname)===f(h.pathname)){event.preventDefault();setTimeout(function(){history.back()},0)}}catch(e){}">← 返回日历</a><nav class="pager" aria-label="文章翻页"><a class="pg-btn pg-prev" href="/outward-reading/articles/2026/12/2026-12-21_001.reading.html" aria-label="上一篇"><span class="pg-ico" aria-hidden="true">←</span><span class="pg-tip" role="tooltip">上一篇</span></a><span class="pg-btn pg-next is-off" aria-hidden="true"><span class="pg-ico">→</span></span></nav></div>
+  <div class="meta-row">
+    <h1>How a Tearful Chinese SUV Review Became a Symbol of Europe's Auto Industry Crisis</h1>
+    <div class="meta">
+      <span>日期：2026-12-22</span>
+      <span>分类：美国《华尔街日报》外刊讲解 第1266天</span>
+      <span>阅读时长：约 12 分钟</span>
+    </div>
+  </div>
+  <div class="tool-row">
+    <nav class="anchors">
+      <a href="#main-reading">正文</a>
+      <a href="#side-panel" onclick="showTab(1)">词汇</a>
+      <a href="#side-panel" onclick="showTab(2)">专有名词</a>
+      <a href="#practice">练习</a>
+    </nav>
+    <button class="print-btn" onclick="doPrint()" title="A4 打印：仅标题与英文正文" aria-label="打印">🖨</button>
+  </div>
+  </div>
+</header>
+
+<div class="layout">
+
+  <!-- ==================== 左侧主阅读区 ==================== -->
+  <main class="main" id="main-reading">
+
+    <!-- 思维导图 -->
+        <section class="paragraph headline-block" id="p-headline">
+      <div class="p-label">华尔街日报 · 标题</div>
+      <div class="headline-en"><span>How a <mark class="voc" data-note="n-p-headline-1">Tearful</mark> Chinese SUV Review Became a Symbol of Europe's Auto Industry Crisis</span><span class="headline-sub">A video test drive of the Li Auto L8 Livis <mark class="voc" data-note="n-p-headline-2">goes viral</mark> <mark class="voc" data-note="n-p-headline-3">against the backdrop of</mark> Germany's <mark class="voc" data-note="n-p-headline-4">foundering</mark> car industry</span></div>
+      <div class="zh-block">中国汽车攻入欧洲高端市场，德国人终于感到害怕了中文释义：病毒式传播；在网络上迅速走红文中意：指德国车评人试驾中国汽车时落泪的视频在社交媒体上迅速传播，引发广泛关注。例句1：A video of the little girl singing in the subway went viral overnight. 一段小女孩在地铁里唱歌的视频一夜之间在网络上爆红。例句2：His controversial remarks went viral, sparking a nationwide debate. 他颇具争议的言论在网络上迅速传播，引发了全国性的讨论。中文释义：在……的背景下；在……的大环境下文中意：指这段试驾视频的走红发生在德国汽车工业陷入困境的大背景之下。例句1：The election took place against the backdrop of growing economic uncertainty.此次选举是在经济不确定性日益加剧的背景下举行的。例句2：The novel unfolds against the backdrop of profound social upheaval. 这部小说在社会剧烈动荡的背景下徐徐展开。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看标题注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p-headline-1"><b>tearful</b> /ˈtɪərfəl/ adj.<br>英文释义：<br>中文释义：含泪的；泪眼汪汪的；泫然欲泣的<br>文中意：形容车评人在试驾中国SUV的过程中情绪激动、潸然泪下。例句1：She gave a tearful farewell to her colleagues after 30 years at the company. 在这家公司工作了30年后，她含泪与同事们告别。例句2：The president made a tearful appeal for an end to the violence. 总统含泪呼吁结束暴力冲突。</div>
+        <div class="note-item" id="n-p-headline-2"><b>go viral</b> /ɡoʊ ˈvaɪrəl/<br>英文释义：<br>中文释义：病毒式传播；在网络上迅速走红<br>文中意：指德国车评人试驾中国汽车时落泪的视频在社交媒体上迅速传播，引发广泛关注。例句1：A video of the little girl singing in the subway went viral overnight. 一段小女孩在地铁里唱歌的视频一夜之间在网络上爆红。例句2：His controversial remarks went viral, sparking a nationwide debate. 他颇具争议的言论在网络上迅速传播，引发了全国性的讨论。</div>
+        <div class="note-item" id="n-p-headline-3"><b>against the backdrop of</b> /əˈɡenst ðə ˈbækdrɑːp əv/<br>英文释义：<br>中文释义：在……的背景下；在……的大环境下<br>文中意：指这段试驾视频的走红发生在德国汽车工业陷入困境的大背景之下。例句1：The election took place against the backdrop of growing economic uncertainty. 此次选举是在经济不确定性日益加剧的背景下举行的。例句2：The novel unfolds against the backdrop of profound social upheaval. 这部小说在社会剧烈动荡的背景下徐徐展开。</div>
+        <div class="note-item" id="n-p-headline-4"><b>founder</b> /ˈfaʊndər/ v.<br>英文释义：<br>中文释义：失败；陷入困境；垮掉；沉没<br>文中意：指德国汽车工业在高昂的劳动力成本和激烈的国际竞争中陷入严重困境。文中 foundering为现在分词作前置定语。例句1：The peace negotiations foundered over disagreements about territorial boundaries. 和平谈判因领土边界问题上的分歧而破裂。例句2：The ambitious reform plan foundered on strong opposition from within the government. 这项雄心勃勃的改革计划因政府内部的强烈反对而宣告失败。</div>
+      </div>
+    </section>
+
+    <!-- Paragraph 1 -->
+        <section class="paragraph" id="p1">
+      <div class="p-label">Paragraph 1</div>
+      <div class="en-block en">Auto reviewer Thomas Majchrzak was <mark class="voc" data-note="n-p1-1">raving about</mark> the Chinese SUV he was driving past the carmaking city of Cologne, Germany, when an unexpected <mark class="voc" data-note="n-p1-2">melancholy</mark> <mark class="voc" data-note="n-p1-3">passed over</mark> him. He was <mark class="voc" data-note="n-p1-4">flying down</mark> the <mark class="voc" data-note="n-p1-5">Autobahn</mark> in a <mark class="voc" data-note="n-p1-6">feature-packed</mark> Li Auto L8 Livis, which he said was one of the best vehicles he had ever driven. Then he realized that he wasn’t far away from a symbol of the struggles <mark class="voc" data-note="n-p1-7">plaguing</mark> Western automakers. “I was just, you know, thinking about how good this car is, and that more, better cars will follow, and that <mark class="voc" data-note="n-p1-8">plants</mark> will close down in Germany and people will lose their jobs,” Majchrzak said after <mark class="voc" data-note="n-p1-9">dabbing</mark> his eyes with a tissue.</div>
+      <div class="zh-block">汽车评论员托马斯·马伊赫扎克驾驶着一辆中国SUV驶过德国汽车制造重镇科隆，正对这辆车赞不绝口时，一阵突如其来的忧伤涌上了他的心头。他驾驶着一辆配置丰富的理想L8Livis，在德国高速公路上飞驰。他说，这是他驾驶过的最出色的汽车之一。随后，他意识到，自己距离一个象征着西方汽车制造商所面临困境的地方已经不远了。“我当时只是在想，你知道的，这辆车有多么出色，未来还会有更多、更好的汽车问世，而德国的工厂将会关闭，人们将会失去工作。”马伊赫扎克用纸巾轻轻擦拭眼睛后说道。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p1-1"><b>rave about</b> /reɪv əˈbaʊt/<br>英文释义：<br>中文释义：对……赞不绝口；极力称赞；热烈地谈论<br>文中意：指马伊赫扎克在试驾过程中对这辆中国SUV的出色表现赞不绝口。例句1：Critics have been raving about the director’s latest masterpiece. 评论家们一直对这位导演的最新力作赞不绝口。例句2：Everyone who has visited the restaurant raves about its exceptional service. 凡是去过这家餐厅的人都对其卓越的服务赞不绝口。</div>
+        <div class="note-item" id="n-p1-2"><b>melancholy</b> /ˈmelənkɑːli/ n.<br>英文释义：<br>中文释义：忧郁；惆怅；淡淡的哀愁<br>文中意：指马伊赫扎克在惊叹于中国汽车的出色表现时，想到德国汽车工业的未来而突然产生的忧伤与惆怅。例句1：A sense of melancholy descended on her as she wandered through the streets of her hometown. 当她漫步在故乡的街道上时，一阵惆怅涌上心头。例句2：There is a touch of melancholy in his novels, even in the happiest moments. 他的小说中总是流露着一丝忧伤，即使是在最幸福的时刻。</div>
+        <div class="note-item" id="n-p1-3"><b>pass over sb.</b> /pæs ˈoʊvər/<br>英文释义：<br>中文释义：（某种情绪）掠过心头；（某种神情）在脸上闪过<br>文中意：指一阵意想不到的忧伤突然涌上马伊赫扎克的心头，生动地描绘出他情绪的细微变化。例句1：A shadow of disappointment passed over her face when she heard the news. 听到这个消息时，她的脸上掠过一丝失望。例句2：A strange sense of calm passed over him as he stepped onto the stage. 当他走上舞台时，一种奇妙的平静感涌上心头。</div>
+        <div class="note-item" id="n-p1-4"><b>fly down</b> /flaɪ daʊn/<br>英文释义：<br>中文释义：沿着……飞驰；沿着……疾行<br>文中意：指马伊赫扎克驾驶着理想L8 Livis在德国高速公路上高速行驶。fly在这里表示快速移动，突出速度感。例句1：A red sports car came flying down the narrow country road. 一辆红色跑车沿着狭窄的乡间小路飞驰而来。例句2：She flew down the stairs when she heard the familiar voice at the door. 听到门口传来熟悉的声音，她飞奔下楼。</div>
+        <div class="note-item" id="n-p1-5"><b>Autobahn</b> /ˈɔːtoʊbɑːn/ n.<br>英文释义：<br>中文释义：德国高速公路<br>文中意：指马伊赫扎克试驾理想L8 Livis的德国高速公路，其部分路段以不设一般最高限速而闻名。例句1：Driving on the Autobahn can be an unforgettable experience for car enthusiasts. 对于汽车爱好者而言，在德国高速公路上驾驶可能是一次难忘的体验。例句2：The manufacturer tested the vehicle’s stability at high speeds on the Autobahn. 这家制造商在德国高速公路上测试了这款汽车高速行驶时的稳定性。</div>
+        <div class="note-item" id="n-p1-6"><b>feature-packed</b> /ˈfiːtʃər pækt/ adj.<br>英文释义：<br>中文释义：功能丰富的；配置齐全的；集多种功能于一身的<br>文中意：形容理想L8 Livis配备了丰富的功能和各类先进设施。例句1：The company unveiled a feature-packed smartphone at a surprisingly affordable price. 该公司推出了一款功能丰富、价格却出人意料地亲民的智能手机。例句2：The feature-packed SUV has attracted buyers looking for both comfort and cutting-edge technology. 这款配置丰富的SUV吸引了追求舒适性和尖端技术的消费者。</div>
+        <div class="note-item" id="n-p1-7"><b>plague</b> /pleɪɡ/ v.<br>英文释义：<br>中文释义：长期困扰；不断折磨；使饱受……之苦<br>文中意：指各种经营和竞争困境持续困扰着西方汽车制造商。文中plaguing Western automakers为现在分词短语作后置定语，修饰struggles。例句1：The country has been plagued by political instability and economic stagnation for decades. 几十年来，这个国家一直饱受政治动荡和经济停滞之苦。例句2：Persistent supply chain disruptions continue to plague the manufacturing sector. 持续不断的供应链中断问题仍在困扰着制造业。</div>
+        <div class="note-item" id="n-p1-8"><b>plant</b> /plænt/ n.<br>英文释义：<br>中文释义：工厂；制造厂；工业生产设施<br>文中意：指德国境内可能因汽车行业陷入困境而被迫关闭的汽车制造厂。例句1：The company plans to build a new battery manufacturing plant in Europe. 该公司计划在欧洲建造一座新的电池制造厂。例句2：The closure of the steel plant devastated the local economy. 这座钢铁厂的关闭给当地经济造成了毁灭性的打击。</div>
+        <div class="note-item" id="n-p1-9"><b>dab</b> /dæb/ v.<br>英文释义：<br>中文释义：轻轻擦拭；轻按；轻拍；轻蘸<br>文中意：指马伊赫扎克用纸巾轻轻按拭眼角的泪水，体现出他试图克制情绪时的细微动作。例句1：She dabbed at her tears with the corner of a handkerchief. 她用手帕的一角轻轻拭去泪水。例句2：He paused to dab the sweat from his forehead before continuing his speech. 他停下来轻轻擦去额头上的汗水，随后继续发表演讲。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p2">
+      <div class="p-label">Paragraph 2</div>
+      <div class="en-block en">Majchrzak was driving near Ford Motor’s nearly 100-year-old German factory, recently slated for closure as European automakers face challenges over labor costs and <mark class="voc" data-note="n-p2-1">unprecedented</mark> competition from high-tech, lower-cost Chinese competitors. About 2,300 jobs will be lost. Clips of Majchrzak’s reaction <mark class="voc" data-note="n-p2-2">blew up</mark> on social media last week. Some <mark class="voc" data-note="n-p2-3">interpreted</mark> the video as a kind of <mark class="voc" data-note="n-p2-4">death knell</mark> for the German car industry. Others accused him of <mark class="voc" data-note="n-p2-5">faking</mark> his te<mark class="voc" data-note="n-p2-6">ars</mark> <mark class="voc" data-note="n-p2-7">for clicks</mark>. <mark class="voc" data-note="n-p2-8">One way or another</mark>, Majchrzak’s <mark class="voc" data-note="n-p2-9">poignant</mark> test drive of Li Auto’s SUV <mark class="voc" data-note="n-p2-10">captured a moment of</mark> anxiety: China’s automakers are <mark class="voc" data-note="n-p2-11">on the rise</mark>, and everyone else is <mark class="voc" data-note="n-p2-12">playing defense</mark>. Six Chinese automakers alone <mark class="voc" data-note="n-p2-13">secured</mark> about 15% of the European market in October, up from 9% last year, according to data from the European Automobile Manufacturers’ Association.</div>
+      <div class="zh-block">当时，马伊赫扎克正驾车行驶在福特汽车位于德国的一座拥有近百年历史的工厂附近。由于欧洲汽车制造商面临劳动力成本方面的挑战，以及来自技术先进、成本更低的中国竞争对手前所未有的竞争，这座工厂近期已被列入关闭计划。届时，约2300个工作岗位将会消失。上周，记录马伊赫扎克这一反应的视频片段在社交媒体上迅速走红。一些人将这段视频解读为德国汽车工业的某种丧钟，另一些人则指责他为了博取点击量而假装落泪。无论如何，马伊赫扎克这场令人动容的理想SUV试驾，捕捉到了一个充满焦虑的时代瞬间：中国汽车制造商正在崛起，而其他所有竞争者都在采取守势。根据欧洲汽车制造商协会的数据，仅六家中国汽车制造商就在10月份占据了欧洲市场约15%的份额，高于去年的9%。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p2-1"><b>unprecedented</b> /ʌnˈpresɪdentɪd/ adj.<br>英文释义：<br>中文释义：史无前例的；前所未有的；空前的<br>文中意：形容欧洲汽车制造商正面临来自中国汽车制造商的空前竞争压力。例句1：The rapid development of artificial intelligence has brought unprecedented changes to the labor market. 人工智能的快速发展给劳动力市场带来了前所未有的变化。例句2：The company is facing unprecedented pressure from both investors and regulators. 这家公司正面临来自投资者和监管机构的空前压力。</div>
+        <div class="note-item" id="n-p2-2"><b>blow up</b> /bloʊ ʌp/<br>英文释义：<br>中文释义：爆炸；突然爆红；迅速引发广泛关注<br>文中意：指马伊赫扎克落泪的视频片段在社交媒体上迅速传播，突然引发大量关注和讨论。例句1：The singer’s career took off after one of her songs blew up on social media. 她的一首歌在社交媒体上爆红后，她的演艺事业迅速腾飞。例句2：What began as a minor disagreement quickly blew up into a national controversy. 一场起初微不足道的分歧迅速演变成了一场全国性的争议。</div>
+        <div class="note-item" id="n-p2-3"><b>interpret A as B</b> /ɪnˈtɜːrprət/<br>英文释义：<br>中文释义：将A理解为B；将A解读为B；将A视为B<br>文中意：指一些人将这段视频解读为德国汽车工业走向衰落的信号。例句1：Investors interpreted the CEO’s sudden resignation as a sign of deeper financial trouble. 投资者将这位首席执行官的突然辞职解读为公司存在更深层次财务问题的信号。例句2：Her silence was widely interpreted as an admission of guilt. 她的沉默被普遍解读为默认自己有罪。</div>
+        <div class="note-item" id="n-p2-4"><b>death knell</b> /ˈdeθ nel/ n.<br>英文释义：<br>中文释义：丧钟；预示某事物终结或灭亡的信号<br>文中意：指一些人认为这段视频仿佛为德国汽车工业敲响了丧钟，预示着其曾经辉煌的时代可能即将结束。例句1：The rise of digital photography sounded the death knell for many traditional film manufacturers. 数码摄影的兴起为许多传统胶卷制造商敲响了丧钟。例句2：Many feared that the new regulations would spell the death knell for small businesses. 许多人担心，新规将为小型企业敲响丧钟。</div>
+        <div class="note-item" id="n-p2-5"><b>fake one's tears</b> /feɪk wʌnz tɪrz/<br>英文释义：<br>中文释义：假装哭泣；佯装落泪；挤出眼泪<br>文中意：指一些网友质疑马伊赫扎克的眼泪并非真情流露，而是为了吸引网络流量而刻意表演。例句1：Some viewers accused the celebrity of faking her tears to win public sympathy. 一些观众指责这位名人假装落泪以博取公众的同情。例句2：He was so convincing that nobody suspected he was faking his tears. 他的表演如此逼真，以至于没有人怀疑他在假哭。</div>
+        <div class="note-item" id="n-p2-6"><b>be slated for</b> /bi ˈsleɪtɪd fɔːr/<br>英文释义：<br>中文释义：预定；计划；被安排；被列入……计划<br>文中意：指福特这座拥有近百年历史的德国工厂已被列入关闭计划。文中recently slated for closure为过去分词短语作后置定语，修饰factory。例句1：Several historic buildings are slated for demolition to make way for a new shopping complex. 为了给一座新的购物中心腾出空间，几栋历史建筑已被列入拆除计划。例句2：The highly anticipated film is slated for release early next year. 这部备受期待的电影计划于明年年初上映。</div>
+        <div class="note-item" id="n-p2-7"><b>for clicks</b> /fɔːr klɪks/<br>英文释义：<br>中文释义：为了博取点击量；为了吸引网络流量<br>文中意：指一些人认为马伊赫扎克刻意制造情绪化场面，以吸引更多网友点击和观看视频。例句1：Some media outlets exaggerate ordinary events for clicks. 一些媒体为了博取点击量而夸大普通事件。例句2：The influencer was criticized for exploiting a family tragedy for clicks. 这名网红因利用一场家庭悲剧博取流量而受到批评。</div>
+        <div class="note-item" id="n-p2-8"><b>one way or another</b> /wʌn weɪ ɔːr əˈnʌðər/<br>英文释义：<br>中文释义：无论如何；不管怎样；总有某种办法<br>文中意：指无论人们认为马伊赫扎克是真情流露还是刻意表演，这段视频都反映了欧洲汽车行业当前的焦虑。例句1：One way or another, we will find a solution to the problem. 无论如何，我们都会找到解决这个问题的办法。例句2：One way or another, technological progress will reshape the way we work. 不管怎样，技术进步都将重塑我们的工作方式。</div>
+        <div class="note-item" id="n-p2-9"><b>poignant</b> /ˈpɔɪnjənt/ adj.<br>英文释义：<br>中文释义：令人心酸的；令人动容的；感人至深的；令人伤感的<br>文中意：形容这场试驾因车评人的落泪以及背后所折射出的产业困境和工人命运而格外令人动容。例句1：The abandoned school stands as a poignant reminder of the village’s declining population. 这座废弃的学校令人心酸地提醒着人们，这个村庄的人口正在不断减少。例句2：The documentary offers a poignant portrait of ordinary families struggling to make ends meet. 这部纪录片令人动容地描绘了普通家庭为维持生计而苦苦挣扎的生活。</div>
+        <div class="note-item" id="n-p2-10"><b>capture a moment of</b> /ˈkæptʃər ə ˈmoʊmənt əv/<br>英文释义：<br>中文释义：捕捉……的瞬间；生动呈现某一时刻的情绪或状态<br>文中意：指这段试驾视频生动地捕捉到了中国汽车崛起之际，其他汽车制造商普遍感受到的焦虑与不安。例句1：The photograph captured a rare moment of vulnerability in the powerful politician. 这张照片捕捉到了这位权势显赫的政治人物罕见的脆弱瞬间。例句2：The film captures a moment of profound uncertainty in the nation’s history. 这部电影生动地呈现了这个国家历史上一个充满巨大不确定性的时刻。</div>
+        <div class="note-item" id="n-p2-11"><b>on the rise</b> /ɑːn ðə raɪz/<br>英文释义：<br>中文释义：正在上升；日益增长；正在崛起<br>文中意：指中国汽车制造商的市场份额、竞争实力和国际影响力正在不断提升。例句1：Economic nationalism is on the rise in many parts of the world. 经济民族主义正在世界许多地区抬头。例句2：With a growing number of internationally recognized brands, the country’s manufacturing sector is on the rise. 随着越来越多的品牌获得国际认可，该国制造业正在崛起。</div>
+        <div class="note-item" id="n-p2-12"><b>play defense</b> /pleɪ dɪˈfens/<br>英文释义：<br>中文释义：采取守势；处于防守状态；被动应对<br>文中意：借用体育比赛中的防守概念，形容面对中国汽车制造商的迅速崛起，其他竞争者纷纷转入守势，努力保住现有的市场地位。例句1：For the first time in decades, the industry leader has been forced to play defense. 几十年来，这家行业龙头企业首次被迫采取守势。例句2：While its competitors were aggressively expanding overseas, the company was busy playing defense in its domestic market. 当竞争对手积极拓展海外市场时，这家公司却忙于在国内市场采取守势。</div>
+        <div class="note-item" id="n-p2-13"><b>secure</b> /sɪˈkjʊr/ v.<br>英文释义：<br>中文释义：争取到；成功获得；赢得；确保<br>文中意：指六家中国汽车制造商在激烈的市场竞争中成功拿下了欧洲汽车市场约15%的份额。例句1：The startup secured millions of dollars in funding from international investors. 这家初创企业成功从国际投资者那里获得了数百万美元的融资。例句2：The company has secured a dominant position in the global semiconductor market. 这家公司在全球半导体市场成功占据了主导地位。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p3">
+      <div class="p-label">Paragraph 3</div>
+      <div class="en-block en">In an interview with The Wall Street Journal, Majchrzak said his emotions were more complicated than his critics understood, <mark class="voc" data-note="n-p3-1">encompassing</mark> <mark class="voc" data-note="n-p3-2">everything from</mark> childhood <mark class="voc" data-note="n-p3-3">nostalgia</mark> to <mark class="voc" data-note="n-p3-4">anger over</mark> <mark class="voc" data-note="n-p3-5">what</mark> he called corporate mismanagement. “The emotional reaction and the <mark class="voc" data-note="n-p3-6">empathy</mark> was for the families who lose their jobs,” he said. Majchrzak, 40, runs a YouTube channel called Autogefühl. He has reviewed thousands of cars and said he approaches the job like a journalist—he is a newspaper reporter <mark class="voc" data-note="n-p3-7">by background</mark>—rather than an influencer.</div>
+      <div class="zh-block">在接受《华尔街日报》采访时，马伊赫扎克表示，他的情绪远比那些批评他的人所理解的更加复杂，其中既有对童年时光的怀念，也有对他所说的企业管理不善的愤怒。“我的情绪反应和那份共情，都是为了那些因失业而受到影响的家庭。”他说。现年40岁的马伊赫扎克经营着一个名为Autogefühl的YouTube频道。他已经测评过数千辆汽车，并表示自己是以新闻记者而非网络红人的方式来对待这份工作的——他本身就是报社记者出身。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p3-1"><b>encompass</b> /ɪnˈkʌmpəs/ v.<br>英文释义：<br>中文释义：包含；涵盖；囊括；包围<br>文中意：指马伊赫扎克的复杂情绪涵盖了从怀念童年到愤怒于企业管理不善的种种感受。文中 encompassing为现在分词，进一步说明其情绪的具体构成。例句1：The responsibilities of a teacher encompass far more than simply delivering knowledge. 教师的职责远不止传授知识。例句2：Her research encompasses a broad range of issues, from economic inequality to social mobility. 她的研究涵盖了从经济不平等到社会流动性的广泛议题。</div>
+        <div class="note-item" id="n-p3-2"><b>everything from A to B</b> /ˈevriθɪŋ frəm eɪ tə biː/<br>英文释义：<br>中文释义：从A到B的各种事物；涵盖从A到B的一切<br>文中意：通过列举怀念童年与愤怒这两种截然不同的情绪，突出马伊赫扎克内心情感的复杂性。例句1：Artificial intelligence is transforming everything from medical diagnosis to artistic creation. 人工智能正在改变从医学诊断到艺术创作的方方面面。例句2：The economic downturn has affected everything from household spending to corporate investment. 经济衰退影响了从家庭消费到企业投资的方方面面。</div>
+        <div class="note-item" id="n-p3-3"><b>nostalgia</b> /nɑːˈstældʒə/ n.<br>英文释义：<br>中文释义：怀旧之情；对往昔的眷恋；乡愁<br>文中意：指马伊赫扎克对童年时代以及与福特汽车相关的美好往事所怀有的眷恋，其中夹杂着对时光一去不复返的伤感。例句1：The smell of freshly baked bread filled her with nostalgia for her childhood. 刚出炉的面包散发出的香气让她满心怀念起自己的童年。例句2：There is a growing sense of nostalgia for a time when life seemed simpler and more predictable. 人们越来越怀念那个生活似乎更加简单、更容易预见的年代。</div>
+        <div class="note-item" id="n-p3-4"><b>anger over</b> /ˈæŋɡər ˈoʊvər/<br>英文释义：<br>中文释义：对……的愤怒；因……而产生的不满<br>文中意：指马伊赫扎克对于企业管理层经营不善所产生的愤怒。介词over在这里用于引出引发愤怒的事情或争议。例句1：Public anger over the rising cost of living has fueled nationwide protests. 公众对生活成本不断上涨的愤怒引发了全国性的抗议活动。例句2：Workers expressed their anger over the company’s decision to cut thousands of jobs. 工人们对公司裁减数千个工作岗位的决定表达了强烈不满。</div>
+        <div class="note-item" id="n-p3-5"><b>what sb. calls sth.</b> /wʌt ˈsʌmbədi kɔːlz ˈsʌmθɪŋ/<br>英文释义：<br>中文释义：某人所说的……；某人所称的……；某人口中的……<br>文中意：what he called corporate mismanagement意为“他所说的企业管理不善”。what引导的名词性从句作介词over的宾语。这种外刊常见表达明确了评价的来源，体现出记者在报道中的客观与谨慎。例句1：The president condemned what he called an unacceptable interference in domestic affairs. 总统谴责了他所称的令人无法接受的干涉内政行为。例句2：She resigned in protest against what she described as a toxic corporate culture. 她辞职以抗议她所描述的有毒企业文化。</div>
+        <div class="note-item" id="n-p3-6"><b>empathy</b> /ˈempəθi/ n.<br>英文释义：<br>中文释义：共情；同理心；设身处地理解他人感受的能力<br>文中意：指马伊赫扎克能够设身处地地体会那些因工厂关闭而面临失业的工人及其家庭所承受的痛苦与不安。例句1：Having experienced unemployment himself, he felt a deep sense of empathy for those who had lost their jobs. 由于自己也曾经历过失业，他对那些失去工作的人有着深切的共情。例句2：A good leader must have the ability to show empathy without losing sight of the bigger picture. 一位优秀的领导者必须能够体察他人的感受，同时不失全局观。</div>
+        <div class="note-item" id="n-p3-7"><b>by background</b> /baɪ ˈbækɡraʊnd/<br>英文释义：<br>中文释义：从……出身；具有……背景；原本从事……<br>文中意：he is a newspaper reporter by background意为“他是报社记者出身”，用于补充说明马伊赫扎克此前的职业经历，以及他以新闻记者的方式进行汽车测评的原因。例句1：An engineer by background, she brought a highly analytical approach to business management. 她是工程师出身，因此将高度注重分析的思维方式带入了企业管理。例句2：Although he is a lawyer by background, he has spent most of his career in politics. 尽管他是律师出身，但他的职业生涯大部分时间都在从政。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p4">
+      <div class="p-label">Paragraph 4</div>
+      <div class="en-block en">While he <mark class="voc" data-note="n-p4-1">is</mark> German, he said he isn’t biased toward the nation’s carmakers, though his <mark class="voc" data-note="n-p4-2">personal history with</mark> the industry occasionally <mark class="voc" data-note="n-p4-3">surfaces</mark> in his work. His family owned one of the millions of Ford Fiestas that came out of the Cologne plant. What’s more, it was painted red, the color of FC Köln, the local soccer club Ford sponsored. As a child, Majchrzak <mark class="voc" data-note="n-p4-4">took great pride in</mark> his FC Köln <mark class="voc" data-note="n-p4-5">jersey</mark> with a Ford logo <mark class="voc" data-note="n-p4-6">stitched</mark> on the chest.</div>
+      <div class="zh-block">尽管马伊赫扎克是德国人，但他表示，自己并不会偏袒本国的汽车制造商，尽管他个人与汽车行业的过往渊源偶尔也会在工作中流露出来。他家曾经拥有一辆福特嘉年华，那是科隆工厂生产的数百万辆福特嘉年华中的一辆。更巧的是，那辆车被漆成了红色，而红色恰好也是福特赞助的当地足球俱乐部——科隆足球俱乐部的代表色。儿时的马伊赫扎克曾为自己拥有一件胸前绣着福特标志的科隆队球衣而倍感自豪。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p4-1"><b>be biased toward</b> /bi ˈbaɪəst təˈwɔːrd/<br>英文释义：<br>中文释义：偏袒……；偏向……；对……有倾向性<br>文中意：指马伊赫扎克表示，自己并不会因为德国人的身份而在汽车测评中偏袒本国汽车制造商。 be biased toward表示偏袒某一方，be biased against则表示对某一方抱有偏见。例句1：The recruitment process appears to be biased toward graduates from prestigious universities. 这一招聘流程似乎更偏向于名牌大学的毕业生。例句2：Journalists are expected to remain objective even when they are personally biased toward one side. 即使记者个人有所偏向，人们仍期望他们保持客观。</div>
+        <div class="note-item" id="n-p4-2"><b>personal history with</b> /ˈpɜːrsənəl ˈhɪstəri wɪð/<br>英文释义：<br>中文释义：与……的个人渊源；与……有关的过往经历<br>文中意：指马伊赫扎克从童年时期就与德国汽车工业结下的情感联系，包括家里的福特汽车以及胸前绣有福特标志的足球队球衣。例句1：Her personal history with poverty shaped her understanding of economic inequality. 她个人经历过的贫困塑造了她对经济不平等的理解。例句2：His long personal history with the company made the decision to leave particularly painful. 他与这家公司多年来的个人渊源使得离开的决定尤为痛苦。</div>
+        <div class="note-item" id="n-p4-3"><b>surface</b> /ˈsɜːrfɪs/ v.<br>英文释义：<br>中文释义：浮出水面；显露；浮现；被披露<br>文中意：指马伊赫扎克与汽车行业之间的个人情感和过往经历偶尔会在他的工作中自然流露出来。 surface作名词意为“表面”，作动词则可以引申为原本隐藏的事物逐渐显现。例句1：Memories of her childhood began to surface as she walked through the familiar neighborhood. 当她走过熟悉的街区时，童年的记忆开始浮现在脑海中。例句2：Serious doubts about the company’s financial stability began to surface. 人们对这家公司财务稳定性的严重质疑开始浮出水面。</div>
+        <div class="note-item" id="n-p4-4"><b>take great pride in</b> /teɪk ɡreɪt praɪd ɪn/<br>英文释义：<br>中文释义：为……深感自豪；以……为荣；对……引以为傲<br>文中意：指年幼的马伊赫扎克曾为自己拥有一件胸前绣着福特标志的科隆队球衣而倍感自豪。例句1：The craftsmen take great pride in preserving techniques passed down through generations. 这些工匠为传承世代相传的技艺而深感自豪。例句2：For generations, Germans have taken great pride in the precision and reliability of their engineering. 几代德国人一直以其工程技术的精密性和可靠性为荣。</div>
+        <div class="note-item" id="n-p4-5"><b>jersey</b> /ˈdʒɜːrzi/ n.<br>英文释义：<br>中文释义：运动衫；球衣；针织衫<br>文中意：指马伊赫扎克童年时期拥有的、胸前绣有福特汽车标志的科隆足球俱乐部球衣。例句1：The young boy proudly wore a jersey bearing his favorite player’s name. 这个小男孩骄傲地穿着一件印有他最喜欢的球员名字的球衣。例句2：The football legend’s jersey was sold at auction for a record-breaking price. 这位足球传奇人物的球衣在拍卖会上以破纪录的价格售出。</div>
+        <div class="note-item" id="n-p4-6"><b>stitch</b> /stɪtʃ/ v.<br>英文释义：<br>中文释义：缝合；缝制；缝上；绣上<br>文中意：指福特汽车的标志被缝绣在球衣的胸前。文中with a Ford logo stitched on the chest 为“with＋宾语＋过去分词”复合结构，a Ford logo与stitch之间构成逻辑上的被动关系。例句1：Her grandmother stitched her initials onto the corner of the handkerchief. 她的祖母将她姓名的首字母绣在了手帕的一角。例句2：He still keeps the old uniform with his father’s name stitched on the collar. 他至今仍保留着那件衣领上绣有父亲名字的旧制服。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p5">
+      <div class="p-label">Paragraph 5</div>
+      <div class="en-block en">While the Fiesta <mark class="voc" data-note="n-p5-1">served the broad market</mark>, Germany considered itself <mark class="voc" data-note="n-p5-2">without peer</mark> in the <mark class="voc" data-note="n-p5-3">premium</mark> auto class, Majchrzak said. When Chinese cars began to enter that <mark class="voc" data-note="n-p5-4">arena</mark>, many <mark class="voc" data-note="n-p5-5">dismissed</mark> them as cheap transportation that couldn’t <mark class="voc" data-note="n-p5-6">capture the magic of</mark> German engineering. That has changed, Majchrzak said. Facing a shrinking home market, Chinese automakers are turning to exports for success. The Li Auto L8 Livis, an <mark class="voc" data-note="n-p5-7">extended-range</mark> hybrid SUV not yet <mark class="voc" data-note="n-p5-8">on the market</mark> in Europe, offers <mark class="voc" data-note="n-p5-9">a bounty of</mark> features, including a <mark class="voc" data-note="n-p5-10">scent dispenser</mark> and <mark class="voc" data-note="n-p5-11">lie-flat</mark> seats. It also provides a smooth driving experience even when it <mark class="voc" data-note="n-p5-12">tops</mark> 100 miles an hour, Majchrzak said.</div>
+      <div class="zh-block">马伊赫扎克表示，尽管福特嘉年华面向的是大众市场，但在高端汽车领域，德国曾自认为无人能及。当中国汽车开始进军这一领域时，许多人对其不屑一顾，认为它们不过是廉价的代步工具，根本无法展现德国工程技术的独特魅力。马伊赫扎克表示，如今这一切已经改变。面对不断萎缩的国内市场，中国汽车制造商正转向出口以谋求发展。理想L8Livis是一款尚未在欧洲上市的增程式混合动力SUV，拥有丰富的功能配置，包括车载香氛装置和可完全放平的座椅。马伊赫扎克表示，即使车速超过每小时100英里（约161公里），它依然能够提供平稳顺畅的驾驶体验。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p5-1"><b>serve the broad market</b> /sɜːrv ðə brɔːd ˈmɑːrkɪt/<br>英文释义：<br>中文释义：面向大众市场；满足广大消费者的需求<br>文中意：指福特嘉年华主要面向普通消费者，满足大众日常出行的需求。serve在这里具有“满足……的需求；服务于……”的含义。例句1：The company initially focused on wealthy customers before expanding to serve the broad market. 这家公司最初专注于富裕客户，随后逐步拓展业务，面向大众市场。例句2：The manufacturer introduced more affordable models to serve the broad market. 这家制造商推出了价格更加亲民的车型，以满足大众市场的需求。</div>
+        <div class="note-item" id="n-p5-2"><b>without peer</b> /wɪˈðaʊt pɪr/<br>英文释义：<br>中文释义：无与伦比的；无人能及的；举世无双的<br>文中意：指德国曾认为自己在高端汽车制造领域拥有无可匹敌的实力。consider oneself without peer意为“自认为无人能及”。例句1：At the height of her career, she was considered without peer in the world of classical music. 在她的职业生涯巅峰时期，她被认为在古典音乐界无人能及。例句2：For decades, the company regarded itself as being without peer in technological innovation. 几十年来，这家公司一直自认为在技术创新方面无人能及。</div>
+        <div class="note-item" id="n-p5-3"><b>premium</b> /ˈpriːmiəm/ adj.<br>英文释义：<br>中文释义：高端的；优质的；高档的；价格较高的<br>文中意：指定位较高、注重品质、性能及品牌价值的汽车。premium auto class意为“高端汽车市场”。premium作名词时还可以表示“保险费；溢价；额外费用”。例句1：Consumers are increasingly willing to pay for premium products that offer a better user experience. 消费者越来越愿意为能够提供更好使用体验的高端产品付费。例句2：The company is attempting to establish itself as a premium brand in international markets. 这家公司正试图在国际市场上树立高端品牌形象。</div>
+        <div class="note-item" id="n-p5-4"><b>arena</b> /əˈriːnə/ n.<br>英文释义：<br>中文释义：竞技场；角斗场；竞争领域；活动舞台<br>文中意：指德国曾长期占据优势的高端汽车竞争领域。arena本义为“竞技场”，在外刊中常被用来比喻商业、政治或国际竞争的舞台。例句1：China has emerged as a formidable competitor in the global technology arena. 中国已经成为全球科技领域一个实力强劲的竞争者。例句2：After decades in business, the billionaire decided to enter the political arena. 在商界打拼数十年后，这位亿万富豪决定进军政坛。</div>
+        <div class="note-item" id="n-p5-5"><b>dismiss</b> /dɪsˈmɪs/ v.<br>英文释义：<br>中文释义：不予考虑；对……不屑一顾；驳回；解雇<br>文中意：指当时许多人轻视中国汽车，没有认真看待中国汽车未来的发展潜力。dismiss除了表示“解雇”，还可以表示从思想上否定某人或某事的价值。例句1：It would be a serious mistake to dismiss the concerns of ordinary workers. 对普通工人的担忧不予理会将是一个严重的错误。例句2：The government dismissed the allegations without conducting a thorough investigation. 政府在没有进行彻底调查的情况下就否认了这些指控。</div>
+        <div class="note-item" id="n-p5-6"><b>capture the magic of</b> /ˈkæptʃər ðə ˈmædʒɪk əv/<br>英文释义：<br>中文释义：捕捉……的神韵；展现……的独特魅力；再现……的精髓<br>文中意：指过去许多人认为中国汽车无法再现德国工程技术所独有的魅力与精髓。magic在这里指某种令人着迷、难以言喻的独特品质。例句1：The film beautifully captures the magic of childhood and the innocence of first love. 这部电影细腻地展现了童年的美好与初恋的纯真。例句2：Despite its spectacular visual effects, the remake failed to capture the magic of the original. 尽管翻拍版拥有令人惊叹的视觉效果，却未能再现原作的神韵。</div>
+        <div class="note-item" id="n-p5-7"><b>extended-range</b> /ɪkˌstendɪd reɪndʒ/ adj.<br>英文释义：<br>中文释义：混合物；杂交品种；混合动力汽车；混合的<br>文中意：指结合不同能源或动力系统的混合动力汽车。hybrid原本可以表示生物学上的“杂交品种”，后来引申为由两种不同事物结合而成的混合形式。例句1：Many consumers prefer hybrid cars because they offer greater flexibility in energy use. 许多消费者更喜欢混合动力汽车，因为它们在能源使用方面具有更大的灵活性。例句2：The company has adopted a hybrid working model that combines remote work with office attendance. 这家公司采用了将远程办公与办公室办公相结合的混合工作模式。</div>
+        <div class="note-item" id="n-p5-8"><b>on the market</b> /ɑːn ðə ˈmɑːrkɪt/<br>英文释义：<br>中文释义：上市销售；在市场上出售；可供购买<br>文中意：not yet on the market in Europe意为“尚未在欧洲市场上市销售”。注意区分on the market（正在出售）和in the market for sth.（有意购买某物）。例句1：The company claims that its new model is the most advanced electric vehicle on the market. 该公司声称其新车型是目前市场上最先进的电动汽车。例句2：The property has been on the market for nearly six months without attracting a buyer. 这套房产已经挂牌出售近六个月，却一直没有吸引到买家。</div>
+        <div class="note-item" id="n-p5-9"><b>a bounty of</b> /ə ˈbaʊnti əv/<br>英文释义：<br>中文释义：大量的；丰富的；充裕的；丰盛的<br>文中意：a bounty of features指理想L8 Livis拥有丰富多样的功能配置。这一表达比a lot of更具有文学色彩，往往带有积极的感情色彩。例句1：The region offers visitors a bounty of natural wonders and cultural treasures. 这一地区为游客提供了丰富的自然奇观和文化瑰宝。例句2：The digital revolution has given consumers access to a bounty of information. 数字革命使消费者能够获取海量信息。</div>
+        <div class="note-item" id="n-p5-10"><b>scent dispenser</b> /sent dɪ spensər/ n.<br>英文释义：<br>中文释义：香氛装置；香味释放器；自动散香器<br>文中意：指理想L8 Livis配备的能够向车厢内释放香气的车载香氛装置，用于提升乘客的舒适体验。例句1：The hotel installed automatic scent dispensers throughout the lobby to create a relaxing atmosphere. 酒店在整个大堂安装了自动香氛装置，以营造令人放松的氛围。例句2：The built-in scent dispenser allows passengers to choose from several different fragrances. 内置香氛装置可以让乘客从多种香型中进行选择。</div>
+        <div class="note-item" id="n-p5-11"><b>lie-flat</b> /ˌlaɪ ˈflæt/ adj.<br>英文释义：<br>中文释义：可完全放平的；可平躺的；可调整至水平位置的<br>文中意：指理想L8 Livis配备了能够完全放平、供乘客平躺休息的座椅。lie-flat由lie（躺）和flat （平坦的）构成，lie-flat seats也是航空公司介绍商务舱和头等舱配置时的常见表达。例句1：The airline has introduced lie-flat seats on all its long-haul business-class flights. 这家航空公司已在所有长途航班的商务舱中引入了全平躺式座椅。例句2：The luxury vehicle features lie-flat seats that can transform the cabin into a comfortable resting space. 这款豪华汽车配备了可完全放平的座椅，能够将车厢变成舒适的休息空间。</div>
+        <div class="note-item" id="n-p5-12"><b>top</b> /tɑːp/ v.<br>英文释义：<br>中文释义：超过；超出；突破；高于<br>文中意：指理想L8 Livis的行驶速度超过每小时100英里。top在这里是及物动词，相当于 exceed，是经济、商业及数据类外刊中常见的熟词僻义。例句1：The company’s annual revenue topped $100 billion for the first time. 这家公司的年营业收入首次突破1000亿美元。例句2：Temperatures are expected to top 40 degrees Celsius in several European cities this weekend. 预计本周末欧洲多个城市的气温将超过40摄氏度。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p6">
+      <div class="p-label">Paragraph 6</div>
+      <div class="en-block en">Li Auto is a premium brand in China. The SUV Majchrzak tested costs about $70,000 there, he said, and in Europe, tariffs could add another $10,000 or $20,000 to the price. That would still make it cheaper than some premium German SUVs, like the BMW X5 or BMW X7, and much, much cheaper than other cars that offer similar <mark class="voc" data-note="n-p6-1">over-the-top</mark> comfort, like a <mark class="voc" data-note="n-p6-2">Bentley Bentayga</mark> or a <mark class="voc" data-note="n-p6-3">Rolls-Royce Cullinan</mark>.</div>
+      <div class="zh-block">理想汽车在中国属于高端品牌。马伊赫扎克表示，他所试驾的这款SUV在中国的售价约为7万美元，而在欧洲，关税可能会使其售价再增加1万至2万美元。即便如此，它的价格仍然会低于一些德国高端SUV，例如宝马X5或宝马X7。而与其他能够提供同等极致奢华舒适体验的汽车相比，例如宾利添越或劳斯莱斯库里南，它的价格更是要便宜得多得多。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p6-1"><b>over-the-top</b> /ˌoʊvər ðə ˈtɑːp/ adj.<br>英文释义：<br>中文释义：过度的；夸张的；过分奢华的；超乎寻常的<br>文中意：形容汽车所提供的舒适体验已经远远超出普通需求，达到极尽奢华的程度。该表达通常带有“过于夸张”的意味，在本文中则突出了汽车配置的奢华程度。例句1：The billionaire threw an over-the-top wedding featuring private jets, international celebrities and spectacular fireworks. 这位亿万富豪举办了一场极尽奢华的婚礼，私人飞机、国际明星和壮观的烟花秀一应俱全。例句2：The hotel is famous for its over-the-top luxury, from gold-plated bathrooms to private rooftop swimming pools. 这家酒店以其极尽奢华的设施闻名，从镀金浴室到私人屋顶泳池，应有尽有。</div>
+        <div class="note-item" id="n-p6-2"><b>Bentley Bentayga</b> /ˈbentli benˈteɪɡə/ n.<br>英文释义：<br>中文释义：宾利添越<br>文中意：作者选取宾利旗下的超豪华SUV添越作为比较对象，以突出理想汽车在舒适性配置与价格方面的竞争优势。例句1：The Bentley Bentayga combines traditional British craftsmanship with modern automotive technology. 宾利添越将英国传统制造工艺与现代汽车技术融为一体。例句2：The Bentley Bentayga appeals to wealthy buyers seeking both luxury and versatility. 宾利添越吸引了那些兼顾奢华体验与多功能性的富裕消费者。</div>
+        <div class="note-item" id="n-p6-3"><b>Rolls-Royce Cullinan</b> /ˌroʊlz ˈrɔɪs ˈkʌlɪnən/ n.<br>英文释义：<br>中文释义：劳斯莱斯库里南<br>文中意：作者将理想汽车的舒适体验与劳斯莱斯旗下的超豪华SUV库里南进行对比，进一步凸显两者之间悬殊的价格差距。例句1：The Rolls-Royce Cullinan has become a symbol of extraordinary wealth and social status. 劳斯莱斯库里南已经成为巨额财富与社会地位的象征。例句2：Buyers of the Rolls-Royce Cullinan can customize almost every detail of the vehicle’s interior. 劳斯莱斯库里南的买家几乎可以定制汽车内饰的每一处细节。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p7">
+      <div class="p-label">Paragraph 7</div>
+      <div class="en-block en">M<mark class="voc" data-note="n-p7-1">a</mark>jchrzak said he <mark class="voc" data-note="n-p7-2">was struck by</mark> the contrast between the Li’s sense of promise and the end of the Cologne factory, which Ford announced on Dec. 1. The factory has been a <mark class="voc" data-note="n-p7-3">staple</mark> of automaking in Europe since its <mark class="voc" data-note="n-p7-4">inception</mark> in the early 1930s. Majchrzak blamed decisions like <mark class="voc" data-note="n-p7-5">discontinuing</mark> the Fiesta <mark class="voc" data-note="n-p7-6">amid</mark> struggles to make profitable <mark class="voc" data-note="n-p7-7">mainstream</mark> vehicles. In recent years the plant made Ford-branded electric vehicles based on Volkswagen hardware, but those also struggled to compete against Chinese EVs. “The thing is always that people who decide that [strategy] earn really, really good money, and the people who suffer from that and lose their jobs are the people that have no fault in the whole development,” he said.</div>
+      <div class="zh-block">马伊赫扎克表示，理想汽车所展现出的光明前景与科隆工厂即将走向终结的命运形成了鲜明对比，这让他深受触动。福特于12月1日宣布了关闭这座工厂的决定。自20世纪30年代初建厂以来，这座工厂一直是欧洲汽车制造业的重要支柱。马伊赫扎克将问题归咎于一些经营决策，例如，在难以通过生产大众车型实现盈利的困境下，决定停产福特嘉年华。近年来，这座工厂一直在生产采用大众汽车硬件的福特品牌电动汽车，但这些汽车同样难以与中国电动汽车竞争。他说：“问题总是这样，那些制定这些战略的人赚着极其丰厚的薪水，而那些因此遭殃、丢掉工作的人，却是在整件事情的发展过程中毫无过错的人。”</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p7-1"><b>a sense of promise</b> /ə sens əv ˈprɑːmɪs/<br>英文释义：<br>中文释义：充满希望的感觉；光明的前景；令人期待的发展潜力<br>文中意：指理想汽车所展现出的巨大技术潜力和令人期待的未来。promise在这里是不可数名词，表示“成功的潜力；前途；希望”，是典型的熟词僻义。例句1：The early days of the internet were filled with a sense of promise and possibility. 互联网发展的早期充满了希望与无限的可能性。例句2：Despite the economic difficulties, there was a renewed sense of promise among the younger generation. 尽管面临经济困境，年轻一代仍重新燃起了对未来的希望。</div>
+        <div class="note-item" id="n-p7-2"><b>be struck by</b> /bi strʌk baɪ/<br>英文释义：<br>中文释义：被……深深打动；对……印象深刻；因……而震撼<br>文中意：指理想汽车所展现出的光明前景与福特百年工厂即将关闭的命运之间形成的强烈反差，给马伊赫扎克带来了巨大的情感冲击。struck是strike的过去分词。例句1：I was struck by the contrast between the city’s enormous wealth and the poverty on its streets. 这座城市的巨额财富与街头贫困景象之间的鲜明反差令我深感震撼。例句2：She was deeply struck by the dignity with which the workers faced unemployment. 工人们面对失业时所展现出的尊严令她深受触动。</div>
+        <div class="note-item" id="n-p7-3"><b>staple</b> /ˈsteɪpəl/ n.<br>英文释义：<br>中文释义：主食；主要产品；重要组成部分；不可或缺的事物<br>文中意：指福特科隆工厂长期以来一直是欧洲汽车制造业的重要组成部分。staple本义可以指日常生活中的“主食”，引申为某个领域中长期存在且占据重要地位的事物。例句1：Manufacturing has long been a staple of the German economy. 长期以来，制造业一直是德国经济的重要支柱。例句2：What was once considered a luxury has become a staple of everyday life. 曾经被视为奢侈品的东西，如今已经成为日常生活中不可或缺的一部分。</div>
+        <div class="note-item" id="n-p7-4"><b>inception</b> /ɪnˈsepʃən/ n.<br>英文释义：<br>中文释义：创立；开端；成立之初；开始阶段<br>文中意：指福特科隆工厂于20世纪30年代初建立。since its inception是外刊中的高频正式表达，意为“自成立以来；自创立之初”。例句1：Since its inception, the organization has provided educational opportunities for millions of children. 自成立以来，该组织已经为数百万儿童提供了受教育的机会。例句2：The project has been plagued by financial difficulties since its inception. 该项目自启动以来就一直受到资金困难的困扰。</div>
+        <div class="note-item" id="n-p7-5"><b>discontinue</b> /ˌdɪskənˈtɪnjuː/ v.<br>英文释义：<br>中文释义：停止；终止；中断；停止生产；停止供应<br>文中意：指福特汽车决定停止生产嘉年华这一车型。discontinuing在原文中为动名词，作介词 like的宾语，举例说明马伊赫扎克所批评的经营决策。例句1：The manufacturer decided to discontinue several models due to declining demand. 由于需求下降，这家制造商决定停产数款车型。例句2：The airline announced that it would discontinue all unprofitable international routes. 这家航空公司宣布将停飞所有无法盈利的国际航线。</div>
+        <div class="note-item" id="n-p7-6"><b>amid</b> /əˈmɪd/ prep.<br>英文释义：<br>中文释义：在……之中；在……期间；在……的背景下<br>文中意：指福特是在面临大众车型盈利困难的背景下作出了停产嘉年华的决定。amid是新闻报道中常见的介词，后面通常接名词或名词短语，用于交代事件发生的背景。例句1：The CEO stepped down amid growing criticism of the company’s business strategy. 在外界对公司经营战略的批评日益加剧之际，这位首席执行官辞去了职务。例句2：Gold prices soared amid mounting concerns about global economic instability. 在人们对全球经济不稳定的担忧不断加剧之际，黄金价格飙升。</div>
+        <div class="note-item" id="n-p7-7"><b>mainstream</b> /ˈmeɪnstriːm/ adj.<br>英文释义：<br>中文释义：主流的；大众化的；面向普通消费者的<br>文中意：mainstream vehicles指面向广大普通消费者、具有较为普遍市场需求的大众车型，与前文提及的premium vehicles（高端汽车）相对应。例句1：Electric vehicles are gradually moving from a niche market into the mainstream market. 电动汽车正逐渐从小众市场走向主流市场。例句2：Many technologies that were once considered revolutionary have now become mainstream. 许多曾经被视为革命性的技术如今已经成为主流。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p8">
+      <div class="p-label">Paragraph 8</div>
+      <div class="en-block en">The Cologne plant <mark class="voc" data-note="n-p8-1">is slated to</mark> close in 2028, the latest sign of a struggling European auto sector. Volkswagen is <mark class="voc" data-note="n-p8-2">shedding</mark> thousands of jobs across Europe and closing a German plant for the first time in its nearly 90-year history. Ford said it “<mark class="voc" data-note="n-p8-3">is committed to</mark> <mark class="voc" data-note="n-p8-4">maintaining a strong presence</mark> in Cologne,” redeveloping the site for product development, <mark class="voc" data-note="n-p8-5">parts distribution</mark> and sales.</div>
+      <div class="zh-block">科隆工厂计划于2028年关闭，这是欧洲汽车行业举步维艰的最新迹象。大众汽车正在欧洲各地裁减数千个工作岗位，并将在其近90年的历史上首次关闭一家位于德国本土的工厂。福特表示，公司“致力于继续在科隆保持强大的业务布局”，并将对该厂区进行重新开发，用于产品研发、零部件配送及销售业务。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p8-1"><b>be slated to do sth.</b> /bi ˈsleɪtɪd tə duː/<br>英文释义：<br>中文释义：预定做某事；按计划将要做某事；预计将……<br>文中意：指科隆工厂计划于2028年关闭。第二段中的be slated for closure与本段的be slated to close含义相同，前者接名词，后者接动词原形，是外刊中常见的同义替换。例句1：The new semiconductor factory is slated to begin production in early 2028. 这座新建的半导体工厂计划于2028年初投产。例句2：The legislation is slated to take effect at the beginning of next year. 这项法案预计将于明年年初生效。</div>
+        <div class="note-item" id="n-p8-2"><b>shed jobs</b> /ʃed dʒɑːbz/<br>英文释义：<br>中文释义：裁员；削减工作岗位；精简人员<br>文中意：指大众汽车正在欧洲各地裁减数千个工作岗位。shed本义为“脱落；蜕去；脱去”，例如蛇蜕皮、树木落叶，引申为企业削减人员或去除负担。其过去式和过去分词均为shed。例句1：The manufacturing sector has shed more than 50,000 jobs over the past decade. 过去十年来，制造业已经削减了五万多个工作岗位。例句2：The struggling airline is expected to shed thousands of jobs as part of a broader restructuring plan. 作为一项更大规模重组计划的一部分，这家陷入困境的航空公司预计将裁员数千人。</div>
+        <div class="note-item" id="n-p8-3"><b>be committed to doing sth.</b> /bi kəˈmɪtɪd tə ˈduːɪŋ/<br>英文释义：<br>中文释义：致力于做某事；坚定地承诺做某事；决心做某事<br>文中意：指福特承诺即使关闭汽车制造工厂，也会继续在科隆维持重要的业务布局。这里的to为介词，因此后面接动名词maintaining。例句1：The company remains committed to reducing its carbon emissions despite rising production costs. 尽管生产成本不断上涨，这家公司依然致力于减少碳排放。例句2：The government is committed to protecting workers whose livelihoods are threatened by automation. 政府致力于保护那些生计受到自动化技术威胁的工人。</div>
+        <div class="note-item" id="n-p8-4"><b>maintain a strong presence</b> /meɪnˈteɪn ə strɔːŋ ˈprezəns/<br>英文释义：<br>中文释义：保持强大的影响力；维持重要的业务布局；继续占据重要地位<br>文中意：指福特虽然计划关闭科隆的汽车制造工厂，但仍将通过产品研发、零部件配送和销售等业务维持公司在当地的重要地位。presence在商业语境中常指企业在某一地区的业务规模、市场布局及影响力。例句1：Despite fierce competition from local brands, the company has maintained a strong presence in the Asian market. 尽管面临本土品牌的激烈竞争，这家公司依然在亚洲市场保持着强大的影响力。例句2：The bank intends to maintain a strong presence in Europe even after relocating its headquarters. 即使在总部搬迁之后，这家银行仍打算在欧洲维持重要的业务布局。</div>
+        <div class="note-item" id="n-p8-5"><b>parts distribution</b> /pɑːrts ˌdɪstrɪˈbjuːʃən/<br>英文释义：<br>中文释义：零部件分销；零部件配送；配件供应<br>文中意：指福特计划在科隆原厂区开展汽车零部件的供应与配送业务。distribution在商业及供应链语境中常表示商品从供应方向经销商或消费者流通的过程。例句1：The automaker has established a global parts distribution network to improve after-sales service. 这家汽车制造商建立了全球零部件配送网络，以改善售后服务。例句2：Disruptions to parts distribution have forced many repair shops to delay vehicle repairs. 零部件配送受阻迫使许多维修店推迟汽车维修工作。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p9">
+      <div class="p-label">Paragraph 9</div>
+      <div class="en-block en">Though Majchrzak gave his video a <mark class="voc" data-note="n-p9-1">provocative</mark> title—“Is it really over now?”—he said the German auto industry is still doing some things right. A new collection of Mercedes-Benz EVs is selling <mark class="voc" data-note="n-p9-2">briskly</mark> in Europe, <mark class="voc" data-note="n-p9-3">as is</mark> the Volkswagen ID. Polo, a small electric <mark class="voc" data-note="n-p9-4">hatchback</mark>. But he believes the days of Western automakers relying on <mark class="voc" data-note="n-p9-5">heritage</mark> to <mark class="voc" data-note="n-p9-6">sway</mark> car buyers are over. Technology and innovation are what matter today, and China has <mark class="voc" data-note="n-p9-7">climbed into the driver’s seat</mark> much faster than he could have imagined. He recalled automotive <mark class="voc" data-note="n-p9-8">trade shows</mark> in recent years where Chinese students would <mark class="voc" data-note="n-p9-9">pore over</mark> vehicles, taking <mark class="voc" data-note="n-p9-10">copious</mark> notes and photographing every feature before going home so engineers could copy what they had seen. He no longer sees that, he said. “There’s nothing to copy,” he said. “Not anymore.”</div>
+      <div class="zh-block">尽管马伊赫扎克给自己的视频起了一个颇具挑衅意味的标题——“现在真的结束了吗？”——但他表示，德国汽车工业在某些方面依然做得不错。梅赛德斯-奔驰推出的一系列新款电动汽车在欧洲十分畅销，大众汽车旗下的一款小型电动掀背车ID.Polo同样如此。但他认为，西方汽车制造商依靠品牌历史底蕴打动购车者的时代已经结束了。如今，真正重要的是技术与创新，而中国坐上驾驶席、取得主导地位的速度，远远超出了他的想象。他回忆起近些年的汽车展会，在那里，中国学生过去常常仔细研究各种汽车，做大量笔记，并将每一处配置和细节拍摄下来，以便回国后工程师能够模仿他们所看到的东西。他说，如今再也看不到这样的场景了。“已经没什么可模仿的了。”他说，“再也没有了。”</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p9-1"><b>provocative</b> /prəˈvɑːkətɪv/ adj.<br>英文释义：<br>中文释义：挑衅性的；引发争议的；刺激性的；发人深省的<br>文中意：形容马伊赫扎克的视频标题“Is it really over now?”具有强烈的话题性，容易引发人们对德国汽车工业未来的争论与思考。该词源自动词provoke，意为“激起；引发；挑衅”。例句1：The author raises a provocative question about whether technology is making us less human. 作者提出了一个发人深省的问题：技术是否正在让我们失去人性？例句2：His provocative remarks about the decline of Western civilization sparked a heated debate. 他关于西方文明衰落的争议性言论引发了激烈的辩论。</div>
+        <div class="note-item" id="n-p9-2"><b>briskly</b> /ˈbrɪskli/ adv.<br>英文释义：<br>中文释义：轻快地；迅速地；活跃地；兴旺地<br>文中意：sell briskly是商业外刊中的常见搭配，表示“销售火爆；十分畅销”。brisk既可以形容轻快的步伐，也可以形容活跃的商业活动。例句1：Tickets for the highly anticipated concert sold briskly within hours of going on sale. 这场备受期待的音乐会门票在开售后的几个小时内就卖得十分火爆。例句2：Despite growing economic uncertainty, luxury goods continue to sell briskly in several Asian markets. 尽管经济不确定性日益加剧，奢侈品在多个亚洲市场依然十分畅销。</div>
+        <div class="note-item" id="n-p9-3"><b>as is + 名词</b> /æz ɪz/<br>英文释义：<br>中文释义：……也是如此；……同样如此<br>文中意：as is the Volkswagen ID. Polo意为“大众ID. Polo同样如此”。这里使用了as引导的倒装结构，省略了前文已经出现的selling briskly in Europe，避免重复。这种表达常见于较正式的书面英语。例句1：The housing market is showing signs of recovery, as is the manufacturing sector. 房地产市场正在显现复苏迹象，制造业同样如此。例句2：Demand for electric vehicles is growing rapidly, as is the need for charging infrastructure. 电动汽车的需求正在迅速增长，对充电基础设施的需求同样如此。</div>
+        <div class="note-item" id="n-p9-4"><b>hatchback</b> /ˈhætʃbæk/ n.<br>英文释义：<br>中文释义：掀背式汽车；掀背车；两厢车<br>文中意：指大众汽车旗下的ID. Polo小型电动掀背车，其后车门与后挡风玻璃可以一同向上掀起。例句1：Compact hatchbacks are particularly popular in European cities where parking space is limited. 在停车空间有限的欧洲城市，小型掀背车尤其受欢迎。例句2：The affordable electric hatchback is designed to appeal to young urban commuters. 这款价格亲民的电动掀背车旨在吸引年轻的城市通勤者。</div>
+        <div class="note-item" id="n-p9-5"><b>heritage</b> /ˈherɪtɪdʒ/ n.<br>英文释义：<br>中文释义：遗产；传统；历史积淀；文化底蕴<br>文中意：指西方传统汽车制造商经过数十年乃至上百年所积累的品牌历史、工业传统、技术声誉及品牌价值。brand heritage意为“品牌传承；品牌历史底蕴”。例句1：The luxury fashion house has built its reputation on a rich heritage of craftsmanship. 这家奢侈时装品牌凭借深厚的手工艺传统建立了良好的声誉。例句2：A company’s heritage can be a valuable asset, but it can also become an obstacle to innovation. 一家企业的历史积淀可以是一笔宝贵的财富，但也可能成为创新的障碍。</div>
+        <div class="note-item" id="n-p9-6"><b>sway</b> /sweɪ/ v.<br>英文释义：<br>中文释义：摇摆；摇动；影响；左右；说服<br>文中意：指西方汽车制造商过去能够凭借悠久的品牌历史和声誉影响消费者的购车决策。 sway本义为“来回摇摆”，引申为使他人的立场或想法发生动摇和改变。例句1：The scandal could sway undecided voters in the final days of the election. 这起丑闻可能会在选举的最后几天左右那些尚未做出决定的选民。例句2：Younger consumers are less likely to be swayed by brand reputation alone. 年轻消费者越来越不容易仅仅因为品牌声誉而改变自己的购买决定。</div>
+        <div class="note-item" id="n-p9-7"><b>climb into the driver’s seat</b> /klaɪm ˈɪntuː ðə ˈdraɪvərz siːt/<br>英文释义：<br>中文释义：坐上驾驶席；取得主导地位；掌握主动权<br>文中意：指中国在汽车技术与创新领域迅速取得主导地位。in the driver’s seat本义为“坐在驾驶席上”，引申为“掌握控制权；占据主导地位”。作者巧妙地结合汽车行业的主题使用这一比喻，与文章开头德国车评人驾驶中国汽车的场景形成呼应。例句1：The acquisition has put the company firmly in the driver’s seat in the global semiconductor industry. 此次收购使这家公司在全球半导体行业牢牢占据了主导地位。例句2：With more choices and greater access to information, consumers are increasingly in the driver’s seat. 随着选择越来越多、获取信息越来越方便，消费者正日益掌握主动权。</div>
+        <div class="note-item" id="n-p9-8"><b>trade show</b> /ˈtreɪd ʃoʊ/ n.<br>英文释义：<br>中文释义：行业展览会；贸易展览会；专业展会<br>文中意：指各大汽车制造商集中展示最新车型、技术及产品配置的汽车行业展览会。例句1：The annual technology trade show attracts thousands of companies from around the world. 这场一年一度的科技展吸引了来自世界各地的数千家企业。例句2：The manufacturer unveiled its latest electric vehicle at an international trade show. 这家制造商在一场国际贸易展览会上发布了最新款电动汽车。</div>
+        <div class="note-item" id="n-p9-9"><b>pore over</b> /pɔːr oʊvər/<br>英文释义：<br>中文释义：仔细钻研；专心研读；细致研究；聚精会神地查看<br>文中意：指中国学生过去常常在汽车展会上仔细研究汽车的各项设计、配置及技术细节。pore over强调长时间、全神贯注地研究某物，注意不要与pour over（将液体倒在……上）混淆。例句1：The investigative journalists spent months poring over thousands of confidential documents. 调查记者花了数月时间仔细研究数千份机密文件。例句2：Engineers pored over the original blueprints in an attempt to identify the design flaw. 工程师们仔细研究原始设计图纸，试图找出设计缺陷。</div>
+        <div class="note-item" id="n-p9-10"><b>copious</b> /ˈkoʊpiəs/ adj.<br>英文释义：<br>中文释义：大量的；丰富的；充裕的；详尽的<br>文中意：指中国学生在车展上做了大量而详尽的笔记。copious是一个较为正式的形容词，常与notes、amounts、evidence、tears等名词搭配。例句1：The report contains copious evidence of corporate mismanagement. 这份报告包含大量有关企业管理不善的证据。例句2：She conducted extensive research and collected copious amounts of data before publishing her findings. 她在发表研究成果之前进行了广泛的研究，并收集了大量数据。</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 右侧查询面板 ==================== -->
+  <aside class="side" id="side-panel">
+    <div class="side-inner">
+      <div class="side-head">
+        <h2>查询面板</h2>
+        <button class="side-collapse" onclick="toggleSide()">收起面板</button>
+      </div>
+
+      <div class="side-body" id="side-body">
+
+        <div class="search-box">
+          <input type="text" id="search-input" placeholder="输入单词 / 短语，实时检索全文…"
+                 oninput="doSearch(this.value)">
+          <div class="search-result" id="search-result"></div>
+        </div>
+
+        <div class="tab-panes">
+          <div class="tab-pane active" id="tab-1">
+            <div class="tab-list" id="vocab-list">
+<div class="row" id="v-1"><div class="row-top"><span class="w en">tearful</span><span class="ph en">/ˈtɪərfəl/</span><a class="src" href="#p-headline">标题</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-2"><div class="row-top"><span class="w en">go viral</span><span class="ph en">/ɡoʊ ˈvaɪrəl/</span><a class="src" href="#p-headline">标题</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-3"><div class="row-top"><span class="w en">against the backdrop of</span><span class="ph en">/əˈɡenst ðə ˈbækdrɑːp əv/</span><a class="src" href="#p-headline">标题</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-4"><div class="row-top"><span class="w en">founder</span><span class="ph en">/ˈfaʊndər/</span><a class="src" href="#p-headline">标题</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-5"><div class="row-top"><span class="w en">rave about</span><span class="ph en">/reɪv əˈbaʊt/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-6"><div class="row-top"><span class="w en">melancholy</span><span class="ph en">/ˈmelənkɑːli/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-7"><div class="row-top"><span class="w en">pass over sb.</span><span class="ph en">/pæs ˈoʊvər/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-8"><div class="row-top"><span class="w en">fly down</span><span class="ph en">/flaɪ daʊn/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-9"><div class="row-top"><span class="w en">Autobahn</span><span class="ph en">/ˈɔːtoʊbɑːn/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-10"><div class="row-top"><span class="w en">feature-packed</span><span class="ph en">/ˈfiːtʃər pækt/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-11"><div class="row-top"><span class="w en">plague</span><span class="ph en">/pleɪɡ/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-12"><div class="row-top"><span class="w en">plant</span><span class="ph en">/plænt/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-13"><div class="row-top"><span class="w en">dab</span><span class="ph en">/dæb/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-14"><div class="row-top"><span class="w en">unprecedented</span><span class="ph en">/ʌnˈpresɪdentɪd/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-15"><div class="row-top"><span class="w en">blow up</span><span class="ph en">/bloʊ ʌp/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-16"><div class="row-top"><span class="w en">interpret A as B</span><span class="ph en">/ɪnˈtɜːrprət/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-17"><div class="row-top"><span class="w en">death knell</span><span class="ph en">/ˈdeθ nel/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-18"><div class="row-top"><span class="w en">fake one's tears</span><span class="ph en">/feɪk wʌnz tɪrz/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-19"><div class="row-top"><span class="w en">be slated for</span><span class="ph en">/bi ˈsleɪtɪd fɔːr/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-20"><div class="row-top"><span class="w en">for clicks</span><span class="ph en">/fɔːr klɪks/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-21"><div class="row-top"><span class="w en">one way or another</span><span class="ph en">/wʌn weɪ ɔːr əˈnʌðər/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-22"><div class="row-top"><span class="w en">poignant</span><span class="ph en">/ˈpɔɪnjənt/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-23"><div class="row-top"><span class="w en">capture a moment of</span><span class="ph en">/ˈkæptʃər ə ˈmoʊmənt əv/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-24"><div class="row-top"><span class="w en">on the rise</span><span class="ph en">/ɑːn ðə raɪz/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-25"><div class="row-top"><span class="w en">play defense</span><span class="ph en">/pleɪ dɪˈfens/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-26"><div class="row-top"><span class="w en">secure</span><span class="ph en">/sɪˈkjʊr/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-27"><div class="row-top"><span class="w en">encompass</span><span class="ph en">/ɪnˈkʌmpəs/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-28"><div class="row-top"><span class="w en">everything from A to B</span><span class="ph en">/ˈevriθɪŋ frəm eɪ tə biː/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-29"><div class="row-top"><span class="w en">nostalgia</span><span class="ph en">/nɑːˈstældʒə/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-30"><div class="row-top"><span class="w en">anger over</span><span class="ph en">/ˈæŋɡər ˈoʊvər/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-31"><div class="row-top"><span class="w en">what sb. calls sth.</span><span class="ph en">/wʌt ˈsʌmbədi kɔːlz ˈsʌmθɪŋ/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-32"><div class="row-top"><span class="w en">empathy</span><span class="ph en">/ˈempəθi/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-33"><div class="row-top"><span class="w en">by background</span><span class="ph en">/baɪ ˈbækɡraʊnd/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-34"><div class="row-top"><span class="w en">be biased toward</span><span class="ph en">/bi ˈbaɪəst təˈwɔːrd/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-35"><div class="row-top"><span class="w en">personal history with</span><span class="ph en">/ˈpɜːrsənəl ˈhɪstəri wɪð/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-36"><div class="row-top"><span class="w en">surface</span><span class="ph en">/ˈsɜːrfɪs/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-37"><div class="row-top"><span class="w en">take great pride in</span><span class="ph en">/teɪk ɡreɪt praɪd ɪn/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-38"><div class="row-top"><span class="w en">jersey</span><span class="ph en">/ˈdʒɜːrzi/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-39"><div class="row-top"><span class="w en">stitch</span><span class="ph en">/stɪtʃ/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-40"><div class="row-top"><span class="w en">serve the broad market</span><span class="ph en">/sɜːrv ðə brɔːd ˈmɑːrkɪt/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-41"><div class="row-top"><span class="w en">without peer</span><span class="ph en">/wɪˈðaʊt pɪr/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-42"><div class="row-top"><span class="w en">premium</span><span class="ph en">/ˈpriːmiəm/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-43"><div class="row-top"><span class="w en">arena</span><span class="ph en">/əˈriːnə/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-44"><div class="row-top"><span class="w en">dismiss</span><span class="ph en">/dɪsˈmɪs/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-45"><div class="row-top"><span class="w en">capture the magic of</span><span class="ph en">/ˈkæptʃər ðə ˈmædʒɪk əv/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-46"><div class="row-top"><span class="w en">extended-range</span><span class="ph en">/ɪkˌstendɪd reɪndʒ/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-47"><div class="row-top"><span class="w en">on the market</span><span class="ph en">/ɑːn ðə ˈmɑːrkɪt/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-48"><div class="row-top"><span class="w en">a bounty of</span><span class="ph en">/ə ˈbaʊnti əv/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-49"><div class="row-top"><span class="w en">scent dispenser</span><span class="ph en">/sent dɪ spensər/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-50"><div class="row-top"><span class="w en">lie-flat</span><span class="ph en">/ˌlaɪ ˈflæt/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-51"><div class="row-top"><span class="w en">top</span><span class="ph en">/tɑːp/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-52"><div class="row-top"><span class="w en">over-the-top</span><span class="ph en">/ˌoʊvər ðə ˈtɑːp/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-53"><div class="row-top"><span class="w en">Bentley Bentayga</span><span class="ph en">/ˈbentli benˈteɪɡə/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-54"><div class="row-top"><span class="w en">Rolls-Royce Cullinan</span><span class="ph en">/ˌroʊlz ˈrɔɪs ˈkʌlɪnən/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-55"><div class="row-top"><span class="w en">a sense of promise</span><span class="ph en">/ə sens əv ˈprɑːmɪs/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-56"><div class="row-top"><span class="w en">be struck by</span><span class="ph en">/bi strʌk baɪ/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-57"><div class="row-top"><span class="w en">staple</span><span class="ph en">/ˈsteɪpəl/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-58"><div class="row-top"><span class="w en">inception</span><span class="ph en">/ɪnˈsepʃən/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-59"><div class="row-top"><span class="w en">discontinue</span><span class="ph en">/ˌdɪskənˈtɪnjuː/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-60"><div class="row-top"><span class="w en">amid</span><span class="ph en">/əˈmɪd/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-61"><div class="row-top"><span class="w en">mainstream</span><span class="ph en">/ˈmeɪnstriːm/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-62"><div class="row-top"><span class="w en">be slated to do sth.</span><span class="ph en">/bi ˈsleɪtɪd tə duː/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-63"><div class="row-top"><span class="w en">shed jobs</span><span class="ph en">/ʃed dʒɑːbz/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-64"><div class="row-top"><span class="w en">be committed to doing sth.</span><span class="ph en">/bi kəˈmɪtɪd tə ˈduːɪŋ/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-65"><div class="row-top"><span class="w en">maintain a strong presence</span><span class="ph en">/meɪnˈteɪn ə strɔːŋ ˈprezəns/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-66"><div class="row-top"><span class="w en">parts distribution</span><span class="ph en">/pɑːrts ˌdɪstrɪˈbjuːʃən/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-67"><div class="row-top"><span class="w en">provocative</span><span class="ph en">/prəˈvɑːkətɪv/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-68"><div class="row-top"><span class="w en">briskly</span><span class="ph en">/ˈbrɪskli/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-69"><div class="row-top"><span class="w en">as is + 名词</span><span class="ph en">/æz ɪz/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-70"><div class="row-top"><span class="w en">hatchback</span><span class="ph en">/ˈhætʃbæk/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-71"><div class="row-top"><span class="w en">heritage</span><span class="ph en">/ˈherɪtɪdʒ/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-72"><div class="row-top"><span class="w en">sway</span><span class="ph en">/sweɪ/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-73"><div class="row-top"><span class="w en">climb into the driver’s seat</span><span class="ph en">/klaɪm ˈɪntuː ðə ˈdraɪvərz siːt/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-74"><div class="row-top"><span class="w en">trade show</span><span class="ph en">/ˈtreɪd ʃoʊ/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-75"><div class="row-top"><span class="w en">pore over</span><span class="ph en">/pɔːr oʊvər/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：</div></div>
+<div class="row" id="v-76"><div class="row-top"><span class="w en">copious</span><span class="ph en">/ˈkoʊpiəs/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：</div></div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="tab-2">
+            <div class="tab-list" id="proper-list">
+<div class="row" id="pn-1"><div class="row-top"><span class="w">Thomas Majchrzak / 托马斯·马伊赫扎克</span></div><div class="def">托马斯·马伊赫扎克出生于1986年，是德国汽车评论员、新闻记者及汽车媒体Autogefühl的创始人。他于2004年开始新闻职业生涯，曾在德国《西德意志汇报》担任地方新闻记者，后来在多特蒙德大学学习新闻学，撰写了1000多篇新闻报道和专题文章。2013年，他创办了汽车测评平台Autogefühl，凭借详细的车辆测评和实际驾驶体验，在国际汽车领域积累了广泛的影响力。</div></div>
+<div class="row" id="pn-2"><div class="row-top"><span class="w">Autobahn / 德国高速公路</span></div><div class="def">德国高速公路是世界上最著名的高速公路系统之一，部分路段因不设一般最高限速而闻名。对于没有明确限速规定的路段，德国建议符合条件的车辆以每小时130公里的速度行驶，但驾驶者可以根据道路状况、天气和车辆性能选择更高的安全行驶速度。德国高速公路也因此成为汽车制造商和汽车爱好者检验车辆高速稳定性、动力性能和操控表现的重要场所。</div></div>
+<div class="row" id="pn-3"><div class="row-top"><span class="w">Ford Cologne Plant / 福特科隆工厂</span></div><div class="def">福特科隆工厂位于德国科隆市尼尔区，1931年正式投入生产，第一辆下线的汽车是福特 AA型卡车。此后近一个世纪，这座工厂生产了多款具有代表性的汽车，成为福特在欧洲的重要制造基地。2026年12月，福特宣布计划于2028年年中结束该工厂的整车生产，约2300个工作岗位受到影响，部分零部件制造及其他业务将继续保留。</div></div>
+<div class="row" id="pn-4"><div class="row-top"><span class="w">Chinese Automakers’ Market Share in Europe / 中国汽车企业的欧洲市场份额</span></div><div class="def">根据欧洲汽车制造商协会公布的数据，2026年10月，吉利、比亚迪、上汽、奇瑞、零跑和小鹏六家中国汽车企业在欧盟、欧洲自由贸易联盟及英国市场的新车注册份额合计约为14.8%，而2025年同期为9%。其中，吉利集团的统计数据还包括沃尔沃、极星、路特斯等旗下品牌，体现了中国汽车企业通过自主品牌出口、海外收购和跨国合作等多种方式参与国际市场竞争。</div></div>
+<div class="row" id="pn-5"><div class="row-top"><span class="w">Autogefühl / 德国汽车测评平台</span></div><div class="def">Autogefühl由德语中的Auto（汽车）和Gefühl（感觉、感受）组成，可以理解为“汽车体验”。该平台创立于2013年，以长视频汽车测评为主要特色，内容涵盖车辆外观、内部空间、座椅舒适度、车载系统、动力性能及实际驾驶体验。其测评覆盖全球多个汽车品牌，根据官方网站介绍，该平台各渠道累计拥有超过400万订阅者，每年获得超过10 亿次观看。</div></div>
+<div class="row" id="pn-6"><div class="row-top"><span class="w">Principal-Agent Problem / 委托代理问题</span></div><div class="def">委托代理问题是经济学和现代企业管理中的重要概念，指委托人与代理人之间由于利益目标不同、信息不对称而产生的矛盾。例如，企业股东将经营管理权交给职业经理人，但管理层可能更加关注个人薪酬、短期业绩和职位稳定性，从而作出不利于企业长期发展的决策。当经营决策失败时，损失还可能由股东、普通员工及其他利益相关者共同承担。</div></div>
+<div class="row" id="pn-7"><div class="row-top"><span class="w">Ford Fiesta / 福特嘉年华</span></div><div class="def">福特嘉年华是福特汽车旗下极具代表性的小型汽车，凭借相对亲民的价格、经济的油耗和灵活的车身设计，长期受到欧洲普通家庭的欢迎。德国科隆工厂从1979年开始生产嘉年华，直到2023年7月7日最后一辆嘉年华正式下线，结束了约44年的生产历史，累计生产约950万辆。对于许多欧洲家庭而言，嘉年华承载着几代人的日常出行和成长记忆。</div></div>
+<div class="row" id="pn-8"><div class="row-top"><span class="w">German Engineering / 德国工程技术</span></div><div class="def">德国工程技术长期以来以机械精密度、生产工艺、可靠性和严谨的工业标准著称。在传统燃油汽车时代，发动机、变速箱、底盘调校以及高速行驶稳定性是德国汽车制造商的重要竞争优势。随着汽车产业逐渐向电动化和智能化方向发展，动力电池、电机、电控系统、软件架构和智能驾驶技术的重要性不断提升，全球汽车制造业的技术竞争格局也随之发生变化。</div></div>
+<div class="row" id="pn-9"><div class="row-top"><span class="w">Extended-Range Electric Vehicle，EREV / 增程式电动汽车</span></div><div class="def">增程式电动汽车是一种主要依靠电动机驱动车轮，同时配备辅助发电装置的新能源汽车。在典型的增程式动力系统中，车辆可以通过外部充电获得电能，当电量不足或系统需要时，燃油发动机启动并带动发电机发电，为车辆提供额外电能。由于发动机主要承担发电任务，这种技术路线能够兼顾电动汽车的驾驶平顺性和传统燃油汽车长途补能的便利性，缓解消费者的续航焦虑。</div></div>
+<div class="row" id="pn-10"><div class="row-top"><span class="w">Li Auto L8 Livis / 理想L8 Livis</span></div><div class="def">理想汽车是中国新能源汽车制造商，主要聚焦家庭用户和中高端智能电动汽车市场。 2026年6月23日，理想汽车正式发布全新一代理想L8五座旗舰SUV，推出Ultra和Livis 两个版本，官方上市价格分别为36.98万元和42.98万元人民币。该车型强调家庭出行场景中的空间利用、座椅舒适性、智能化及乘坐体验，体现了中国新能源汽车企业在产品定位和消费者需求方面的探索。</div></div>
+<div class="row" id="pn-11"><div class="row-top"><span class="w">EU Tariffs on Chinese Electric Vehicles / 欧盟对中国电动汽车加征关税</span></div><div class="def">2024年，欧盟委员会在完成反补贴调查后，决定对原产于中国的部分进口电动汽车征收额外反补贴税。欧盟方面认为，中国电动汽车产业获得的部分补贴可能对欧洲本土汽车制造商构成损害威胁。相关法规还将符合条件的、配备内燃机增程器且完全由电动机驱动车轮的汽车纳入适用范围。额外关税可能增加中国汽车进入欧洲市场的成本，影响企业的海外定价及市场竞争策略。</div></div>
+<div class="row" id="pn-12"><div class="row-top"><span class="w">Brand Premium / 品牌溢价</span></div><div class="def">品牌溢价是指消费者愿意为某一品牌所具有的历史传承、市场声誉、文化内涵、身份象征及情感价值支付的额外价格。在豪华汽车市场中，宝马X5、宝马X7、宾利添越和劳斯莱斯库里南分别代表不同层次的豪华汽车消费市场，其定价受到制造成本、技术性能、生产工艺、个性化服务及品牌价值等多重因素的影响。随着新兴汽车品牌提供越来越丰富的技术和舒适性配置，传统豪华品牌也面临如何维持品牌溢价的挑战。</div></div>
+<div class="row" id="pn-13"><div class="row-top"><span class="w">Discontinuation of the Ford Fiesta / 福特嘉年华停产</span></div><div class="def">2023年7月，福特正式结束嘉年华车型的生产。尽管嘉年华曾经是欧洲最畅销的小型汽车之一，但小型汽车通常售价较低，在人工、原材料、研发及法规合规成本不断上升的情况下，企业的利润空间容易受到压缩。福特将科隆工厂的生产重心转向电动汽车，希望通过产品结构调整推动企业转型。嘉年华的停产也引发了传统汽车制造商是否正在逐渐放弃大众平价汽车市场的讨论。</div></div>
+<div class="row" id="pn-14"><div class="row-top"><span class="w">Modular Electric Drive Matrix，MEB / 大众模块化电动汽车平台</span></div><div class="def">MEB是大众汽车集团开发的模块化电动汽车平台，其德语全称为Modularer E- Antriebs-Baukasten，主要涉及电池布局、电动驱动系统及底盘等基础技术架构。通过统一的技术平台，汽车制造商可以开发不同尺寸、外观和定位的车型，从而减少重复研发并降低生产成本。福特与大众汽车集团合作，利用MEB平台在科隆工厂生产欧洲市场的福特Explorer和Capri电动汽车。</div></div>
+<div class="row" id="pn-15"><div class="row-top"><span class="w">Ford Cologne Electric Vehicle Center / 福特科隆工厂的电动化转型</span></div><div class="def">福特曾投入约20亿美元，对拥有悠久历史的科隆工厂进行现代化改造，使其从传统燃油汽车制造基地转型为电动汽车生产中心。2024年，该工厂开始生产纯电动Explorer，随后又投入生产Capri。然而，新车型面临激烈的市场竞争，福特最终宣布计划于2028年结束当地的整车生产。这一案例反映了传统汽车制造商在电动化转型过程中面临的高额投资、市场需求变化及投资回报压力。</div></div>
+<div class="row" id="pn-16"><div class="row-top"><span class="w">Volkswagen Transparent Factory / 大众汽车透明工厂</span></div><div class="def">大众汽车位于德国德累斯顿的透明工厂曾是德国现代汽车工业的重要象征，因建筑采用大量透明玻璃、参观者能够直接观察汽车生产过程而得名。该工厂曾生产大众辉腾、宾利飞驰等豪华车型，随后转型生产电动汽车。2025年12月16日，最后一辆红色大众ID.3正式下线，结束了长达24年的整车生产历史。大众计划与德累斯顿工业大学合作，将部分厂区改造为创新园区，并保留营销及销售等业务。</div></div>
+<div class="row" id="pn-17"><div class="row-top"><span class="w">IAA Mobility / 德国国际汽车展</span></div><div class="def">德国国际汽车展是全球具有重要影响力的汽车行业展览会之一，长期以来是世界各大汽车制造商展示新车型、工程技术及未来发展战略的重要平台。2023年，慕尼黑国际汽车展的中国参展企业数量较此前增加了一倍以上，中国成为除东道主德国之外参展阵容最强大的国家之一。同年，世界新能源汽车大会首次走出中国，在德国慕尼黑举行，反映了中国新能源汽车产业在全球汽车行业中的影响力不断提升。</div></div>
+<div class="row" id="pn-18"><div class="row-top"><span class="w">Volkswagen–XPeng Partnership / 大众汽车与小鹏汽车的技术合作</span></div><div class="def">2023年，德国大众汽车集团宣布与中国小鹏汽车建立战略合作关系，随后双方签署联合开发协议，共同开发面向中国市场的智能电动汽车。大众汽车希望借助小鹏汽车在智能电动汽车平台及相关技术领域的研发能力，缩短产品开发周期，提高市场竞争力。过去，中国汽车制造商主要通过引进国外技术和建立合资企业积累制造经验，而如今，中国企业也开始向传统国际汽车巨头提供技术支持，全球汽车产业的技术交流正在呈现出更加双向化的发展趋势。早安英文 MORNING ENGLISH 20261127<div class="def role">依据《华尔街日报》2026-12-22 报道。</div></div></div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="tab-3">
+            <div class="p-nav">
+<a href="#p-headline">标题 · 华尔街日报<span class="hint">中国汽车攻入欧洲高端市场，德国人终于感到害怕了</span></a>
+<a href="#p1">Paragraph 1<span class="hint">Auto reviewer Thomas Majchrzak was…</span></a>
+<a href="#p2">Paragraph 2<span class="hint">Majchrzak was driving near Ford Mo…</span></a>
+<a href="#p3">Paragraph 3<span class="hint">In an interview with The Wall Stre…</span></a>
+<a href="#p4">Paragraph 4<span class="hint">While he is German, he said he isn…</span></a>
+<a href="#p5">Paragraph 5<span class="hint">While the Fiesta served the broad …</span></a>
+<a href="#p6">Paragraph 6<span class="hint">Li Auto is a premium brand in Chin…</span></a>
+<a href="#p7">Paragraph 7<span class="hint">Majchrzak said he was struck by th…</span></a>
+<a href="#p8">Paragraph 8<span class="hint">The Cologne plant is slated to clo…</span></a>
+<a href="#p9">Paragraph 9<span class="hint">Though Majchrzak gave his video a …</span></a>
+              </div>
+          </div>
+        </div>
+
+        <div class="tab-bar">
+          <button class="tab-btn active" onclick="showTab(1,this)">1 词汇</button>
+          <button class="tab-btn" onclick="showTab(2,this)">2 专有名词</button>
+          <button class="tab-btn" onclick="showTab(3,this)">3 段落导航</button>
+        </div>
+
+      </div><!-- /side-body -->
+    </div>
+  </aside>
+
+</div><!-- /layout -->
+
+<!-- ==================== 底部翻译练习 ==================== -->
+<section class="practice" id="practice">
+  <h2>练习</h2>
+
+  <div class="fold" id="fold-exercise">
+    <button class="fold-head" onclick="toggleFold('fold-exercise')">
+      <span>练习题</span><span class="arrow">▶</span>
+    </button>
+    <div class="fold-body">请根据今天学习的文章，用 80–100个英文单词复述文章内容。<br><br>1. 德国车评人在试驾一辆中国SUV时赞不绝口，却在途经一座即将关闭的百年汽车工厂附近时，突然陷入了忧伤。（参考词汇：rave about / melancholy / be slated for closure）<br><br>2. 这段视频在社交媒体上迅速走红，反映了欧洲汽车工业日益加剧的焦虑，以及中国汽车制造商的迅速崛起。（参考词汇：go viral / capture a moment of anxiety / on the rise）<br><br>3. 德国曾经在高端汽车领域自认为无人能及，许多人也曾将中国汽车视为廉价的代步工具。（参考词汇：without peer / premium / dismiss A as B）<br><br>4. 如今，中国汽车凭借先进的技术、丰富的配置和价格优势展开竞争，而欧洲汽车制造商却面临工厂关闭和大规模裁员。（参考词汇：feature-packed / unprecedented competition / shed jobs）<br><br>请根据今天学习的文章，用 80–100个英文单词复述文章内容。<br><br>5. 西方汽车制造商依靠品牌底蕴打动消费者的时代正在走向终结。如今，技术与创新至关重要，而中国正在取得主导地位。（参考词汇：heritage / sway / innovation / climb into the driver’s seat）<br><br>20261218 中国汽车攻入欧洲高端市场，德国人终于感到害怕了<br><br>思考题<br><br>I believe corporate executives should bear greater responsibility because they make strategic decisions and earn substantial salaries. Ordinary workers should not have to suffer the consequences of corporate mismanagement through no fault of their own. However, governments and businesses should also work together to provide financial support and retraining opportunities. Technological innovation should improve people’s lives without leaving vulnerable workers behind.<br><br>我认为企业高管应该承担更大的责任，因为他们制定战略决策，并获得丰厚的薪酬。普通工人不应该在自己毫无过错的情况下承担企业管理不善所带来的后果。然而，政府和企业也应该共同合作，提供经济援助和职业再培训机会。技术创新应该改善人们的生活，同时不让处于弱势的工人掉队。</div>
+  </div>
+
+  <div class="fold" id="fold-answer">
+    <button class="fold-head" onclick="toggleFold('fold-answer')">
+      <span>参考答案</span><span class="arrow">▶</span>
+    </button>
+    <div class="fold-body">参考答案：<br><br>A German car reviewer was raving about a Chinese SUV when he became emotional near a Ford factory slated for closure. His video went viral, capturing the anxiety surrounding Europe’s struggling auto industry. Germany once considered itself without peer in the premium auto market, while many dismissed Chinese cars as cheap transportation. Today, Chinese automakers are on the rise, while European manufacturers are shedding jobs. The days of relying on heritage to sway consumers are coming to an end. Technology and innovation now matter most, and China has climbed into the driver’s seat.<br><br>一位德国车评人正在对一辆中国SUV赞不绝口，却在一座即将关闭的福特工厂附近情绪激动起来。他的视频迅速走红，捕捉到了笼罩在困境中的欧洲汽车工业之上的焦虑情绪。德国曾在高端汽车市场自认为无人能及，而许多人则认为中国汽车不过是廉价的代步工具。如今，中国汽车制造商正在崛起，欧洲汽车制造商却在裁员。依靠品牌底蕴打动消费者的时代正在走向终结。如今，技术与创新最为重要，而中国已经坐上了驾驶席。</div>
+  </div>
+</section>
+
+<script>
+/* ========== 极简原生 JS：折叠 / 搜索高亮 / 面板显隐 ========== */
+
+/* ========== 打印：桌面 / iPad / Android 直调；iPhone 走分享菜单；微信先回浏览器 ========== */
+function printTip(msg, ms){
+  var old = document.getElementById('print-tip');
+  if(old && old.parentNode) old.parentNode.removeChild(old);
+  var t = document.createElement('div');
+  t.id = 'print-tip';
+  t.className = 'print-tip';
+  t.textContent = msg;
+  document.body.appendChild(t);
+  void t.offsetHeight;            /* 强制 reflow：不依赖 rAF，任何环境都能上过渡 */
+  t.classList.add('show');
+  setTimeout(function(){
+    t.classList.remove('show');
+    setTimeout(function(){ if(t.parentNode) t.parentNode.removeChild(t); }, 300);
+  }, ms || 4600);
+}
+
+function legacyCopy(text, cb){
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.setAttribute('readonly','');
+  ta.style.position = 'fixed';
+  ta.style.left = '-9999px';
+  document.body.appendChild(ta);
+  ta.select();
+  try{ document.execCommand('copy'); }catch(e){}
+  document.body.removeChild(ta);
+  if(cb) cb();
+}
+
+function copyPageLink(){
+  var url = location.href;
+  var done = function(){ printTip('链接已复制，粘到 Safari 里打开就能打印。', 3200); };
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(done, function(){ legacyCopy(url, done); });
+  }else{
+    legacyCopy(url, done);
+  }
+}
+
+function closePrintGuide(){
+  var m = document.getElementById('pg-mask');
+  if(!m) return;
+  m.classList.remove('show');
+  setTimeout(function(){ if(m.parentNode) m.parentNode.removeChild(m); }, 240);
+}
+
+/* opts: {title, desc, steps:[...], primaryLabel, primaryAction} */
+function openPrintGuide(opts){
+  closePrintGuide();
+  var m = document.createElement('div');
+  m.id = 'pg-mask';
+  m.className = 'pg-mask';
+
+  var card = document.createElement('div');
+  card.className = 'pg-card';
+
+  var h = document.createElement('h3');
+  h.textContent = opts.title;
+  card.appendChild(h);
+
+  var p = document.createElement('p');
+  p.textContent = opts.desc;
+  card.appendChild(p);
+
+  var ol = document.createElement('ol');
+  (opts.steps || []).forEach(function(s){
+    var li = document.createElement('li');
+    li.textContent = s;
+    ol.appendChild(li);
+  });
+  card.appendChild(ol);
+
+  var acts = document.createElement('div');
+  acts.className = 'pg-acts';
+  if(opts.primaryLabel && opts.primaryAction){
+    var b1 = document.createElement('button');
+    b1.className = 'pg-primary';
+    b1.textContent = opts.primaryLabel;
+    b1.onclick = function(){ closePrintGuide(); opts.primaryAction(); };
+    acts.appendChild(b1);
+  }
+  var b2 = document.createElement('button');
+  b2.className = 'pg-ghost';
+  b2.textContent = opts.primaryLabel ? '取消' : '知道了';
+  b2.onclick = closePrintGuide;
+  acts.appendChild(b2);
+  card.appendChild(acts);
+
+  m.appendChild(card);
+  document.body.appendChild(m);
+  void m.offsetHeight;            /* 强制 reflow：不依赖 rAF */
+  m.classList.add('show');
+  m.addEventListener('click', function(e){ if(e.target === m) closePrintGuide(); });
+}
+
+/* ========== 打印视图兜底：任何入口打印前切到 print-sheet 视图，打完恢复 ========== */
+window.addEventListener('beforeprint', function(){ document.body.classList.add('print-sheet'); });
+window.addEventListener('afterprint', function(){ document.body.classList.remove('print-sheet'); });
+/* print-sheet-safety：万一浏览器不触发 afterprint，用户再碰页面就自动恢复 */
+document.addEventListener('pointerdown', function(){ document.body.classList.remove('print-sheet'); }, true);
+
+function doPrint(){
+  var ua = navigator.userAgent || '';
+  var inWX = /MicroMessenger|WeChat/i.test(ua);
+  var isIPhone = /iPhone|iPod/i.test(ua);
+  var isIPad = /iPad/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/i.test(ua);
+  var isHarmony = /HarmonyOS/i.test(ua);
+  /* 0) 首页弹窗（iframe）里：打印的是外层首页（日历+弹窗叠加），必须先去独立页面 */
+  var inFrame = false;
+  try{ inFrame = (window.self !== window.top); }catch(e){ inFrame = true; }
+  if(inFrame && (inWX || isIPhone || isIPad || isAndroid || isHarmony)){
+    openPrintGuide({
+      title: '先去独立页面再打印',
+      desc: '你现在是在首页的弹窗里看这篇精读页，在这里打印会把首页的日历一起印出来。',
+      steps: [
+        '点下面的「前往独立页面」',
+        '页面会跳到精读页本体（不在弹窗里）',
+        '再点一次「🖨 打印」，按提示操作'
+      ],
+      primaryLabel: '前往独立页面',
+      primaryAction: function(){
+        try{ window.top.location.href = location.href; }
+        catch(e){ copyPageLink(); }        /* 跨域被拦时退回复制链接 */
+      }
+    });
+    return;
+  }
+
+  /* 1) 微信内置浏览器：打印接口被屏蔽，先请用户回到系统浏览器 */
+  if(inWX){
+    openPrintGuide({
+      title: '微信里打不了印',
+      desc: '微信内置浏览器屏蔽了打印功能，换到 Safari 或系统浏览器里打开就能用。',
+      steps: [
+        '点右上角 ···',
+        '选「在默认浏览器打开」（找不到就先把链接复制出来）',
+        '在浏览器里再点一次「🖨 打印」'
+      ],
+      primaryLabel: '复制链接',
+      primaryAction: copyPageLink
+    });
+    return;
+  }
+
+  /* 2) iPhone Safari：window.print() 静默失败，只能走系统分享菜单 */
+  if(isIPhone && !isIPad){
+    if(navigator.share){
+      openPrintGuide({
+        title: '在 iPhone 上打印',
+        desc: 'iPhone 的 Safari 不响应网页里的直接打印，从系统的「分享」两步就到。',
+        steps: [
+          '点下面的「打开分享菜单」',
+          '在弹出面板里向下滑，找到并点「打印」',
+          '只要 PDF：在打印预览里双指放大，即可「存储到文件」'
+        ],
+        primaryLabel: '打开分享菜单',
+        primaryAction: function(){
+          document.body.classList.add('print-sheet');   /* beforeprint 之外的冗余保险 */
+          var sheetDone = false;
+          var cleanup = function(){ if(sheetDone) return; sheetDone = true; document.body.classList.remove('print-sheet'); };
+          try{ window.addEventListener('afterprint', cleanup, {once:true}); }catch(e){}
+          try{
+            var pr = navigator.share({ title: document.title, url: location.href });
+            /* share-cleanup-safe-v1：分享面板一关就撤样式，Safari 会在排版打印预览时回流，
+               分页错位、多出一张空白页。改成 afterprint 或 120s 后再恢复。 */
+            var later = function(){ setTimeout(cleanup, 120000); };
+            if(pr && pr.then){ pr.then(later, later); }
+            else{ setTimeout(cleanup, 120000); }
+          }catch(e){ cleanup(); }
+        }
+      });
+    }else{
+      openPrintGuide({
+        title: '在 iPhone 上打印',
+        desc: '这个浏览器没有开放网页打印，用 Safari 打开后按下面两步操作。',
+        steps: [
+          '点 Safari 工具栏中间的「分享」图标 ⤴',
+          '向下滑找到「打印」；只要 PDF 就在预览里双指放大后「存储到文件」'
+        ],
+        primaryLabel: '复制链接',
+        primaryAction: copyPageLink
+      });
+    }
+    return;
+  }
+
+  /* 3) iPad / Android / 鸿蒙 / 桌面：直接调起 */
+  if(isIPad || isAndroid || isHarmony){
+    printTip('正在调起打印…若没反应，请用浏览器菜单里的「打印 / 存为 PDF」。', 4200);
+    try{ window.print(); }catch(e){}
+    return;
+  }
+  try{
+    window.print();
+  }catch(e){
+    printTip('当前浏览器没有响应打印，请用浏览器菜单里的「打印 / 存为 PDF」。');
+  }
+}
+
+function toggleNotes(btn){
+  btn.nextElementSibling.classList.toggle('open');
+  btn.textContent = btn.nextElementSibling.classList.contains('open')
+    ? '收起本段注释' : '查看本段注释';
+}
+
+/* 右侧面板分页：1 词汇总表 / 2 专有名词表 / 3 段落导航 */
+function showTab(n, btn){
+  [1,2,3].forEach(function(i){
+    var pane = document.getElementById('tab-'+i);
+    if(pane) pane.classList.toggle('active', i === n);
+  });
+  var bar = document.querySelector('.tab-bar');
+  if(bar){
+    var btns = bar.querySelectorAll('.tab-btn');
+    for(var k=0;k<btns.length;k++){
+      btns[k].classList.toggle('active', k === n-1);
+    }
+  }
+  /* 若面板处于收起状态，切换分页时自动展开 */
+  var body = document.getElementById('side-body');
+  if(body && body.classList.contains('hidden')) setSide(true, false);
+  var panes = document.querySelector('.tab-panes');
+  if(panes && !btn) panes.scrollTop = 0;
+}
+
+function toggleFold(id){
+  document.getElementById(id).classList.toggle('open');
+}
+
+/* 导图双版本切换：矢量版 / 手绘版 */
+function showMindmap(mode, btn){
+  MM_VIEWS.forEach(function(m){
+    var el = document.getElementById('mm-' + m);
+    if(el) el.style.display = (m === mode) ? '' : 'none';
+  });
+  document.querySelectorAll('.mm-btn').forEach(function(b){ b.classList.remove('active'); });
+  if(btn) btn.classList.add('active');
+}
+
+/* 导图视图清单（共读页会多出 extra=课件原图） */
+var MM_VIEWS = ['vector', 'image', 'extra'];
+
+
+/* 矢量导图：点击分支标题折叠 / 展开子节点 */
+var MM_BRANCHES = ['bc1','bc2','bc3','bc4'];
+function toggleBranch(id){
+  var kids = document.getElementById(id);
+  var collapsed = kids.classList.toggle('collapsed');
+  var arrow = document.querySelector('.mm-arrow[data-for="'+id+'"]');
+  if(arrow) arrow.textContent = collapsed ? '▸' : '▾';
+  syncAllBtn();
+}
+/* shouldExpand = true 全部展开；false 全部收起 */
+function setAllBranches(shouldExpand){
+  MM_BRANCHES.forEach(function(id){
+    var isCollapsed = document.getElementById(id).classList.contains('collapsed');
+    if(shouldExpand && isCollapsed) toggleBranch(id);
+    if(!shouldExpand && !isCollapsed) toggleBranch(id);
+  });
+}
+function syncAllBtn(){
+  var anyCollapsed = MM_BRANCHES.some(function(id){
+    return document.getElementById(id).classList.contains('collapsed');
+  });
+  document.getElementById('mm-all-btn').textContent = anyCollapsed ? '全部展开' : '全部收起';
+}
+function toggleAllMindmap(){
+  /* 若当前显示手绘版，先切回矢量版再操作 */
+  if(document.getElementById('mm-vector').style.display === 'none'){
+    showMindmap('vector', document.getElementById('mm-vector-btn'));
+  }
+  var anyCollapsed = MM_BRANCHES.some(function(id){
+    return document.getElementById(id).classList.contains('collapsed');
+  });
+  /* 有收起的 → 全部展开；全展开 → 全部收起 */
+  setAllBranches(anyCollapsed);
+  syncAllBtn();
+}
+document.querySelectorAll('.mm-branch').forEach(function(g){
+  g.addEventListener('click', function(){ toggleBranch(g.getAttribute('data-target')); });
+});
+
+/* ========== 右侧面板开合：宽屏默认收成竖条，点击展开；偏好记入 localStorage ========== */
+var SIDE_PREF = 'outward-side-open-v1';
+function sideWide(){ return window.matchMedia('(min-width:768px)').matches; }
+function sideHidden(){
+  var b = document.getElementById('side-body');
+  return !!b && b.classList.contains('hidden');
+}
+function syncSideBtn(){
+  var btn = document.querySelector('.side-collapse');
+  if(!btn) return;
+  if(sideWide() && sideHidden()){
+    btn.textContent = '展开查询面板';
+    btn.title = '点击展开查询面板，与正文并排显示';
+  }else{
+    btn.textContent = sideHidden() ? '展开面板' : '收起面板';
+    btn.title = '';
+  }
+}
+function setSide(open, remember){
+  var body = document.getElementById('side-body');
+  if(!body) return;
+  body.classList.toggle('hidden', !open);
+  document.body.classList.toggle('side-collapsed', !open);
+  if(remember){ try{ localStorage.setItem(SIDE_PREF, open ? '1' : '0'); }catch(e){} }
+  syncSideBtn();
+  if(typeof syncHeaderHeight === 'function') syncHeaderHeight();
+}
+function toggleSide(){
+  setSide(sideHidden(), true);   /* 收起状态点一下就展开 */
+}
+(function initSide(){
+  var saved = null;
+  try{ saved = localStorage.getItem(SIDE_PREF); }catch(e){}
+  /* 手机保持展开（面板在页面底部）；电脑 / iPad 首次访问默认收起，之后按用户上次的选择 */
+  var open = sideWide() ? (saved === '1') : true;
+  setSide(open, false);
+  window.addEventListener('resize', syncSideBtn);
+})();
+
+/* 实时搜索：高亮全文英文块 + 标记表格命中行 + 列出跳转链接 */
+var lastMarks = [];
+function clearMarks(){
+  lastMarks.forEach(function(m){
+    var parent = m.parentNode;
+    parent.replaceChild(document.createTextNode(m.textContent), m);
+    parent.normalize();
+  });
+  lastMarks = [];
+  document.querySelectorAll('tr.row-hit').forEach(function(r){ r.classList.remove('row-hit'); });
+}
+
+function doSearch(q){
+  clearMarks();
+  var result = document.getElementById('search-result');
+  q = q.trim();
+  if(!q){ result.textContent = ''; return; }
+
+  /* 1) 高亮左侧正文英文块 */
+  var hitParas = [];
+  document.querySelectorAll('.en-block').forEach(function(block){
+    var marksBefore = lastMarks.length;   /* 本段新增的高亮数，用于按段统计 */
+    var walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT, null, false);
+    var nodes = [];
+    while(walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function(node){
+      var text = node.nodeValue, lower = text.toLowerCase(), needle = q.toLowerCase();
+      var idx = lower.indexOf(needle);
+      if(idx === -1) return;
+      var frag = document.createDocumentFragment(), pos = 0;
+      while(idx !== -1){
+        frag.appendChild(document.createTextNode(text.slice(pos, idx)));
+        var mark = document.createElement('mark');
+        mark.className = 'hl';
+        mark.textContent = text.slice(idx, idx + q.length);
+        frag.appendChild(mark);
+        lastMarks.push(mark);
+        pos = idx + q.length;
+        idx = lower.indexOf(needle, pos);
+      }
+      frag.appendChild(document.createTextNode(text.slice(pos)));
+      node.parentNode.replaceChild(frag, node);
+    });
+    if(lastMarks.length > marksBefore){
+      var para = block.closest('.paragraph');
+      if(para) hitParas.push(para.id);
+    }
+  });
+
+  /* 2) 词汇总表 / 专有名词表：命中行加底色 */
+  var vocabHit = false, properHit = false;
+  ['vocab-list','proper-list'].forEach(function(tid){
+    document.querySelectorAll('#'+tid+' .row').forEach(function(row){
+      if(row.textContent.toLowerCase().indexOf(q.toLowerCase()) !== -1){
+        row.classList.add('row-hit');
+        if(tid === 'vocab-list') vocabHit = true; else properHit = true;
+      }
+    });
+  });
+
+  /* 3) 结果区：跳转链接 */
+  var links = hitParas.map(function(pid){
+    var label = pid === 'p-headline' ? '标题' : ('¶ ' + pid.replace('p',''));
+    return '<a href="#'+pid+'">'+label+'</a>';
+  }).join('');
+  result.innerHTML = (links || vocabHit || properHit)
+    ? ('命中 ' + hitParas.length + ' 段：' + links +
+       (vocabHit ? '<a href="javascript:void(0)" onclick="showTab(1)">→ 词汇表</a>' : '') +
+       (properHit ? '<a href="javascript:void(0)" onclick="showTab(2)">→ 专名表</a>' : ''))
+    : '未找到匹配内容';
+
+  /* 4) 自动翻到有命中的分页：保证「查到了就看得见」 */
+  if(vocabHit) showTab(1);
+  else if(properHit) showTab(2);
+}
+
+/* ========== 顶部固定栏高度校准（供侧栏 sticky 与锚点补偿使用） ========== */
+function syncHeaderHeight(){
+  var hd = document.querySelector('header');
+  if(hd) document.documentElement.style.setProperty('--header-h', hd.offsetHeight + 'px');
+}
+syncHeaderHeight();
+window.addEventListener('load', syncHeaderHeight);
+window.addEventListener('resize', syncHeaderHeight);
+
+/* ========== 点击正文中高亮的单词：展开本段注释并定位到该词条 ========== */
+document.addEventListener('click', function(e){
+  var m = e.target.closest ? e.target.closest('mark.voc') : null;
+  if(!m) return;
+  var id = m.getAttribute('data-note');
+  var item = id ? document.getElementById(id) : null;
+  if(!item) return;
+  var group = item.closest('.notes-group');
+  if(group && !group.classList.contains('open')){
+    group.classList.add('open');
+    var btn = group.previousElementSibling;
+    if(btn && btn.classList.contains('notes-toggle')) btn.textContent = '收起本段注释';
+  }
+  item.classList.add('flash');
+  item.scrollIntoView({behavior:'smooth', block:'center'});
+  setTimeout(function(){ item.classList.remove('flash'); }, 1800);
+});
+/* ===== 逐段朗读 para-audio-v3 ===== */
+var PARA_AUDIO_BASE = 'audio/2026-12-22';
+var PARA_AUDIO_ENABLED = true;   // 预习原文阶段为 false：不注入朗读按钮，避免点开 404
+var paraAudioEl = null, paraPlayingBtn = null;
+function stopParaAudio(){
+  if(paraAudioEl){ paraAudioEl.pause(); try{paraAudioEl.currentTime = 0;}catch(e){} }
+  if(paraPlayingBtn){ paraPlayingBtn.classList.remove('playing'); paraPlayingBtn = null; }
+}
+function toggleParaAudio(btn, n){
+  if(paraPlayingBtn === btn){ stopParaAudio(); return; }
+  stopParaAudio();
+  if(!paraAudioEl) paraAudioEl = new Audio();
+  paraAudioEl.src = PARA_AUDIO_BASE + '/uk-p' + n + '.m4a';
+  paraAudioEl.onended = stopParaAudio;
+  paraAudioEl.onerror = function(){
+    stopParaAudio(); btn.classList.add('error'); btn.title = '本段音频未生成';
+  };
+  paraAudioEl.play().catch(function(){});
+  paraPlayingBtn = btn; btn.classList.add('playing');
+}
+(function initParaAudio(){
+  if(!PARA_AUDIO_ENABLED) return;
+  var SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    + 'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    + '<path d="M11 5 L6.5 9 H3.5 V15 H6.5 L11 19 Z"/>'
+    + '<path class="pa-w1" d="M14.8 9.4 A4 4 0 0 1 14.8 14.6"/>'
+    + '<path class="pa-w2" d="M17.4 7 A7.6 7.6 0 0 1 17.4 17"/></svg>';
+  document.querySelectorAll('section.paragraph').forEach(function(sec){
+    var m = (sec.id || '').match(/^p(\d+)$/);
+    if(!m) return;
+    var label = sec.querySelector('.p-label');
+    if(!label || label.querySelector('.p-audio')) return;
+    label.innerHTML = '<span class="p-label-text">' + label.innerHTML + '</span>';
+    var btn = document.createElement('button');
+    btn.className = 'p-audio'; btn.type = 'button';
+    btn.setAttribute('aria-label', '朗读本段'); btn.title = '朗读本段（英音）';
+    btn.innerHTML = SVG;
+    btn.addEventListener('click', function(){ toggleParaAudio(btn, m[1]); });
+    label.appendChild(btn);
+  });
+})();
+/* ===== 标题朗读 + 连续播放 para-audio-title-v2 ===== */
+var paChain = false;
+try{ paChain = localStorage.getItem('pa-chain') === '1'; }catch(e){}
+var paOrder = [], paCur = -1, paPre = null;
+
+function paSrcOf(btn){
+  var sec = btn.closest('section');
+  var m = sec && (sec.id || '').match(/^p(\d+)$/);
+  return PARA_AUDIO_BASE + (m ? '/uk-p' + m[1] : '/uk-title') + '.m4a';
+}
+function paPreload(i){
+  var nxt = paOrder[i + 1];
+  if(!nxt) return;
+  if(!paPre) paPre = new Audio();
+  paPre.preload = 'auto';
+  paPre.src = paSrcOf(nxt);
+}
+function paAttachWatch(){
+  if(paraAudioEl && !paraAudioEl.__paWatch){
+    paraAudioEl.__paWatch = 1;
+    paraAudioEl.addEventListener('ended', function(){
+      if(!paChain || paCur < 0) return;
+      var nxt = paOrder[paCur + 1];
+      if(nxt) nxt.click();          // 复用按钮点击：状态/动画/滚动全部走同一入口
+    });
+  }
+}
+function toggleTitleAudio(btn){
+  if(paraPlayingBtn === btn){ stopParaAudio(); return; }
+  stopParaAudio();
+  if(!paraAudioEl) paraAudioEl = new Audio();
+  paraAudioEl.src = PARA_AUDIO_BASE + '/uk-title.m4a';
+  paraAudioEl.onended = stopParaAudio;
+  paraAudioEl.onerror = function(){
+    stopParaAudio(); btn.classList.add('error'); btn.title = '标题音频未生成';
+  };
+  paraAudioEl.play().catch(function(){});
+  paraPlayingBtn = btn; btn.classList.add('playing');
+}
+(function initTitleAudioV2(){
+  if(!PARA_AUDIO_ENABLED) return;
+  var sec = document.getElementById('p-headline');
+  if(!sec) return;
+  var label = sec.querySelector('.p-label');
+  if(!label) return;
+  var SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    + 'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    + '<path d="M11 5 L6.5 9 H3.5 V15 H6.5 L11 19 Z"/>'
+    + '<path class="pa-w1" d="M14.8 9.4 A4 4 0 0 1 14.8 14.6"/>'
+    + '<path class="pa-w2" d="M17.4 7 A7.6 7.6 0 0 1 17.4 17"/></svg>';
+  var titleBtn;
+  if(label.querySelector('.p-audio')){          // v1 已注入过喇叭，直接复用
+    titleBtn = label.querySelector('.p-audio');
+  }else{
+    label.innerHTML = '<span class="p-label-text">' + label.innerHTML + '</span>';
+    titleBtn = document.createElement('button');
+    titleBtn.className = 'p-audio'; titleBtn.type = 'button';
+    titleBtn.setAttribute('aria-label', '朗读标题'); titleBtn.title = '朗读标题（英音）';
+    titleBtn.innerHTML = SVG;
+    titleBtn.addEventListener('click', function(){ toggleTitleAudio(titleBtn); });
+    label.appendChild(titleBtn);
+  }
+  // 「听全文」开关（放在标题喇叭右侧）
+  var loop = document.createElement('button');
+  loop.className = 'pa-loop' + (paChain ? ' on' : '');
+  loop.type = 'button'; loop.textContent = '听全文';
+  loop.title = '听全文：从当前位置按顺序播完整篇';
+  loop.setAttribute('aria-pressed', String(paChain));
+  loop.addEventListener('click', function(){
+    paChain = !paChain;
+    loop.classList.toggle('on', paChain);
+    loop.setAttribute('aria-pressed', String(paChain));
+    try{ localStorage.setItem('pa-chain', paChain ? '1' : '0'); }catch(e){}
+  });
+  label.appendChild(loop);
+
+  // 播放序列：标题 → 各段（DOM 顺序；排除标题区自身——它的 class 也含 paragraph）
+  paOrder = [titleBtn];
+  document.querySelectorAll('section.paragraph').forEach(function(s2){
+    if(!/^p\d+$/.test(s2.id || '')) return;
+    var b = s2.querySelector('.p-audio');
+    if(b) paOrder.push(b);
+  });
+
+  // 捕获阶段监听任意喇叭点击：记录听全文起点 / 滚动跟随 / 预载下一段
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('.p-audio') : null;
+    if(!b) return;
+    paCur = paOrder.indexOf(b);
+    setTimeout(paAttachWatch, 0);               // paraAudioEl 可能刚由 v3 创建
+    if(paChain){
+      var s2 = b.closest('section');
+      if(s2 && s2.scrollIntoView) s2.scrollIntoView({behavior:'smooth', block:'center'});
+      paPreload(paCur);
+    }
+  }, true);
+})();
+</script>
+<script id="search-jump">
+/* 搜全文跳转：?q=关键词 → 定位到该句并橙色高亮（#ffc078，与列表页黄色区分） */
+(function(){
+  try{
+    var q=(new URLSearchParams(location.search)).get('q');
+    if(!q||!q.trim())return;
+    var parts=q.trim().split(/\s+/).map(function(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')});
+    var re=new RegExp(parts.join('\\s+'),'i');
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,
+      {acceptNode:function(n){return n.nodeValue.trim()?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
+    var nodes=[],nd;while((nd=walker.nextNode()))nodes.push(nd);
+    var full='',spans=[];
+    nodes.forEach(function(x){spans.push([full.length,full.length+x.nodeValue.length,x]);full+=x.nodeValue});
+    var m=full.match(re);
+    function toView(el){try{el.scrollIntoView({behavior:'smooth',block:'center'})}catch(e){el.scrollIntoView()}}
+    if(m){
+      var s=m.index,e=s+m[0].length,done=null;
+      spans.forEach(function(sp){
+        var a=sp[0],b=sp[1],x=sp[2];
+        if(b<=s||a>=e)return;
+        try{
+          var rng=document.createRange();
+          rng.setStart(x,Math.max(s,a)-a);rng.setEnd(x,Math.min(e,b)-a);
+          var mk=document.createElement('mark');
+          mk.style.background='#ffc078';mk.style.color='inherit';
+          rng.surroundContents(mk);
+          if(!done)done=mk;
+        }catch(err){}
+      });
+      if(done)toView(done);
+    }else{
+      /* 关键词跨标签拼接无法整体匹配时：退而定位到包含它的最小块级元素，橙框提示 */
+      var els=document.querySelectorAll('div,p,h1,h2,h3,li');
+      for(var i=0;i<els.length;i++){var el=els[i];
+        if(el.querySelector('div,p,li'))continue;
+        if(re.test(el.textContent)){
+          el.style.outline='3px solid #ffc078';el.style.outlineOffset='2px';
+          toView(el);break;
+        }
+      }
+    }
+  }catch(e){}
+})();
+</script></body>
+</html>
