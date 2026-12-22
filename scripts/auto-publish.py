@@ -106,6 +106,8 @@ IRREGULAR = {
     "ride": ["rode", "ridden", "riding"], "rise": ["rose", "risen", "rising"],
     "sing": ["sang", "sung", "singing"], "sleep": ["slept", "sleeping"],
     "spend": ["spent", "spending"], "spin": ["spun", "spinning"],
+    "spring": ["sprang", "sprung", "springing"],
+    "blow": ["blew", "blown", "blowing"],
     "steal": ["stole", "stolen", "stealing"],
     "stick": ["stuck", "sticking"], "swim": ["swam", "swum", "swimming"],
     "tear": ["tore", "torn", "tearing"], "wake": ["woke", "woken", "waking"],
@@ -126,6 +128,8 @@ MARK_SURFACE_OVERRIDE = {
     "on...grounds": "grounds",
     # mistake A for B：正文用被动式 be mistaken for a rich man，取 mistaken for。20261218 案例。
     "mistake A for B": "mistaken for",
+    # not particularly：正文作 didn't particularly sound，否定词与副词被拆开，取 particularly。20261221 案例。
+    "not particularly": "particularly",
 }
 
 

@@ -172,7 +172,7 @@ CARD_HEAD = re.compile(
     r'(?P<ipa>/[^/]+/)?$')
 # 又一版式（2026-11-10 起）：词卡头没有词性标记，形如 `investigation /ɪnˌvestɪˈɡeɪʃən/`
 CARD_HEAD_NOP = re.compile(r'^(?P<w>[A-Za-z][^/]{0,70}?)\s+(/[^/]+/)$')
-CARD_FIELD_RE = re.compile(r'^(英文释义|中文释义|文中含义|文中意|例句一|例句二)：')
+CARD_FIELD_RE = re.compile(r'^(英文释义|English definition|中文释义|文中含义|文中意|例句[一二12])[：:]', re.I)
 # 分隔符兼容三种版式：「N. 英文名（中文名）」（20261115 起，中文名在括号内）
 # 「N. 英文名 / 中文名」（20261112 起）与「N. 英文名 — 中文名」（20261113 起）。
 # 括号版式必须先匹配：否则 "U.S.–China Technology Rivalry（中美科技竞争）" 里的
@@ -260,6 +260,19 @@ def detect_lede(clean, para_end, is_head):
             'head': re.sub(r'\s+', ' ', head).strip()}
 
 
+def _irregular_forms():
+    """复用 auto-publish.py 的不规则变形表，避免两处口径不一致。"""
+    try:
+        import importlib.util
+        from pathlib import Path
+        spec = importlib.util.spec_from_file_location("_ap_irregular", Path(__file__).with_name("auto-publish.py"))
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        return mod.IRREGULAR
+    except Exception:
+        return {}
+
+
 def split_lead_cards(cards, head_text):
     """导语出现前的词卡分流：词在标题里出现的留在 headline，其余归导语段（¶1）。
 
@@ -267,14 +280,21 @@ def split_lead_cards(cards, head_text):
     （valuation / blockbuster / IPO），另一部分注释的是导语句
     （PBC / fully diluted valuation / in a bid to），必须按实际词形归位。
     撇号按等价类匹配：词卡常写直撇号 '（U+0027），PDF 标题用弯引号 ’（U+2019）。
+    不规则动词按变形表匹配：词卡 take strength 对应标题 Took Strength（20261221 案例）。
     """
     quote_class = "['’‘ʼ]"
+    irreg = _irregular_forms()
     head, body = [], []
     for c in cards:
         base = c['w'].split(' / ')[0]
-        pat = r'\s+'.join(re.escape(t) for t in base.split())
+        parts = []
+        for t in base.split():
+            forms = {t} | set(irreg.get(t.lower(), []))
+            seg = r'(?:' + r'|'.join(re.escape(v) for v in sorted(forms, key=len, reverse=True)) + r')'
+            parts.append(seg)
+        pat = r'\s+'.join(parts)
         pat = re.sub(r"['’‘ʼ]", lambda _m: quote_class, pat)
-        (head if re.search(pat, head_text or '', re.I) else body).append(c)
+        (head if re.search(r'(?<!\w)' + pat + r'(?!\w)', head_text or '', re.I) else body).append(c)
     return head, body
 
 
