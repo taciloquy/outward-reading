@@ -1,0 +1,1509 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>“Nothing I Did Took Strength”: Is This the End of Luigi Mangione’s Hero Narrative? —— 美国《纽约时报》外刊讲解第1265天</title>
+<style>
+/* ========== 全局变量：改这里即可换配色 ========== */
+:root{
+  --bg: #f7f5f0;
+  --paper: #ffffff;
+  --paper-trans: #f0ede6;
+  --ink: #3d3a34;
+  --ink-light: #8a857c;
+  --accent: #6b8f71;
+  --accent-light: #e6efe7;
+  --line: #e2ddd3;
+  --hl: #f5e6a8;
+  --voc: #eef3d8;          /* 正文中「有注释的单词」底色 */
+  --voc-line: #c3d19b;
+  --radius: 10px;
+  --side-w: clamp(288px,30%,404px); /* 侧栏宽度 */
+  --header-h: 116px;       /* 顶部固定栏高度，JS 会实时校准 */
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  line-height:1.75;
+}
+.en, .mono{font-family:Menlo, Monaco, "Courier New", monospace}
+
+/* ========== 页面头部 ========== */
+/* 顶部标题栏：固定在页面顶端，滚动时不动 */
+header{
+  position:sticky; top:0; z-index:60;
+  max-width:1400px;margin:0 auto;
+  padding:0 clamp(36px,5vw,80px); /* header-gutter-v5：可见栏占满内容区整宽，左缘对正文、右缘对查询面板 */
+}
+.head-inner{
+  max-width:100%;
+  padding:14px 20px 12px; /* header-inner-gutter-v1：与 headline 卡片内边距对齐，页头两头不顶格 */
+  background:rgba(255,255,255,.95);
+  -webkit-backdrop-filter:saturate(180%) blur(10px);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.meta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:baseline}
+h1{font-size:22px;font-weight:700}
+.meta{color:var(--ink-light);font-size:13px}
+.meta span{margin-right:14px}
+.tool-row{display:flex;align-items:center;gap:10px;margin-top:10px}
+.anchors{display:flex;flex-wrap:wrap;gap:8px;flex:1;min-width:0}
+.anchors a{
+  text-decoration:none;font-size:13px;color:var(--accent);
+  background:var(--accent-light);padding:4px 12px;border-radius:999px;
+}
+.anchors a:hover{filter:brightness(.96)}
+
+/* ========== 左右分栏 ========== */
+.layout{
+  display:flex;gap:24px;align-items:flex-start;
+  max-width:1400px;margin:0 auto;padding:24px clamp(36px,5vw,80px);
+}
+.main{flex:7;min-width:0}
+/* 右侧面板：固定悬浮，高度不超一屏 */
+.side{
+  flex:0 0 var(--side-w);min-width:0;
+  position:sticky; top:calc(var(--header-h) + 12px);
+  height:calc(100vh - var(--header-h) - 24px);
+  display:flex;
+}
+
+/* ========== 左侧主阅读区 ========== */
+.mindmap{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 14px 16px;color:var(--ink-light);font-size:14px;margin-bottom:24px;
+}
+.mindmap img{max-width:100%;border-radius:8px}
+/* 导图双版本切换 */
+.mm-switch{display:flex;justify-content:flex-end;gap:8px;margin-bottom:10px}
+.mm-btn{
+  font-size:13.5px;padding:4px 14px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-light);
+}
+.mm-btn:hover{border-color:var(--accent)}
+.mm-btn.active{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:600}
+.mm-view img{width:100%;display:block;border-radius:8px}
+/* 矢量导图交互：分支可点击折叠 */
+.mm-branch rect,.mm-branch text,.mm-arrow{cursor:pointer}
+.mm-branch:hover rect{stroke-width:2.5}
+.mm-children.collapsed{display:none}
+.mm-arrow{font-size:12.5px;user-select:none}
+
+.headline-block{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;margin-bottom:22px;
+}
+.headline-en{font-size:19.5px;font-weight:700;line-height:1.6;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+.headline-sub{display:block;font-size:15px;font-weight:400;color:var(--ink-light);margin-top:6px}
+
+.paragraph{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;margin-bottom:22px;
+}
+.p-label{
+  font-size:12.5px;color:var(--ink-light);letter-spacing:.08em;
+  margin-bottom:8px;text-transform:uppercase;
+}
+.en-block{
+  background:var(--paper);border-radius:6px;padding:4px 0;
+  font-size:17px;line-height:1.9;white-space:pre-wrap;
+}
+.zh-block{
+  background:var(--paper-trans);border-radius:8px;padding:12px 16px;
+  margin-top:10px;font-size:15.5px;color:#55524b;white-space:pre-wrap;
+}
+mark.hl{background:var(--hl);border-radius:3px;padding:0 1px}
+/* 正文中「有注释的单词」：淡绿底 + 虚线下划线，点击跳到该词注释 */
+mark.voc{
+  background:var(--voc);border-bottom:1px dashed var(--voc-line);
+  border-radius:3px;padding:0 1px;cursor:pointer;color:inherit;
+}
+mark.voc:hover{background:#e0eabf;border-bottom-color:var(--accent)}
+.note-item.flash{background:#fdf6db;border-radius:6px;box-shadow:0 0 0 6px #fdf6db}
+
+/* —— 本段注释组（默认收起） —— */
+.notes-toggle{
+  margin-top:12px;font-size:13.5px;color:var(--accent);background:none;
+  border:1px solid var(--accent);border-radius:6px;padding:4px 12px;cursor:pointer;
+}
+.notes-group{display:none;margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}
+.notes-group.open{display:block}
+.note-item{font-size:15px;margin-bottom:14px;line-height:1.8}
+.note-item b{color:var(--accent)}
+
+/* 锚点跳转补偿：不被固定标题栏挡住 */
+.paragraph,.headline-block,#practice,#main-reading,.mindmap,#side-panel{
+  scroll-margin-top:calc(var(--header-h) + 16px);
+}
+
+/* ========== 右侧查询面板（固定悬浮 + 分页） ========== */
+.side-inner{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px;display:flex;flex-direction:column;width:100%;height:100%;overflow:hidden;
+}
+.side-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;flex:none}
+.side-head h2{font-size:15px}
+.side-collapse{font-size:12px;color:var(--accent);background:var(--accent-light);border:none;border-radius:6px;padding:4px 10px;cursor:pointer}
+.side-body{display:flex;flex-direction:column;flex:1;min-height:0}
+.side-body.hidden{display:none}
+
+.search-box{margin-bottom:10px;flex:none}
+.search-box input{
+  width:100%;border:1px solid var(--line);border-radius:8px;
+  padding:9px 12px;font-size:15.5px;background:var(--bg);color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--accent-light);border-color:var(--accent)}
+.search-result{font-size:13.5px;color:var(--ink-light);margin-top:6px;line-height:1.9}
+.search-result a{color:var(--accent);text-decoration:none;margin-right:10px}
+
+/* 分页内容区：只有这一块滚动，搜索框与分页按钮固定 */
+.tab-panes{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;padding-right:2px}
+.tab-pane{display:none}
+.tab-pane.active{display:block}
+.tab-list{display:flex;flex-direction:column}
+.row{padding:7px 8px;border-radius:7px;border-bottom:1px solid var(--bg)}
+.row.row-hit{background:var(--hl)}
+.row:hover{background:#faf8f3}
+.row-top{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.row-top .w{font-weight:700;font-size:15px;color:var(--ink)}
+.row-top .ph{font-size:12.5px;color:var(--ink-light)}
+.row-top .src{
+  margin-left:auto;font-size:11.5px;color:var(--accent);text-decoration:none;
+  background:var(--accent-light);padding:1px 7px;border-radius:5px;white-space:nowrap;
+}
+.row .def{font-size:13.5px;color:#55524b;line-height:1.76;margin-top:4px}
+.row .def.role{color:var(--ink-light);border-left:2px solid var(--accent-light);padding-left:8px;margin-top:6px}
+
+/* 段落导航（第 3 页） */
+.p-nav{display:flex;flex-direction:column;gap:2px}
+.p-nav a{
+  display:block;padding:7px 10px;border-radius:6px;text-decoration:none;
+  color:var(--ink);font-size:14px;border-left:2px solid transparent;
+}
+.p-nav a:hover{background:var(--accent-light);border-left-color:var(--accent)}
+.p-nav a.sub{font-size:13.5px;color:var(--ink-light);padding-left:22px}
+.p-nav a .hint{display:block;font-size:12px;color:var(--ink-light);margin-top:1px;font-family:Menlo,monospace}
+
+/* 底部分页按钮 1 / 2 / 3 */
+.tab-bar{
+  flex:none;display:flex;gap:6px;margin-top:10px;padding-top:10px;
+  border-top:1px solid var(--line);
+}
+.tab-btn{
+  flex:1;font-size:12.5px;padding:8px 4px;border-radius:7px;cursor:pointer;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-light);
+  font-family:inherit;white-space:nowrap;
+}
+.tab-btn:hover{border-color:var(--accent);color:var(--accent)}
+.tab-btn.active{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:600}
+
+/* ========== 底部：翻译练习 ========== */
+.practice{
+  max-width:1400px;margin:0 auto;padding:0 clamp(36px,5vw,80px) 40px;
+}
+.practice h2{font-size:18px;margin-bottom:12px}
+.fold{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:12px;overflow:hidden;
+}
+.fold-head{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:12px 18px;font-size:14.5px;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;
+}
+.fold-body{display:none;padding:0 18px 16px;font-size:14.5px;white-space:pre-wrap}
+.fold.open .fold-body{display:block}
+.fold.open .fold-head .arrow{transform:rotate(90deg)}
+.fold-head .arrow{color:var(--ink-light);font-size:12px;transition:transform .2s}
+
+/* ========== 移动端自适应 ========== */
+@media (max-width:767px){
+  header{padding:0 clamp(24px,5.5vw,40px)}
+  header .head-inner{max-width:none}
+  .layout{flex-direction:column}
+  .main{flex:none;width:100%}
+  /* 窄屏：面板下沉页面底部，不再固定高度 */
+  .side{flex:none;width:100%;position:static;order:2;height:auto;display:block}
+  .side-inner{height:auto}
+  .tab-panes{max-height:56vh}
+  .practice{order:3}
+  header{padding:12px clamp(24px,5.5vw,40px) 10px}
+  .layout,.practice{padding-left:clamp(24px,5.5vw,40px);padding-right:clamp(24px,5.5vw,40px)}
+}
+
+/* ========== 手机（≤700px）：头部不再固定，压缩高度，把屏幕留给正文 ========== */
+@media (max-width:700px){
+  header{position:static;padding:12px clamp(24px,5.5vw,40px) 10px}
+  h1{font-size:17px;line-height:1.45}
+  .meta-row{display:block}
+  .meta{font-size:12px;margin-top:5px}
+  .meta span{margin-right:10px}
+  .tool-row{margin-top:8px;gap:8px}
+  .anchors{flex-wrap:nowrap;overflow-x:auto;gap:6px;padding-bottom:2px;-webkit-overflow-scrolling:touch}
+  .anchors::-webkit-scrollbar{display:none}
+  .anchors a{flex:none;font-size:12.5px;padding:4px 10px}
+  .print-btn{font-size:15px;padding:5px 9px;border-radius:999px}
+  .paragraph,.headline-block,#practice,#main-reading,.mindmap,#side-panel{scroll-margin-top:10px}
+  .layout{padding-top:14px}
+  .mindmap{padding:10px;margin-bottom:16px}
+  .paragraph,.headline-block{padding:14px}
+  header .head-inner{padding:14px}
+}
+
+/* ========== 打印按钮（屏幕显示） ========== */
+.print-btn{
+  flex:none;
+  border:1px solid var(--line);background:var(--paper);color:var(--ink-light);
+  font-size:15px;line-height:1;border-radius:8px;padding:6px 10px;cursor:pointer;
+  font-family:inherit;white-space:nowrap;
+}
+.print-btn:hover{color:var(--accent);border-color:var(--accent)}
+
+/* ========== 打印提示条：手机 / 微信内兜底 ========== */
+.print-tip{
+  position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));
+  transform:translate(-50%,10px);
+  max-width:min(92vw,460px);width:max-content;
+  background:rgba(28,32,38,.94);color:#f5f2ec;
+  font-size:13px;line-height:1.6;letter-spacing:.01em;
+  padding:10px 14px;border-radius:12px;
+  box-shadow:0 8px 24px rgba(0,0,0,.22);
+  z-index:9999;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;
+  text-align:center;
+}
+.print-tip.show{opacity:1;transform:translate(-50%,0)}
+
+/* ========== 打印引导卡片：iPhone / 微信内 ========== */
+.pg-mask{
+  position:fixed;inset:0;z-index:10000;
+  background:rgba(28,24,20,.44);
+  display:flex;align-items:flex-end;justify-content:center;
+  opacity:0;transition:opacity .22s ease;
+}
+.pg-mask.show{opacity:1}
+.pg-card{
+  width:100%;max-width:480px;
+  background:var(--paper,#fbf8f2);color:var(--ink,#2b2622);
+  border-radius:18px 18px 0 0;
+  padding:20px 20px calc(20px + env(safe-area-inset-bottom));
+  box-shadow:0 -10px 34px rgba(0,0,0,.2);
+  transform:translateY(16px);transition:transform .26s ease;
+  font-family:-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;
+}
+.pg-mask.show .pg-card{transform:translateY(0)}
+.pg-card h3{margin:0 0 6px;font-size:16px;font-weight:600;letter-spacing:.01em}
+.pg-card p{margin:0 0 12px;font-size:13px;line-height:1.7;color:var(--ink-light,#6b6259)}
+.pg-card ol{margin:0 0 16px;padding-left:20px;font-size:13.5px;line-height:1.85}
+.pg-card ol li{margin-bottom:2px}
+.pg-acts{display:flex;gap:10px}
+.pg-acts button{
+  flex:1;font-size:14px;padding:11px 0;border-radius:10px;cursor:pointer;
+  font-family:inherit;-webkit-tap-highlight-color:transparent;
+}
+.pg-primary{border:1px solid var(--accent,#8a6b4f);background:var(--accent,#8a6b4f);color:#fff}
+.pg-ghost{border:1px solid var(--line,#e2dad0);background:transparent;color:var(--ink-light,#6b6259)}
+@media print{.print-tip{display:none !important}.pg-mask{display:none !important}}
+
+/* ========== 打印样式：A4，仅标题 + 英文正文（v3 / Safari 兼容） ========== */
+@page{size:A4 portrait;margin:14mm 13mm}
+
+@media print{
+  html,body{
+    width:auto !important;max-width:none !important;
+    margin:0 !important;padding:0 !important;
+    background:#fff !important;color:#111 !important;
+    -webkit-text-size-adjust:100% !important;text-size-adjust:100% !important;
+  }
+  /* 一律不打印：导航 / 元信息 / 按钮 / 导图 / 侧栏 / 译文 / 注释 / 练习 / 提示层 */
+  .anchors,.meta,.tool-row,.print-btn,.mindmap,.side,.practice,
+  .zh-block,.notes-toggle,.notes-group,.mm-switch,
+  .print-tip,.pg-mask{display:none !important}
+  .meta-row{display:block !important;margin:0 !important}
+  header{
+    position:static !important;display:block !important;
+    background:#fff !important;border:none !important;box-shadow:none !important;
+    padding:0 0 6pt !important;margin:0 !important;
+  }
+  h1{font-size:17pt !important;line-height:1.35 !important;margin:0 0 5pt !important;color:#111 !important}
+  .layout{
+    display:block !important;max-width:none !important;
+    padding:0 !important;margin:0 !important;gap:0 !important;
+  }
+  .main,main{width:100% !important;max-width:none !important;flex:none !important;min-width:0 !important}
+  .paragraph,.headline-block{
+    background:#fff !important;border:none !important;border-radius:0 !important;
+    box-shadow:none !important;padding:0 !important;margin:0 0 8pt !important;
+  }
+  .p-label{font-size:8.5pt !important;color:#777 !important;letter-spacing:.06em !important;margin:0 0 3pt !important}
+  .en-block{
+    background:#fff !important;border:none !important;border-left:2px solid #ccc !important;
+    border-radius:0 !important;box-shadow:none !important;
+    padding:1pt 0 1pt 8pt !important;
+    font-size:10pt !important;line-height:1.55 !important;color:#111 !important;
+  }
+  mark.voc{
+    background:transparent !important;border-bottom:none !important;
+    padding:0 !important;color:inherit !important;font-weight:600 !important;
+  }
+  .headline-en{font-size:12pt !important;line-height:1.45 !important;color:#111 !important}
+  .headline-sub{font-size:9.5pt !important;color:#444 !important;font-style:italic !important;margin-top:3pt !important}
+  h2,h3{page-break-after:avoid}
+  a{color:#111 !important;text-decoration:none !important}
+}
+
+/* 紧凑打印：段落数较多（≥11）时启用，把打印从 3 页压回 2 页，只改间距不改内容 */
+@media print{
+  body.print-compact .paragraph,body.print-compact .headline-block{margin:0 0 4pt !important}
+  body.print-compact .p-label{margin:0 0 2pt !important}
+  body.print-compact .en-block{line-height:1.44 !important;padding:1pt 0 1pt 7pt !important}
+  body.print-compact h1{margin:0 0 4pt !important}
+}
+
+
+/* ========== 打印视图兜底：body.print-sheet（普通规则，任何 WebKit 都生效） ========== */
+body.print-sheet{background:#fff !important;margin:0 !important;padding:0 !important}
+body.print-sheet .layout{display:block !important}
+body.print-sheet .side,body.print-sheet .mindmap,body.print-sheet .practice,
+body.print-sheet .zh-block,body.print-sheet .notes-toggle,body.print-sheet .notes-group,
+body.print-sheet .mm-switch,body.print-sheet .anchors,body.print-sheet .tool-row,
+body.print-sheet .meta,body.print-sheet .print-tip,body.print-sheet .pg-mask{display:none !important}
+body.print-sheet .meta-row{display:block !important}
+body.print-sheet .main{width:100% !important;max-width:100% !important;margin:0 !important;padding:0 !important}
+body.print-sheet header,body.print-sheet .headline-block{background:none !important;border:none !important;box-shadow:none !important;padding:0 0 5pt !important;margin:0 0 8pt !important}
+body.print-sheet .paragraph{background:none !important;border:none !important;border-radius:0 !important;box-shadow:none !important;padding:0 0 8pt !important;color:#000 !important}
+body.print-sheet .paragraph .en-block{font-size:10pt !important;line-height:1.55 !important;color:#000 !important}
+body.print-sheet mark,body.print-sheet mark.voc{background:none !important;color:inherit !important}
+body.print-sheet .p-label{color:#555 !important}
+
+/* 打印分页控制：段落序号 / 标题不孤悬页底 */
+.p-label{break-after:avoid !important;page-break-after:avoid !important}
+h1,.headline-block{break-after:avoid !important;page-break-after:avoid !important}
+
+/* 返回日历入口：文章页独立打开时（首页点击直达），顶部提供回日历链接 */
+.back-cal{display:inline-block;font-size:13px;color:#4a6fa5;text-decoration:none;padding:0 0 8px}
+.back-cal:hover{color:#2c4a7c}
+.back-cal:active{opacity:.55}
+/* 上一篇 / 下一篇 跳转 */
+.seq-nav{display:flex;gap:14px;margin:2px 0 8px;font-size:13px;flex-wrap:wrap}
+.seq-nav a{display:inline-flex;flex-direction:column;max-width:48%;text-decoration:none;color:#4a6fa5;padding:5px 12px;border:1px solid #d8e0ec;border-radius:9px;background:#f7f9fc;transition:.15s}
+.seq-nav a:hover{color:#2c4a7c;border-color:#9fb6d6;background:#eef3fa}
+.seq-nav .seq-l{font-weight:600;font-size:12px;color:#6b7d97;letter-spacing:.5px}
+.seq-nav .seq-t{font-size:13px;color:#33475f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;margin-top:1px}
+.seq-nav .seq-next{text-align:right;align-items:flex-end;margin-left:auto}
+@media print{.back-cal,.seq-nav{display:none !important}}
+body.print-sheet .back-cal,body.print-sheet .seq-nav{display:none !important}
+
+/* ===== print-hardened-v1：WebKit / Safari 打印分页加固，勿删 ===== */
+@media print{
+  html,body{height:auto !important;min-height:0 !important;overflow:visible !important}
+  /* 非正文块彻底移出流：固定定位 / 视口高元素是 Safari 空白页的头号来源 */
+  .side,.mindmap,.mm-switch,.mm-legend,.practice,.anchors,.tool-row,.meta,
+  .zh-block,.notes-toggle,.notes-group,.print-tip,.pg-mask,.back-cal,.print-btn{
+    display:none !important;position:static !important;
+    height:0 !important;min-height:0 !important;max-height:0 !important;
+    margin:0 !important;padding:0 !important;border:0 !important;
+    overflow:hidden !important;
+  }
+  /* flex 容器分页在 WebKit 上不可靠，一律摊成块级文档流 */
+  .layout,.main,main,.paragraph,.headline-block,header,section,.en-block{
+    display:block !important;float:none !important;
+    width:auto !important;max-width:none !important;
+  }
+  header{
+    position:static !important;
+    -webkit-backdrop-filter:none !important;backdrop-filter:none !important;
+  }
+  header .head-inner{
+    position:static !important;max-width:none !important;margin:0 !important;padding:0 !important;
+    background:none !important;border:0 !important;
+    -webkit-backdrop-filter:none !important;backdrop-filter:none !important;
+  }
+  /* 分页控制：只留低风险的 avoid，高块不 avoid */
+  h1{break-after:avoid !important;page-break-after:avoid !important}
+  .headline-block{break-after:auto !important;page-break-after:auto !important;
+                   break-inside:auto !important;page-break-inside:auto !important}
+  .paragraph,.en-block{break-inside:auto !important;page-break-inside:auto !important}
+  .p-label{break-after:avoid !important;page-break-after:avoid !important}
+  p{orphans:2 !important;widows:2 !important}
+}
+body.print-sheet header{position:static !important;
+  -webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+body.print-sheet .head-inner{background:none!important;border:0!important;padding:0!important;max-width:none!important}
+body.print-sheet .layout,body.print-sheet .main{display:block !important}
+/* ========== 右侧查询面板：宽屏默认收成竖条，点击展开（side-rail-v1） ========== */
+/* 平板（768–1080）：展开态是右侧抽屉浮层，正文宽度不变、不重排，只盖住右侧一小条 */
+@media (min-width:768px) and (max-width:1080px){
+  body:not(.side-collapsed) .side{
+    position:fixed;z-index:70;right:12px;
+    top:calc(var(--header-h) + 12px);
+    width:min(360px,64vw);height:calc(100vh - var(--header-h) - 24px);
+    flex:none;min-width:0;
+  }
+  body:not(.side-collapsed) .side-inner{
+    box-shadow:0 16px 40px rgba(24,25,28,.22),0 2px 8px rgba(24,25,28,.10);
+  }
+  body:not(.side-collapsed) .side-collapse{font-size:12.5px;padding:4px 8px}
+  header .head-inner{max-width:none}
+}
+@media (min-width:768px){
+  body.side-collapsed .layout{gap:14px}
+  body.side-collapsed .side{flex:0 0 60px;width:60px;min-width:0;height:auto}
+  body.side-collapsed .side-inner{
+    background:transparent;border:0;padding:0;height:auto;display:block;overflow:visible;
+  }
+  body.side-collapsed .side-head{margin:0;padding:0;display:block}
+  body.side-collapsed .side-head h2{display:none}
+  body.side-collapsed .side-collapse{
+    writing-mode:vertical-rl;-webkit-writing-mode:vertical-rl;
+    display:block;margin:0 auto;width:38px;height:auto;padding:18px 0;
+    border-radius:999px;border:1px solid var(--line);
+    background:var(--accent-light);color:var(--accent);
+    font-size:13px;letter-spacing:.2em;line-height:1;
+  }
+  body.side-collapsed .side-collapse:hover{border-color:var(--accent);filter:brightness(.98)}
+  body.side-collapsed .side-body{display:none}
+}
+/* ===== 逐段朗读 para-audio-v3 ===== */
+.p-label{display:flex;align-items:center;gap:8px}
+.p-label .p-label-text{flex:none}
+.p-audio{appearance:none;border:none;background:transparent;cursor:pointer;
+  padding:3px;line-height:0;color:var(--ink-light);border-radius:6px;
+  transition:color .15s,background .15s}
+.p-audio:hover{color:#0F6E56;background:rgba(15,110,86,.08)}
+.p-audio:focus-visible{outline:2px solid #0F6E56;outline-offset:1px}
+.p-audio svg{width:16px;height:16px;display:block}
+.p-audio .pa-w1,.p-audio .pa-w2{opacity:.45;transition:opacity .15s}
+.p-audio:hover .pa-w1,.p-audio:hover .pa-w2{opacity:.75}
+.p-audio.playing{color:#0F6E56}
+.p-audio.playing .pa-w1{opacity:1;animation:paWave 1.2s ease-in-out infinite}
+.p-audio.playing .pa-w2{opacity:1;animation:paWave 1.2s ease-in-out infinite reverse}
+@keyframes paWave{0%,100%{opacity:.2}50%{opacity:1}}
+.p-audio.error{color:#b3543e}
+@media print{.p-audio{display:none !important}}
+/* ===== 连续播放 para-audio-title-v2 ===== */
+.pa-loop{appearance:none;border:1px solid rgba(24,25,28,.25);background:transparent;cursor:pointer;
+  font:inherit;font-size:12px;line-height:1;color:var(--ink-light);
+  padding:4px 9px;border-radius:999px;transition:color .15s,background .15s,border-color .15s;
+  white-space:nowrap;flex:none}
+.pa-loop:hover{color:#0F6E56;border-color:#0F6E56;background:rgba(15,110,86,.08)}
+.pa-loop.on{color:#fff;background:#0F6E56;border-color:#0F6E56}
+.pa-loop:focus-visible{outline:2px solid #0F6E56;outline-offset:1px}
+@media print{.pa-loop{display:none !important}}
+</style>
+<style id="pager-css">
+/* 上一篇 / 下一篇：与「返回日历」同行，右侧双箭头，悬停出字 */
+.head-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.pager{display:flex;align-items:center;gap:6px;flex:none;margin:0}
+.pg-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;
+  width:30px;height:30px;border-radius:50%;flex:none;
+  color:#4a6fa5;background:rgba(74,111,165,.10);text-decoration:none;
+  font:600 15px/1 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-tap-highlight-color:transparent;transition:background .15s,color .15s,transform .15s}
+.pg-btn:hover,.pg-btn:focus-visible{background:#4a6fa5;color:#fff;transform:translateY(-1px)}
+.pg-btn:active{transform:translateY(0)}
+.pg-btn.is-off{background:transparent;color:#cfc9bd;pointer-events:none;cursor:default}
+.pg-tip{position:absolute;top:calc(100% + 7px);left:50%;
+  transform:translateX(-50%) translateY(-4px);
+  padding:4px 9px;border-radius:6px;background:#3d3a34;color:#fff;
+  font:500 12px/1.3 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  white-space:nowrap;opacity:0;visibility:hidden;pointer-events:none;z-index:90;
+  transition:opacity .15s,visibility .15s,transform .15s}
+.pg-tip:before{content:"";position:absolute;bottom:100%;left:50%;transform:translateX(-50%);
+  border:5px solid transparent;border-bottom-color:#3d3a34}
+.pg-btn:hover .pg-tip,.pg-btn:focus-visible .pg-tip{opacity:1;visibility:visible;
+  transform:translateX(-50%) translateY(0)}
+@media print{.pager{display:none !important}}
+body.print-sheet .pager{display:none !important}
+</style>
+</head>
+<body>
+
+<!-- ==================== 页面头部 ==================== -->
+<header>
+  <div class="head-inner">
+  <div class="head-top"><a class="back-cal" href="../../../index.html?d=2026-12-21" onclick="try{var h=new URL(this.href,location.href),r=document.referrer?new URL(document.referrer):null,f=function(p){return p.replace(/index\.html$/,'').replace(/\/$/,'')};if(history.length-1&&r&&r.origin===location.origin&&f(r.pathname)===f(h.pathname)){event.preventDefault();setTimeout(function(){history.back()},0)}}catch(e){}">← 返回日历</a><nav class="pager" aria-label="文章翻页"><a class="pg-btn pg-prev" href="/outward-reading/articles/2026/12/2026-12-20_002.reading.html" aria-label="上一篇"><span class="pg-ico" aria-hidden="true">←</span><span class="pg-tip" role="tooltip">上一篇</span></a><span class="pg-btn pg-next is-off" aria-hidden="true"><span class="pg-ico">→</span></span></nav></div>
+  <div class="meta-row">
+    <h1>“Nothing I Did Took Strength”: Is This the End of Luigi Mangione’s Hero Narrative?</h1>
+    <div class="meta">
+      <span>日期：2026-12-21</span>
+      <span>分类：美国《纽约时报》外刊讲解 第1265天</span>
+      <span>阅读时长：约 12 分钟</span>
+    </div>
+  </div>
+  <div class="tool-row">
+    <nav class="anchors">
+      <a href="#main-reading">正文</a>
+      <a href="#side-panel" onclick="showTab(1)">词汇</a>
+      <a href="#side-panel" onclick="showTab(2)">专有名词</a>
+      <a href="#practice">练习</a>
+    </nav>
+    <button class="print-btn" onclick="doPrint()" title="A4 打印：仅标题与英文正文" aria-label="打印">🖨</button>
+  </div>
+  </div>
+</header>
+
+<div class="layout">
+
+  <!-- ==================== 左侧主阅读区 ==================== -->
+  <main class="main" id="main-reading">
+
+    <!-- 思维导图 -->
+        <section class="paragraph headline-block" id="p-headline">
+      <div class="p-label">纽约时报 · 标题</div>
+      <div class="headline-en"><span>“Nothing I Did <mark class="voc" data-note="n-p-headline-1">Took Strength</mark>”: Is This the End of Luigi Mangione’s Hero <mark class="voc" data-note="n-p-headline-2">Narrative</mark>?</span><span class="headline-sub">Brian Thompson’s killer faced his victim’s family on Friday as they wrestled with the way Mangione’s crime had come to be viewed. Vanity Fair reports from the Manhattan federal sentencing.</span></div>
+      <div class="zh-block">路易吉被判35年：那个“反yi保英雄”的神话结束了吗？“周五，Brian Thompson 的凶手当庭对上了受害者的家人；这家人正苦苦纠缠于一件事：他的罪，在世人眼里已经变成了什么模样。《名利场》发自曼哈顿联邦量刑庭审现场。”路易吉被判35年：那个“反yi保英雄”的神话结束了吗？美国名利场外刊讲解第1265天</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看标题注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p-headline-1"><b>take strength</b> /teɪk streŋθ/ phr.<br>英文释义：take strength (phr.) means to require courage or inner resolve to do something<br>中文释义："需要力气、要花力气"（take 在这里不是"拿"，而是"需要、耗费"，如It took me two hours；strength 也不只是体力，还指内心撑得住的那股劲），本文语境核心义为需要胆气、需要硬气<br>例句一：It takes courage to admit that you were wrong.承认自己错了，是需要勇气的。<br>例句二：Nothing she did that night took much strength; she simply froze. 那天晚上她做的全是顺手的事，没一件需要多大力气——她只是僵住了。</div>
+        <div class="note-item" id="n-p-headline-2"><b>narrative</b> /ˈnærətɪv/ n.<br>英文释义：narrative (n.) means the version of events that a person or a group tells and comes to accept<br>中文释义："讲出来的东西"（拉丁narrare"讲述"，词根 gnarus"知道"；narrate 讲、narrator 旁白），新闻语境核心义为（一套带立场的）说法、叙事<br>文中意：标题里它不是story（事情本身），而是"一套被讲出来、又被一群人接受的说法"。hero narrative 指的不是英雄本人，而是围着这个凶手冒出来的那整套讲法。用narrative，标题问的就不是"他算不算英雄"，而是"那套讲法还立不立得住"——问人，还是问说法，差别全在这一个词上。<br>例句一：The official narrative collapsed within hours of the video being posted. 视频一发出来，官方那套说法几小时之内就站不住了。<br>例句二：Stories tell us what happened; narratives tell us what to think about it. 故事告诉你发生了什么，叙事告诉你该怎么看。</div>
+      </div>
+    </section>
+
+    <!-- Paragraph 1 -->
+        <section class="paragraph" id="p1">
+      <div class="p-label">Paragraph 1</div>
+      <div class="en-block en">Brian Thompson’s killer faced his victim’s family on Friday as they <mark class="voc" data-note="n-p1-1">wrestled with</mark> the way Mangione’s crime had <mark class="voc" data-note="n-p1-2">come to be viewed</mark>. Vanity Fair reports from the Manhattan <mark class="voc" data-note="n-p1-3">federal</mark> <mark class="voc" data-note="n-p1-4">sentencing</mark>.</div>
+      <div class="zh-block">“周五，BrianThompson的凶手当庭对上了受害者的家人；这家人正苦苦纠缠于一件事：他的罪，在世人眼里已经变成了什么模样。《名利场》发自曼哈顿联邦量刑庭审现场。”</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p1-1"><b>wrestle with</b> /ˈresl wɪð/ phrasal v.<br>英文释义：wrestle with (phrasal v.) means to struggle hard to deal with or understand something difficult<br>中文释义："和……摔跤"（wrestle 摔跤、角力），本文语境核心义为苦苦纠缠、反复拉扯<br>文中意：家属不是"处理悲伤"（deal with grief），而是跟"他的罪在世人眼里变成了什么"这件事摔跤——按下去又弹起来，办不掉。换成deal with 就太轻了：deal with 是办完，wrestle with 是办不完。<br>例句一：For months she wrestled with the question of whether to forgive him. 好几个月，她都在跟自己较劲：到底要不要原谅他。<br>例句二：Investors are still wrestling with how to price the risk. 投资者至今还在为怎么给这个风险定价而伤脑筋。</div>
+        <div class="note-item" id="n-p1-2"><b>come to be viewed</b> /kʌm tə bi vjuːd/ phr.<br>英文释义：come to be viewed (phr.) means to gradually become seen or regarded in a particular way<br>中文释义："逐渐被看成"（come to 逐渐进入某种状态+ be viewed 被看待），本文核心义为渐渐被世人视为<br>例句一：The verdict came to be viewed as a victory by his supporters. 这份判决渐渐被他的支持者当成了一场胜利。<br>例句二：Over the years, the drug came to be viewed as harmless. 多年之后，这种药渐渐被当成了无害的东西。</div>
+        <div class="note-item" id="n-p1-3"><b>federal</b> /ˈfedərəl/ adj.<br>英文释义：federal (adj.) means relating to the central government of a country made up of states, rather than to a state government<br>中文释义："联邦的"（拉丁foedus"盟约"，同源confederate、federation），本文核心义为联邦一级的<br>例句一：The case was moved from state court to a federal courtroom. 这桩案子从州法院转到了联邦法庭。<br>例句二：He faces separate federal and state charges. 他同时面临联邦和州的两套指控。</div>
+        <div class="note-item" id="n-p1-4"><b>sentencing</b> /ˈsentənsɪŋ/ n.<br>英文释义：sentencing (n.) means the stage of a criminal case in which a judge decides the punishment<br>中文释义："法庭的意见"（拉丁sententia"想法、判断"；sentence 一身两职，既指"句子"也指"判决"），法律语境核心义为量刑、判刑<br>文中意：整篇的现场是一场 sentencing，不是trial——trial 是审"有没有罪"（有陪审团、控辩对打）， sentencing 是罪定了之后定额度。所以第一段律师们等的是法官一个人，不是陪审团，这决定了这一天的气氛：不争对错，只争年数。<br>例句一：The hearing is expected to last most of the day. 这场听证预计要开上大半天。<br>例句二：Her sentencing was postponed until the new year. 对她的量刑宣判被推到了新年之后。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p2">
+      <div class="p-label">Paragraph 2</div>
+      <div class="en-block en">Luigi Mangione’s lawyers <mark class="voc" data-note="n-p2-1">paced around</mark> the <mark class="voc" data-note="n-p2-2">defense table</mark> in a Manhattan federal courtroom on Friday, <mark class="voc" data-note="n-p2-3">awaiting</mark> the arrival of the judge who would decide their client’s immediate fate. In a <mark class="voc" data-note="n-p2-4">sentencing memorandum</mark>, the assistant U.S. attorney Dominic Gentile had recently pointed to a website <mark class="voc" data-note="n-p2-5">maintained</mark> by the defense, which offers Mangione’s supporters information on how to <mark class="voc" data-note="n-p2-6">reach</mark> him by letter, as part of his case for why the young man who <mark class="voc" data-note="n-p2-7">fatally shot</mark> UnitedHealthcare CEO Brian Thompson should receive a <mark class="voc" data-note="n-p2-8">life sentence</mark>. In the <mark class="voc" data-note="n-p2-9">prosecution</mark>’s view, it encouraged the hero narrative that has <mark class="voc" data-note="n-p2-10">sprung up</mark> around Mangione since the 2024 assassination.</div>
+      <div class="zh-block">周五，曼哈顿联邦法庭内，LuigiMangione的律师绕着辩护席来回踱步，等候法官入庭——他们当事人眼下的命运，就握在这位法官手里。在一份量刑备忘录中，助理联邦检察官DominicGentile最近点出了一个由辩护方自己维护的网站：上面写着，支持者可以怎样写信给Mangione。这是他论据的一部分：他主张，这个开枪打死了联合健康保险CEOBrianThompson的年轻人，应当被判终身监禁。在检方看来，这个网站助长了那种自2024年刺杀事件以来，就一直绕着Mangione冒出来的英雄叙事。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p2-1"><b>pace around</b> /peɪs əˈraʊnd/ phrasal v.<br>英文释义：pace around (phrasal v.) means to walk back and forth in a small area, especially because of worry or impatience<br>中文释义："围着某处来回踱步"（pace 作动词是踱步，作名词是节奏、步速：at your own pace 按自己的节奏），本文核心义为焦躁地来回走<br>文中意：作者先拍的不是法官，也不是被告，是律师的脚。walk 只是走，stride 是大步流星，pace 只干一件事——把心里的急放到脚上。开庭前这几步，比一句"他们很紧张"有用得多。<br>例句一：He paced around the waiting room, checking his watch every few seconds. 他在候诊室里来回踱步，隔几秒就看一次表。<br>例句二：She paced up and down outside the interview room.她在面试间外走来走去。</div>
+        <div class="note-item" id="n-p2-2"><b>defense table</b> /dɪˈfens ˈteɪbl/ n.<br>英文释义：defense table (n.) means the table in a courtroom where the defendant and defense lawyers sit<br>中文释义："辩护席"（defense 辩护+ table 桌；defense 也是"国防"：the Defense Department），本文核心义为辩护席、被告席一侧的长桌<br>文中意：法庭里，法官在上头的bench，检方、辩方各一张长桌。律师绕着defense table 转，是因为他们的当事人就坐在那儿——镜头其实始终没离开过被告。<br>例句一：The lawyer leaned over the defense table to whisper to her client. 律师俯身越过辩护席，跟她的当事人低声说了几句。<br>例句二：The whole defense team sat in silence as the verdict was read. 宣读判决时，整个辩护团队一言不发地坐着。</div>
+        <div class="note-item" id="n-p2-3"><b>await</b> /əˈweɪt/ v.<br>英文释义：await (v.) means to wait for something that is going to happen<br>中文释义："等候"（wait for 的正式版），本文核心义为等候、等待（不带for）<br>例句一：The defendants await sentencing while their lawyers prepare appeals. 被告们在等候宣判，律师则在同时准备上诉。<br>例句二：We are still awaiting a response from the company. 我们仍在等这家公司的回复。</div>
+        <div class="note-item" id="n-p2-4"><b>sentencing memorandum</b> /ˈsentənsɪŋ ˌmeməˈrændəm/ n.<br>英文释义：sentencing memorandum (n.) means a written document submitted to the court before sentencing, explaining what punishment a party believes is appropriate<br>中文释义："量刑备忘录"（sentencing 量刑+ memorandum 公文、备忘录，复数为 memoranda，口语简称memo），法律语境核心义为量刑意见书<br>文中意：罪定了之后，两边各交一份文书给法官："我为什么主张这个数"。检方交的这份，就是第一段里点名网站的那份；辩方那份，第5 段又会出现，用来跟粉丝划清界限。一份文书，两种用法，正好是两边各自的态度。<br>例句一：In a sentencing memorandum, prosecutors demanded the maximum penalty. 在一份量刑意见书里，检方要求顶格判罚。<br>例句二：The defense filed its own memorandum the same afternoon. 辩方当天下午就提交了自己的意见书。</div>
+        <div class="note-item" id="n-p2-5"><b>maintain</b> /meɪnˈteɪn/ v.<br>英文释义：maintain (v.) means to keep something in existence or in good condition over a period of time<br>中文释义："用手握住保持"（拉丁 manu tenere，manu 手 + tenere 握住），本文核心义为长期运营、持续维护<br>文中意：a website maintained by the defense——不是"有一个网站"（have），也不是"跑一个网站"（run），而是"一直在维护它"。检方抓的正是这个"一直"：网站不是摆设，是持续在运作的通道。<br>例句一：The group maintains a website listing how to contact him. 这个团体维护着一个网站，上面写着怎么联系他。<br>例句二：The family has maintained the same garden for thirty years. 这家人把那座园子打理了三十年。</div>
+        <div class="note-item" id="n-p2-6"><b>reach sb by letter</b> /riːtʃ ... baɪ ˈletə/ phr.<br>英文释义：reach sb by letter (phr.) means to succeed in contacting someone by writing to them<br>中文释义："够得着某人"（reach 不只是"到达"，还有"联系上"：reach me at this number），本文核心义为通过写信联系到某人<br>例句一：The website tells supporters how to reach him by letter while he is in custody. 网站上写着，他在押期间支持者可以怎样写信给他。<br>例句二：You can reach me by email if anything comes up. 有事你发邮件就能找到我。</div>
+        <div class="note-item" id="n-p2-7"><b>fatally shot</b> /ˈfeɪtəli ʃɒt/ phr.<br>英文释义：fatally shot (phr.) means killed by being shot<br>中文释义："以致命的方式射中"（fatal 致命的+ shot 是shoot 的过去分词），本文核心义为开枪打死<br>文中意：注意作者用词的变化：这里写fatally shot（检方文书的口吻），第4 段写gunned down（带画面），第1 段末尾写assassination（定性）。同一件事三种说法，每种都在给读者换一副眼镜。<br>例句一：The victim was fatally shot outside a hotel in midtown. 受害者在市中心一家酒店外被开枪打死。<br>例句二：Two officers were fatally wounded in the exchange of fire. 交火中有两名警员中弹身亡。</div>
+        <div class="note-item" id="n-p2-8"><b>life sentence</b> /laɪf ˈsentəns/ n.<br>英文释义：life sentence (n.) means a punishment of imprisonment for the rest of a person's life<br>中文释义："一辈子的判决"（life 一生+ sentence 判决），本文核心义为终身监禁<br>文中意：检方要的是这个——不是"关很久"，是关到死。在美国联邦系统里，1987 年之后犯的案子基本取消假释，所以联邦的life sentence 是真的没有"服满出去"这回事；也正因如此，法官判的35 年才显得是一刀砍下去。<br>例句一：Prosecutors asked the judge for a life sentence. 检方请求法官判终身监禁。<br>例句二：He was given a life sentence and will never walk free. 他被判终身监禁，永远不会以自由人的身份走出来。</div>
+        <div class="note-item" id="n-p2-9"><b>prosecution</b> /ˌprɒsɪˈkjuːʃn/ n.<br>英文释义：prosecution (n.) means the lawyers representing the state in a criminal case, or the act of bringing a criminal charge<br>中文释义："向前追"（拉丁pro- 向前+ sequi 跟随，同源pursue、pursuit），本文核心义为控方、检方（the prosecution）<br>例句一：In the prosecution's view, the letters were evidence of something darker. 在控方看来，那些信证明的是另一件更黑的事。<br>例句二：The prosecution called three witnesses on the first day. 控方第一天传了三名证人。</div>
+        <div class="note-item" id="n-p2-10"><b>spring up</b> /sprɪŋ ʌp/ phrasal v.<br>英文释义：spring up (phrasal v.) means to appear or develop quickly and suddenly, often in large numbers<br>中文释义："冒出来"（spring 春天、泉水，春天一到草一夜长满），本文核心义为成片地、压不住地冒出来<br>文中意：the hero narrative that has sprung up around Mangione——注意它说的是"围着他冒出来"，不是"他造出来"。作者把因果关系轻轻悬在那儿：那套说法像是自己长出来的，至于他有没有浇水，是下一段和第八段才要回答的问题。<br>例句一：Coffee shops have sprung up on every corner of the neighbourhood. 这个街区每个路口都冒出了咖啡店。<br>例句二：Rumours sprang up almost as soon as the video appeared.视频一出现，各种传言几乎立刻就冒了出来。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p3">
+      <div class="p-label">Paragraph 3</div>
+      <div class="en-block en">After a five-hour hearing, Judge Margaret Garnett rejected that argument while acknowledging that “two families are destroyed” by Mangione’s actions. She didn’t buy that the fan culture around him <mark class="voc" data-note="n-p3-1">amounted to</mark> Mangione encouraging violence, or that his accepting <mark class="voc" data-note="n-p3-2">gestures</mark> of support or donations for his legal defense meant that he had <mark class="voc" data-note="n-p3-3">stoked</mark> his own <mark class="voc" data-note="n-p3-4">valorization</mark>. Garnett sentenced Mangione, 28, to 35 years in prison, <mark class="voc" data-note="n-p3-5">well short of</mark> the prosecution’s request. Though his state murder case remains unresolved, with a trial currently scheduled for February, Friday’s decision could mean that Mangione has plenty of time after his release from prison to <mark class="voc" data-note="n-p3-6">walk free</mark> as a <mark class="voc" data-note="n-p3-7">world-famous</mark> killer.</div>
+      <div class="zh-block">五小时的听证之后，MargaretGarnett法官驳回了这项主张，同时也承认，Mangione所为“毁了两个家庭”。她不信围着Mangione的那套粉丝文化就等于他在煽动暴力，也不信他收下那些支持的表示、收下为他的法律辩护捐来的钱，就等于他亲手给自己的英雄光环添了柴。Garnett判28岁的Mangione35年监禁，与检方所求相去甚远。尽管他的州级谋杀案仍悬而未决、庭期排在明年2月，周五这一判，却可能意味着Mangione出狱之后仍有大把光阴，能以一个世界闻名杀手的身份，自由地走在街上。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p3-1"><b>amount to</b> /əˈmaʊnt tuː/ phrasal v.<br>英文释义：amount to (phrasal v.) means to be equal to or amount to something in effect or result<br>中文释义："加起来达到"（amount 数量+ to 到），本文核心义为（性质上）等同于、说穿了就是<br>文中意：法官不认的那句话是：粉丝文化amount to "他在煽动暴力"——不是"有点过火"，是"加起来就等于"。amount to 的力量在"加总"：把写信、送礼、举牌一件件堆上去，最后问一句，这堆东西算个什么。<br>例句一：His silence amounted to an admission of guilt. 他的沉默，就等于认了。<br>例句二：All the paperwork amounts to very little in practice. 那一堆文件，实际操作中等于没什么用。</div>
+        <div class="note-item" id="n-p3-2"><b>gesture</b> /ˈdʒestʃə/ n.<br>英文释义：gesture (n.) means an action performed to express a feeling or intention, rather than for practical effect<br>中文释义："姿态、表示"（拉丁gerere"进行"，gesture 原指身体动作，引申为示好的举动），本文核心义为表示、姿态（可好可空）<br>例句一：Sending flowers was a small gesture, but it meant a lot to her. 送花是个小表示，但对她意义很大。<br>例句二：The donation was dismissed as an empty gesture.那笔捐款被讥为做做样子。</div>
+        <div class="note-item" id="n-p3-3"><b>stoke</b> /stəʊk/ v.<br>英文释义：stoke (v.) means to add fuel to a fire, or to make a feeling or situation more intense<br>中文释义："往炉膛里添煤拨火"（stoke a fire、stoke the boiler），本文核心义为给（情绪、局面）添柴、助长<br>例句一：The speech stoked anger among the workers.那番讲话把工人们的怒火越烧越旺。<br>例句二：He was accused of stoking his own celebrity.他被指在给自己的名气添柴。</div>
+        <div class="note-item" id="n-p3-4"><b>valorization</b> /ˌvæləraɪˈzeɪʃn/ n.<br>英文释义：valorization (n.) means the act of giving something value, or treating someone as valuable or worthy of admiration<br>中文释义："赋值"（valor 勇气、价值+ -ize 使+ -ation 名词；同族value、valid、 valiant 勇敢的、valour 英勇，源自拉丁valere"值得、有力"），本文核心义为英雄化、给人套上英雄光环<br>文中意：全篇最贵的一个词。它不在"崇拜"那一栏，在"赋值"那一栏——不是"粉丝喜欢他"，是"有人正在给一个人标价，把他当成值得仰望的东西"。检方说这是他"自己给自己赋值"；用这个词，就把"粉丝热情"翻译成了"他在经营自己的光环"，性质立刻变了。<br>例句一：Critics warned that the film valorized violence. 批评者警告说，这部影片在美化暴力。<br>例句二：The valorization of fame has become a business in itself. 把名气捧上神坛，本身已经成了一门生意。</div>
+        <div class="note-item" id="n-p3-5"><b>well short of</b> /wel ʃɔːt əv/ phr.<br>英文释义：well short of (phr.) means far less than a particular amount, level, or standard<br>中文释义："离……还差一大截"（well 作程度副词"大大地" + short of 不足、未达），本文核心义为远远达不到<br>文中意：检方要的是终身，判的是35 年——well short of the prosecution's request。差的不是十几年，是"能不能出去"这一整档。well 这个小小的副词，把"差"字加了重量。<br>例句一：The sentence was well short of what prosecutors had demanded. 这个刑期与检方的要求相差甚远。<br>例句二：Sales came in well short of the company's own forecast. 销售额远没达到公司自己的预期。</div>
+        <div class="note-item" id="n-p3-6"><b>walk free</b> /wɔːk friː/ phr.<br>英文释义：walk free (phr.) means to leave custody as a free person, especially after being released from prison or acquitted<br>中文释义："以自由人的身份走出去"（walk 走+ free 自由的），本文核心义为重获自由、走出监狱<br>文中意：作者写的是after his release from prison to walk free——不是"无罪释放"（acquitted），他是有罪的，判了35 年。walk free 的重点是那个"走出来"的画面：大门一开，他作为一个自由人，走到街上。<br>例句一：After the appeal, he walked free from court.上诉之后，他当庭获释，走了出来。<br>例句二：She served four years before walking free.她服刑四年后重获自由。</div>
+        <div class="note-item" id="n-p3-7"><b>world-famous</b> /ˌwɜːld ˈfeɪməs/ adj.<br>英文释义：world-famous (adj.) means known by people all over the world<br>中文释义："世界闻名的"（world + famous），本文核心义为举世皆知<br>文中意：全段最冷的一刀。一个杀了人的凶手，最"准确"的词是infamous（臭名昭著）或notorious（恶名在外），作者一个都没用，偏用world-famous——那是形容名厨、名胜、巨星的词。判了35 年，判不掉名声；他出来那天，全世界照样认得他。<br>例句一：The city is world-famous for its noodles. 这座城市因面条而闻名世界。<br>例句二：He walked out as a world-famous killer. 他走了出来，成了一个世界闻名的杀手。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p4">
+      <div class="p-label">Paragraph 4</div>
+      <div class="en-block en">“We are <mark class="voc" data-note="n-p4-1">deeply disappointed</mark> that today’s sentence does not fully reflect the <mark class="voc" data-note="n-p4-2">severity</mark> of the crime that <mark class="voc" data-note="n-p4-3">took</mark> Brian from us or the <mark class="voc" data-note="n-p4-4">irreplaceable</mark> loss our family has suffered,” Thompson’s family said in a statement afterwards. “Important <mark class="voc" data-note="n-p4-5">proceedings</mark> remain at the state level, and we now <mark class="voc" data-note="n-p4-6">look to</mark> those courts to ensure that the person responsible for Brian’s death faces <mark class="voc" data-note="n-p4-7">appropriate</mark> consequences and that Brian receives the justice he deserves.”</div>
+      <div class="zh-block">“今日的判决，未能充分体现那桩把Brian从我们身边夺走的罪行的严重性，也未能体现我们一家所遭受的、无可替代的失去，我们深感失望。”Thompson一家事后在声明中说。“重要的程序仍在州一级进行，我们如今寄望于那些法院：确保对Brian之死负有责任的那个人承担应有的后果，也确保Brian得到他应得的公道。”</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p4-1"><b>deeply disappointed</b> /ˈdiːpli ˌdɪsəˈpɔɪntɪd/ phr.<br>英文释义：deeply disappointed (phr.) means very unhappy because something did not meet one's hopes or standards<br>中文释义："深深地失望"（deeply 深深地+ disappointed 失望的；disappoint 原意是"取消任命"，dis- 去掉+ appoint 任命），本文核心义为深感失望<br>例句一：The family said they were deeply disappointed by the sentence. 家属说，他们对这个判决深感失望。<br>例句二：We are deeply disappointed that the application was turned down. 申请被拒，我们深感失望。</div>
+        <div class="note-item" id="n-p4-2"><b>severity</b> /sɪˈverəti/ n.<br>英文释义：severity (n.) means the seriousness or harshness of something, especially a crime, injury, or illness<br>中文释义："严厉、严重"（severe 严重的+ -ity 名词），本文核心义为（罪行的）严重程度<br>文中意：the severity of the crime that took Brian from us——注意整句里没有一个"杀"字。家属不说murder，不说killing，说的是"把Brian 从我们身边夺走的那件事"。用词不是词汇量问题，是立场：他们不肯让这件事变成"一起案件"。<br>例句一：The sentence must match the severity of the offence. 判罚必须与罪行的严重程度相称。<br>例句二：Doctors were shocked by the severity of his injuries. 医生们对他伤势之重感到震惊。</div>
+        <div class="note-item" id="n-p4-3"><b>take sb from sb</b> /teɪk ... frəm/ phr.<br>英文释义：take sb from sb (phr.) means to cause someone's death, described as taking them away from the people who love them<br>中文释义："把某人从某人身边夺走"（take 带走+ from 从），本文核心义为（委婉而沉痛地）夺走、害死<br>例句一：The illness took her from us far too soon. 这场病太早把她从我们身边夺走了。<br>例句二：They never forgave the man who took their father from them. 他们始终没有原谅那个夺走他们父亲的人。</div>
+        <div class="note-item" id="n-p4-4"><b>irreplaceable</b> /ˌɪrɪˈpleɪsəbl/ adj.<br>英文释义：irreplaceable (adj.) means too valuable or special to be replaced by anyone or anything else<br>中文释义："无法被替换的"（ir- 不+ replace 替换+ -able 能……的；同族irreversible 不可逆的、irreparable 无法弥补的），本文核心义为无可替代的<br>文中意：the irreplaceable loss our family has suffered——法官会说"两个家庭都毁了"，可只有家属会说"无可替代"。毁掉的家可以重建，损失可以赔偿，但"这个人没了"没有替代品；irreplaceable 是家属在整份声明里唯一不肯让步的地方。<br>例句一：He was an irreplaceable part of our team.他是我们团队里无可替代的一员。<br>例句二：The family spoke of their irreplaceable loss.家属说起了他们那份无可替代的失去。</div>
+        <div class="note-item" id="n-p4-5"><b>proceedings</b> /prəˈsiːdɪŋz/ n. (pl.)<br>英文释义：proceedings (n.) means the activities or events of a formal meeting, especially a court case<br>中文释义："往前进行的事"（proceed 进行+ -ings，法律语境常作复数），本文核心义为（法律）程序、诉讼<br>文中意：Important proceedings remain at the state level——这个词听着像"会议记录"，其实是"州里还有程序没走完"。家属在声明里专门拎出这句，是把话递给下一家法院：你们那儿还没判。<br>例句一：Legal proceedings will continue in the state court next year. 法律程序明年将在州法院继续。<br>例句二：The proceedings lasted three days. 庭审程序持续了三天。</div>
+        <div class="note-item" id="n-p4-6"><b>look to</b> /lʊk tuː/ phrasal v.<br>英文释义：look to (phrasal v.) means to rely on or expect someone to do something<br>中文释义："朝着……看"（look 看+ to 向），本文核心义为指望、寄望于<br>文中意：we now look to those courts——联邦这一层走完了，家属把眼睛转向州法院。look to 比hope 重，比demand 轻：不是求，是"接下来看你们的了"。<br>例句一：The family now looks to the state courts for justice. 家属现在寄望于州法院给出公正。<br>例句二：Small firms look to the government for support. 小企业指望着政府的支持。</div>
+        <div class="note-item" id="n-p4-7"><b>appropriate</b> /əˈprəʊpriət/ adj.<br>英文释义：appropriate (adj.) means suitable or right for a particular situation<br>中文释义："归属于自己的"（ad- 向+ proprius 自己的，同源property；作动词时读 /əˈprəʊprieɪt/，意为"挪用、拨出"），本文核心义为应有的、适当的<br>文中意：faces appropriate consequences——家属没说"最重的刑罚"，说的是"应有的后果"。appropriate 这个词很克制，却把话钉死：不是我们不满意，是"应有的"还没到齐。<br>例句一：We expect the court to impose appropriate consequences. 我们期待法院给出应有的惩处。<br>例句二：Jeans are not appropriate for a job interview.面试穿牛仔裤并不合适。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p5">
+      <div class="p-label">Paragraph 5</div>
+      <div class="en-block en">Mangione, <mark class="voc" data-note="n-p5-1">dressed in</mark> a gray suit and open blue shirt, <mark class="voc" data-note="n-p5-2">observed</mark> the proceedings attentively after <mark class="voc" data-note="n-p5-3">pleading guilty</mark> earlier this year and for the first time acknowledging that he had <mark class="voc" data-note="n-p5-4">gunned down</mark> Thompson on a midtown Manhattan street. The hearing amounted in large part to a <mark class="voc" data-note="n-p5-5">referendum</mark> on the questions that have surrounded his case ever since he <mark class="voc" data-note="n-p5-6">entered the global consciousness</mark> as a symbol of discontent with the American healthcare system: what did it mean that a <mark class="voc" data-note="n-p5-7">brazen</mark> murderer had <mark class="voc" data-note="n-p5-8">garnered</mark> such instant <mark class="voc" data-note="n-p5-9">notoriety</mark> and, in some cases, <mark class="voc" data-note="n-p5-10">hero worship</mark>?</div>
+      <div class="zh-block">Mangione一身灰西装，蓝色衬衫敞着领口，专注地注视着庭审。今年早些时候他已认罪，并第一次承认，是自己在曼哈顿中城的一条街上开枪打死了Thompson。这场听证会在很大程度上成了一场公投——投的是自他作为一个对美国医保体系心怀不满的符号进入全球视野以来，就一直围着他的案子打转的那些问题：一个明目张胆的杀人犯，竟然一夜之间恶名远扬，在某些情况下还被人当成英雄来拜，这意味着什么？</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p5-1"><b>dressed in</b> /drest ɪn/ phr.<br>英文释义：dressed in (phr.) means wearing particular clothes<br>中文释义："穿着"（dress 穿衣+ in 表衣物），本文核心义为身穿、穿着<br>文中意：dressed in a gray suit and open blue shirt——作者第一段让主角"缺席"，这一段第一件事是给他一身衣服：灰西装，蓝衬衫，领口敞着，没打领带。穿得像去开会，不像来认罪；镜头从"所有人都在说他"推到了"他本人坐在那儿"。<br>例句一：He appeared in court dressed in a dark suit.他身穿深色西装出庭。<br>例句二：She was dressed in white for the ceremony.典礼上她一身白衣。</div>
+        <div class="note-item" id="n-p5-2"><b>observe</b> /əbˈzɜːv/ v.<br>英文释义：observe (v.) means to watch or notice something carefully<br>中文释义："守在前头看"（ob- 在前+ servare 守护、留意，同源observation），本文核心义为注视、观察<br>文中意：observed the proceedings attentively——律师在第一段pace around，他在这一段observe attentively。最该坐不住的人坐得最稳：不动、不出声、全程盯着看。作者不用watched，用observe，是为了那个"专注而克制"的姿态。<br>例句一：He observed the proceedings without saying a word. 他全程看着庭审，一句话没说。<br>例句二：Visitors are asked to observe the silence. 参观者被要求保持安静。</div>
+        <div class="note-item" id="n-p5-3"><b>plead guilty</b> /pliːd ˈɡɪlti/ phr.<br>英文释义：plead guilty (phr.) means to formally state in court that one is guilty of the crime charged<br>中文释义："在法庭上作答"（plead 原义是"申辩、答辩"，不是"恳求"；guilty 有罪的），本文核心义为认罪（法律动作）<br>文中意：关键区别在next 两行：pleading guilty 只是法庭上的正式表态，for the first time acknowledging 才是他第一次亲口承认是自己开的枪。认罪≠承认——前者是程序，后者是把话说到自己身上。<br>例句一：He pleaded guilty to the federal charges earlier this year. 今年早些时候，他对联邦的指控表示认罪。<br>例句二：She pleaded not guilty and demanded a trial.她不认罪，要求开庭审理。</div>
+        <div class="note-item" id="n-p5-4"><b>gun down</b> /ɡʌn daʊn/ phrasal v.<br>英文释义：gun down (phrasal v.) means to shoot someone, especially killing or seriously wounding them<br>中文释义："用枪打倒在地"（gun 用枪+ down 倒下），本文核心义为开枪射杀、击倒（本文特指：同一个动作，作者换了三种说法：第1 段检方文书里是fatally shot，这里是他自己承认的gunned down，第1 段末尾的定性是assassination。gun down 带画面——人应声倒下；用在"他承认"这句里，比fatally shot 更直接，也更冷。）<br>例句一：He admitted that he had gunned Thompson down on a midtown street. 他承认，自己是在中城一条街上开枪打倒Thompson 的。<br>例句二：The victim was gunned down outside his own home. 受害人在自家门外被开枪打死。</div>
+        <div class="note-item" id="n-p5-5"><b>referendum</b> /ˌrefəˈrendəm/ n.<br>英文释义：referendum (n.) means a general vote by the public on a single political question<br>中文释义："交还给全民去裁定"（拉丁referre"带回、提交" + -endum"应……的"，同源 refer、reference），本文核心义为全民公投；（比喻）一场交给所有人表态的审判<br>例句一：The hearing amounted to a referendum on the country's healthcare system. 这场听证，等于就这个国家的医保体系搞了一次公投。<br>例句二：Voters rejected the proposal in a national referendum. 全国公投中，选民否决了这项提议。</div>
+        <div class="note-item" id="n-p5-6"><b>enter the global consciousness</b> /ˈentə ðə ˈɡləʊbl ˈkɒnʃəsnəs/ phr.<br>英文释义：enter the global consciousness (phr.) means to become known and thought about by people all over the world<br>中文释义："进入全球的意识里"（enter 进入+ global 全球的+ consciousness 意识），本文核心义为成为全世界都在谈论的名字<br>文中意：ever since he entered the global consciousness as a symbol of discontent——注意两个词：consciousness （不是news，不是headlines），说的是"进了所有人的脑子"；as a symbol（不是 as a killer），说的是"以符号的身份"进去的。一句话把"人变成符号"的过程写完了。<br>例句一：The photograph entered the global consciousness within days. 那张照片几天之内就进了全世界的视野。<br>例句二：He became a symbol of discontent with the system. 他成了人们对这套体制不满的一个符号。</div>
+        <div class="note-item" id="n-p5-7"><b>brazen</b> /ˈbreɪzn/ adj.<br>英文释义：brazen (adj.) means bold and shameless, especially in doing something wrong<br>中文释义："黄铜做的"（brass 黄铜→ brazen；古人以黄铜铸脸，成语brazen face 即"一张铜脸"，形容不知羞耻），本文核心义为明目张胆的、悍然的<br>文中意：a brazen murderer——不是"残忍的"（brutal），不是"冷血的"（cold-blooded），是"脸都不红一下的"。作者用它，是替读者说出那口气：当街开枪，全网看着，事后还有人叫好；这个词里有一半是"不知羞"，另一半是"你拿他没办法"。<br>例句一：The brazen shooting took place in broad daylight. 那起肆无忌惮的枪击就发生在光天化日之下。<br>例句二：He told a brazen lie to the committee. 他对委员会撒了一个明目张胆的谎。</div>
+        <div class="note-item" id="n-p5-8"><b>garner</b> /ˈɡɑːnə/ v.<br>英文释义：garner (v.) means to collect or gather something, especially information, support, or praise<br>中文释义："粮仓"（古法语gernier，源自拉丁granarium"谷仓"，同源grain、granary），本文核心义为博得、收获（名声、支持）<br>例句一：The post garnered thousands of shares overnight. 那条帖子一夜之间被转发了成千上万次。<br>例句二：She garnered praise for her handling of the crisis. 她处理这场危机的方式博得了称赞。</div>
+        <div class="note-item" id="n-p5-9"><b>notoriety</b> /ˌnəʊtəˈraɪəti/ n.<br>英文释义：notoriety (n.) means the state of being famous for something bad or unacceptable<br>中文释义："被人认识"（拉丁notus"已知的"，同源note、notice、notable），本文核心义为恶名、臭名<br>文中意：作者不说fame，说notoriety——这人在全世界"出名"，出的不是好名。更狠的是后面跟了instant：这种名声来得这么快，快到他还没来得及做什么，就已经是"那个人"了。<br>例句一：He gained instant notoriety after the shooting. 枪击之后，他一夜之间恶名远扬。<br>例句二：The district is notorious for its traffic. 这个区因堵车而出名。</div>
+        <div class="note-item" id="n-p5-10"><b>hero worship</b> /ˈhɪərəʊ ˈwɜːʃɪp/ n.<br>英文释义：hero worship (n.) means intense admiration for someone, often treating them as perfect<br>中文释义："英雄崇拜"（hero 英雄+ worship 崇拜；worship 原义是"给某人定价值"， worth-ship），本文核心义为把某人当英雄供着的追捧<br>例句一：For some young fans, he became an object of hero worship. 在一些年轻粉丝眼里，他成了被崇拜的对象。<br>例句二：The film is a celebration of an athlete and the hero worship around him. 这部片子写的是一个运动员，以及围着他的那种崇拜。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p6">
+      <div class="p-label">Paragraph 6</div>
+      <div class="en-block en">Outside the courthouse, <mark class="voc" data-note="n-p6-1">far from</mark> an angry <mark class="voc" data-note="n-p6-2">mob</mark> gathering <mark class="voc" data-note="n-p6-3">on behalf of</mark> Mangione, there were only a few <mark class="voc" data-note="n-p6-4">stragglers</mark> who were well <mark class="voc" data-note="n-p6-5">outnumbered</mark> by the members of the media documenting their <mark class="voc" data-note="n-p6-6">outrage</mark>. <mark class="voc" data-note="n-p6-7">In the lead-up to</mark> the sentencing, Mangione had tried to <mark class="voc" data-note="n-p6-8">distance</mark> himself from them in the defense’s sentencing memorandum, apologizing to the Thompson family and writing, “I am certainly not a hero, and any admiration people have directed towards me is both <mark class="voc" data-note="n-p6-9">unwarranted</mark> and <mark class="voc" data-note="n-p6-10">misplaced</mark>.”</div>
+      <div class="zh-block">法院门外，根本没有什么为他而来的愤怒人群，只有三三两两几个落单的人，人数远远比不过那些正对着他们拍个不停的媒体记者——拍的就是这几个人的愤慨。在宣判之前，Mangione曾在辩方的量刑备忘录里试图与他们拉开距离：他向Thompson一家道歉，并写道：“我当然不是英雄；人们投向我的任何仰慕，都是不该有的，也是放错了地方的。”</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p6-1"><b>far from</b> /fɑː frəm/ phr.<br>英文释义：far from (phr.) means not at all, or almost the opposite of something<br>中文释义："离……远"（far 远+ from 从……），但在否定句中它管的是"远非、根本谈不上"（far from perfect 远非完美），本文核心义为根本谈不上、远不是<br>文中意：far from an angry mob——不是"离愤怒的人群很远"，是"根本没什么愤怒的人群"。全篇最容易读偏的三个字就在这儿：作者不是在写距离，是在写"预期的场面根本没出现"。读错，这一段的笑点整段塌掉。<br>例句一：Far from an angry crowd, the street outside was almost empty. 门外根本没有什么愤怒的人群，那条街几乎空着。<br>例句二：The deal is far from done.这笔交易还差得远呢。</div>
+        <div class="note-item" id="n-p6-2"><b>mob</b> /mɒb/ n.<br>英文释义：mob (n.) means a large, disorderly crowd of people, often one that is angry<br>中文释义："流动的乌合之众"（拉丁mobile vulgus"流动的群众"，17 世纪缩读成单音节mob），本文核心义为闹哄哄的一大群人、人群<br>文中意：an angry mob gathering on behalf of Mangione——作者给了一个巨大的预期画面：愤怒的人群、举牌、呐喊、为他而来。下一句就把这个画面拆了。mob 这个词自带"乱、成团、情绪上头"，越具体，后面的"就这几个人"越好笑。<br>例句一：The mob outside the gates grew larger by the hour. 门外的人群一小时比一小时多。<br>例句二：A mob gathered outside the stadium after the match. 比赛结束后，一群人在体育场外聚了起来。</div>
+        <div class="note-item" id="n-p6-3"><b>on behalf of</b> /ɒn bɪˈhɑːf əv/ phr.<br>英文释义：on behalf of (phr.) means for the benefit of, or representing, a person or group<br>中文释义："在某人的一边、以某人的名义"（behalf 古英语"旁边、一侧"），本文核心义为为……而来、替……说话<br>例句一：A small group had gathered on behalf of the defendant. 有一小群人聚在那儿，是为被告来的。<br>例句二：I am writing on behalf of my client. 我是代表我的当事人写这封信。</div>
+        <div class="note-item" id="n-p6-4"><b>straggler</b> /ˈstræɡlə/ n.<br>英文释义：straggler (n.) means a person who moves slowly or is left behind by the rest of a group<br>中文释义："掉队的人"（straggle 散乱地走、掉队+ -er），本文核心义为三三两两落在后面的零星几个人<br>文中意：a few stragglers——画面感全在这个词里：本来该有一支队伍，队伍早走远了，后面剩三两个人还在晃。作者不写数字，写stragglers；一写数字就成了统计，写这个，读者自己会在脑子里数。<br>例句一：A few stragglers were still walking toward the courthouse. 还有几个零星的人正往法院那边走。<br>例句二：The last stragglers left the party after midnight. 最后几个落单的过了午夜才离开聚会。</div>
+        <div class="note-item" id="n-p6-5"><b>outnumber</b> /ˌaʊtˈnʌmbə/ v.<br>英文释义：outnumber (v.) means to be greater in number than someone or something<br>中文释义："在数量上压过"（out- 超过+ number 数量；out- 这个词头一族都是"比……更"：outbid 出价更高、outgrow 长得更快、outlive 活得久、outsmart 更机灵），本文核心义为人数上压过<br>文中意：who were well outnumbered by the members of the media——来"替他撑场"的人，比来拍他们的人还少。well 又出现了（跟第2 段的 well short of 一个用法）：不是"略少"，是"少得多"。一场声势，输给了镜头。<br>例句一：The protesters were outnumbered by the police.抗议者的人数比警察还少。<br>例句二：In the hall, journalists outnumbered guests.大厅里记者比宾客还多。</div>
+        <div class="note-item" id="n-p6-6"><b>outrage</b> /ˈaʊtreɪdʒ/ n.<br>英文释义：outrage (n.) means a strong feeling of shock and anger caused by something unfair or wrong<br>中文释义："过头了"（古法语outrage，源自拉丁ultra"超出"，同源outrageous），本文核心义为义愤、公愤<br>文中意：documenting their outrage——不是anger（生气），是outrage：被冒犯到、觉得不可接受的那种愤。作者用这个词，是在给记者写"台词"：他们本来是来拍公愤的，结果公愤只有几个人。<br>例句一：The media arrived expecting to record public outrage. 媒体到场时，本以为会拍到公众的义愤。<br>例句二：The decision provoked outrage among parents. 这个决定在家长中激起了愤慨。</div>
+        <div class="note-item" id="n-p6-7"><b>in the lead-up to</b> /ɪn ðə ˈliːd ʌp tuː/ phr.<br>英文释义：in the lead-up to (phr.) means during the period of time just before an event<br>中文释义："在引到……的那一段里"（lead up to 一路引到、铺垫），本文核心义为在……之前的一段时间里<br>文中意：in the lead-up to the sentencing——从案发到宣判的这段时间，他做了两件事：一边在辩方文书里跟粉丝划清界限，一边写"我不是英雄"。作者把时间拧出来，是要跟庭外那几个人的画面并排：越靠近宣判，他越想离他们远一点。<br>例句一：In the lead-up to the sentencing, he apologized to the family. 在宣判前的这段时间里，他向那家人道了歉。<br>例句二：Tensions rose in the lead-up to the vote.投票前的那段日子，气氛越来越紧。</div>
+        <div class="note-item" id="n-p6-8"><b>distance oneself from</b> /ˈdɪstəns wʌnˈself frəm/ phr.<br>英文释义：distance oneself from (phr.) means to deliberately become less involved with, or less closely associated with, someone or something<br>中文释义："把自己拉开距离"（distance 使远离+ oneself 自己+ from 离），本文核心义为与……划清界限、拉开距离<br>例句一：He tried to distance himself from the supporters outside the court. 他试图跟庭外那些支持者拉开距离。<br>例句二：The company moved quickly to distance itself from the remarks. 公司迅速跟那番话划清了界限。</div>
+        <div class="note-item" id="n-p6-9"><b>unwarranted</b> /ʌnˈwɒrəntɪd/ adj.<br>英文释义：unwarranted (adj.) means not having a good reason or not deserved<br>中文释义："没有被担保的"（un- 不+ warrant 担保、授权+ -ed；warrant 也是"搜查令、逮捕令"），本文核心义为没有根据的、不该得到的<br>文中意：any admiration people have directed towards me is both unwarranted and misplaced——两个词打在同一个地方：不配得（unwarranted），也放错了人（misplaced）。这不像悔过，更像纠正一处错误：你们看错人了。<br>例句一：He said the admiration directed at him was unwarranted. 他说，落到他身上的那些崇拜是没有道理的。<br>例句二：The report called the raids an unwarranted intrusion. 报告称这些突击搜查是无端的侵扰。</div>
+        <div class="note-item" id="n-p6-10"><b>misplaced</b> /ˌmɪsˈpleɪst/ adj.<br>英文释义：misplaced (adj.) means directed at the wrong person or used in a wrong way<br>中文释义："放错地方"（mis- 错+ place 放+ -ed），本文核心义为错付的、用错对象的<br>文中意：misplaced admiration—— admiration 是好东西，错在"放"。作者让他用这两句收尾，是把支持者那一整团情绪轻轻推回去：不是骂你们，是你们的心意放错人了。这比"我不需要你们"要客气，也更难反驳。<br>例句一：He said the support was misplaced.他说，那些支持是错付了。<br>例句二：It was a case of misplaced loyalty.那是一个错付忠诚的例子。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p7">
+      <div class="p-label">Paragraph 7</div>
+      <div class="en-block en">Thompson’s brother, Mark, made a more <mark class="voc" data-note="n-p7-1">explicit</mark> character assessment of Mangione. “This is an <mark class="voc" data-note="n-p7-2">ideological</mark> killing by a <mark class="voc" data-note="n-p7-3">narcissistic</mark>, <mark class="voc" data-note="n-p7-4">spoiled</mark> kid who couldn’t deal with a few <mark class="voc" data-note="n-p7-5">bumps on the road</mark>,” he said, referring to Mangione’s history of medical troubles and insurance issues that he has said motivated his decision to kill Thompson. “<mark class="voc" data-note="n-p7-6">I hate to say it</mark> because I find the killer so unbelievably weak,” Mark said, “but he’s <mark class="voc" data-note="n-p7-7">changed</mark> all of us for the worse.”</div>
+      <div class="zh-block">Thompson的哥哥Mark，对Mangione做了一番更直白的品性评价。“这是一场意识形态的杀人，干这事的是一个自恋的、被宠坏的孩子，连路上几个小坎都扛不过去，”他说。他指的是Mangione那段看病和保险上的麻烦——Mangione自己说，正是这些让他决定去杀Thompson。“我不想这么说，因为我发现这个凶手软弱得难以置信，”Mark说，“可他把我们所有人都变得更糟了。”</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p7-1"><b>explicit</b> /ɪkˈsplɪsɪt/ adj.<br>英文释义：explicit (adj.) means stated clearly and in detail, leaving no room for confusion<br>中文释义："把褶皱摊开"（拉丁explicare：ex- 出+ plicare 折，同源explain、 implicate），本文核心义为明确的、直说的、不留情面的<br>例句一：His assessment was far more explicit than the family's statement. 他的定性的确比家属的声明直白得多。<br>例句二：The rules are explicit about what counts as a conflict. 规则对什么算利益冲突写得很明确。</div>
+        <div class="note-item" id="n-p7-2"><b>ideological</b> /ˌaɪdiəˈlɒdʒɪkl/ adj.<br>英文释义：ideological (adj.) means based on a system of political or social beliefs and values<br>中文释义："关于观念之学的"（idea 观念+ -logy 学问+ -ical；ideology 意识形态，由法国人特拉西首创，原指"观念学"），本文核心义为意识形态的、出于信念立场的<br>文中意：an ideological killing——哥哥不说"为了出名"，也不说"为了钱"，说"为了理念"。这个词在这个家里说出口很重：它不肯承认弟弟的动机是个人恩怨，认定他是把自己当成了某种旗子。可第八段Mangione 只否认了"自恋"和"软弱"，没否认"信念"——他也没错。<br>例句一：His brother described it as an ideological killing.他哥哥把这件事定性为一起出于理念的杀人。<br>例句二：The two parties are divided on ideological grounds.两党之间的分歧是理念上的。</div>
+        <div class="note-item" id="n-p7-3"><b>narcissistic</b> /ˌnɑːsɪˈsɪstɪk/ adj.<br>英文释义：narcissistic (adj.) means having an excessive interest in oneself and one's own importance<br>中文释义："纳西索斯的"（Narcissus 希腊神话中爱上自己水中倒影的美少年，死后化作水仙花；心理学词narcissism 自恋，narcissist 自恋者），本文核心义为自恋的、眼里只有自己的<br>例句一：He called the shooter a narcissistic, spoiled kid. 他管那个开枪的人叫"自恋、被宠坏的孩子"。<br>例句二：Critics called the film a narcissistic celebration of its director. 批评者说，这部片子是导演一场自恋的自我表彰。</div>
+        <div class="note-item" id="n-p7-4"><b>spoiled</b> /spɔɪld/ adj.<br>英文释义：spoiled (adj.) means given everything one wants and therefore used to getting one's own way<br>中文释义："被夺走/被宠坏的"（spoil 一身三义：宠坏（孩子）、破坏（事）、食物变坏；另一拼法spoilt），本文核心义为被惯坏的<br>例句一：He described the killer as a spoiled kid who couldn't handle adversity. 他把凶手说成一个扛不住事、被惯坏的孩子。<br>例句二：The children were spoiled rotten by their grandparents. 孩子们被爷爷奶奶惯得没边了。</div>
+        <div class="note-item" id="n-p7-5"><b>bump on the road</b> /bʌmp ɒn ðə rəʊd/ phr.<br>英文释义：a bump on the road (phr.) means a small, temporary problem or setback on the way to a goal<br>中文释义："路上一个颠一下的小包"（bump 隆起、磕碰+ on the road 在路上），本文核心义为（人生路上的）小坎儿、小挫折<br>文中意：a few bumps on the road——哥哥把对方那些"看病和保险上的麻烦"，全说成了路上颠了几下的小包。不是hardship，不是suffering，是a few bumps：把对方所有的苦都说小了，小到只配磕一下。这就是句子里最扎人的地方。<br>例句一：He dismissed his brother's troubles as a few bumps on the road. 他把那个人遭遇的难处，说成路上磕了几个小坎儿。<br>例句二：Every young company hits a few bumps on the road. 每家年轻公司都会在路上磕几个小坎。</div>
+        <div class="note-item" id="n-p7-6"><b>I hate to say it</b> /aɪ heɪt tə seɪ ɪt/ phr.<br>英文释义：I hate to say it (phr.) means I am reluctant or sorry to say what I am about to say<br>中文释义："我讨厌说这个"（hate 不愿+ to say 说），本文核心义为我本不想这么说、说句难听的<br>例句一：I hate to say it, but he's right about one thing. 这话我真不想说，但有一点他说得对。<br>例句二：I hate to say it, but we're going to miss the deadline. 说句难听的，这个期限我们赶不上了。</div>
+        <div class="note-item" id="n-p7-7"><b>change for the worse</b> /tʃeɪndʒ fə ðə wɜːs/ phr.<br>英文释义：change for the worse (phr.) means to become worse than before<br>中文释义："往更坏的方向变"（change 改变+ for the worse 朝更坏的方向；反义change for the better），本文核心义为变得更糟、往坏里变<br>文中意：he's changed all of us for the worse——哥哥骂完这个人，最后一句骂的是"后果"：一个这么软的人，居然把所有人都弄坏了。注意all of us（不是me）：不只他一家，是所有人。这句才是整段的顶点，也是第八段"Something does need to change"的来路。<br>例句一：He said the killer had changed all of them for the worse. 他说，那个凶手把他们所有人都变得更糟了。<br>例句二：The situation has changed for the worse since the election. 大选之后，局势往坏里走了。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p8">
+      <div class="p-label">Paragraph 8</div>
+      <div class="en-block en"><mark class="voc" data-note="n-p8-1">In the defense’s telling</mark>, Mangione’s notoriety was something that <mark class="voc" data-note="n-p8-2">happened to</mark> him rather than a <mark class="voc" data-note="n-p8-3">celebrity</mark> he was seeking. His supporters, Karen Agnifilo said during her <mark class="voc" data-note="n-p8-4">remarks</mark>, “see their suffering reflected in his experience.” She argued that his guilty plea, along with his <mark class="voc" data-note="n-p8-5">virtual</mark> silence, demonstrated his hesitancy to turn himself into a <mark class="voc" data-note="n-p8-6">mouthpiece</mark> for all of that <mark class="voc" data-note="n-p8-7">ire</mark>. “Despite having the biggest <mark class="voc" data-note="n-p8-8">megaphone</mark> available to him,” she said, “he has not used it once,” noting that he could’ve used the <mark class="voc" data-note="n-p8-9">spectacle</mark> of a federal trial to draw awareness to the healthcare system’s issues, but <mark class="voc" data-note="n-p8-10">chose not to</mark>.</div>
+      <div class="zh-block">按辩护方的说法，Mangione这桩恶名，是撞上他的一件事，而非他刻意去求的一个名人头衔。他的支持者——律师KarenAgnifilo在陈述中说——“在他身上照见了自己受过的苦”。她辩称，他的认罪，连同这份近乎全然的沉默，正说明他不愿把自己变成那一片怒火的喉舌。“尽管他手边就是全世界最大的一只喇叭，”她说，“他却一次也没用过。”她并指出，他本可以把一场联邦审判这出大戏，用来唤起人们对医疗体系种种弊病的关注——但他选择不做。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p8-1"><b>in the defense's telling</b> /ɪn ðə dɪˈfensɪz ˈtelɪŋ/ phr.<br>英文释义：in someone's telling (phr.) means according to someone's particular version or account of events<br>中文释义："在某人讲的版本里"（telling 名词"讲述、版本"，也作形容词"意味深长的"：a telling detail），本文核心义为照辩方的说法、在辩方这一版里<br>例句一：In the defense's telling, the fame was something that happened to him. 按辩方的说法，名气是撞上他的。<br>例句二：In her telling, the whole episode was a misunderstanding. 照她讲的那个版本，整件事只是一场误会。</div>
+        <div class="note-item" id="n-p8-2"><b>happen to sb</b> /ˈhæpən tuː/ phr.<br>英文释义：happen to sb (phr.) means to occur to someone without them seeking or causing it<br>中文释义："落到某人头上"（happen 发生+ to 到），本文核心义为撞上、发生在某人身上（被动承受）<br>文中意：Mangione's notoriety was something that happened to him rather than a celebrity he was seeking——名气是"落到他头上的"，不是"他去追的"。辩方这句话把一个主动的人写成了被动的：火是自己烧过来的，他没点火。<br>例句一：He said the notoriety was something that just happened to him. 他说，那份名声只是落到他头上而已。<br>例句二：I know what happened to you, and I'm sorry. 我知道你遭遇了什么，我很难过。</div>
+        <div class="note-item" id="n-p8-3"><b>celebrity</b> /səˈlebrəti/ n.<br>英文释义：celebrity (n.) means the state of being famous, or a famous person<br>中文释义："被人谈论的状态"（拉丁celeber"众人到访的、有名的" + -ity，同源celebrate 庆祝），本文核心义为名人、名气<br>文中意：a celebrity he was seeking——对比上一句的notoriety：一个是"名气"（中性的、可以经营的东西），一个是"恶名"（你看他的眼光已经变了）。辩方说的是"他要的是名气吗？不，连名气都不是他求的"。<br>例句一：He was not seeking celebrity, his lawyer argued. 他的律师辩称，他并没有在追求名气。<br>例句二：The trial turned him into an overnight celebrity of sorts. 这场审判让他一夜之间成了某种名人。</div>
+        <div class="note-item" id="n-p8-4"><b>remarks</b> /rɪˈmɑːks/ n. (pl.)<br>英文释义：remarks (n.) means things that someone has said, especially in a speech or formal setting<br>中文释义："标记下来的话"（re- 加强+ mark 标记；mark 标记→ remark 注意到→ 说出口的话），本文核心义为（正式场合的）发言、话<br>例句一：During her remarks, she asked the judge to consider his silence. 发言时，她请法官把他的沉默考虑进去。<br>例句二：His closing remarks were brief and emotional. 他的结案发言很短，却很动情。</div>
+        <div class="note-item" id="n-p8-5"><b>virtual</b> /ˈvɜːtʃuəl/ adj.<br>英文释义：virtual (adj.) means almost or nearly the thing described, though not officially or in the strict sense<br>中文释义："实质上的、效力上的"（拉丁virtus"力量、德性"，virtual 原指"有实际效力的"，后来才引申出"虚拟的"），本文核心义为几乎等于、实际上的<br>文中意：his virtual silence——不是沉默，是"几乎等于沉默"。他收下支持、收下捐款，可他从没出声。virtual 这个字，既留了事实上的余地（他没真的一字不说），又把话说重了（跟沉默没差）。中文翻成"近乎沉默"最稳。<br>例句一：His virtual silence was offered as proof that he never sought fame. 他那近乎沉默的状态，被拿来当作他从未求名的证据。<br>例句二：The two systems are virtually identical.这两套系统几乎一模一样。</div>
+        <div class="note-item" id="n-p8-6"><b>mouthpiece</b> /ˈmaʊθpiːs/ n.<br>英文释义：mouthpiece (n.) means a person or organization that speaks for another, or the part of a device placed at the mouth<br>中文释义："嘴的那个头"（mouth 嘴+ piece 件：吹奏乐的吹嘴、呼吸器咬嘴），引申为"传声筒、代言人"，本文核心义为代言人、传声筒<br>例句一：She argued he refused to become a mouthpiece for anyone's anger. 她辩称，他不肯给任何人的怒气当传声筒。<br>例句二：Critics dismissed the paper as a mouthpiece for the government. 批评者说这份报纸不过是政府的传声筒。</div>
+        <div class="note-item" id="n-p8-7"><b>ire</b> /ˈaɪə/ n.<br>英文释义：ire (n.) means great anger<br>中文释义："怒火"（拉丁ira"愤怒"，同源irate 发怒的、irritable 易怒的；英语里 anger→outrage→fury→wrath→ire，ire 是最文、最书面的一档），本文核心义为怒火、怒气<br>文中意：all of that ire——律师在法庭上不用anger，用ire：从庭审笔录里捡出来的词。她说的"那一腔怒火"是冲着整个医保系统去的，不是冲这家人的。用ire，既是书面语，也是在替他把火说成一个"社会现象"而不是"私仇"。<br>例句一：He never wanted to become the voice of all that public ire. 他从未想成为那股公众怒火的发声者。<br>例句二：The new tax has drawn the ire of small businesses. 这项新税惹恼了小企业。</div>
+        <div class="note-item" id="n-p8-8"><b>megaphone</b> /ˈmeɡəfəʊn/ n.<br>英文释义：megaphone (n.) means a cone-shaped device used to make a voice louder, or a powerful means of making views heard<br>中文释义："大声音"（mega- 巨大+ phone 声音，phone 同源telephone、symphony），本文核心义为扩音喇叭；比喻发声平台、话语权<br>例句一：A federal trial would have handed him the biggest megaphone in the world. 一场联邦审判，等于把全世界最大的喇叭递到了他手里。<br>例句二：The platform has become a megaphone for the movement. 这个平台已经成了这场运动的扩音器。</div>
+        <div class="note-item" id="n-p8-9"><b>spectacle</b> /ˈspektəkl/ n.<br>英文释义：spectacle (n.) means a visually impressive or shocking public event or scene<br>中文释义："看的东西"（拉丁spectare 看，词根spec-/spect-：spectator 观众、 spectacular 壮观的、inspect 检查、perspective 视角），本文核心义为大场面、舞台式的事件<br>例句一：A federal trial would have been a public spectacle. 一场联邦审判，本来会是一出万人围观的戏。<br>例句二：The apology turned into a media spectacle. 那次道歉后来演成了媒体的一场大戏。</div>
+        <div class="note-item" id="n-p8-10"><b>choose not to</b> /tʃuːz nɒt tuː/ phr.<br>英文释义：choose not to (phr.) means to decide deliberately not to do something<br>中文释义："选择不做"（choose 选择，过去式chose；not to do 不做），本文核心义为选择不去做<br>例句一：He could have spoken to the cameras, but chose not to. 他本可以对镜头开口，但他选择了不说。<br>例句二：She chose not to press charges. 她选择了不追究。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p9">
+      <div class="p-label">Paragraph 9</div>
+      <div class="en-block en">When Mangione himself spoke, his remarks were <mark class="voc" data-note="n-p9-1">halting</mark> and sometimes difficult to hear—he was mostly <mark class="voc" data-note="n-p9-2">looking down at</mark> the table, and it became easier to believe, as his lawyers argued, that he was not some sort of revolutionary <mark class="voc" data-note="n-p9-3">zealot</mark>. He looked more troubled and confused than that. Mangione said he was abandoning his prepared remarks and would instead address Mark Thompson’s comments about the murder of his brother. “Nothing I did took strength,” Mangione said. “It was weak.” Thompson <mark class="voc" data-note="n-p9-4">had</mark> that part right.</div>
+      <div class="zh-block">Mangione本人开口时，声音断断续续，有时甚至听不清——他多半低着头看桌面。于是，他律师所辩称的那一点，忽然更容易让人相信了：他并不是什么革命狂热分子。他看上去更像是一个心里有事、自己也迷了路的人。Mangione说，他打算把写好的发言稿放下，转而回应MarkThompson关于他弟弟被杀一事的那些话。“我做的这些事，没一件需要力气，”Mangione说，“是软弱。”这一点，Thompson说对了。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p9-1"><b>halting</b> /ˈhɔːltɪŋ/ adj.<br>英文释义：halting (adj.) means stopping and starting often, and therefore not smooth or fluent<br>中文释义："走走停停的"（halt 停住、中断+ -ing；halt 还是"止步"的命令），本文核心义为磕磕巴巴的、断断续续的<br>文中意：his remarks were halting and sometimes difficult to hear——作者不写he was nervous，写他说话"一顿一顿"。一个halt，把那个人的声音写出来了：不是流畅的宣言，不是直播里的对答，是一句接一句、停一下才接得上的话。<br>例句一：His statement was halting, and at times hard to follow. 他的陈述磕磕巴巴，有时让人听不清楚。<br>例句二：The recovery has been slow and halting. 复苏一直缓慢而断续。</div>
+        <div class="note-item" id="n-p9-2"><b>look down at</b> /lʊk daʊn æt/ phr.<br>英文释义：look down at (phr.) means to direct one's eyes downward toward something<br>中文释义："低头看"（look 看+ down 向下+ at 朝），本文核心义为低头看着（桌子）<br>例句一：He kept looking down at the table while he spoke. 他说话的时候一直低着头看桌子。<br>例句二：She looked down at her hands in her lap. 她低头看着放在膝上的手。</div>
+        <div class="note-item" id="n-p9-3"><b>zealot</b> /ˈzelət/ n.<br>英文释义：zealot (n.) means a person who is extremely enthusiastic about a cause or religion, often too extreme<br>中文释义："满怀热忱的人"（希腊zelos"热忱、激烈"→ zelotes；同源zeal 热情、zealous 热心的），本文核心义为狂热分子、极端信徒<br>文中意：revolutionary zealot——历史上这个词最早是一世纪犹太地区的"奋锐党"（Zealots），主张以刀剑对抗罗马，攻打耶路撒冷、退守马萨达；所以zealot 不只是"热情"，是"为了信念肯动手"。作者把它放在"他看起来不像"的句子里，是说他连那种人的样子都没有。<br>例句一：He did not sound like a revolutionary zealot. 他听起来不像什么革命狂热分子。<br>例句二：The reforms were pushed through by a small group of zealots. 这些改革是一小撮狂热分子推着办成的。</div>
+        <div class="note-item" id="n-p9-4"><b>have sth right</b> /hæv ... raɪt/ phr.<br>英文释义：have sth right (phr.) means to be correct about a particular point or aspect of something<br>中文释义："在某一点上握对了"（have 持有+ sth 某物+ right 正确），本文核心义为这一点说对了<br>例句一：On one point, at least, the brother had it right. 至少有一样，那位哥哥说对了。<br>例句二：You have the date right, but not the year. 日期你写对了，但年份不对。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p10">
+      <div class="p-label">Paragraph 10</div>
+      <div class="en-block en">But “it wasn’t narcissism,” Mangione went on. “Something does need to change, but it can’t be this.” He apologized again to the Thompson family and then to his own. He didn’t <mark class="voc" data-note="n-p10-1">particularly</mark> sound like anybody’s idea of a hero, but it was <mark class="voc" data-note="n-p10-2">as human as he’d ever seemed</mark>.</div>
+      <div class="zh-block">可“这不是自恋”，Mangione接着说，“有些东西确实必须改，但不能这么改。”他又一次向Thompson一家道歉，然后向自己的家人道歉。他听起来，不像是任何人心里那个英雄的样子——可这是他看起来最像个人的一次。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p10-1"><b>not particularly</b> /nɒt pəˈtɪkjələli/ phr.<br>英文释义：not particularly (phr.) means not very, or not especially<br>中文释义："并不特别"（not 不+ particularly 特别地），本文核心义为并不怎么、谈不上<br>例句一：He didn't particularly sound like anyone's idea of a hero. 他听着，并不怎么像谁心目中的英雄。<br>例句二：I'm not particularly interested in the offer. 对这个offer我没什么特别的兴趣。</div>
+        <div class="note-item" id="n-p10-2"><b>as human as he'd ever seemed</b> /æz ˈhjuːmən æz hiːd ˈevə siːmd/ phr.<br>英文释义：as human as he'd ever seemed (phr.) means appearing more like an ordinary, fallible person than at any earlier point<br>中文释义："像他前所未有地像个普通人"（as ... as 同级比较+ human 人的+ he'd ever seemed 他历来显得），本文核心义为（据目前所见）最像个人的一次<br>文中意：全篇的落点。注意助动词是seemed，不是was——"据目前看来，最像人的一次"。作者没说"他是个人"，没说"他值得同情"，只说他这一次看起来像个会磕巴、会低头、会认自己软的人。一个hero narrative 的题目，最后落在一个"像人"上：不是英雄叙事塌了，是"人"回来了一点。<br>例句一：For the first time, he seemed as human as anyone else in the room. 他头一回像屋里任何一个普通人那样像个活人。<br>例句二：Nothing he said that day was heroic, but it was the most human he had ever seemed.他那天说的没有一句算得上英雄，可那是他历来最像人的一次。</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 右侧查询面板 ==================== -->
+  <aside class="side" id="side-panel">
+    <div class="side-inner">
+      <div class="side-head">
+        <h2>查询面板</h2>
+        <button class="side-collapse" onclick="toggleSide()">收起面板</button>
+      </div>
+
+      <div class="side-body" id="side-body">
+
+        <div class="search-box">
+          <input type="text" id="search-input" placeholder="输入单词 / 短语，实时检索全文…"
+                 oninput="doSearch(this.value)">
+          <div class="search-result" id="search-result"></div>
+        </div>
+
+        <div class="tab-panes">
+          <div class="tab-pane active" id="tab-1">
+            <div class="tab-list" id="vocab-list">
+<div class="row" id="v-1"><div class="row-top"><span class="w en">take strength</span><span class="ph en">/teɪk streŋθ/</span><a class="src" href="#p-headline">标题</a></div><div class="def">英文释义：take strength (phr.) means to require courage or inner resolve to do something</div></div>
+<div class="row" id="v-2"><div class="row-top"><span class="w en">narrative</span><span class="ph en">/ˈnærətɪv/</span><a class="src" href="#p-headline">标题</a></div><div class="def">英文释义：narrative (n.) means the version of events that a person or a group tells and comes to accept</div></div>
+<div class="row" id="v-3"><div class="row-top"><span class="w en">wrestle with</span><span class="ph en">/ˈresl wɪð/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：wrestle with (phrasal v.) means to struggle hard to deal with or understand something difficult</div></div>
+<div class="row" id="v-4"><div class="row-top"><span class="w en">come to be viewed</span><span class="ph en">/kʌm tə bi vjuːd/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：come to be viewed (phr.) means to gradually become seen or regarded in a particular way</div></div>
+<div class="row" id="v-5"><div class="row-top"><span class="w en">federal</span><span class="ph en">/ˈfedərəl/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：federal (adj.) means relating to the central government of a country made up of states, rather than to a state government</div></div>
+<div class="row" id="v-6"><div class="row-top"><span class="w en">sentencing</span><span class="ph en">/ˈsentənsɪŋ/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：sentencing (n.) means the stage of a criminal case in which a judge decides the punishment</div></div>
+<div class="row" id="v-7"><div class="row-top"><span class="w en">pace around</span><span class="ph en">/peɪs əˈraʊnd/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：pace around (phrasal v.) means to walk back and forth in a small area, especially because of worry or impatience</div></div>
+<div class="row" id="v-8"><div class="row-top"><span class="w en">defense table</span><span class="ph en">/dɪˈfens ˈteɪbl/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：defense table (n.) means the table in a courtroom where the defendant and defense lawyers sit</div></div>
+<div class="row" id="v-9"><div class="row-top"><span class="w en">await</span><span class="ph en">/əˈweɪt/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：await (v.) means to wait for something that is going to happen</div></div>
+<div class="row" id="v-10"><div class="row-top"><span class="w en">sentencing memorandum</span><span class="ph en">/ˈsentənsɪŋ ˌmeməˈrændəm/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：sentencing memorandum (n.) means a written document submitted to the court before sentencing, explaining what punishment a party believes is appropriate</div></div>
+<div class="row" id="v-11"><div class="row-top"><span class="w en">maintain</span><span class="ph en">/meɪnˈteɪn/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：maintain (v.) means to keep something in existence or in good condition over a period of time</div></div>
+<div class="row" id="v-12"><div class="row-top"><span class="w en">reach sb by letter</span><span class="ph en">/riːtʃ ... baɪ ˈletə/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：reach sb by letter (phr.) means to succeed in contacting someone by writing to them</div></div>
+<div class="row" id="v-13"><div class="row-top"><span class="w en">fatally shot</span><span class="ph en">/ˈfeɪtəli ʃɒt/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：fatally shot (phr.) means killed by being shot</div></div>
+<div class="row" id="v-14"><div class="row-top"><span class="w en">life sentence</span><span class="ph en">/laɪf ˈsentəns/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：life sentence (n.) means a punishment of imprisonment for the rest of a person's life</div></div>
+<div class="row" id="v-15"><div class="row-top"><span class="w en">prosecution</span><span class="ph en">/ˌprɒsɪˈkjuːʃn/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：prosecution (n.) means the lawyers representing the state in a criminal case, or the act of bringing a criminal charge</div></div>
+<div class="row" id="v-16"><div class="row-top"><span class="w en">spring up</span><span class="ph en">/sprɪŋ ʌp/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：spring up (phrasal v.) means to appear or develop quickly and suddenly, often in large numbers</div></div>
+<div class="row" id="v-17"><div class="row-top"><span class="w en">amount to</span><span class="ph en">/əˈmaʊnt tuː/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：amount to (phrasal v.) means to be equal to or amount to something in effect or result</div></div>
+<div class="row" id="v-18"><div class="row-top"><span class="w en">gesture</span><span class="ph en">/ˈdʒestʃə/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：gesture (n.) means an action performed to express a feeling or intention, rather than for practical effect</div></div>
+<div class="row" id="v-19"><div class="row-top"><span class="w en">stoke</span><span class="ph en">/stəʊk/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：stoke (v.) means to add fuel to a fire, or to make a feeling or situation more intense</div></div>
+<div class="row" id="v-20"><div class="row-top"><span class="w en">valorization</span><span class="ph en">/ˌvæləraɪˈzeɪʃn/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：valorization (n.) means the act of giving something value, or treating someone as valuable or worthy of admiration</div></div>
+<div class="row" id="v-21"><div class="row-top"><span class="w en">well short of</span><span class="ph en">/wel ʃɔːt əv/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：well short of (phr.) means far less than a particular amount, level, or standard</div></div>
+<div class="row" id="v-22"><div class="row-top"><span class="w en">walk free</span><span class="ph en">/wɔːk friː/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：walk free (phr.) means to leave custody as a free person, especially after being released from prison or acquitted</div></div>
+<div class="row" id="v-23"><div class="row-top"><span class="w en">world-famous</span><span class="ph en">/ˌwɜːld ˈfeɪməs/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：world-famous (adj.) means known by people all over the world</div></div>
+<div class="row" id="v-24"><div class="row-top"><span class="w en">deeply disappointed</span><span class="ph en">/ˈdiːpli ˌdɪsəˈpɔɪntɪd/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：deeply disappointed (phr.) means very unhappy because something did not meet one's hopes or standards</div></div>
+<div class="row" id="v-25"><div class="row-top"><span class="w en">severity</span><span class="ph en">/sɪˈverəti/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：severity (n.) means the seriousness or harshness of something, especially a crime, injury, or illness</div></div>
+<div class="row" id="v-26"><div class="row-top"><span class="w en">take sb from sb</span><span class="ph en">/teɪk ... frəm/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：take sb from sb (phr.) means to cause someone's death, described as taking them away from the people who love them</div></div>
+<div class="row" id="v-27"><div class="row-top"><span class="w en">irreplaceable</span><span class="ph en">/ˌɪrɪˈpleɪsəbl/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：irreplaceable (adj.) means too valuable or special to be replaced by anyone or anything else</div></div>
+<div class="row" id="v-28"><div class="row-top"><span class="w en">proceedings</span><span class="ph en">/prəˈsiːdɪŋz/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：proceedings (n.) means the activities or events of a formal meeting, especially a court case</div></div>
+<div class="row" id="v-29"><div class="row-top"><span class="w en">look to</span><span class="ph en">/lʊk tuː/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：look to (phrasal v.) means to rely on or expect someone to do something</div></div>
+<div class="row" id="v-30"><div class="row-top"><span class="w en">appropriate</span><span class="ph en">/əˈprəʊpriət/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：appropriate (adj.) means suitable or right for a particular situation</div></div>
+<div class="row" id="v-31"><div class="row-top"><span class="w en">dressed in</span><span class="ph en">/drest ɪn/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：dressed in (phr.) means wearing particular clothes</div></div>
+<div class="row" id="v-32"><div class="row-top"><span class="w en">observe</span><span class="ph en">/əbˈzɜːv/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：observe (v.) means to watch or notice something carefully</div></div>
+<div class="row" id="v-33"><div class="row-top"><span class="w en">plead guilty</span><span class="ph en">/pliːd ˈɡɪlti/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：plead guilty (phr.) means to formally state in court that one is guilty of the crime charged</div></div>
+<div class="row" id="v-34"><div class="row-top"><span class="w en">gun down</span><span class="ph en">/ɡʌn daʊn/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：gun down (phrasal v.) means to shoot someone, especially killing or seriously wounding them</div></div>
+<div class="row" id="v-35"><div class="row-top"><span class="w en">referendum</span><span class="ph en">/ˌrefəˈrendəm/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：referendum (n.) means a general vote by the public on a single political question</div></div>
+<div class="row" id="v-36"><div class="row-top"><span class="w en">enter the global consciousness</span><span class="ph en">/ˈentə ðə ˈɡləʊbl ˈkɒnʃəsnəs/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：enter the global consciousness (phr.) means to become known and thought about by people all over the world</div></div>
+<div class="row" id="v-37"><div class="row-top"><span class="w en">brazen</span><span class="ph en">/ˈbreɪzn/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：brazen (adj.) means bold and shameless, especially in doing something wrong</div></div>
+<div class="row" id="v-38"><div class="row-top"><span class="w en">garner</span><span class="ph en">/ˈɡɑːnə/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：garner (v.) means to collect or gather something, especially information, support, or praise</div></div>
+<div class="row" id="v-39"><div class="row-top"><span class="w en">notoriety</span><span class="ph en">/ˌnəʊtəˈraɪəti/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：notoriety (n.) means the state of being famous for something bad or unacceptable</div></div>
+<div class="row" id="v-40"><div class="row-top"><span class="w en">hero worship</span><span class="ph en">/ˈhɪərəʊ ˈwɜːʃɪp/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：hero worship (n.) means intense admiration for someone, often treating them as perfect</div></div>
+<div class="row" id="v-41"><div class="row-top"><span class="w en">far from</span><span class="ph en">/fɑː frəm/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：far from (phr.) means not at all, or almost the opposite of something</div></div>
+<div class="row" id="v-42"><div class="row-top"><span class="w en">mob</span><span class="ph en">/mɒb/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：mob (n.) means a large, disorderly crowd of people, often one that is angry</div></div>
+<div class="row" id="v-43"><div class="row-top"><span class="w en">on behalf of</span><span class="ph en">/ɒn bɪˈhɑːf əv/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：on behalf of (phr.) means for the benefit of, or representing, a person or group</div></div>
+<div class="row" id="v-44"><div class="row-top"><span class="w en">straggler</span><span class="ph en">/ˈstræɡlə/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：straggler (n.) means a person who moves slowly or is left behind by the rest of a group</div></div>
+<div class="row" id="v-45"><div class="row-top"><span class="w en">outnumber</span><span class="ph en">/ˌaʊtˈnʌmbə/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：outnumber (v.) means to be greater in number than someone or something</div></div>
+<div class="row" id="v-46"><div class="row-top"><span class="w en">outrage</span><span class="ph en">/ˈaʊtreɪdʒ/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：outrage (n.) means a strong feeling of shock and anger caused by something unfair or wrong</div></div>
+<div class="row" id="v-47"><div class="row-top"><span class="w en">in the lead-up to</span><span class="ph en">/ɪn ðə ˈliːd ʌp tuː/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：in the lead-up to (phr.) means during the period of time just before an event</div></div>
+<div class="row" id="v-48"><div class="row-top"><span class="w en">distance oneself from</span><span class="ph en">/ˈdɪstəns wʌnˈself frəm/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：distance oneself from (phr.) means to deliberately become less involved with, or less closely associated with, someone or something</div></div>
+<div class="row" id="v-49"><div class="row-top"><span class="w en">unwarranted</span><span class="ph en">/ʌnˈwɒrəntɪd/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：unwarranted (adj.) means not having a good reason or not deserved</div></div>
+<div class="row" id="v-50"><div class="row-top"><span class="w en">misplaced</span><span class="ph en">/ˌmɪsˈpleɪst/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：misplaced (adj.) means directed at the wrong person or used in a wrong way</div></div>
+<div class="row" id="v-51"><div class="row-top"><span class="w en">explicit</span><span class="ph en">/ɪkˈsplɪsɪt/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：explicit (adj.) means stated clearly and in detail, leaving no room for confusion</div></div>
+<div class="row" id="v-52"><div class="row-top"><span class="w en">ideological</span><span class="ph en">/ˌaɪdiəˈlɒdʒɪkl/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：ideological (adj.) means based on a system of political or social beliefs and values</div></div>
+<div class="row" id="v-53"><div class="row-top"><span class="w en">narcissistic</span><span class="ph en">/ˌnɑːsɪˈsɪstɪk/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：narcissistic (adj.) means having an excessive interest in oneself and one's own importance</div></div>
+<div class="row" id="v-54"><div class="row-top"><span class="w en">spoiled</span><span class="ph en">/spɔɪld/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：spoiled (adj.) means given everything one wants and therefore used to getting one's own way</div></div>
+<div class="row" id="v-55"><div class="row-top"><span class="w en">bump on the road</span><span class="ph en">/bʌmp ɒn ðə rəʊd/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：a bump on the road (phr.) means a small, temporary problem or setback on the way to a goal</div></div>
+<div class="row" id="v-56"><div class="row-top"><span class="w en">I hate to say it</span><span class="ph en">/aɪ heɪt tə seɪ ɪt/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：I hate to say it (phr.) means I am reluctant or sorry to say what I am about to say</div></div>
+<div class="row" id="v-57"><div class="row-top"><span class="w en">change for the worse</span><span class="ph en">/tʃeɪndʒ fə ðə wɜːs/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：change for the worse (phr.) means to become worse than before</div></div>
+<div class="row" id="v-58"><div class="row-top"><span class="w en">in the defense's telling</span><span class="ph en">/ɪn ðə dɪˈfensɪz ˈtelɪŋ/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：in someone's telling (phr.) means according to someone's particular version or account of events</div></div>
+<div class="row" id="v-59"><div class="row-top"><span class="w en">happen to sb</span><span class="ph en">/ˈhæpən tuː/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：happen to sb (phr.) means to occur to someone without them seeking or causing it</div></div>
+<div class="row" id="v-60"><div class="row-top"><span class="w en">celebrity</span><span class="ph en">/səˈlebrəti/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：celebrity (n.) means the state of being famous, or a famous person</div></div>
+<div class="row" id="v-61"><div class="row-top"><span class="w en">remarks</span><span class="ph en">/rɪˈmɑːks/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：remarks (n.) means things that someone has said, especially in a speech or formal setting</div></div>
+<div class="row" id="v-62"><div class="row-top"><span class="w en">virtual</span><span class="ph en">/ˈvɜːtʃuəl/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：virtual (adj.) means almost or nearly the thing described, though not officially or in the strict sense</div></div>
+<div class="row" id="v-63"><div class="row-top"><span class="w en">mouthpiece</span><span class="ph en">/ˈmaʊθpiːs/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：mouthpiece (n.) means a person or organization that speaks for another, or the part of a device placed at the mouth</div></div>
+<div class="row" id="v-64"><div class="row-top"><span class="w en">ire</span><span class="ph en">/ˈaɪə/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：ire (n.) means great anger</div></div>
+<div class="row" id="v-65"><div class="row-top"><span class="w en">megaphone</span><span class="ph en">/ˈmeɡəfəʊn/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：megaphone (n.) means a cone-shaped device used to make a voice louder, or a powerful means of making views heard</div></div>
+<div class="row" id="v-66"><div class="row-top"><span class="w en">spectacle</span><span class="ph en">/ˈspektəkl/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：spectacle (n.) means a visually impressive or shocking public event or scene</div></div>
+<div class="row" id="v-67"><div class="row-top"><span class="w en">choose not to</span><span class="ph en">/tʃuːz nɒt tuː/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：choose not to (phr.) means to decide deliberately not to do something</div></div>
+<div class="row" id="v-68"><div class="row-top"><span class="w en">halting</span><span class="ph en">/ˈhɔːltɪŋ/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：halting (adj.) means stopping and starting often, and therefore not smooth or fluent</div></div>
+<div class="row" id="v-69"><div class="row-top"><span class="w en">look down at</span><span class="ph en">/lʊk daʊn æt/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：look down at (phr.) means to direct one's eyes downward toward something</div></div>
+<div class="row" id="v-70"><div class="row-top"><span class="w en">zealot</span><span class="ph en">/ˈzelət/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：zealot (n.) means a person who is extremely enthusiastic about a cause or religion, often too extreme</div></div>
+<div class="row" id="v-71"><div class="row-top"><span class="w en">have sth right</span><span class="ph en">/hæv ... raɪt/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：have sth right (phr.) means to be correct about a particular point or aspect of something</div></div>
+<div class="row" id="v-72"><div class="row-top"><span class="w en">not particularly</span><span class="ph en">/nɒt pəˈtɪkjələli/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：not particularly (phr.) means not very, or not especially</div></div>
+<div class="row" id="v-73"><div class="row-top"><span class="w en">as human as he'd ever seemed</span><span class="ph en">/æz ˈhjuːmən æz hiːd ˈevə siːmd/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：as human as he'd ever seemed (phr.) means appearing more like an ordinary, fallible person than at any earlier point</div></div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="tab-2">
+            <div class="tab-list" id="proper-list">
+<div class="row" id="pn-1"><div class="row-top"><span class="w">Luigi Mangione</span></div><div class="def">简要介绍：本案被告，案发时26 岁（文中称28 岁，为量刑时年龄）。出身马里兰州一个条件优渥的家庭，家族经营高尔夫球场与乡村俱乐部；毕业于常春藤盟校宾夕法尼亚大学，获计算机相关学位。据媒体报道，他长期受脊椎问题困扰，经历过手术，并多次在公开文字中提到美国医保体系的拒赔与拖延。2024 年12 月4 日，Brian Thompson 在曼哈顿中城被枪杀；五天后，曼吉奥内于宾夕法尼亚州阿尔图纳一家麦当劳内被认出并被捕，身上带着一把3D 打印手枪和一份手写文字。<br>本文中的意思：全篇的核心——一个"被看见"的人。第一段里他只以定语从句里的半句话出现；到第八段才开口，说"我做的一切都不需要力气""那是软弱"。作者整篇在问：一个人被捧成符号之后，还能不能把自己收回来。</div></div>
+<div class="row" id="pn-2"><div class="row-top"><span class="w">Brian Thompson</span></div><div class="def">简要介绍：美国最大医保公司之一UnitedHealthcare 的首席执行官，2024 年12 月4 日清晨在曼哈顿中城一家酒店门外参加公司投资者日活动前被枪杀，时年50 岁。据公开报道，他2023 年薪酬约1020 万美元。死前数月，美国媒体与国会已频繁讨论医保拒赔与事先授权争议，他作为最大医保公司之一的负责人，身处批评漩涡的中心。<br>本文中的意思：不在场的受害者。全文唯一一次他的声音，是哥哥Mark 在庭上替他说话。作者写他时用的词很克制：不是"死者"，是"被夺走的Brian"。</div></div>
+<div class="row" id="pn-3"><div class="row-top"><span class="w">UnitedHealthcare</span></div><div class="def">简要介绍：美国最大的健康保险公司之一，会员数以千万计，为UnitedHealth Group 旗下负责保险业务的子公司，承保范围覆盖商业保险、联邦医疗保险（Medicare）等。其理赔规则、拒赔争议与事先授权制度（prior authorization）长期受到患者与业界的批评。<br>本文中的意思：案子之外的"另一位被审者"。作者写这场听证"在很大程度成了一场公投"，投的另一半票，正是对着这家公司背后的美国医保体系。</div></div>
+<div class="row" id="pn-4"><div class="row-top"><span class="w">UnitedHealth Group</span></div><div class="def">简要介绍：联合健康保险的母公司，总部位于明尼苏达州，业务分为保险（UnitedHealthcare）与医疗服务（Optum）两大板块，长期位居《财富》世界500 强前列。汤普森自2021 年起出任旗下保险业务CEO，此前长期在集团内部任职。<br>本文中的意思：理解"CEO 之死为何引发巨大社会情绪"的背景板——他不是某家小公司的老板，是全世界最大医保公司体系里的门面人物。</div></div>
+<div class="row" id="pn-5"><div class="row-top"><span class="w">Vanity Fair</span></div><div class="def">简要介绍：美国老牌杂志，1913 年复刊于康德·纳斯特（Condé Nast）旗下，以长篇人物特稿、深度调查与社会文化评论著称，文章常以"现场报道"的方式进入公共话题。本篇即由其派记者赴纽约曼哈顿联邦法院旁听宣判后写成。<br>本文中的意思：作者身份的注脚——不是通讯社快讯，而是有现场、有镜头、有判断的杂志特稿。这也解释了全文为什么处处带着"我看见"的记叙口吻。</div></div>
+<div class="row" id="pn-6"><div class="row-top"><span class="w">Manhattan</span></div><div class="def">简要介绍：纽约市五个行政区之一，也是美国金融与媒体的核心地带。联邦层面的纽约南区联邦地区法院（SDNY）设于曼哈顿下城的弗利广场（Foley Square），审理过大量受全美关注的案件；州一级的纽约州最高法院则设于同区的中央街。<br>本文中的意思：本案的"舞台地址"。文中"Manhattan federal courtroom"（曼哈顿联邦法庭）与"midtown Manhattan street"（曼哈顿中城的街道）短短十几字，把宣判地与案发地一前一后钉在同一座岛上。</div></div>
+<div class="row" id="pn-7"><div class="row-top"><span class="w">SDNY</span></div><div class="def">简要介绍：美国联邦法院系统中纽约南区的联邦地区法院，辖曼哈顿与布朗克斯，因审理华尔街金融案、恐怖主义案和众多名人案件而常被称为"全美最受关注的联邦法院"之一。本案的联邦起诉与量刑由该院进行。<br>本文中的意思：第一段"Manhattan federal courtroom"的正身。它管的是联邦罪，因此判完35 年后，州里的谋杀案仍需另行开庭——这也是"还有下半场"的制度原因。</div></div>
+<div class="row" id="pn-8"><div class="row-top"><span class="w">Margaret Garnett</span></div><div class="def">简要介绍：纽约南区联邦地区法院法官，2023 年就任联邦法官，此前长期在纽约州与联邦公职系统任职，曾任纽约市调查局局长（Department of Investigation）。本案中主持量刑听证并当庭宣判。<br>本文中的意思：全篇的"裁判者"。她驳回了检方"网站等于造神"的论证，同时承认"两个家庭都毁了"；作者写她时故意在公文腔与人话之间来回切换，让这个坐在高台上的人，有了一次"摇头说我不吃这一套"的样子。</div></div>
+<div class="row" id="pn-9"><div class="row-top"><span class="w">Dominic Gentile</span></div><div class="def">简要介绍：本案检方出庭的联邦助理检察官（assistant U.S. attorney）。在联邦刑事案中，这类检察官代表美国政府出庭，负责起诉、举证并向法院提出量刑建议；其提交的量刑意见书，正是本文第一段所引"网站"论证的出处。<br>本文中的意思：检方立场的代言人。他要的是一个终身监禁；他拿出来的核心证据不是枪、不是弹道，而是一个"教人怎么给被告写信"的网站——这恰恰是全文要你琢磨的荒诞所在。</div></div>
+<div class="row" id="pn-10"><div class="row-top"><span class="w">Karen Agnifilo</span></div><div class="def">简要介绍：纽约资深刑事辩护律师，曾长期在曼哈顿地区检察官办公室任职，官至首席助理地区检察官，后转做辩护，代理过多起受关注的案件。据公开报道，她的丈夫MarcAgnifilo 亦为本案辩护律师团队的一员。<br>本文中的意思：第七段整段都是她的"版本"。她把名气说成"撞上他的"，把沉默说成"克制"，把"没开口"说成一种选择。作者用in the defense's telling 开头，提醒读者：这是一套精心搭好的说法，不是事实本身。</div></div>
+<div class="row" id="pn-11"><div class="row-top"><span class="w">Mark Thompson</span></div><div class="def">简要介绍：死者Brian Thompson 的哥哥，在量刑庭上作为家属发言。他用"这是意识形态的杀人""一个自恋的、被惯坏的孩子""软得离谱"三句话给被告定性，事后被媒体广泛引用。<br>本文中的意思：全篇情绪最高的一张嘴。作者把评价权几乎全交给了他——一段里只做了一件事：记下他的话，加一句"他指的是什么"。而第八段，曼吉奥内亲口只否认了他的一个词："不是自恋"。这一来一回，首尾扣死。</div></div>
+<div class="row" id="pn-12"><div class="row-top"><span class="w">the 2024 assassination</span></div><div class="def">简要介绍：指2024 年12 月4 日清晨发生在纽约曼哈顿中城希尔顿酒店门外的一起枪击：UnitedHealthcare CEO 布莱恩·汤普森被人从背后近距离开枪击中，送医后不治。数日后，路易吉·曼吉奥内在宾州阿尔图纳被捕。此案之所以成为全球话题，一半在案情，一半在案发后网上出现的"替人出气"式叫好与筹款。<br>本文中的意思：时间起点。作者写the2024 assassination，是把"英雄叙事"从哪一天长出来的交代清楚——从这一天起，一个杀人犯被推到了"反抗者"的位置上。</div></div>
+<div class="row" id="pn-13"><div class="row-top"><span class="w">the American healthcare system</span></div><div class="def">简要介绍：美国的医疗保障以"雇主提供的商业保险"为主，辅以联邦医疗保险（Medicare，老年人）与联邦医疗救助（Medicaid，低收入人群）及个人市场。其突出争议包括：保费与自付额高、网络内医院与医生受限、理赔与事先授权流程复杂，以及拒赔争议；美国医学会与多家媒体长期报道，受访者常把"保费涨、账单看不懂、理赔被拒"列为最不满的事。<br>本文中的意思：藏在标题问号后面的"第三者"。第八段曼吉奥内说"Something does need tochange"——不点名地说"有东西该改"；作者也不点名。全篇真正被"公投"的，是这套体系在人们心里的位置。</div></div>
+<div class="row" id="pn-14"><div class="row-top"><span class="w">dual sovereignty</span></div><div class="def">简要介绍：美国联邦最高法院确认的一项宪政原则：联邦与各州各自拥有独立的主权，因此同一个行为可以同时构成联邦罪与州罪，分别被两套法院起诉、审判与处罚。美国宪法第五修正案的"一罪不二审"（double jeopardy）条款只约束同一主权者。2019 年Gamble v.United States 案以7 比2 再次确认这一原则。<br>本文中的意思：第二段"州级谋杀案仍未了结"的制度原因。理解这一点，才知道为什么联邦判了35 年，家属还要说"我们接下来望向州法院"——那不是重复，是另一套账。</div></div>
+<div class="row" id="pn-15"><div class="row-top"><span class="w">the state murder case</span></div><div class="def">简要介绍：指纽约州针对汤普森之死另行提起的谋杀指控，与本案的联邦起诉并行。纽约州自2004 年州最高上诉法院裁定现行死刑法条违宪后，未再执行死刑；州法下谋杀罪最高可处终身监禁且不得假释（视具体罪名与情节而定）。据本文，该案尚未了结，庭期排在次年二月。<br>本文中的意思：全篇语气的"续集提示"。联邦这一刀落下，作者偏在句尾留一句"州里还没完"——这既让判决多了一层重量，也把最后那个"walk free as a world-famous killer"的假设，钉在了一个还没关上的门上。</div></div>
+<div class="row" id="pn-16"><div class="row-top"><span class="w">Free Luigi</span></div><div class="def">简要介绍：案发后，部分网民在社交平台上喊出的口号，随后出现印有该字样的T 恤、贴纸与涂鸦，并有人发起为被告筹集辩护费用的线上募款。多家媒体曾报道，这类声援把被告塑造成"反抗医保体系"的符号，这与本案检方所称的"英雄叙事"互为表里。<br>本文中的意思：标题里那个"hero narrative"的落地面。第五段庭外"本该有一群人"，作者就是拿这个预期对照现实：口号在网上很响，门口只有几个人。</div></div>
+<div class="row" id="pn-17"><div class="row-top"><span class="w">3D-printed ghost gun</span></div><div class="def">简要介绍：指没有出厂序列号、无法被常规登记追溯的自制枪支，可由零件套件组装，也可用3D 打印机制造。美国烟酒枪炮及爆炸物管理局（ATF）多年来将其列为监管难题。据警方与媒体报道，曼吉奥内被捕时身上带有一把3D 打印的手枪及一个消音器。<br>本文中的意思：理解"为什么网上会叫他英雄"的一个细节：这把枪不是街头黑帮的枪，而是一个人自己"造"出来的——它让这起谋杀在舆论里带上了某种"孤狼式技术反抗"的叙事色彩。</div></div>
+<div class="row" id="pn-18"><div class="row-top"><span class="w">“delay, deny, defend”</span></div><div class="def">简要介绍：据纽约警方通报，现场弹壳上写有delay、deny、defend 三个词。这三个词也是对美国保险公司理赔手法的常见批评的浓缩：先拖、再拒、最后在法律上跟你耗。2010年曾有一本同名书籍《Delay, Deny, Defend》专门批评保险公司的拒赔做法，这个说法由此在公众语境中流传。<br>本文中的意思：这起案件"不只是个人恩怨"的证据。弹壳上的三个词，把枪口对准的对象写明白了：不是某个CEO，是一套被指"拖、拒、辩"的流程。作者没有在文中直接写这三个词，但整篇对"医保体系"的处理，都在这三个字的延长线上。</div></div>
+<div class="row" id="pn-19"><div class="row-top"><span class="w">Altoona, Pennsylvania</span></div><div class="def">简要介绍：美国宾夕法尼亚州中部偏西的一座小城，人口数万，距匹兹堡以东约一百英里。2024 年12 月9 日，曼吉奥内在此地一家麦当劳内被一名店员认出并报警，随后被捕，结束了五天的全城追捕。这家快餐店后来成了媒体与围观者的打卡地。<br>本文中的意思：全案的"落网地"，也是本文没有明说却一直存在的反差：一个常春藤毕业、家境优渥的年轻人，最后是在一家连锁快餐店里被认出来的。</div></div>
+<div class="row" id="pn-20"><div class="row-top"><span class="w">联邦终身监禁与假释废除</span></div><div class="def">简要介绍：1984 年《量刑改革法》取消了联邦层面的假释制度，适用于1987 年11 月1日之后实施的犯罪。因此，在联邦系统里被判终身监禁，通常意味着要在狱中度过余生（除总统赦免、特赦或极少数"人道释放"情形外）。这也是为什么"终身监禁"和"35 年"之间的距离，被本文视为一道真正的分水岭。<br>本文中的意思：第二段"well short of"的分量来源。检方要的是"关到死"，法官给的是"关到63 岁"。作者不解释制度，只把两个数字放在一起，剩下的由读者自己算。路易吉被判35年：那个“反yi保英雄”的神话结束了吗？<div class="def role">依据《纽约时报》2026-12-21 报道。</div></div></div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="tab-3">
+            <div class="p-nav">
+<a href="#p-headline">标题 · 纽约时报<span class="hint">路易吉被判35年：那个“反yi保英雄”的神话结束了吗？</span></a>
+<a href="#p1">Paragraph 1<span class="hint">Brian Thompson’s killer faced his …</span></a>
+<a href="#p2">Paragraph 2<span class="hint">Luigi Mangione’s lawyers paced aro…</span></a>
+<a href="#p3">Paragraph 3<span class="hint">After a five-hour hearing, Judge M…</span></a>
+<a href="#p4">Paragraph 4<span class="hint">“We are deeply disappointed that t…</span></a>
+<a href="#p5">Paragraph 5<span class="hint">Mangione, dressed in a gray suit a…</span></a>
+<a href="#p6">Paragraph 6<span class="hint">Outside the courthouse, far from a…</span></a>
+<a href="#p7">Paragraph 7<span class="hint">Thompson’s brother, Mark, made a m…</span></a>
+<a href="#p8">Paragraph 8<span class="hint">In the defense’s telling, Mangione…</span></a>
+<a href="#p9">Paragraph 9<span class="hint">When Mangione himself spoke, his r…</span></a>
+<a href="#p10">Paragraph 10<span class="hint">But “it wasn’t narcissism,” Mangio…</span></a>
+              </div>
+          </div>
+        </div>
+
+        <div class="tab-bar">
+          <button class="tab-btn active" onclick="showTab(1,this)">1 词汇</button>
+          <button class="tab-btn" onclick="showTab(2,this)">2 专有名词</button>
+          <button class="tab-btn" onclick="showTab(3,this)">3 段落导航</button>
+        </div>
+
+      </div><!-- /side-body -->
+    </div>
+  </aside>
+
+</div><!-- /layout -->
+
+<!-- ==================== 底部翻译练习 ==================== -->
+<section class="practice" id="practice">
+  <h2>练习</h2>
+
+  <div class="fold" id="fold-exercise">
+    <button class="fold-head" onclick="toggleFold('fold-exercise')">
+      <span>练习题</span><span class="arrow">▶</span>
+    </button>
+    <div class="fold-body">路易吉被判35年：那个“反yi保英雄”的神话结束了吗？请将以下中文句子翻译为英文（参考答案见后）1. 在一份量刑备忘录里，联邦助理检察官Dominic Gentile 最近拎出了辩方自己维护的一个网站——上面写着支持者可以怎样写信给Mangione；这是他主张的一部分：那个开枪打死了联合健康保险CEO Brian Thompson 的年轻人，应当被判处终身监禁。2. 她不信，围着他的那套粉丝文化就等于他在煽动暴力；也不信他收下支持者的表示、收下为他打官司捐的钱，就等于他亲手给自己的英雄光环添了柴。3. 这场听证会在很大程度上成了一场公投——自他作为一个对美国医保体系心怀不满的符号进入全球视野以来，他的案子就一直绕着这些问题打转：一个明目张胆的杀人犯，凭什么一夜之间就恶名远扬，在某些情况下还被人当成英雄来拜？4. 法院门外，根本没有什么为他而来的愤怒人群，只有三三两两几个落单的人，人数远远比不过那些正在记录他们有多愤慨的媒体记者。5. 按辩方的说法，Mangione 的那点名气是撞上他的，而不是他主动追求的名气。6. 他听着并不怎么像谁心目中的英雄，可那是他历来最像个人的一次。</div>
+  </div>
+
+  <div class="fold" id="fold-answer">
+    <button class="fold-head" onclick="toggleFold('fold-answer')">
+      <span>参考答案</span><span class="arrow">▶</span>
+    </button>
+    <div class="fold-body">参考答案<br><br>1. In a sentencing memorandum, the assistant U.S. attorney Dominic Gentile had recently pointed to a website maintained by the defense, which offers Mangione’s supporters information on how to reach him by letter, as part of his case for why the young man who fatally shot UnitedHealthcare CEO Brian Thompson should receive a life sentence. 2. She didn’t buy that the fan culture around him amounted to Mangione encouraging violence, or that his accepting gestures of support or donations for his legal defense meant that he had stoked his own valorization. 3. The hearing amounted in large part to a referendum on the questions that have surrounded his case ever since he entered the global consciousness as a symbol of discontent with the American healthcare system: what did it mean that a brazen murderer had garnered such instant notoriety and, in some cases, hero worship? 4. Outside the courthouse, far from an angry mob gathering on behalf of Mangione, there were only a few stragglers who were well outnumbered by the members of the media documenting their outrage. 5. In the defense’s telling, Mangione’s notoriety was something that happened to him rather than a celebrity he was seeking. 6. He didn’t particularly sound like anybody’s idea of a hero, but it was as human as he’d ever seemed.</div>
+  </div>
+</section>
+
+<script>
+/* ========== 极简原生 JS：折叠 / 搜索高亮 / 面板显隐 ========== */
+
+/* ========== 打印：桌面 / iPad / Android 直调；iPhone 走分享菜单；微信先回浏览器 ========== */
+function printTip(msg, ms){
+  var old = document.getElementById('print-tip');
+  if(old && old.parentNode) old.parentNode.removeChild(old);
+  var t = document.createElement('div');
+  t.id = 'print-tip';
+  t.className = 'print-tip';
+  t.textContent = msg;
+  document.body.appendChild(t);
+  void t.offsetHeight;            /* 强制 reflow：不依赖 rAF，任何环境都能上过渡 */
+  t.classList.add('show');
+  setTimeout(function(){
+    t.classList.remove('show');
+    setTimeout(function(){ if(t.parentNode) t.parentNode.removeChild(t); }, 300);
+  }, ms || 4600);
+}
+
+function legacyCopy(text, cb){
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.setAttribute('readonly','');
+  ta.style.position = 'fixed';
+  ta.style.left = '-9999px';
+  document.body.appendChild(ta);
+  ta.select();
+  try{ document.execCommand('copy'); }catch(e){}
+  document.body.removeChild(ta);
+  if(cb) cb();
+}
+
+function copyPageLink(){
+  var url = location.href;
+  var done = function(){ printTip('链接已复制，粘到 Safari 里打开就能打印。', 3200); };
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(done, function(){ legacyCopy(url, done); });
+  }else{
+    legacyCopy(url, done);
+  }
+}
+
+function closePrintGuide(){
+  var m = document.getElementById('pg-mask');
+  if(!m) return;
+  m.classList.remove('show');
+  setTimeout(function(){ if(m.parentNode) m.parentNode.removeChild(m); }, 240);
+}
+
+/* opts: {title, desc, steps:[...], primaryLabel, primaryAction} */
+function openPrintGuide(opts){
+  closePrintGuide();
+  var m = document.createElement('div');
+  m.id = 'pg-mask';
+  m.className = 'pg-mask';
+
+  var card = document.createElement('div');
+  card.className = 'pg-card';
+
+  var h = document.createElement('h3');
+  h.textContent = opts.title;
+  card.appendChild(h);
+
+  var p = document.createElement('p');
+  p.textContent = opts.desc;
+  card.appendChild(p);
+
+  var ol = document.createElement('ol');
+  (opts.steps || []).forEach(function(s){
+    var li = document.createElement('li');
+    li.textContent = s;
+    ol.appendChild(li);
+  });
+  card.appendChild(ol);
+
+  var acts = document.createElement('div');
+  acts.className = 'pg-acts';
+  if(opts.primaryLabel && opts.primaryAction){
+    var b1 = document.createElement('button');
+    b1.className = 'pg-primary';
+    b1.textContent = opts.primaryLabel;
+    b1.onclick = function(){ closePrintGuide(); opts.primaryAction(); };
+    acts.appendChild(b1);
+  }
+  var b2 = document.createElement('button');
+  b2.className = 'pg-ghost';
+  b2.textContent = opts.primaryLabel ? '取消' : '知道了';
+  b2.onclick = closePrintGuide;
+  acts.appendChild(b2);
+  card.appendChild(acts);
+
+  m.appendChild(card);
+  document.body.appendChild(m);
+  void m.offsetHeight;            /* 强制 reflow：不依赖 rAF */
+  m.classList.add('show');
+  m.addEventListener('click', function(e){ if(e.target === m) closePrintGuide(); });
+}
+
+/* ========== 打印视图兜底：任何入口打印前切到 print-sheet 视图，打完恢复 ========== */
+window.addEventListener('beforeprint', function(){ document.body.classList.add('print-sheet'); });
+window.addEventListener('afterprint', function(){ document.body.classList.remove('print-sheet'); });
+/* print-sheet-safety：万一浏览器不触发 afterprint，用户再碰页面就自动恢复 */
+document.addEventListener('pointerdown', function(){ document.body.classList.remove('print-sheet'); }, true);
+
+function doPrint(){
+  var ua = navigator.userAgent || '';
+  var inWX = /MicroMessenger|WeChat/i.test(ua);
+  var isIPhone = /iPhone|iPod/i.test(ua);
+  var isIPad = /iPad/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/i.test(ua);
+  var isHarmony = /HarmonyOS/i.test(ua);
+  /* 0) 首页弹窗（iframe）里：打印的是外层首页（日历+弹窗叠加），必须先去独立页面 */
+  var inFrame = false;
+  try{ inFrame = (window.self !== window.top); }catch(e){ inFrame = true; }
+  if(inFrame && (inWX || isIPhone || isIPad || isAndroid || isHarmony)){
+    openPrintGuide({
+      title: '先去独立页面再打印',
+      desc: '你现在是在首页的弹窗里看这篇精读页，在这里打印会把首页的日历一起印出来。',
+      steps: [
+        '点下面的「前往独立页面」',
+        '页面会跳到精读页本体（不在弹窗里）',
+        '再点一次「🖨 打印」，按提示操作'
+      ],
+      primaryLabel: '前往独立页面',
+      primaryAction: function(){
+        try{ window.top.location.href = location.href; }
+        catch(e){ copyPageLink(); }        /* 跨域被拦时退回复制链接 */
+      }
+    });
+    return;
+  }
+
+  /* 1) 微信内置浏览器：打印接口被屏蔽，先请用户回到系统浏览器 */
+  if(inWX){
+    openPrintGuide({
+      title: '微信里打不了印',
+      desc: '微信内置浏览器屏蔽了打印功能，换到 Safari 或系统浏览器里打开就能用。',
+      steps: [
+        '点右上角 ···',
+        '选「在默认浏览器打开」（找不到就先把链接复制出来）',
+        '在浏览器里再点一次「🖨 打印」'
+      ],
+      primaryLabel: '复制链接',
+      primaryAction: copyPageLink
+    });
+    return;
+  }
+
+  /* 2) iPhone Safari：window.print() 静默失败，只能走系统分享菜单 */
+  if(isIPhone && !isIPad){
+    if(navigator.share){
+      openPrintGuide({
+        title: '在 iPhone 上打印',
+        desc: 'iPhone 的 Safari 不响应网页里的直接打印，从系统的「分享」两步就到。',
+        steps: [
+          '点下面的「打开分享菜单」',
+          '在弹出面板里向下滑，找到并点「打印」',
+          '只要 PDF：在打印预览里双指放大，即可「存储到文件」'
+        ],
+        primaryLabel: '打开分享菜单',
+        primaryAction: function(){
+          document.body.classList.add('print-sheet');   /* beforeprint 之外的冗余保险 */
+          var sheetDone = false;
+          var cleanup = function(){ if(sheetDone) return; sheetDone = true; document.body.classList.remove('print-sheet'); };
+          try{ window.addEventListener('afterprint', cleanup, {once:true}); }catch(e){}
+          try{
+            var pr = navigator.share({ title: document.title, url: location.href });
+            /* share-cleanup-safe-v1：分享面板一关就撤样式，Safari 会在排版打印预览时回流，
+               分页错位、多出一张空白页。改成 afterprint 或 120s 后再恢复。 */
+            var later = function(){ setTimeout(cleanup, 120000); };
+            if(pr && pr.then){ pr.then(later, later); }
+            else{ setTimeout(cleanup, 120000); }
+          }catch(e){ cleanup(); }
+        }
+      });
+    }else{
+      openPrintGuide({
+        title: '在 iPhone 上打印',
+        desc: '这个浏览器没有开放网页打印，用 Safari 打开后按下面两步操作。',
+        steps: [
+          '点 Safari 工具栏中间的「分享」图标 ⤴',
+          '向下滑找到「打印」；只要 PDF 就在预览里双指放大后「存储到文件」'
+        ],
+        primaryLabel: '复制链接',
+        primaryAction: copyPageLink
+      });
+    }
+    return;
+  }
+
+  /* 3) iPad / Android / 鸿蒙 / 桌面：直接调起 */
+  if(isIPad || isAndroid || isHarmony){
+    printTip('正在调起打印…若没反应，请用浏览器菜单里的「打印 / 存为 PDF」。', 4200);
+    try{ window.print(); }catch(e){}
+    return;
+  }
+  try{
+    window.print();
+  }catch(e){
+    printTip('当前浏览器没有响应打印，请用浏览器菜单里的「打印 / 存为 PDF」。');
+  }
+}
+
+function toggleNotes(btn){
+  btn.nextElementSibling.classList.toggle('open');
+  btn.textContent = btn.nextElementSibling.classList.contains('open')
+    ? '收起本段注释' : '查看本段注释';
+}
+
+/* 右侧面板分页：1 词汇总表 / 2 专有名词表 / 3 段落导航 */
+function showTab(n, btn){
+  [1,2,3].forEach(function(i){
+    var pane = document.getElementById('tab-'+i);
+    if(pane) pane.classList.toggle('active', i === n);
+  });
+  var bar = document.querySelector('.tab-bar');
+  if(bar){
+    var btns = bar.querySelectorAll('.tab-btn');
+    for(var k=0;k<btns.length;k++){
+      btns[k].classList.toggle('active', k === n-1);
+    }
+  }
+  /* 若面板处于收起状态，切换分页时自动展开 */
+  var body = document.getElementById('side-body');
+  if(body && body.classList.contains('hidden')) setSide(true, false);
+  var panes = document.querySelector('.tab-panes');
+  if(panes && !btn) panes.scrollTop = 0;
+}
+
+function toggleFold(id){
+  document.getElementById(id).classList.toggle('open');
+}
+
+/* 导图双版本切换：矢量版 / 手绘版 */
+function showMindmap(mode, btn){
+  MM_VIEWS.forEach(function(m){
+    var el = document.getElementById('mm-' + m);
+    if(el) el.style.display = (m === mode) ? '' : 'none';
+  });
+  document.querySelectorAll('.mm-btn').forEach(function(b){ b.classList.remove('active'); });
+  if(btn) btn.classList.add('active');
+}
+
+/* 导图视图清单（共读页会多出 extra=课件原图） */
+var MM_VIEWS = ['vector', 'image', 'extra'];
+
+
+/* 矢量导图：点击分支标题折叠 / 展开子节点 */
+var MM_BRANCHES = ['bc1','bc2','bc3','bc4'];
+function toggleBranch(id){
+  var kids = document.getElementById(id);
+  var collapsed = kids.classList.toggle('collapsed');
+  var arrow = document.querySelector('.mm-arrow[data-for="'+id+'"]');
+  if(arrow) arrow.textContent = collapsed ? '▸' : '▾';
+  syncAllBtn();
+}
+/* shouldExpand = true 全部展开；false 全部收起 */
+function setAllBranches(shouldExpand){
+  MM_BRANCHES.forEach(function(id){
+    var isCollapsed = document.getElementById(id).classList.contains('collapsed');
+    if(shouldExpand && isCollapsed) toggleBranch(id);
+    if(!shouldExpand && !isCollapsed) toggleBranch(id);
+  });
+}
+function syncAllBtn(){
+  var anyCollapsed = MM_BRANCHES.some(function(id){
+    return document.getElementById(id).classList.contains('collapsed');
+  });
+  document.getElementById('mm-all-btn').textContent = anyCollapsed ? '全部展开' : '全部收起';
+}
+function toggleAllMindmap(){
+  /* 若当前显示手绘版，先切回矢量版再操作 */
+  if(document.getElementById('mm-vector').style.display === 'none'){
+    showMindmap('vector', document.getElementById('mm-vector-btn'));
+  }
+  var anyCollapsed = MM_BRANCHES.some(function(id){
+    return document.getElementById(id).classList.contains('collapsed');
+  });
+  /* 有收起的 → 全部展开；全展开 → 全部收起 */
+  setAllBranches(anyCollapsed);
+  syncAllBtn();
+}
+document.querySelectorAll('.mm-branch').forEach(function(g){
+  g.addEventListener('click', function(){ toggleBranch(g.getAttribute('data-target')); });
+});
+
+/* ========== 右侧面板开合：宽屏默认收成竖条，点击展开；偏好记入 localStorage ========== */
+var SIDE_PREF = 'outward-side-open-v1';
+function sideWide(){ return window.matchMedia('(min-width:768px)').matches; }
+function sideHidden(){
+  var b = document.getElementById('side-body');
+  return !!b && b.classList.contains('hidden');
+}
+function syncSideBtn(){
+  var btn = document.querySelector('.side-collapse');
+  if(!btn) return;
+  if(sideWide() && sideHidden()){
+    btn.textContent = '展开查询面板';
+    btn.title = '点击展开查询面板，与正文并排显示';
+  }else{
+    btn.textContent = sideHidden() ? '展开面板' : '收起面板';
+    btn.title = '';
+  }
+}
+function setSide(open, remember){
+  var body = document.getElementById('side-body');
+  if(!body) return;
+  body.classList.toggle('hidden', !open);
+  document.body.classList.toggle('side-collapsed', !open);
+  if(remember){ try{ localStorage.setItem(SIDE_PREF, open ? '1' : '0'); }catch(e){} }
+  syncSideBtn();
+  if(typeof syncHeaderHeight === 'function') syncHeaderHeight();
+}
+function toggleSide(){
+  setSide(sideHidden(), true);   /* 收起状态点一下就展开 */
+}
+(function initSide(){
+  var saved = null;
+  try{ saved = localStorage.getItem(SIDE_PREF); }catch(e){}
+  /* 手机保持展开（面板在页面底部）；电脑 / iPad 首次访问默认收起，之后按用户上次的选择 */
+  var open = sideWide() ? (saved === '1') : true;
+  setSide(open, false);
+  window.addEventListener('resize', syncSideBtn);
+})();
+
+/* 实时搜索：高亮全文英文块 + 标记表格命中行 + 列出跳转链接 */
+var lastMarks = [];
+function clearMarks(){
+  lastMarks.forEach(function(m){
+    var parent = m.parentNode;
+    parent.replaceChild(document.createTextNode(m.textContent), m);
+    parent.normalize();
+  });
+  lastMarks = [];
+  document.querySelectorAll('tr.row-hit').forEach(function(r){ r.classList.remove('row-hit'); });
+}
+
+function doSearch(q){
+  clearMarks();
+  var result = document.getElementById('search-result');
+  q = q.trim();
+  if(!q){ result.textContent = ''; return; }
+
+  /* 1) 高亮左侧正文英文块 */
+  var hitParas = [];
+  document.querySelectorAll('.en-block').forEach(function(block){
+    var marksBefore = lastMarks.length;   /* 本段新增的高亮数，用于按段统计 */
+    var walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT, null, false);
+    var nodes = [];
+    while(walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function(node){
+      var text = node.nodeValue, lower = text.toLowerCase(), needle = q.toLowerCase();
+      var idx = lower.indexOf(needle);
+      if(idx === -1) return;
+      var frag = document.createDocumentFragment(), pos = 0;
+      while(idx !== -1){
+        frag.appendChild(document.createTextNode(text.slice(pos, idx)));
+        var mark = document.createElement('mark');
+        mark.className = 'hl';
+        mark.textContent = text.slice(idx, idx + q.length);
+        frag.appendChild(mark);
+        lastMarks.push(mark);
+        pos = idx + q.length;
+        idx = lower.indexOf(needle, pos);
+      }
+      frag.appendChild(document.createTextNode(text.slice(pos)));
+      node.parentNode.replaceChild(frag, node);
+    });
+    if(lastMarks.length > marksBefore){
+      var para = block.closest('.paragraph');
+      if(para) hitParas.push(para.id);
+    }
+  });
+
+  /* 2) 词汇总表 / 专有名词表：命中行加底色 */
+  var vocabHit = false, properHit = false;
+  ['vocab-list','proper-list'].forEach(function(tid){
+    document.querySelectorAll('#'+tid+' .row').forEach(function(row){
+      if(row.textContent.toLowerCase().indexOf(q.toLowerCase()) !== -1){
+        row.classList.add('row-hit');
+        if(tid === 'vocab-list') vocabHit = true; else properHit = true;
+      }
+    });
+  });
+
+  /* 3) 结果区：跳转链接 */
+  var links = hitParas.map(function(pid){
+    var label = pid === 'p-headline' ? '标题' : ('¶ ' + pid.replace('p',''));
+    return '<a href="#'+pid+'">'+label+'</a>';
+  }).join('');
+  result.innerHTML = (links || vocabHit || properHit)
+    ? ('命中 ' + hitParas.length + ' 段：' + links +
+       (vocabHit ? '<a href="javascript:void(0)" onclick="showTab(1)">→ 词汇表</a>' : '') +
+       (properHit ? '<a href="javascript:void(0)" onclick="showTab(2)">→ 专名表</a>' : ''))
+    : '未找到匹配内容';
+
+  /* 4) 自动翻到有命中的分页：保证「查到了就看得见」 */
+  if(vocabHit) showTab(1);
+  else if(properHit) showTab(2);
+}
+
+/* ========== 顶部固定栏高度校准（供侧栏 sticky 与锚点补偿使用） ========== */
+function syncHeaderHeight(){
+  var hd = document.querySelector('header');
+  if(hd) document.documentElement.style.setProperty('--header-h', hd.offsetHeight + 'px');
+}
+syncHeaderHeight();
+window.addEventListener('load', syncHeaderHeight);
+window.addEventListener('resize', syncHeaderHeight);
+
+/* ========== 点击正文中高亮的单词：展开本段注释并定位到该词条 ========== */
+document.addEventListener('click', function(e){
+  var m = e.target.closest ? e.target.closest('mark.voc') : null;
+  if(!m) return;
+  var id = m.getAttribute('data-note');
+  var item = id ? document.getElementById(id) : null;
+  if(!item) return;
+  var group = item.closest('.notes-group');
+  if(group && !group.classList.contains('open')){
+    group.classList.add('open');
+    var btn = group.previousElementSibling;
+    if(btn && btn.classList.contains('notes-toggle')) btn.textContent = '收起本段注释';
+  }
+  item.classList.add('flash');
+  item.scrollIntoView({behavior:'smooth', block:'center'});
+  setTimeout(function(){ item.classList.remove('flash'); }, 1800);
+});
+/* ===== 逐段朗读 para-audio-v3 ===== */
+var PARA_AUDIO_BASE = 'audio/2026-12-21';
+var PARA_AUDIO_ENABLED = true;   // 预习原文阶段为 false：不注入朗读按钮，避免点开 404
+var paraAudioEl = null, paraPlayingBtn = null;
+function stopParaAudio(){
+  if(paraAudioEl){ paraAudioEl.pause(); try{paraAudioEl.currentTime = 0;}catch(e){} }
+  if(paraPlayingBtn){ paraPlayingBtn.classList.remove('playing'); paraPlayingBtn = null; }
+}
+function toggleParaAudio(btn, n){
+  if(paraPlayingBtn === btn){ stopParaAudio(); return; }
+  stopParaAudio();
+  if(!paraAudioEl) paraAudioEl = new Audio();
+  paraAudioEl.src = PARA_AUDIO_BASE + '/uk-p' + n + '.m4a';
+  paraAudioEl.onended = stopParaAudio;
+  paraAudioEl.onerror = function(){
+    stopParaAudio(); btn.classList.add('error'); btn.title = '本段音频未生成';
+  };
+  paraAudioEl.play().catch(function(){});
+  paraPlayingBtn = btn; btn.classList.add('playing');
+}
+(function initParaAudio(){
+  if(!PARA_AUDIO_ENABLED) return;
+  var SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    + 'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    + '<path d="M11 5 L6.5 9 H3.5 V15 H6.5 L11 19 Z"/>'
+    + '<path class="pa-w1" d="M14.8 9.4 A4 4 0 0 1 14.8 14.6"/>'
+    + '<path class="pa-w2" d="M17.4 7 A7.6 7.6 0 0 1 17.4 17"/></svg>';
+  document.querySelectorAll('section.paragraph').forEach(function(sec){
+    var m = (sec.id || '').match(/^p(\d+)$/);
+    if(!m) return;
+    var label = sec.querySelector('.p-label');
+    if(!label || label.querySelector('.p-audio')) return;
+    label.innerHTML = '<span class="p-label-text">' + label.innerHTML + '</span>';
+    var btn = document.createElement('button');
+    btn.className = 'p-audio'; btn.type = 'button';
+    btn.setAttribute('aria-label', '朗读本段'); btn.title = '朗读本段（英音）';
+    btn.innerHTML = SVG;
+    btn.addEventListener('click', function(){ toggleParaAudio(btn, m[1]); });
+    label.appendChild(btn);
+  });
+})();
+/* ===== 标题朗读 + 连续播放 para-audio-title-v2 ===== */
+var paChain = false;
+try{ paChain = localStorage.getItem('pa-chain') === '1'; }catch(e){}
+var paOrder = [], paCur = -1, paPre = null;
+
+function paSrcOf(btn){
+  var sec = btn.closest('section');
+  var m = sec && (sec.id || '').match(/^p(\d+)$/);
+  return PARA_AUDIO_BASE + (m ? '/uk-p' + m[1] : '/uk-title') + '.m4a';
+}
+function paPreload(i){
+  var nxt = paOrder[i + 1];
+  if(!nxt) return;
+  if(!paPre) paPre = new Audio();
+  paPre.preload = 'auto';
+  paPre.src = paSrcOf(nxt);
+}
+function paAttachWatch(){
+  if(paraAudioEl && !paraAudioEl.__paWatch){
+    paraAudioEl.__paWatch = 1;
+    paraAudioEl.addEventListener('ended', function(){
+      if(!paChain || paCur < 0) return;
+      var nxt = paOrder[paCur + 1];
+      if(nxt) nxt.click();          // 复用按钮点击：状态/动画/滚动全部走同一入口
+    });
+  }
+}
+function toggleTitleAudio(btn){
+  if(paraPlayingBtn === btn){ stopParaAudio(); return; }
+  stopParaAudio();
+  if(!paraAudioEl) paraAudioEl = new Audio();
+  paraAudioEl.src = PARA_AUDIO_BASE + '/uk-title.m4a';
+  paraAudioEl.onended = stopParaAudio;
+  paraAudioEl.onerror = function(){
+    stopParaAudio(); btn.classList.add('error'); btn.title = '标题音频未生成';
+  };
+  paraAudioEl.play().catch(function(){});
+  paraPlayingBtn = btn; btn.classList.add('playing');
+}
+(function initTitleAudioV2(){
+  if(!PARA_AUDIO_ENABLED) return;
+  var sec = document.getElementById('p-headline');
+  if(!sec) return;
+  var label = sec.querySelector('.p-label');
+  if(!label) return;
+  var SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    + 'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    + '<path d="M11 5 L6.5 9 H3.5 V15 H6.5 L11 19 Z"/>'
+    + '<path class="pa-w1" d="M14.8 9.4 A4 4 0 0 1 14.8 14.6"/>'
+    + '<path class="pa-w2" d="M17.4 7 A7.6 7.6 0 0 1 17.4 17"/></svg>';
+  var titleBtn;
+  if(label.querySelector('.p-audio')){          // v1 已注入过喇叭，直接复用
+    titleBtn = label.querySelector('.p-audio');
+  }else{
+    label.innerHTML = '<span class="p-label-text">' + label.innerHTML + '</span>';
+    titleBtn = document.createElement('button');
+    titleBtn.className = 'p-audio'; titleBtn.type = 'button';
+    titleBtn.setAttribute('aria-label', '朗读标题'); titleBtn.title = '朗读标题（英音）';
+    titleBtn.innerHTML = SVG;
+    titleBtn.addEventListener('click', function(){ toggleTitleAudio(titleBtn); });
+    label.appendChild(titleBtn);
+  }
+  // 「听全文」开关（放在标题喇叭右侧）
+  var loop = document.createElement('button');
+  loop.className = 'pa-loop' + (paChain ? ' on' : '');
+  loop.type = 'button'; loop.textContent = '听全文';
+  loop.title = '听全文：从当前位置按顺序播完整篇';
+  loop.setAttribute('aria-pressed', String(paChain));
+  loop.addEventListener('click', function(){
+    paChain = !paChain;
+    loop.classList.toggle('on', paChain);
+    loop.setAttribute('aria-pressed', String(paChain));
+    try{ localStorage.setItem('pa-chain', paChain ? '1' : '0'); }catch(e){}
+  });
+  label.appendChild(loop);
+
+  // 播放序列：标题 → 各段（DOM 顺序；排除标题区自身——它的 class 也含 paragraph）
+  paOrder = [titleBtn];
+  document.querySelectorAll('section.paragraph').forEach(function(s2){
+    if(!/^p\d+$/.test(s2.id || '')) return;
+    var b = s2.querySelector('.p-audio');
+    if(b) paOrder.push(b);
+  });
+
+  // 捕获阶段监听任意喇叭点击：记录听全文起点 / 滚动跟随 / 预载下一段
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('.p-audio') : null;
+    if(!b) return;
+    paCur = paOrder.indexOf(b);
+    setTimeout(paAttachWatch, 0);               // paraAudioEl 可能刚由 v3 创建
+    if(paChain){
+      var s2 = b.closest('section');
+      if(s2 && s2.scrollIntoView) s2.scrollIntoView({behavior:'smooth', block:'center'});
+      paPreload(paCur);
+    }
+  }, true);
+})();
+</script>
+<script id="search-jump">
+/* 搜全文跳转：?q=关键词 → 定位到该句并橙色高亮（#ffc078，与列表页黄色区分） */
+(function(){
+  try{
+    var q=(new URLSearchParams(location.search)).get('q');
+    if(!q||!q.trim())return;
+    var parts=q.trim().split(/\s+/).map(function(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')});
+    var re=new RegExp(parts.join('\\s+'),'i');
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,
+      {acceptNode:function(n){return n.nodeValue.trim()?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
+    var nodes=[],nd;while((nd=walker.nextNode()))nodes.push(nd);
+    var full='',spans=[];
+    nodes.forEach(function(x){spans.push([full.length,full.length+x.nodeValue.length,x]);full+=x.nodeValue});
+    var m=full.match(re);
+    function toView(el){try{el.scrollIntoView({behavior:'smooth',block:'center'})}catch(e){el.scrollIntoView()}}
+    if(m){
+      var s=m.index,e=s+m[0].length,done=null;
+      spans.forEach(function(sp){
+        var a=sp[0],b=sp[1],x=sp[2];
+        if(b<=s||a>=e)return;
+        try{
+          var rng=document.createRange();
+          rng.setStart(x,Math.max(s,a)-a);rng.setEnd(x,Math.min(e,b)-a);
+          var mk=document.createElement('mark');
+          mk.style.background='#ffc078';mk.style.color='inherit';
+          rng.surroundContents(mk);
+          if(!done)done=mk;
+        }catch(err){}
+      });
+      if(done)toView(done);
+    }else{
+      /* 关键词跨标签拼接无法整体匹配时：退而定位到包含它的最小块级元素，橙框提示 */
+      var els=document.querySelectorAll('div,p,h1,h2,h3,li');
+      for(var i=0;i<els.length;i++){var el=els[i];
+        if(el.querySelector('div,p,li'))continue;
+        if(re.test(el.textContent)){
+          el.style.outline='3px solid #ffc078';el.style.outlineOffset='2px';
+          toView(el);break;
+        }
+      }
+    }
+  }catch(e){}
+})();
+</script></body>
+</html>

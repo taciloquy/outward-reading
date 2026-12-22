@@ -1,6 +1,13 @@
 // ===== 文章数据库（独立静态资源；正文全文见 search-index.js） =====
     const ARTICLES = [
       {
+        title: "“Nothing I Did Took Strength”: Is This the End of Luigi Mangione’s Hero Narrative?",
+        publishDate: "2026-12-21",
+        fileKey: "2026-12-21_001",
+        readingPath: "/outward-reading/articles/2026/12/2026-12-21_001.reading.html",
+        source: "The New York Times"
+      },
+      {
         title: "Chinese chef who was fatally beaten in NYC subway mourned as family man striving for American dream",
         publishDate: "2026-12-20",
         fileKey: "2026-12-20_002",
