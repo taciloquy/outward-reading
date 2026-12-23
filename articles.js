@@ -1,6 +1,13 @@
 // ===== 文章数据库（独立静态资源；正文全文见 search-index.js） =====
     const ARTICLES = [
       {
+        title: "Eisenkot to meet Trump as he seeks to rebuild frayed U.S.-Israeli relationship",
+        publishDate: "2026-12-23",
+        fileKey: "2026-12-23_001",
+        readingPath: "/outward-reading/articles/2026/12/2026-12-23_001.reading.html",
+        source: "The Washington Post"
+      },
+      {
         title: "How a Tearful Chinese SUV Review Became a Symbol of Europe's Auto Industry Crisis",
         publishDate: "2026-12-22",
         fileKey: "2026-12-22_001",

@@ -1,0 +1,1524 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eisenkot to meet Trump as he seeks to rebuild frayed U.S.-Israeli relationship —— 美国《华盛顿邮报》外刊讲解第1267天</title>
+<style>
+/* ========== 全局变量：改这里即可换配色 ========== */
+:root{
+  --bg: #f7f5f0;
+  --paper: #ffffff;
+  --paper-trans: #f0ede6;
+  --ink: #3d3a34;
+  --ink-light: #8a857c;
+  --accent: #6b8f71;
+  --accent-light: #e6efe7;
+  --line: #e2ddd3;
+  --hl: #f5e6a8;
+  --voc: #eef3d8;          /* 正文中「有注释的单词」底色 */
+  --voc-line: #c3d19b;
+  --radius: 10px;
+  --side-w: clamp(288px,30%,404px); /* 侧栏宽度 */
+  --header-h: 116px;       /* 顶部固定栏高度，JS 会实时校准 */
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  line-height:1.75;
+}
+.en, .mono{font-family:Menlo, Monaco, "Courier New", monospace}
+
+/* ========== 页面头部 ========== */
+/* 顶部标题栏：固定在页面顶端，滚动时不动 */
+header{
+  position:sticky; top:0; z-index:60;
+  max-width:1400px;margin:0 auto;
+  padding:0 clamp(36px,5vw,80px); /* header-gutter-v5：可见栏占满内容区整宽，左缘对正文、右缘对查询面板 */
+}
+.head-inner{
+  max-width:100%;
+  padding:14px 20px 12px; /* header-inner-gutter-v1：与 headline 卡片内边距对齐，页头两头不顶格 */
+  background:rgba(255,255,255,.95);
+  -webkit-backdrop-filter:saturate(180%) blur(10px);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.meta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:baseline}
+h1{font-size:22px;font-weight:700}
+.meta{color:var(--ink-light);font-size:13px}
+.meta span{margin-right:14px}
+.tool-row{display:flex;align-items:center;gap:10px;margin-top:10px}
+.anchors{display:flex;flex-wrap:wrap;gap:8px;flex:1;min-width:0}
+.anchors a{
+  text-decoration:none;font-size:13px;color:var(--accent);
+  background:var(--accent-light);padding:4px 12px;border-radius:999px;
+}
+.anchors a:hover{filter:brightness(.96)}
+
+/* ========== 左右分栏 ========== */
+.layout{
+  display:flex;gap:24px;align-items:flex-start;
+  max-width:1400px;margin:0 auto;padding:24px clamp(36px,5vw,80px);
+}
+.main{flex:7;min-width:0}
+/* 右侧面板：固定悬浮，高度不超一屏 */
+.side{
+  flex:0 0 var(--side-w);min-width:0;
+  position:sticky; top:calc(var(--header-h) + 12px);
+  height:calc(100vh - var(--header-h) - 24px);
+  display:flex;
+}
+
+/* ========== 左侧主阅读区 ========== */
+.mindmap{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 14px 16px;color:var(--ink-light);font-size:14px;margin-bottom:24px;
+}
+.mindmap img{max-width:100%;border-radius:8px}
+/* 导图双版本切换 */
+.mm-switch{display:flex;justify-content:flex-end;gap:8px;margin-bottom:10px}
+.mm-btn{
+  font-size:13.5px;padding:4px 14px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-light);
+}
+.mm-btn:hover{border-color:var(--accent)}
+.mm-btn.active{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:600}
+.mm-view img{width:100%;display:block;border-radius:8px}
+/* 矢量导图交互：分支可点击折叠 */
+.mm-branch rect,.mm-branch text,.mm-arrow{cursor:pointer}
+.mm-branch:hover rect{stroke-width:2.5}
+.mm-children.collapsed{display:none}
+.mm-arrow{font-size:12.5px;user-select:none}
+
+.headline-block{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;margin-bottom:22px;
+}
+.headline-en{font-size:19.5px;font-weight:700;line-height:1.6;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+.headline-sub{display:block;font-size:15px;font-weight:400;color:var(--ink-light);margin-top:6px}
+
+.paragraph{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;margin-bottom:22px;
+}
+.p-label{
+  font-size:12.5px;color:var(--ink-light);letter-spacing:.08em;
+  margin-bottom:8px;text-transform:uppercase;
+}
+.en-block{
+  background:var(--paper);border-radius:6px;padding:4px 0;
+  font-size:17px;line-height:1.9;white-space:pre-wrap;
+}
+.zh-block{
+  background:var(--paper-trans);border-radius:8px;padding:12px 16px;
+  margin-top:10px;font-size:15.5px;color:#55524b;white-space:pre-wrap;
+}
+mark.hl{background:var(--hl);border-radius:3px;padding:0 1px}
+/* 正文中「有注释的单词」：淡绿底 + 虚线下划线，点击跳到该词注释 */
+mark.voc{
+  background:var(--voc);border-bottom:1px dashed var(--voc-line);
+  border-radius:3px;padding:0 1px;cursor:pointer;color:inherit;
+}
+mark.voc:hover{background:#e0eabf;border-bottom-color:var(--accent)}
+.note-item.flash{background:#fdf6db;border-radius:6px;box-shadow:0 0 0 6px #fdf6db}
+
+/* —— 本段注释组（默认收起） —— */
+.notes-toggle{
+  margin-top:12px;font-size:13.5px;color:var(--accent);background:none;
+  border:1px solid var(--accent);border-radius:6px;padding:4px 12px;cursor:pointer;
+}
+.notes-group{display:none;margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}
+.notes-group.open{display:block}
+.note-item{font-size:15px;margin-bottom:14px;line-height:1.8}
+.note-item b{color:var(--accent)}
+
+/* 锚点跳转补偿：不被固定标题栏挡住 */
+.paragraph,.headline-block,#practice,#main-reading,.mindmap,#side-panel{
+  scroll-margin-top:calc(var(--header-h) + 16px);
+}
+
+/* ========== 右侧查询面板（固定悬浮 + 分页） ========== */
+.side-inner{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px;display:flex;flex-direction:column;width:100%;height:100%;overflow:hidden;
+}
+.side-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;flex:none}
+.side-head h2{font-size:15px}
+.side-collapse{font-size:12px;color:var(--accent);background:var(--accent-light);border:none;border-radius:6px;padding:4px 10px;cursor:pointer}
+.side-body{display:flex;flex-direction:column;flex:1;min-height:0}
+.side-body.hidden{display:none}
+
+.search-box{margin-bottom:10px;flex:none}
+.search-box input{
+  width:100%;border:1px solid var(--line);border-radius:8px;
+  padding:9px 12px;font-size:15.5px;background:var(--bg);color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--accent-light);border-color:var(--accent)}
+.search-result{font-size:13.5px;color:var(--ink-light);margin-top:6px;line-height:1.9}
+.search-result a{color:var(--accent);text-decoration:none;margin-right:10px}
+
+/* 分页内容区：只有这一块滚动，搜索框与分页按钮固定 */
+.tab-panes{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;padding-right:2px}
+.tab-pane{display:none}
+.tab-pane.active{display:block}
+.tab-list{display:flex;flex-direction:column}
+.row{padding:7px 8px;border-radius:7px;border-bottom:1px solid var(--bg)}
+.row.row-hit{background:var(--hl)}
+.row:hover{background:#faf8f3}
+.row-top{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.row-top .w{font-weight:700;font-size:15px;color:var(--ink)}
+.row-top .ph{font-size:12.5px;color:var(--ink-light)}
+.row-top .src{
+  margin-left:auto;font-size:11.5px;color:var(--accent);text-decoration:none;
+  background:var(--accent-light);padding:1px 7px;border-radius:5px;white-space:nowrap;
+}
+.row .def{font-size:13.5px;color:#55524b;line-height:1.76;margin-top:4px}
+.row .def.role{color:var(--ink-light);border-left:2px solid var(--accent-light);padding-left:8px;margin-top:6px}
+
+/* 段落导航（第 3 页） */
+.p-nav{display:flex;flex-direction:column;gap:2px}
+.p-nav a{
+  display:block;padding:7px 10px;border-radius:6px;text-decoration:none;
+  color:var(--ink);font-size:14px;border-left:2px solid transparent;
+}
+.p-nav a:hover{background:var(--accent-light);border-left-color:var(--accent)}
+.p-nav a.sub{font-size:13.5px;color:var(--ink-light);padding-left:22px}
+.p-nav a .hint{display:block;font-size:12px;color:var(--ink-light);margin-top:1px;font-family:Menlo,monospace}
+
+/* 底部分页按钮 1 / 2 / 3 */
+.tab-bar{
+  flex:none;display:flex;gap:6px;margin-top:10px;padding-top:10px;
+  border-top:1px solid var(--line);
+}
+.tab-btn{
+  flex:1;font-size:12.5px;padding:8px 4px;border-radius:7px;cursor:pointer;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-light);
+  font-family:inherit;white-space:nowrap;
+}
+.tab-btn:hover{border-color:var(--accent);color:var(--accent)}
+.tab-btn.active{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:600}
+
+/* ========== 底部：翻译练习 ========== */
+.practice{
+  max-width:1400px;margin:0 auto;padding:0 clamp(36px,5vw,80px) 40px;
+}
+.practice h2{font-size:18px;margin-bottom:12px}
+.fold{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:12px;overflow:hidden;
+}
+.fold-head{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:12px 18px;font-size:14.5px;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;
+}
+.fold-body{display:none;padding:0 18px 16px;font-size:14.5px;white-space:pre-wrap}
+.fold.open .fold-body{display:block}
+.fold.open .fold-head .arrow{transform:rotate(90deg)}
+.fold-head .arrow{color:var(--ink-light);font-size:12px;transition:transform .2s}
+
+/* ========== 移动端自适应 ========== */
+@media (max-width:767px){
+  header{padding:0 clamp(24px,5.5vw,40px)}
+  header .head-inner{max-width:none}
+  .layout{flex-direction:column}
+  .main{flex:none;width:100%}
+  /* 窄屏：面板下沉页面底部，不再固定高度 */
+  .side{flex:none;width:100%;position:static;order:2;height:auto;display:block}
+  .side-inner{height:auto}
+  .tab-panes{max-height:56vh}
+  .practice{order:3}
+  header{padding:12px clamp(24px,5.5vw,40px) 10px}
+  .layout,.practice{padding-left:clamp(24px,5.5vw,40px);padding-right:clamp(24px,5.5vw,40px)}
+}
+
+/* ========== 手机（≤700px）：头部不再固定，压缩高度，把屏幕留给正文 ========== */
+@media (max-width:700px){
+  header{position:static;padding:12px clamp(24px,5.5vw,40px) 10px}
+  h1{font-size:17px;line-height:1.45}
+  .meta-row{display:block}
+  .meta{font-size:12px;margin-top:5px}
+  .meta span{margin-right:10px}
+  .tool-row{margin-top:8px;gap:8px}
+  .anchors{flex-wrap:nowrap;overflow-x:auto;gap:6px;padding-bottom:2px;-webkit-overflow-scrolling:touch}
+  .anchors::-webkit-scrollbar{display:none}
+  .anchors a{flex:none;font-size:12.5px;padding:4px 10px}
+  .print-btn{font-size:15px;padding:5px 9px;border-radius:999px}
+  .paragraph,.headline-block,#practice,#main-reading,.mindmap,#side-panel{scroll-margin-top:10px}
+  .layout{padding-top:14px}
+  .mindmap{padding:10px;margin-bottom:16px}
+  .paragraph,.headline-block{padding:14px}
+  header .head-inner{padding:14px}
+}
+
+/* ========== 打印按钮（屏幕显示） ========== */
+.print-btn{
+  flex:none;
+  border:1px solid var(--line);background:var(--paper);color:var(--ink-light);
+  font-size:15px;line-height:1;border-radius:8px;padding:6px 10px;cursor:pointer;
+  font-family:inherit;white-space:nowrap;
+}
+.print-btn:hover{color:var(--accent);border-color:var(--accent)}
+
+/* ========== 打印提示条：手机 / 微信内兜底 ========== */
+.print-tip{
+  position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));
+  transform:translate(-50%,10px);
+  max-width:min(92vw,460px);width:max-content;
+  background:rgba(28,32,38,.94);color:#f5f2ec;
+  font-size:13px;line-height:1.6;letter-spacing:.01em;
+  padding:10px 14px;border-radius:12px;
+  box-shadow:0 8px 24px rgba(0,0,0,.22);
+  z-index:9999;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;
+  text-align:center;
+}
+.print-tip.show{opacity:1;transform:translate(-50%,0)}
+
+/* ========== 打印引导卡片：iPhone / 微信内 ========== */
+.pg-mask{
+  position:fixed;inset:0;z-index:10000;
+  background:rgba(28,24,20,.44);
+  display:flex;align-items:flex-end;justify-content:center;
+  opacity:0;transition:opacity .22s ease;
+}
+.pg-mask.show{opacity:1}
+.pg-card{
+  width:100%;max-width:480px;
+  background:var(--paper,#fbf8f2);color:var(--ink,#2b2622);
+  border-radius:18px 18px 0 0;
+  padding:20px 20px calc(20px + env(safe-area-inset-bottom));
+  box-shadow:0 -10px 34px rgba(0,0,0,.2);
+  transform:translateY(16px);transition:transform .26s ease;
+  font-family:-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;
+}
+.pg-mask.show .pg-card{transform:translateY(0)}
+.pg-card h3{margin:0 0 6px;font-size:16px;font-weight:600;letter-spacing:.01em}
+.pg-card p{margin:0 0 12px;font-size:13px;line-height:1.7;color:var(--ink-light,#6b6259)}
+.pg-card ol{margin:0 0 16px;padding-left:20px;font-size:13.5px;line-height:1.85}
+.pg-card ol li{margin-bottom:2px}
+.pg-acts{display:flex;gap:10px}
+.pg-acts button{
+  flex:1;font-size:14px;padding:11px 0;border-radius:10px;cursor:pointer;
+  font-family:inherit;-webkit-tap-highlight-color:transparent;
+}
+.pg-primary{border:1px solid var(--accent,#8a6b4f);background:var(--accent,#8a6b4f);color:#fff}
+.pg-ghost{border:1px solid var(--line,#e2dad0);background:transparent;color:var(--ink-light,#6b6259)}
+@media print{.print-tip{display:none !important}.pg-mask{display:none !important}}
+
+/* ========== 打印样式：A4，仅标题 + 英文正文（v3 / Safari 兼容） ========== */
+@page{size:A4 portrait;margin:14mm 13mm}
+
+@media print{
+  html,body{
+    width:auto !important;max-width:none !important;
+    margin:0 !important;padding:0 !important;
+    background:#fff !important;color:#111 !important;
+    -webkit-text-size-adjust:100% !important;text-size-adjust:100% !important;
+  }
+  /* 一律不打印：导航 / 元信息 / 按钮 / 导图 / 侧栏 / 译文 / 注释 / 练习 / 提示层 */
+  .anchors,.meta,.tool-row,.print-btn,.mindmap,.side,.practice,
+  .zh-block,.notes-toggle,.notes-group,.mm-switch,
+  .print-tip,.pg-mask{display:none !important}
+  .meta-row{display:block !important;margin:0 !important}
+  header{
+    position:static !important;display:block !important;
+    background:#fff !important;border:none !important;box-shadow:none !important;
+    padding:0 0 6pt !important;margin:0 !important;
+  }
+  h1{font-size:17pt !important;line-height:1.35 !important;margin:0 0 5pt !important;color:#111 !important}
+  .layout{
+    display:block !important;max-width:none !important;
+    padding:0 !important;margin:0 !important;gap:0 !important;
+  }
+  .main,main{width:100% !important;max-width:none !important;flex:none !important;min-width:0 !important}
+  .paragraph,.headline-block{
+    background:#fff !important;border:none !important;border-radius:0 !important;
+    box-shadow:none !important;padding:0 !important;margin:0 0 8pt !important;
+  }
+  .p-label{font-size:8.5pt !important;color:#777 !important;letter-spacing:.06em !important;margin:0 0 3pt !important}
+  .en-block{
+    background:#fff !important;border:none !important;border-left:2px solid #ccc !important;
+    border-radius:0 !important;box-shadow:none !important;
+    padding:1pt 0 1pt 8pt !important;
+    font-size:10pt !important;line-height:1.55 !important;color:#111 !important;
+  }
+  mark.voc{
+    background:transparent !important;border-bottom:none !important;
+    padding:0 !important;color:inherit !important;font-weight:600 !important;
+  }
+  .headline-en{font-size:12pt !important;line-height:1.45 !important;color:#111 !important}
+  .headline-sub{font-size:9.5pt !important;color:#444 !important;font-style:italic !important;margin-top:3pt !important}
+  h2,h3{page-break-after:avoid}
+  a{color:#111 !important;text-decoration:none !important}
+}
+
+/* 紧凑打印：段落数较多（≥11）时启用，把打印从 3 页压回 2 页，只改间距不改内容 */
+@media print{
+  body.print-compact .paragraph,body.print-compact .headline-block{margin:0 0 4pt !important}
+  body.print-compact .p-label{margin:0 0 2pt !important}
+  body.print-compact .en-block{line-height:1.44 !important;padding:1pt 0 1pt 7pt !important}
+  body.print-compact h1{margin:0 0 4pt !important}
+}
+
+
+/* ========== 打印视图兜底：body.print-sheet（普通规则，任何 WebKit 都生效） ========== */
+body.print-sheet{background:#fff !important;margin:0 !important;padding:0 !important}
+body.print-sheet .layout{display:block !important}
+body.print-sheet .side,body.print-sheet .mindmap,body.print-sheet .practice,
+body.print-sheet .zh-block,body.print-sheet .notes-toggle,body.print-sheet .notes-group,
+body.print-sheet .mm-switch,body.print-sheet .anchors,body.print-sheet .tool-row,
+body.print-sheet .meta,body.print-sheet .print-tip,body.print-sheet .pg-mask{display:none !important}
+body.print-sheet .meta-row{display:block !important}
+body.print-sheet .main{width:100% !important;max-width:100% !important;margin:0 !important;padding:0 !important}
+body.print-sheet header,body.print-sheet .headline-block{background:none !important;border:none !important;box-shadow:none !important;padding:0 0 5pt !important;margin:0 0 8pt !important}
+body.print-sheet .paragraph{background:none !important;border:none !important;border-radius:0 !important;box-shadow:none !important;padding:0 0 8pt !important;color:#000 !important}
+body.print-sheet .paragraph .en-block{font-size:10pt !important;line-height:1.55 !important;color:#000 !important}
+body.print-sheet mark,body.print-sheet mark.voc{background:none !important;color:inherit !important}
+body.print-sheet .p-label{color:#555 !important}
+
+/* 打印分页控制：段落序号 / 标题不孤悬页底 */
+.p-label{break-after:avoid !important;page-break-after:avoid !important}
+h1,.headline-block{break-after:avoid !important;page-break-after:avoid !important}
+
+/* 返回日历入口：文章页独立打开时（首页点击直达），顶部提供回日历链接 */
+.back-cal{display:inline-block;font-size:13px;color:#4a6fa5;text-decoration:none;padding:0 0 8px}
+.back-cal:hover{color:#2c4a7c}
+.back-cal:active{opacity:.55}
+/* 上一篇 / 下一篇 跳转 */
+.seq-nav{display:flex;gap:14px;margin:2px 0 8px;font-size:13px;flex-wrap:wrap}
+.seq-nav a{display:inline-flex;flex-direction:column;max-width:48%;text-decoration:none;color:#4a6fa5;padding:5px 12px;border:1px solid #d8e0ec;border-radius:9px;background:#f7f9fc;transition:.15s}
+.seq-nav a:hover{color:#2c4a7c;border-color:#9fb6d6;background:#eef3fa}
+.seq-nav .seq-l{font-weight:600;font-size:12px;color:#6b7d97;letter-spacing:.5px}
+.seq-nav .seq-t{font-size:13px;color:#33475f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;margin-top:1px}
+.seq-nav .seq-next{text-align:right;align-items:flex-end;margin-left:auto}
+@media print{.back-cal,.seq-nav{display:none !important}}
+body.print-sheet .back-cal,body.print-sheet .seq-nav{display:none !important}
+
+/* ===== print-hardened-v1：WebKit / Safari 打印分页加固，勿删 ===== */
+@media print{
+  html,body{height:auto !important;min-height:0 !important;overflow:visible !important}
+  /* 非正文块彻底移出流：固定定位 / 视口高元素是 Safari 空白页的头号来源 */
+  .side,.mindmap,.mm-switch,.mm-legend,.practice,.anchors,.tool-row,.meta,
+  .zh-block,.notes-toggle,.notes-group,.print-tip,.pg-mask,.back-cal,.print-btn{
+    display:none !important;position:static !important;
+    height:0 !important;min-height:0 !important;max-height:0 !important;
+    margin:0 !important;padding:0 !important;border:0 !important;
+    overflow:hidden !important;
+  }
+  /* flex 容器分页在 WebKit 上不可靠，一律摊成块级文档流 */
+  .layout,.main,main,.paragraph,.headline-block,header,section,.en-block{
+    display:block !important;float:none !important;
+    width:auto !important;max-width:none !important;
+  }
+  header{
+    position:static !important;
+    -webkit-backdrop-filter:none !important;backdrop-filter:none !important;
+  }
+  header .head-inner{
+    position:static !important;max-width:none !important;margin:0 !important;padding:0 !important;
+    background:none !important;border:0 !important;
+    -webkit-backdrop-filter:none !important;backdrop-filter:none !important;
+  }
+  /* 分页控制：只留低风险的 avoid，高块不 avoid */
+  h1{break-after:avoid !important;page-break-after:avoid !important}
+  .headline-block{break-after:auto !important;page-break-after:auto !important;
+                   break-inside:auto !important;page-break-inside:auto !important}
+  .paragraph,.en-block{break-inside:auto !important;page-break-inside:auto !important}
+  .p-label{break-after:avoid !important;page-break-after:avoid !important}
+  p{orphans:2 !important;widows:2 !important}
+}
+body.print-sheet header{position:static !important;
+  -webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+body.print-sheet .head-inner{background:none!important;border:0!important;padding:0!important;max-width:none!important}
+body.print-sheet .layout,body.print-sheet .main{display:block !important}
+/* ========== 右侧查询面板：宽屏默认收成竖条，点击展开（side-rail-v1） ========== */
+/* 平板（768–1080）：展开态是右侧抽屉浮层，正文宽度不变、不重排，只盖住右侧一小条 */
+@media (min-width:768px) and (max-width:1080px){
+  body:not(.side-collapsed) .side{
+    position:fixed;z-index:70;right:12px;
+    top:calc(var(--header-h) + 12px);
+    width:min(360px,64vw);height:calc(100vh - var(--header-h) - 24px);
+    flex:none;min-width:0;
+  }
+  body:not(.side-collapsed) .side-inner{
+    box-shadow:0 16px 40px rgba(24,25,28,.22),0 2px 8px rgba(24,25,28,.10);
+  }
+  body:not(.side-collapsed) .side-collapse{font-size:12.5px;padding:4px 8px}
+  header .head-inner{max-width:none}
+}
+@media (min-width:768px){
+  body.side-collapsed .layout{gap:14px}
+  body.side-collapsed .side{flex:0 0 60px;width:60px;min-width:0;height:auto}
+  body.side-collapsed .side-inner{
+    background:transparent;border:0;padding:0;height:auto;display:block;overflow:visible;
+  }
+  body.side-collapsed .side-head{margin:0;padding:0;display:block}
+  body.side-collapsed .side-head h2{display:none}
+  body.side-collapsed .side-collapse{
+    writing-mode:vertical-rl;-webkit-writing-mode:vertical-rl;
+    display:block;margin:0 auto;width:38px;height:auto;padding:18px 0;
+    border-radius:999px;border:1px solid var(--line);
+    background:var(--accent-light);color:var(--accent);
+    font-size:13px;letter-spacing:.2em;line-height:1;
+  }
+  body.side-collapsed .side-collapse:hover{border-color:var(--accent);filter:brightness(.98)}
+  body.side-collapsed .side-body{display:none}
+}
+/* ===== 逐段朗读 para-audio-v3 ===== */
+.p-label{display:flex;align-items:center;gap:8px}
+.p-label .p-label-text{flex:none}
+.p-audio{appearance:none;border:none;background:transparent;cursor:pointer;
+  padding:3px;line-height:0;color:var(--ink-light);border-radius:6px;
+  transition:color .15s,background .15s}
+.p-audio:hover{color:#0F6E56;background:rgba(15,110,86,.08)}
+.p-audio:focus-visible{outline:2px solid #0F6E56;outline-offset:1px}
+.p-audio svg{width:16px;height:16px;display:block}
+.p-audio .pa-w1,.p-audio .pa-w2{opacity:.45;transition:opacity .15s}
+.p-audio:hover .pa-w1,.p-audio:hover .pa-w2{opacity:.75}
+.p-audio.playing{color:#0F6E56}
+.p-audio.playing .pa-w1{opacity:1;animation:paWave 1.2s ease-in-out infinite}
+.p-audio.playing .pa-w2{opacity:1;animation:paWave 1.2s ease-in-out infinite reverse}
+@keyframes paWave{0%,100%{opacity:.2}50%{opacity:1}}
+.p-audio.error{color:#b3543e}
+@media print{.p-audio{display:none !important}}
+/* ===== 连续播放 para-audio-title-v2 ===== */
+.pa-loop{appearance:none;border:1px solid rgba(24,25,28,.25);background:transparent;cursor:pointer;
+  font:inherit;font-size:12px;line-height:1;color:var(--ink-light);
+  padding:4px 9px;border-radius:999px;transition:color .15s,background .15s,border-color .15s;
+  white-space:nowrap;flex:none}
+.pa-loop:hover{color:#0F6E56;border-color:#0F6E56;background:rgba(15,110,86,.08)}
+.pa-loop.on{color:#fff;background:#0F6E56;border-color:#0F6E56}
+.pa-loop:focus-visible{outline:2px solid #0F6E56;outline-offset:1px}
+@media print{.pa-loop{display:none !important}}
+</style>
+<style id="print-compact">@media print{
+  .paragraph,.headline-block{margin:0 0 5pt !important}
+  .p-label{margin:0 0 2pt !important}
+  .en-block{line-height:1.48 !important}
+  h1{margin:0 0 4pt !important}
+}</style>
+<style id="pager-css">
+/* 上一篇 / 下一篇：与「返回日历」同行，右侧双箭头，悬停出字 */
+.head-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.pager{display:flex;align-items:center;gap:6px;flex:none;margin:0}
+.pg-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;
+  width:30px;height:30px;border-radius:50%;flex:none;
+  color:#4a6fa5;background:rgba(74,111,165,.10);text-decoration:none;
+  font:600 15px/1 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-tap-highlight-color:transparent;transition:background .15s,color .15s,transform .15s}
+.pg-btn:hover,.pg-btn:focus-visible{background:#4a6fa5;color:#fff;transform:translateY(-1px)}
+.pg-btn:active{transform:translateY(0)}
+.pg-btn.is-off{background:transparent;color:#cfc9bd;pointer-events:none;cursor:default}
+.pg-tip{position:absolute;top:calc(100% + 7px);left:50%;
+  transform:translateX(-50%) translateY(-4px);
+  padding:4px 9px;border-radius:6px;background:#3d3a34;color:#fff;
+  font:500 12px/1.3 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  white-space:nowrap;opacity:0;visibility:hidden;pointer-events:none;z-index:90;
+  transition:opacity .15s,visibility .15s,transform .15s}
+.pg-tip:before{content:"";position:absolute;bottom:100%;left:50%;transform:translateX(-50%);
+  border:5px solid transparent;border-bottom-color:#3d3a34}
+.pg-btn:hover .pg-tip,.pg-btn:focus-visible .pg-tip{opacity:1;visibility:visible;
+  transform:translateX(-50%) translateY(0)}
+@media print{.pager{display:none !important}}
+body.print-sheet .pager{display:none !important}
+</style>
+</head>
+<body class="print-compact">
+
+<!-- ==================== 页面头部 ==================== -->
+<header>
+  <div class="head-inner">
+  <div class="head-top"><a class="back-cal" href="../../../index.html?d=2026-12-23" onclick="try{var h=new URL(this.href,location.href),r=document.referrer?new URL(document.referrer):null,f=function(p){return p.replace(/index\.html$/,'').replace(/\/$/,'')};if(history.length-1&&r&&r.origin===location.origin&&f(r.pathname)===f(h.pathname)){event.preventDefault();setTimeout(function(){history.back()},0)}}catch(e){}">← 返回日历</a><nav class="pager" aria-label="文章翻页"><a class="pg-btn pg-prev" href="/outward-reading/articles/2026/12/2026-12-22_001.reading.html" aria-label="上一篇"><span class="pg-ico" aria-hidden="true">←</span><span class="pg-tip" role="tooltip">上一篇</span></a><span class="pg-btn pg-next is-off" aria-hidden="true"><span class="pg-ico">→</span></span></nav></div>
+  <div class="meta-row">
+    <h1>Eisenkot to meet Trump as he seeks to rebuild frayed U.S.-Israeli relationship</h1>
+    <div class="meta">
+      <span>日期：2026-12-23</span>
+      <span>分类：美国《华盛顿邮报》外刊讲解 第1267天</span>
+      <span>阅读时长：约 12 分钟</span>
+    </div>
+  </div>
+  <div class="tool-row">
+    <nav class="anchors">
+      <a href="#main-reading">正文</a>
+      <a href="#side-panel" onclick="showTab(1)">词汇</a>
+      <a href="#side-panel" onclick="showTab(2)">专有名词</a>
+      <a href="#practice">练习</a>
+    </nav>
+    <button class="print-btn" onclick="doPrint()" title="A4 打印：仅标题与英文正文" aria-label="打印">🖨</button>
+  </div>
+  </div>
+</header>
+
+<div class="layout">
+
+  <!-- ==================== 左侧主阅读区 ==================== -->
+  <main class="main" id="main-reading">
+
+    <!-- 思维导图 -->
+        <section class="paragraph headline-block" id="p-headline">
+      <div class="p-label">华盛顿邮报 · 标题</div>
+      <div class="headline-en"><span>Eisenkot to meet Trump as he <mark class="voc" data-note="n-p-headline-1">seeks to</mark> <mark class="voc" data-note="n-p-headline-2">rebuild</mark> <mark class="voc" data-note="n-p-headline-3">frayed</mark> U.S.-Israeli relationship</span><span class="headline-sub">Israel's new prime minister is likely to offer his cooperation on Iran and Gaza, both points of frustration for the American president when Benjamin Netanyahu was in power.</span></div>
+      <div class="zh-block">以色列新总理首访美国：2027，伊朗、加沙问题会迎来转机吗？以色列新总理很可能会在伊朗与加沙两件事上主动伸出合作之手；而在他前任本雅明·内塔尼亚胡执政期间，这两件事恰恰是那位美国总统憋了一肚子火的地方。以色列新总理首访美国：2027，伊朗、加沙问题会迎来转机吗？美国华盛顿邮报外刊讲解第1267天</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看标题注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p-headline-1"><b>seek to</b> /siːk tu/ phrase<br>英文释义：seek to do something means to try to do it, especially when it takes effort or a long time<br>中文释义："朝着……去找"（seek 古英语secan，寻找），意图语境核心义为力图、力求、致力于<br>文中意：比try to 正式，比attempt to 主动——它强调"奔着这个目标去"。标题里as he seeks to 是因果连词：因为想修，所以去见，不是"一边见一边想"<br>例句一：Both sides are seeking to lower expectations ahead of the vote. 投票之前，双方都在设法压低外界预期。<br>例句二：The company sought to reassure investors after the profit warning. 发布盈利预警后，公司努力安抚投资者。</div>
+        <div class="note-item" id="n-p-headline-2"><b>rebuild</b> /ˌriːˈbɪld/ v.<br>英文释义：rebuild (v.) means to build something again after it has been damaged, or to make a relationship or system strong again<br>中文释义："重新搭起来"（re- 再+ build 建造），关系语境核心义为重建、修复（修旧如旧）<br>例句一：It will take more than one summit to rebuild the trust that was lost. 要重建失去的信任，一次峰会远远不够。<br>例句二：The city spent a decade rebuilding after the earthquake. 那场地震之后，这座城市花了十年重建。</div>
+        <div class="note-item" id="n-p-headline-3"><b>frayed</b> /freɪd/ adj.<br>英文释义：frayed (adj.) means (of cloth, rope or a relationship) damaged because the edges have been worn away by rubbing or by long conflict<br>中文释义："磨出毛边的"（fray 源自中古英语，可追到拉丁语fricare"磨、擦"，与friction 同源），关系语境核心义为磨损到快散架、边缘已经散线<br>文中意：标题里唯一的比喻——不是broken（断了），也不是strained（绷紧），而是"磨了很久、已经起毛、但还没断"。作者用一个词同时说了两件事：磨的时间够长，危险也够近<br>例句一：Years of mutual recrimination have left the alliance frayed but still intact. 多年的相互指责，让这段同盟磨出了毛边，却还没有断开。<br>例句二：After three sleepless nights, her nerves were visibly frayed. 连着三晚没睡，她的神经明显绷到了极限。</div>
+      </div>
+    </section>
+
+    <!-- Paragraph 1 -->
+        <section class="paragraph" id="p1">
+      <div class="p-label">Paragraph 1</div>
+      <div class="en-block en">Israel's new prime minister is likely to offer his cooperation on Iran and Gaza, both points of <mark class="voc" data-note="n-p1-1">frustration</mark> for the American president when Benjamin Netanyahu was <mark class="voc" data-note="n-p1-2">in power</mark>.</div>
+      <div class="zh-block">以色列新总理很可能会在伊朗与加沙两件事上主动伸出合作之手；而在他前任本雅明·内塔尼亚胡执政期间，这两件事恰恰是那位美国总统憋了一肚子火的地方。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p1-1"><b>frustration</b> /frʌˈstreɪʃn/ n.<br>英文释义：frustration (n.) means the feeling of being upset or annoyed because you cannot achieve what you want, especially because something keeps blocking you<br>中文释义："白费功夫"（拉丁语frustra，徒劳、落空），政治心理语境核心义为受挫的憋闷、使不上劲的窝火<br>例句一：He watched the negotiations collapse in evident frustration. 他眼看着谈判破裂，满脸都是使不上劲的憋闷。<br>例句二：The delay has become a growing source of frustration for investors. 这次拖延已经越来越让投资者窝火。</div>
+        <div class="note-item" id="n-p1-2"><b>in power</b> /ɪn ˈpaʊə(r)/ phrase<br>英文释义：in power means holding political control of a country or government<br>中文释义："在权力之中"，政治语境核心义为执政、掌权<br>文中意：与in office（在任）分寸不同——office 说的是职位，中性；power 说的是权力本身。副标题用when Netanyahu was in power，一个过去时，就把"那个人已经不在了"说清了<br>例句一：No party has held power for a full term since 2019. 自2019 年以来，没有一个政党能干满一个任期。<br>例句二：He spent nineteen of the past thirty years in power. 过去三十年里，他有十九年在执政。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p2">
+      <div class="p-label">Paragraph 2</div>
+      <div class="en-block en">President Donald Trump <mark class="voc" data-note="n-p2-1">is set to</mark> meet with Israel’s new prime minister for the first time Tuesday at his Mar-a-Lago resort in Florida, as the two leaders <mark class="voc" data-note="n-p2-2">confront</mark> an <mark class="voc" data-note="n-p2-3">unfinished</mark> war with Iran and a <mark class="voc" data-note="n-p2-4">stalled</mark> peace plan for Gaza.</div>
+      <div class="zh-block">美国总统唐纳德·川总定于本周二在他位于佛罗里达州的海湖庄园，首次会见以色列新任总理。此刻，摆在这两位领导人面前的，是一场尚未收场的对伊战争，和一份已然熄火的加沙和平方案。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p2-1"><b>be set to</b> /bi ˈset tu/ phrase<br>英文释义：be set to do something means to be ready or scheduled to do it very soon<br>中文释义："已经摆好、就等开场"（set 摆置、安置；set the table 摆桌、all set 一切就绪），新闻语境核心义为定于、即将<br>例句一：The two leaders are set to meet for the first time on Tuesday. 两位领导人定于周二首次会面。<br>例句二：Interest rates are set to rise again before the end of the year. 年底之前，利率预计还会再上调。</div>
+        <div class="note-item" id="n-p2-2"><b>confront</b> /kənˈfrʌnt/ v.<br>英文释义：confront (v.) means to face a difficult problem or opponent directly and have to deal with it<br>中文释义："脸对着脸"（con- 相对+ frons 前额、正面），新闻语境核心义为直面、必须处理<br>文中意：不用face——face 只是"你面前有这事"，confront 是"摆到明面上、不躲、而且必须处理"。用confront，等于说这两件事不是背景板，是压在桌上的待办<br>例句一：The incoming government is confronted with two unfinished wars. 新政府一上任，就要直面两场没有收尾的战争。<br>例句二：She confronted her boss about the leaked memo. 她拿着泄露的备忘录，当面去问上司。</div>
+        <div class="note-item" id="n-p2-3"><b>unfinished</b> /ʌnˈfɪnɪʃt/ adj.<br>英文释义：unfinished (adj.) means not completed or not brought to an end<br>中文释义："没做完的"（un- 未+ finish 结束），战争语境核心义为尚未收场的、没有终局的<br>例句一：He has unfinished business with the coalition that replaced him. 他跟取代他的这届联盟，还有笔旧账没清。<br>例句二：The war is unfinished, whatever the ceasefire says. 不管停火协议怎么写，这场仗都没算完。</div>
+        <div class="note-item" id="n-p2-4"><b>stalled</b> /stɔːld/ adj.<br>英文释义：stalled (adj.) means stopped moving or making progress, and unable to continue<br>中文释义："熄了火的"（stall 古英语steall"站立之处"，原指马厩里只容一马的隔间，后转指发动机失速、卡住），谈判语境核心义为熄火的、卡住的、停滞不前的<br>文中意：不用failed——方案没死。死了可以重写，熄火却要有人下去推，而该推的人不动。第5 段同词复现（stalled progress），全文镜头就锁在"加沙这辆车熄在路口"<br>例句一：The peace process has stalled over the question of disarmament. 和平进程卡在了缴械问题上。<br>例句二：His nomination stalled amid the scandal. 丑闻之下，他的提名卡住不动了。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p3">
+      <div class="p-label">Paragraph 3</div>
+      <div class="en-block en">In his <mark class="voc" data-note="n-p3-1">inaugural</mark> overseas visit, Prime Minister Gadi Eisenkot will meet an American president who has far more experience dealing with his <mark class="voc" data-note="n-p3-2">long-serving</mark> <mark class="voc" data-note="n-p3-3">predecessor</mark>, but increasingly <mark class="voc" data-note="n-p3-4">voiced</mark> frustration about Benjamin Netanyahu’s <mark class="voc" data-note="n-p3-5">insistence</mark> on <mark class="voc" data-note="n-p3-6">waging war</mark> against Tehran and his refusal to allow Trump’s peace plan to <mark class="voc" data-note="n-p3-7">proceed</mark> in Gaza.</div>
+      <div class="zh-block">这是艾森科特上任后的首度出访。摆在他对面的这位美国总统，和他那位执政多年的前任打过太多交道；而这位总统心中的窝火也与日俱增：内塔尼亚胡执意要对德黑兰开战，却又拦着他的加沙和平方案，不许它往前走一步。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p3-1"><b>inaugural</b> /ɪˈnɔːɡjərəl/ adj.<br>英文释义：inaugural (adj.) means relating to the beginning of a new job, organisation or period, especially with a formal ceremony<br>中文释义："占卜之后登位的"（拉丁语inaugurare = in- 在上+ augur 占卜官，罗马人上任前先问鸟占吉凶），政治语境核心义为就职的、首次的<br>文中意：中文虽译"首次"，但它自带仪式感：inaugural address 就职演说、 inauguration day 就职日。别与initial（最初的，initial reaction）混<br>例句一：In his inaugural address he promised to bring the war to a close. 在就职演说里，他承诺要给这场战争画上句号。<br>例句二：The airline's inaugural flight to the city sold out within hours. 这家航空公司飞往该城的首航机票，几小时就售罄。</div>
+        <div class="note-item" id="n-p3-2"><b>long-serving</b> /ˌlɒŋ ˈsɜːvɪŋ/ adj.<br>英文释义：long-serving (adj.) means having worked in a particular job or position for a long time<br>中文释义："任职长久的"（long 长+ serving 任职、服役），政治语境核心义为长期在任的<br>例句一：He is the longest-serving prime minister in the country's history. 他是该国历史上任职时间最长的总理。<br>例句二：The two neighbours have a long-standing border dispute. 这两个邻国之间有一场由来已久的边界争端。</div>
+        <div class="note-item" id="n-p3-3"><b>predecessor</b> /ˈpriːdɪsesə(r)/ n.<br>英文释义：predecessor (n.) means the person who had a job or position before someone else<br>中文释义："先走一步的人"（pre- 在前+ de- 加强+ cess 走+ -or 人），政治语境核心义为前任<br>文中意：与successor（继任者）成对。cess 是"走"的词根，这篇文章里还会遇到 proceed（往前走）——同一个词根，一头一尾<br>例句一：His predecessor left him a ceasefire that was holding and a plan that was not moving. 前任留给他的，是一份还在生效的停火，和一份推不动的方案。<br>例句二：The new chief executive plans to reverse most of her predecessor's reforms. 新任首席执行官打算推翻前任的大部分改革。</div>
+        <div class="note-item" id="n-p3-4"><b>voice</b> /vɔɪs/ v.<br>英文释义：voice (v.) means to express a feeling, opinion or complaint publicly and clearly<br>中文释义："发声"（voice 名词"声音"转作动词），政治语境核心义为公开表达、把话摆到台面上<br>例句一：Several senators voiced frustration with the slow pace of the talks. 几位参议员公开表达了对谈判进度的不满。<br>例句二：He has repeatedly voiced support for a two-state solution. 他多次公开表态支持"两国方案"。</div>
+        <div class="note-item" id="n-p3-5"><b>insistence</b> /ɪnˈsɪstəns/ n.<br>英文释义：insistence (n.) means the act of saying very firmly that something must happen or is true<br>中文释义："站上去不动"（in- 在上+ sistere 站立、坚持），政治语境核心义为执意、坚持不放<br>例句一：His insistence on one more round of strikes cost him the election. 他执意要再打一轮，把选举搭了进去。<br>例句二：She agreed to stay, at her colleagues' insistence. 在同事的坚持下，她答应留下来。</div>
+        <div class="note-item" id="n-p3-6"><b>wage war</b> /weɪdʒ ˈwɔː(r)/ phrase<br>英文释义：wage war means to start and continue a war or a campaign against someone<br>中文释义："押上性命去打"（wage 源自古法语wage"抵押、许诺"，与wage"工资"同源：一个方向成了工钱，一个方向成了打仗），军事语境核心义为进行战争、一直打下去<br>文中意：declare war 是走程序宣战，launch a war 是开打，wage war 强调的是"持续打、没完"。它与导语的unfinished war 一前一后，说的就是这场仗停不下来<br>例句一：A government that wages war for two years can hardly call it a victory. 打了两年的一仗，很难被叫作胜利。<br>例句二：He vowed to wage war on corruption from his first day in office. 他誓言上任第一天起就要向腐败开战。</div>
+        <div class="note-item" id="n-p3-7"><b>proceed</b> /prəˈsiːd/ v.<br>英文释义：proceed (v.) means to continue doing something that has already started, especially in an orderly way<br>中文释义："往前走"（pro- 向前+ cedere 走），程序语境核心义为继续推进、按步骤往下走<br>文中意：比continue 正式——continue 是"接着做"，proceed 是"按流程往下走"。 allow the plan to proceed 把和平方案写成一列要走完流程的车；谁握着放行的闸，下一段才告诉你<br>例句一：The talks will proceed as planned despite the protests. 尽管有抗议，谈判仍将按计划进行。<br>例句二：The court agreed to proceed with the case. 法院同意继续审理此案。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p4">
+      <div class="p-label">Paragraph 4</div>
+      <div class="en-block en">While Eisenkot, a <mark class="voc" data-note="n-p4-1">relative</mark> <mark class="voc" data-note="n-p4-2">newcomer</mark> on the world stage, is likely to offer his cooperation on both <mark class="voc" data-note="n-p4-3">fronts</mark>, he also will face pressures back home, where Netanyahu has <mark class="voc" data-note="n-p4-4">whipped up</mark> violent protests against Eisenkot’s <mark class="voc" data-note="n-p4-5">fragile</mark> government, and <mark class="voc" data-note="n-p4-6">denounced</mark> the former military chief as weak on Iran and <mark class="voc" data-note="n-p4-7">beholden to</mark> Arabs.</div>
+      <div class="zh-block">艾森科特在国际舞台上还算个新人，此行多半会在两条战线上都摆出合作姿态；可他在国内同样要面对层层重压：内塔尼亚胡已煽起针对他这届脆弱政府的暴力抗议，又痛斥这位前军队一把手在伊朗问题上软弱、在阿拉伯人面前低头。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p4-1"><b>relative</b> /ˈrelətɪv/ adj.<br>英文释义：relative (adj.) means true only when compared with something else, not absolute<br>中文释义："带参照的"（拉丁语referre = re- 回+ ferre 拿、带→ 牵涉、参照），语境核心义为相对的、相对而言的<br>例句一：On the world stage he is still a relative newcomer. 在世界舞台上，他仍然算个新人。<br>例句二：The deal brought a period of relative calm to the border. 这笔交易给边境带来了一段相对平静的日子。</div>
+        <div class="note-item" id="n-p4-2"><b>newcomer</b> /ˈnjuːkʌmə(r)/ n.<br>英文释义：a newcomer is a person who has recently arrived in a place or started an activity<br>中文释义："新来到的人"（new 新+ come 来+ -er 人），政治语境核心义为新来者、新人<br>文中意：同义词各有身份：novice 是"生手"（不懂门道），rookie 是"菜鸟"（口语、体育圈），new face 是媒体词；newcomer 最中性，只讲资历浅，不讲能力差<br>例句一：She is a newcomer to national politics but a veteran of city government. 她在市政系统是老将，在全国政坛却还是新人。<br>例句二：Newcomers to the market often underestimate the cost of compliance. 新进场的玩家常常低估合规成本。</div>
+        <div class="note-item" id="n-p4-3"><b>front</b> /frʌnt/ n.<br>英文释义：a front is a particular area of activity, or a line where fighting takes place<br>中文释义："正面、前线"（拉丁语frons 前额、正面），政治语境核心义为战线；领域、方面<br>文中意：前面说cooperation on Iran and Gaza（议题），这里换成both fronts（两条战线）——一个词之变，两条谈判线变成了两场仗。介词用on：on the domestic front、on that front<br>例句一：He promised progress on both the diplomatic and the military fronts. 他承诺在外交与军事两条战线上都取得进展。<br>例句二：On the economic front, there is little to report. 经济方面，没什么新进展可讲。</div>
+        <div class="note-item" id="n-p4-4"><b>whip up</b> /wɪp ʌp/ phrasal v.<br>英文释义：whip up (phrasal v.) means to deliberately make people feel strong emotions, especially anger or excitement<br>中文释义："搅起来"（whip 打蛋器，whip cream 把奶油打发），舆论语境核心义为煽起、激起、快速搅动<br>例句一：Speeches like that can whip up a crowd within minutes. 那样一场演讲，几分钟就能把一群人点着。<br>例句二：He whipped up public opinion against the agreement. 他煽动舆论反对这项协议。</div>
+        <div class="note-item" id="n-p4-5"><b>fragile</b> /ˈfrædʒaɪl/ adj.<br>英文释义：fragile (adj.) means easily broken or damaged; (of a situation or government) weak and easily destroyed<br>中文释义："易碎的"（拉丁语fragilis，frangere 打破，同根fragment 碎片、fracture 断裂、fraction 一小份），政治语境核心义为脆弱的、一击就散的<br>例句一：A government backed by eight votes from outside its own camp is a fragile one. 靠阵营外八票撑起来的政府，注定脆弱。<br>例句二：The ceasefire remains fragile, with clashes reported weekly. 停火依然脆弱，每周都有冲突报告。</div>
+        <div class="note-item" id="n-p4-6"><b>denounce</b> /dɪˈnaʊns/ v.<br>英文释义：denounce (v.) means to publicly criticise someone or something as wrong or bad<br>中文释义："当众宣判"（de- 向下、彻底+ nuntiare 通报，与announce 同根），政治语境核心义为公开痛斥、点名谴责<br>例句一：He was denounced as a traitor for opening talks with the enemy. 因为与敌方开启谈判，他被斥为叛徒。<br>例句二：Opponents denounced the bill as a power grab. 反对者痛斥这项法案是夺权。</div>
+        <div class="note-item" id="n-p4-7"><b>beholden to</b> /bɪˈhəʊldən tu/ adj. phrase<br>英文释义：beholden to someone means owing them something for the help they have given you, and therefore not free to act independently<br>中文释义："被攥住的"（中古英语beholden，源自古英语behealdan"把持、约束"，与"看"无关），政治语境核心义为受制于人、被人拿捏<br>文中意：同义词里只有它是贬义：grateful（感激）、indebted（欠人情）都中性， beholden 暗指"你的线攥在别人手里"。配上阿拉伯政党那八票，这句骂人立刻有了账单<br>例句一：A government beholden to its smallest partner cannot move freely. 受制于最小那个伙伴的政府，动不了。<br>例句二：He insists he is beholden to no one. 他坚称自己不欠任何人的情。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p5">
+      <div class="p-label">Paragraph 5</div>
+      <div class="en-block en">For months in the <mark class="voc" data-note="n-p5-1">run-up</mark> to Israel’s Oct. 27 elections and during the <mark class="voc" data-note="n-p5-2">tumultuous</mark> transition period that followed, Netanyahu publicly argued that Iran <mark class="voc" data-note="n-p5-3">posed</mark> an <mark class="voc" data-note="n-p5-4">imminent</mark> threat to Israel, and that he must remain in office to lead Israel in a new round of strikes and <mark class="voc" data-note="n-p5-5">topple</mark> the Iranian <mark class="voc" data-note="n-p5-6">regime</mark>. Eisenkot, meanwhile, <mark class="voc" data-note="n-p5-7">urged caution</mark>, saying he did not see an urgent need to <mark class="voc" data-note="n-p5-8">resume</mark> <mark class="voc" data-note="n-p5-9">hostilities</mark>. That view seems more aligned with Trump, who appears <mark class="voc" data-note="n-p5-10">disinclined</mark> to restart a war that has proved deeply unpopular among American voters. And while Netanyahu <mark class="voc" data-note="n-p5-11">stalled</mark> progress in Gaza, citing pressure from his right-wing allies and <mark class="voc" data-note="n-p5-12">base</mark>, Eisenkot faces fewer <mark class="voc" data-note="n-p5-13">constraints</mark> from his <mark class="voc" data-note="n-p5-14">coalition</mark>, and has voiced his support for Trump’s 20-point proposal to <mark class="voc" data-note="n-p5-15">wind down</mark> the conflict and begin <mark class="voc" data-note="n-p5-16">reconstruction</mark>.</div>
+      <div class="zh-block">自10月27日以色列大选前的数月，到此后动荡喧腾的过渡期，内塔尼亚胡一直在公开场合力辩：伊朗对以色列的威胁已悬于头顶；他必须留任，才能带以色列再打一轮，直至toppletheIranianregime。艾森科特则力劝审慎，明言看不出有急着重开战事的必要。这一立场，与川总似更声气相通：这位总统看上去并不打算重启一场已让美国选民深为厌弃的战争。内塔尼亚胡在加沙拖着不放，搬出的理由是右翼盟友和基本盘的压力；艾森科特这头，执政联盟的束缚却少得多，并且已公开表态支持川总那份二十点方案：让这场冲突慢慢收住，再着手重建。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p5-1"><b>run-up</b> /ˈrʌnʌp/ n.<br>英文释义：the run-up is the period of time just before an important event<br>中文释义："助跑"（run up，跳远、投掷出手前那几步加速），选举语境核心义为前夕、预热期、造势期<br>例句一：In the run-up to the vote, both camps traded accusations daily. 投票前的造势期，两边每天都在互相指责。<br>例句二：He ran up a bill of almost two million dollars. 他把账堆到了近两百万美元。</div>
+        <div class="note-item" id="n-p5-2"><b>tumultuous</b> /tjuːˈmʌltʃuəs/ adj.<br>英文释义：tumultuous (adj.) means very noisy, confused and full of disorder and change<br>中文释义："鼓胀翻腾的"（拉丁语tumere 肿胀，同根tumour 肿瘤），政治语境核心义为喧嚣动荡的、乱成一团的<br>文中意：chaotic 只是"失序"，turbulent 像急流，stormy 多形容吵翻天的会议； tumultuous 是"声音鼓起来、情绪涨起来"——那四十四天不是过渡，是乱<br>例句一：The country went through a tumultuous transition after the election. 大选之后，这个国家经历了一段喧嚣动荡的过渡。<br>例句二：He arrived to tumultuous applause from the floor. 他到场时，全场掌声雷动。</div>
+        <div class="note-item" id="n-p5-3"><b>pose a threat</b> /pəʊz ə θret/ phrase<br>英文释义：pose a threat means to be or create a danger to someone or something<br>中文释义："把威胁摆出来"（pose 摆姿势、摆放；拉丁语ponere 放置），安全语境核心义为构成威胁<br>例句一：The programme poses a direct threat to the region's stability. 该计划对该地区的稳定构成直接威胁。<br>例句二：Rising seas pose an existential risk to island nations. 海平面上升对岛国构成生存性风险。</div>
+        <div class="note-item" id="n-p5-4"><b>imminent</b> /ˈɪmɪnənt/ adj.<br>英文释义：imminent (adj.) means (especially of something bad) likely to happen very soon<br>中文释义："悬在头顶的"（in- 在上+ minere 伸出、突出），安全语境核心义为迫在眉睫的、一触即发的<br>文中意：几乎只配坏事——an imminent threat、imminent collapse、 imminent danger。upcoming 是中性的"即将到来"，forthcoming 偏"将要举行"，都替不了它<br>例句一：Officials warned that a strike was imminent. 官员警告说，一次打击已经迫在眉睫。<br>例句二：The firm said it faced imminent bankruptcy.该公司称自己面临随时破产的危险。</div>
+        <div class="note-item" id="n-p5-5"><b>topple</b> /ˈtɒpl/ v.<br>英文释义：topple (v.) means to make someone lose power, or to fall from power<br>中文释义："从顶上翻倒"（top 顶+ -le 表反复、小幅动作），政治语境核心义为推翻、掀翻<br>例句一：Protesters tore down the statue and toppled it into the square. 抗议者把雕像拉倒，掀翻在广场上。<br>例句二：He was toppled by his own coalition partners. 他是被自己的联盟伙伴掀下台的。</div>
+        <div class="note-item" id="n-p5-6"><b>regime</b> /reɪˈʒiːm/ n.<br>英文释义：a regime is a government in power, especially one that is not democratic or that the speaker disapproves of<br>中文释义："统治方式"（法语régime，拉丁语regere 统治，同根regimen、regiment），政治语境核心义为政权（带贬义）<br>文中意：与government 的关键差别在色彩：regime 在英语新闻里天然带贬义，用于不民主、或说话人想表达敌意的政权。词一出来，立场就露了<br>例句一：The sanctions target the regime, not the population, officials insisted. 官员坚称，制裁针对的是政权，不是民众。<br>例句二：He spent his twenties opposing the old regime. 他二十多岁那几年，都在反对旧政权。</div>
+        <div class="note-item" id="n-p5-7"><b>urge caution</b> /ɜːdʒ ˈkɔːʃn/ phrase<br>英文释义：urge caution means to strongly advise people to be careful and not to act too quickly<br>中文释义："推着人谨慎"（urge 拉丁语urgere 推、挤、催，同根urgent），外交语境核心义为力劝谨慎、劝别急<br>文中意：与insist、demand 的温度对比——一个说must（我必须留任），一个说urge caution（建议再等等）。同一件事，一个是"我要"，一个是"我劝"<br>例句一：Washington urged caution on both sides after the border clash. 边境冲突后，华盛顿呼吁双方保持谨慎。<br>例句二：Economists have urged restraint on spending. 经济学家呼吁在支出上保持克制。</div>
+        <div class="note-item" id="n-p5-8"><b>resume</b> /rɪˈzjuːm/ v.<br>英文释义：resume (v.) means to begin again after a pause or interruption<br>中文释义："重新拿起来"（re- 再+ sumere 拿取，同根assume 承担、consume 消耗、 presume 推定），军事语境核心义为恢复、重启<br>文中意：拼写像"简历" résumé，读音差得远：动词/rɪˈzjuːm/，简历 /ˈrezjumeɪ/。写作拿不准就用CV<br>例句一：Both sides agreed to resume negotiations next week. 双方同意下星期恢复谈判。<br>例句二：He resumed his duties three weeks after surgery.术后三周，他恢复了工作。</div>
+        <div class="note-item" id="n-p5-9"><b>hostilities</b> /hɒˈstɪlətiz/ n.<br>英文释义：hostilities (n. plural) means acts of war or fighting between opposing forces<br>中文释义："敌对行动（复数）"（拉丁语hostis 敌人），外交军事语境核心义为战事、交火<br>例句一：The two sides signed a pact on the cessation of hostilities. 双方签署了停止敌对行动的协议。<br>例句二：Any resumption of hostilities would end the ceasefire at once. 一旦重开战事，停火就会立即终结。</div>
+        <div class="note-item" id="n-p5-10"><b>disinclined</b> /ˌdɪsɪnˈklaɪnd/ adj.<br>英文释义：disinclined (adj.) means not willing to do something<br>中文释义："身子不往那边倾"（dis- 不+ in- 向+ clinare 倾斜），外交语境核心义为不情愿的、无意于<br>文中意：incline 那一倾斜生出一串：incline（倾向）、disincline（不愿）、 decline（下降；婉拒）、recline（后靠，躺椅recliner）。比unwilling 客气，比 reluctant 冷静——华盛顿留余地的标准说法<br>例句一：The administration appears disinclined to restart the war. 政府看来无意重启战事。<br>例句二：Once bitten, he was disinclined to lend the money again. 吃过一回亏，他不愿意再把钱借出去。</div>
+        <div class="note-item" id="n-p5-11"><b>stall</b> /stɔːl/ v.<br>英文释义：stall (v.) means to stop something from making progress, or to stop making progress<br>中文释义："站着不动"（古英语steall"站立之处"，马厩单间、市集摊位都是stall），政治语境核心义为使停滞、拖着不放<br>文中意：这里作及物动词——加沙不是自己卡住的，是有人让进度卡住。对比 delay（被动地晚了）、block（硬堵死）、stonewall（打太极）：stall 是"没死，但不动"<br>例句一：One partner can stall the whole bill on its own. 一个伙伴就能独自把整项法案拖住不动。<br>例句二：He stalled for three weeks before giving an answer. 他拖了三个星期才给答复。</div>
+        <div class="note-item" id="n-p5-12"><b>base</b> /beɪs/ n.<br>英文释义：a politician's base is the group of loyal supporters who vote for them and give them money<br>中文释义："底部、基座"（希腊语basis 基础），政治语境核心义为基本盘、铁票仓<br>例句一：Any deal with the opposition would cost him his base. 任何与反对派的交易，都会让他失去基本盘。<br>例句二：He was playing to the base with every word he said. 他说的每句话，都是在讨好铁票仓。</div>
+        <div class="note-item" id="n-p5-13"><b>constraint</b> /kənˈstreɪnt/ n.<br>英文释义：a constraint is something that limits what you can do<br>中文释义："被绑住"（con- 共同+ stringere 绑紧，同根string 绳、restrict 限制、 restrain 约束、stringent 严苛的），政治语境核心义为约束、掣肘<br>例句一：The new prime minister faces fewer constraints from his coalition. 新总理受到执政联盟的约束少得多。<br>例句二：Time constraints forced the committee to drop the second proposal. 时间限制迫使委员会放弃了第二份提案。</div>
+        <div class="note-item" id="n-p5-14"><b>coalition</b> /ˌkəʊəˈlɪʃn/ n.<br>英文释义：a coalition is a government formed by two or more parties working together<br>中文释义："一起生长"（co- 共同+ alescere 生长、增殖），议会政治语境核心义为执政联盟、联合政府<br>文中意：以色列议会120 席，历史上无单党过半，因此每届政府都是拼出来的—— form a coalition（组阁）、coalition partner、hold the coalition together。第3 段那个fragile government 就是它<br>例句一：The party needed 61 seats to be sure of a coalition, and got 58. 组阁稳拿多数需要61 席，他只拿到58 席。<br>例句二：Their coalition collapsed after three months. 他们的联盟三个月后就散了。</div>
+        <div class="note-item" id="n-p5-15"><b>wind down</b> /waɪnd daʊn/ phrasal v.<br>英文释义：wind down (phrasal v.) means to gradually bring something to an end in a controlled and orderly way<br>中文释义："慢慢松开发条"（wind 上发条，此处读/waɪnd/；down 向下），外交语境核心义为逐步收尾、慢慢停下来<br>例句一：The agreement offers a framework to wind down the conflict. 这份协议为让冲突慢慢收住提供了框架。<br>例句二：He wound up in prison for the same offence. 同一个罪名，他最后进了监狱。</div>
+        <div class="note-item" id="n-p5-16"><b>reconstruction</b> /ˌriːkənˈstrʌkʃn/ n.<br>英文释义：reconstruction (n.) means the process of rebuilding something that has been damaged or destroyed<br>中文释义："再搭起来"（re- 再+ con- 一起+ struere 建造，同根structure、 construct），战后语境核心义为重建<br>文中意：与标题的rebuild 有分工：rebuild 是"一块砖一块砖动手"， reconstruction 是"工程、财政、机构一整套"。另外，文中的conflict（冲突）代替 war，是媒体惯用的中性化处理<br>例句一：A post-war reconstruction programme would take a decade to complete. 一套战后重建计划，要十年才能做完。<br>例句二：The plan covers both a ceasefire and reconstruction. 这份方案既包含停火，也包含重建。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p6">
+      <div class="p-label">Paragraph 6</div>
+      <div class="en-block en">“Eisenkot wants to build trust with him,” said a person who was <mark class="voc" data-note="n-p6-1">briefed</mark> on Eisenkot’s strategy for the meeting and spoke on the condition of <mark class="voc" data-note="n-p6-2">anonymity</mark> to discuss sensitive diplomacy. “Trump <mark class="voc" data-note="n-p6-3">is used to</mark> Netanyahu. He worked with him many times. Eisenkot wants to show him that there is someone to do business with and that <mark class="voc" data-note="n-p6-4">his word is his word</mark>.” “The main issue on the <mark class="voc" data-note="n-p6-5">agenda</mark> is Iran. My <mark class="voc" data-note="n-p6-6">uncompromising</mark> position is that Iran must not have nuclear weapons. We will do everything to <mark class="voc" data-note="n-p6-7">prevent</mark> Iran from obtaining nuclear and nonconventional weapons,” Eisenkot said Monday before leaving for the United States.</div>
+      <div class="zh-block">“艾森科特想与他建立起信任，”一位了解此行策略、并要求匿名以讨论敏感外交事务的人士说。“川总熟悉内塔尼亚胡，与他共事过许多次。艾森科特想让他看到：这里有一个能打交道的人，而且这个人言出必行。”“议程上的头号议题是伊朗。我的立场没有让的余地：伊朗绝不能拥有核武器。我们将竭尽所能，阻止伊朗获得核武器与非常规武器。”艾森科特在动身赴美前的周一表示。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p6-1"><b>brief</b> /briːf/ v.<br>英文释义：brief (v.) means to give someone information or instructions about a situation, usually in a short meeting<br>中文释义："压短了说"（拉丁语brevis 短的，同根brief 形容词、briefcase 公文包、 abbreviation 缩写），政务语境核心义为向……吹风、简要通报<br>文中意：be briefed on 是"听过吹风会"——级别比"听说"高，比"看到文件"低。它连着一整套华盛顿分层：on the record、on background、off the record、deep background<br>例句一：Officials were briefed on the strategy the night before departure. 出发前夜，官员们听取了这套策略的吹风。<br>例句二：The prime minister was briefed on the border incident. 总理听取了边境事件的简报。</div>
+        <div class="note-item" id="n-p6-2"><b>anonymity</b> /ˌænəˈnɪməti/ n.<br>英文释义：anonymity (n.) means the state of having no name or of not being identified<br>中文释义："没有名字"（an- 无+ onyma 名字+ -ity），新闻语境核心义为匿名<br>例句一：The source spoke on the condition of anonymity. 该信源以匿名为条件发言。<br>例句二：The anonymity of the platform makes abuse easy. 平台的匿名性让辱骂变得容易。</div>
+        <div class="note-item" id="n-p6-3"><b>be used to</b> /bi ˈjuːst tu/ phrase<br>英文释义：be used to something means to be familiar with it and to accept it as normal<br>中文释义："已成了习惯"，语境核心义为习惯于、看惯了<br>例句一：The president is used to dealing with one familiar counterpart. 总统习惯了跟同一个对手打交道。<br>例句二：She is not used to being interrupted. 她不习惯被人打断。</div>
+        <div class="note-item" id="n-p6-4"><b>his word is his word</b> /hɪz wɜːd ɪz hɪz wɜːd/ phrase<br>英文释义：his word is his word means he can be relied on: what he promises is what he will do<br>中文释义："他说的话就是话"，语境核心义为说话算话、说一不二、言出必行<br>文中意：word 表"承诺"的整套说法：give one's word、keep one's word、break one's word、a man of his word。翻译别用力——它不是"一言九鼎"，是大白话"这人说话算话"<br>例句一：You can take my word for it: he will not sign. 你信我一句话：他不会签。<br>例句二：He broke his word within a week. 不到一周，他就食了言。</div>
+        <div class="note-item" id="n-p6-5"><b>agenda</b> /əˈʒendə/ n.<br>英文释义：the agenda is the list of things to be discussed or dealt with, especially at a meeting<br>中文释义："该做的事"（拉丁语agenda，agere 做，原为动形词"必须做的"，同根act、 agent），政治语境核心义为议程、议题清单<br>文中意：The main issue on the agenda is Iran——先把桌面摆出来，最后亮牌"伊朗"。高频搭配：top of the agenda、set the agenda（谁定议程谁就赢）、a hidden agenda（别有用心）<br>例句一：Iran dominates the agenda for the first meeting. 第一次会面的议程，被伊朗问题占满。<br>例句二：Whoever sets the agenda usually wins the argument. 谁定议程，通常谁就赢下这场争论。</div>
+        <div class="note-item" id="n-p6-6"><b>uncompromising</b> /ʌnˈkɒmprəmaɪzɪŋ/ adj.<br>英文释义：uncompromising (adj.) means unwilling to change your opinions or to make concessions<br>中文释义："不肯一起许诺的"（un- 不+ com- 一起+ promittere 许诺），外交语境核心义为不妥协的、寸步不让的<br>例句一：He has taken an uncompromising position on enrichment. 在浓缩这块，他的立场没有让的余地。<br>例句二：The minister's uncompromising tone alarmed the mediators. 部长不让步的口气让斡旋者一惊。</div>
+        <div class="note-item" id="n-p6-7"><b>prevent … from</b> /prɪˈvent frəm/ v. phrase<br>英文释义：prevent someone from doing something means to stop them from doing it<br>中文释义："先到跟前挡住"（pre- 在前+ venire 来，同根convention 集会、intervention 干预），安全语境核心义为阻止、防止<br>文中意：语法坑——prevent sb from doing 中的from 可省；同义stop sb from doing、keep sb from doing；它比avoid（避免）硬，因为能带人<br>例句一：The policy aims to prevent Iran from obtaining nuclear weapons. 这项政策的目标，是阻止伊朗获得核武器。<br>例句二：Swift action prevented the fire from spreading. 迅速处置阻止了火势蔓延。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p7">
+      <div class="p-label">Paragraph 7</div>
+      <div class="en-block en">Avner Golov, a former senior official in Israel’s National Security Council who worked on U.S.-Israel affairs, said Eisenkot could offer his cooperation on Gaza — and the possibility of <mark class="voc" data-note="n-p7-1">reaching for</mark> peace deals in Syria and Lebanon — to <mark class="voc" data-note="n-p7-2">win</mark> Trump over. “Trump is thinking about his <mark class="voc" data-note="n-p7-3">legacy</mark>, and Eisenkot <mark class="voc" data-note="n-p7-4">holds the key to</mark> it,” Golov said. Netanyahu “was his partner for war. Eisenkot can be his partner for peace and for a regional <mark class="voc" data-note="n-p7-5">initiative</mark>.”</div>
+      <div class="zh-block">曾主管美以事务的以色列国家安全委员会前高级官员阿夫纳·戈洛夫说，艾森科特可以在加沙问题上递出合作，再加上同叙利亚、黎巴嫩达成和平协议的可能；凭这些，他就能把川总争取过来。“川总心里想的是自己的政治遗产，而打开它的钥匙在艾森科特手里，”戈洛夫说。内塔尼亚胡“是他打战争时的搭档；艾森科特则可以成为他求和平、推地区倡议的搭档。”</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p7-1"><b>reach for</b> /riːtʃ fɔː/ phrase<br>英文释义：reach for something means to stretch out your hand to try to take it<br>中文释义："伸手去够"（reach 伸手+ for 为、去向），政治语境核心义为伸手去够、力图达成（尚未成）<br>例句一：He saw a chance to reach for peace deals on two more fronts. 他看到了再攻下两份和约的可能。<br>例句二：The goal is now within reach for the first time. 这个目标第一次变得触手可及。</div>
+        <div class="note-item" id="n-p7-2"><b>win over</b> /wɪn ˈəʊvə/ phrasal v.<br>英文释义：win someone over means to persuade them to support you by making them like or trust you<br>中文释义："打赢、争过来"（win 古英语winnan 斗争、争夺+ over 过来），政治语境核心义为把……争取过来、赢得支持<br>文中意：不靠讲道理——persuade 是说理，win over 是"用他想要的东西把他拉过来"。代词必须夹中间：win him over 对，win over him 错<br>例句一：He hopes to win the president over with a Gaza plan. 他想用一份加沙方案，把总统争取过来。<br>例句二：It took three meetings to win the committee over. 开了三次会，才把委员会说服过来。</div>
+        <div class="note-item" id="n-p7-3"><b>legacy</b> /ˈleɡəsi/ n.<br>英文释义：legacy (n.) means something important that a person or a period leaves behind for the future<br>中文释义："遗嘱里留给谁的东西"（拉丁语legare 遗赠，同根delegate 委派、colleague 同事），政治语境核心义为政治遗产、身后名<br>文中意：与inheritance（继承的财产）、heritage（文化遗产）分开——legacy 最抽象，也最重身份：它说的是"你走了以后，别人怎么写你"<br>例句一：He is thinking less about the next election than about his legacy. 他想的不是下一场选举，而是自己的身后名。<br>例句二：The war left a legacy of distrust between the two services. 这场仗在两个部门之间留下了互不信任的后遗症。</div>
+        <div class="note-item" id="n-p7-4"><b>hold the key to</b> /həʊld ðə ˈkiː tu/ phrase<br>英文释义：to hold the key to something means to be the person or thing that makes it possible<br>中文释义："手里握着那把钥匙"，语境核心义为掌握着……的关键、是打开……的钥匙<br>文中意：key 后面的to 是介词，不是不定式——所以接名词或doing：hold the key to success、the key to winning<br>例句一：He holds the key to the president's most cherished project. 总统最看重的那件事，钥匙在他手里。<br>例句二：Whether the deal survives holds the key to the whole region. 这笔交易能否保住，是整个地区的钥匙。</div>
+        <div class="note-item" id="n-p7-5"><b>initiative</b> /ɪˈnɪʃətɪv/ n.<br>英文释义：an initiative is a new plan or action to solve a problem; it also means the ability to act first<br>中文释义："走进去、开个头"（拉丁语inire = in- 入+ ire 走，同根initial 最初的、 initiate 发起），外交语境核心义为倡议；主动权<br>文中意：三层义一次收下：a peace initiative（倡议）、take the initiative（占先手）、on one's own initiative（自己主动地）。本文的"地区倡议"，涵盖叙利亚、黎巴嫩、沙特那一串<br>例句一：He wants to fold the three tracks into one regional initiative. 他想把三条线并成一套地区倡议。<br>例句二：She acted on her own initiative and called the minister directly. 她主动出手，直接给部长打了电话。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p8">
+      <div class="p-label">Paragraph 8</div>
+      <div class="en-block en">Just this week, Netanyahu <mark class="voc" data-note="n-p8-1">disclosed</mark> that he had ordered a “massive strike” on Iran on Dec. 9 — a day before Eisenkot’s <mark class="voc" data-note="n-p8-2">swearing-in</mark> ceremony — but it was <mark class="voc" data-note="n-p8-3">blocked</mark> by Eisenkot and his <mark class="voc" data-note="n-p8-4">incoming</mark> defense minister, Avigdor Liberman. Eisenkot’s party denied that he canceled any planned strikes, and accused Netanyahu of <mark class="voc" data-note="n-p8-5">pressuring</mark> Eisenkot and “using Israel’s security for his personal needs.”</div>
+      <div class="zh-block">就在本周，内塔尼亚胡透露，他曾在12月9日下令对伊朗实施一次“大规模打击”——那正是艾森科特宣誓就职的前一天——但这一命令被艾森科特及其即将上任的国防部长阿维格多·利伯曼拦了下来。艾森科特所属政党否认他曾取消任何计划中的打击，并指责内塔尼亚胡向艾森科特施压，还“把以色列的安全拿去满足其个人的需要”。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p8-1"><b>disclose</b> /dɪsˈkləʊz/ v.<br>英文释义：disclose (v.) means to make something that was secret or hidden known to people<br>中文释义："把盖着的打开"（dis- 打开+ close 关），语境核心义为披露、透露<br>文中意：与say（说）、announce（宣布）、reveal（揭示）、leak（泄露）不同——disclose 有程序感，像"从抽屉里取出一份文件"。用它，暗示这事本来不该说<br>例句一：He disclosed that he had ordered the strike nine days earlier. 他披露说，那道打击命令是九天前下的。<br>例句二：The company refused to disclose the terms of the settlement. 公司拒绝披露和解条款。</div>
+        <div class="note-item" id="n-p8-2"><b>swearing-in</b> /ˌsweərɪŋ ˈɪn/ n.<br>英文释义：a swearing-in is a ceremony at which someone officially takes up a new position by making an oath<br>中文释义："宣誓入位"（swear 发誓 + in 进入职位），政治语境核心义为宣誓就职<br>文中意：swear 三副面孔：发誓（I swear）、宣誓（swear an oath）、骂人（ swear at sb）。be sworn in 是"宣誓就任"，swear sb in 是"主持某人宣誓"；同义另有 take the oath of office<br>例句一：The swearing-in was set for the following morning. 宣誓就职定在第二天早上。<br>例句二：She was sworn in as prime minister within an hour of the vote. 投票结束一小时内，她宣誓就任总理。</div>
+        <div class="note-item" id="n-p8-3"><b>block</b> /blɒk/ v.<br>英文释义：block (v.) means to stop something from happening or moving by putting something in the way<br>中文释义："堵上一块"（block 大块、阻塞物），政治语境核心义为拦下、拦住、阻断<br>文中意：不用veto（合法否决、有程序）、不用thwart（挫败）、不用obstruct （妨碍，常含拖延）——block 就是"有人没让这道命令发出去"，最实在<br>例句一：The order was blocked by the incoming premier and his minister. 这道命令被候任总理和他的部长拦了下来。<br>例句二：Two senators blocked the nomination for months. 两名参议员把这项提名堵了几个月。</div>
+        <div class="note-item" id="n-p8-4"><b>incoming</b> /ˈɪnkʌmɪŋ/ adj.<br>英文释义：incoming (adj.) means about to take up a job or position, or arriving soon<br>中文释义："进来的"（in 进+ come 来+ -ing），政治语境核心义为即将上任的、候任的<br>例句一：The incoming defence minister also opposed the order, officials said. 官员说，候任国防部长也反对这道命令。<br>例句二：The incoming team has promised a full review. 新一届班子承诺做一次全面检讨。</div>
+        <div class="note-item" id="n-p8-5"><b>pressure</b> /ˈpreʃə(r)/ v.<br>英文释义：pressure (v.) means to try to make someone do something by persuading or threatening them<br>中文释义："加压"（拉丁语premere 压，同根press、compress、depress），政治语境核心义为向……施压<br>文中意：名词pressure 常见，动词更口语、更政治；同义：press sb to do、 lean on sb、push sb into doing<br>例句一：Members were pressured into supporting the bill. 议员被施压支持这项法案。<br>例句二：He was accused of pressuring the premier over the timing of the vote. 他被指在投票时间上向总理施压。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p9">
+      <div class="p-label">Paragraph 9</div>
+      <div class="en-block en">Eisenkot is also expected to discuss the security assistance agreement between Israel and the United States in the meeting, a person familiar with the details told The Post, speaking on the condition of anonymity to discuss sensitive diplomatic issues. Eisenkot wants the aid to continue until 2028, as <mark class="voc" data-note="n-p9-1">stipulated</mark> in the 2019 agreement between the two countries, the person said.</div>
+      <div class="zh-block">一位熟悉内情的人士向《华盛顿邮报》透露，艾森科特预计还将在会面中讨论美以之间的安全援助协议——此人要求匿名，以便谈及敏感的外交议题。该人士说，艾森科特希望这笔援助能按两国2019年协议的规定，延续至2028年。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p9-1"><b>stipulate</b> /ˈstɪpjuleɪt/ v.<br>英文释义：stipulate (v.) means to state clearly in an agreement or law that something must be done<br>中文释义："折一根麦秆为凭"（拉丁语stipula 麦秆——古罗马人立约时折一根草秆作信物），法律语境核心义为明文规定<br>文中意：比state（陈述）、specify（具体写明）更"合同味"。as stipulated in the agreement 是公文里的免费砖：as agreed／as planned／as required／as scheduled<br>例句一：The 2019 agreement stipulates annual payments of $3.8bn for a decade. 2019 年的协议规定，每年支付38 亿美元，为期十年。<br>例句二：The contract stipulates that work must finish by March. 合同明文规定，工程须在三月前完工。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p10">
+      <div class="p-label">Paragraph 10</div>
+      <div class="en-block en">For Eisenkot, the foreign visit comes at a <mark class="voc" data-note="n-p10-1">delicate</mark> time domestically, just days after massive protests organized by Netanyahu and his former coalition allies turned violent. More than 43 police officers were injured in Tel Aviv on Saturday as anti-government protesters <mark class="voc" data-note="n-p10-2">set fires</mark> on the main national highway, stopped trains and gathered outside the homes of Eisenkot’s coalition partners.</div>
+      <div class="zh-block">对艾森科特来说，这次出访赶上了国内最微妙的时刻：就在几天前，内塔尼亚胡及其前执政联盟盟友组织的大规模抗议已演变为暴力。周六，特拉维夫超过43名警察受伤——当时反政府抗议者在国家主干高速公路上纵火，逼停列车，还聚集到艾森科特执政联盟伙伴的家门外。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p10-1"><b>delicate</b> /ˈdelɪkət/ adj.<br>英文释义：delicate (adj.) means easily damaged, or needing very careful treatment<br>中文释义："精巧柔嫩的"（拉丁语delicatus 柔嫩、精巧，同根delicious、delicacy、 deli），政治语境核心义为微妙的、轻不得重不得的<br>文中意：与fragile 分工：fragile 说"会碎"，delicate 说"你得轻手轻脚"。作者用 delicate time 不用fragile——这里说的不是政府要倒，是他此刻手不能抖<br>例句一：It is a delicate moment for a prime minister to leave the country. 此刻出国，对一个总理来说是微妙的时刻。<br>例句二：Any deal with the opposition will require delicate handling. 与反对派达成任何交易，都要极其小心地处理。</div>
+        <div class="note-item" id="n-p10-2"><b>set fire</b> /set ˈfaɪə(r)/ phrase<br>英文释义：set fire to something (or set something on fire) means to make it start burning deliberately<br>中文释义："把火放上去"，语境核心义为纵火、放火<br>文中意：三种说法固定：set fire to sth、set sth on fire、set fires（多起）。介词用on：on the highway、on the road；着火的状态是be on fire——下一段奥伦那个句子，就用的是后者<br>例句一：Protesters set fires on the main highway into the city. 抗议者在进城的主干高速上纵火。<br>例句二：A parked car caught fire near the station.车站附近一辆停放的车着了起来。43</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p11">
+      <div class="p-label">Paragraph 11</div>
+      <div class="en-block en">“It is a <mark class="voc" data-note="n-p11-1">reluctant</mark> visit,” said Michael Oren, a former Israeli ambassador to Washington. Eisenkot “wanted to, first of all, <mark class="voc" data-note="n-p11-2">stabilize</mark> his government. The streets of Tel Aviv <mark class="voc" data-note="n-p11-3">are on fire</mark>.” But the Mar-a-Lago visit is also an opportunity for Eisenkot to show Israelis that he can represent the country in front of Israel’s most crucial ally, Oren said. As prime minister for 19 of the past 30 years, Netanyahu often <mark class="voc" data-note="n-p11-4">touted</mark> his ability to influence Washington and <mark class="voc" data-note="n-p11-5">dismissed</mark> his political rivals’ ability to handle Israel’s foreign policy and security challenges.</div>
+      <div class="zh-block">“这是一趟不情愿的访问，”曾任以色列驻华盛顿大使的迈克尔·奥伦说。艾森科特“首先要稳住的，是他自己的政府。而特拉维夫的街头正烧着。”但奥伦也说，海湖庄园这趟行程也是一个机会：让以色列人看到，他能在以色列最要紧的盟友面前代表这个国家。在过去三十年中有十九年身居总理之位的内塔尼亚胡，惯于吹嘘自己影响华盛顿的本事，也惯于把政敌应付以色列外交政策与安全挑战的能力轻描淡写地打发掉。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p11-1"><b>reluctant</b> /rɪˈlʌktənt/ adj.<br>英文释义：reluctant (adj.) means unwilling to do something, so that you do it slowly or with difficulty<br>中文释义："往回挣"（拉丁语reluctari = re- 反+ luctari 挣扎、扭打），语境核心义为不情愿的、勉强的<br>例句一：He called it a reluctant visit, not a working one. 他说这趟访问是不情愿的，不是来办事的。<br>例句二：She was reluctant to leave before the vote was counted. 票没数完，她不愿意走。</div>
+        <div class="note-item" id="n-p11-2"><b>stabilize</b> /ˈsteɪbəlaɪz/ v.<br>英文释义：stabilize (v.) means to make something steady and unlikely to change or fail<br>中文释义："使站住"（stabilis 稳的，stare 站立+ -ize 使……），政治语境核心义为稳住、使稳定<br>文中意：别与consolidate（巩固、夯实）、shore up（用柱子撑）混—— stabilize 只求"别倒"，不求"更强"。"首先想稳住政府"用的就是这个意思<br>例句一：His first task was to stabilize a coalition built on outside votes. 他的第一件事，是稳住靠外部票搭起来的联盟。<br>例句二：The intervention helped stabilize the currency within weeks. 这次干预在几周内稳住了货币。</div>
+        <div class="note-item" id="n-p11-3"><b>be on fire</b> /bi ɒn ˈfaɪə(r)/ phrase<br>英文释义：to be on fire means to be burning; in informal use it also means to be full of energy or extremely successful<br>中文释义："火在烧着"，语境核心义为着火；（比喻）炸锅、失控；（口语）状态爆棚<br>文中意：上一段记者刚写protesters set fires（有人点了火），这一句奥伦说the streets are on fire——两个fire 挨着出现，一个事实、一个判断，火烧到了外交桌上<br>例句一：The streets of Tel Aviv are on fire, and he is asking about the seating plan. 特拉维夫的街头在烧，他却在问晚宴坐哪边。<br>例句二：The team was on fire in the second half. 下半场这支球队打疯了。</div>
+        <div class="note-item" id="n-p11-4"><b>tout</b> /taʊt/ v.<br>英文释义：tout (v.) means to praise or advertise something repeatedly, especially to persuade people to buy it<br>中文释义："赛马场门口兜售马票"（古英语tutian 张望、窥伺），政治语境核心义为大肆吹嘘、卖力兜售<br>文中意：比boast（自夸，带情绪）更冷——tout 是"把这个当卖点，反复讲给你听"。媒体高频被动：be widely touted as…（被吹成）<br>例句一：He once touted his ability to influence Washington. 他曾经吹嘘自己能影响华盛顿。<br>例句二：The idea was widely touted as a breakthrough. 这个设想曾被吹成一项突破。</div>
+        <div class="note-item" id="n-p11-5"><b>dismiss</b> /dɪsˈmɪs/ v.<br>英文释义：dismiss (v.) means to refuse to consider someone or something as important, or to send someone away from a job<br>中文释义："送走"（dis- 分开+ mittere 送），政治语境核心义为不屑一顾、不予理会；解雇<br>文中意：两副面孔：dismiss the criticism（不予理会）、be dismissed from the post（被解职）。固定句式dismiss sth as…——一个as，就把对方的话一句话打发掉<br>例句一：He dismissed his rivals' ability as irrelevant. 他把政敌的能力一语带过：不值一提。<br>例句二：The court dismissed the case for lack of evidence. 证据不足，法院驳回了此案。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p12">
+      <div class="p-label">Paragraph 12</div>
+      <div class="en-block en">On Wednesday, Israelis probably will <mark class="voc" data-note="n-p12-1">wake up to</mark> see photos of their new leader <mark class="voc" data-note="n-p12-2">shaking hands with</mark> Trump. “The <mark class="voc" data-note="n-p12-3">photo op</mark> is what you really want,” Oren said. “It’s at Mar-a-Lago, and it’s very <mark class="voc" data-note="n-p12-4">personal</mark>. That already is creating a new reality in the state of Israel, that there’s a new prime minister.”</div>
+      <div class="zh-block">到周三，以色列人大概一觉醒来，就会看到他们的新领袖与川总握手的照片。“你真正要的，其实就是那张照片，”奥伦说。“地点在海湖庄园，而且非常私人。这已经在以色列国中造出一个新的现实：我们有了一位新总理。”</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p12-1"><b>wake up to</b> /weɪk ʌp tu/ phrasal v.<br>英文释义：wake up to something means to wake up and find it happening, or to gradually realise it<br>中文释义："醒来撞见"（wake 醒+ up 起+ to 到），语境核心义为一觉醒来发现；逐渐意识到<br>例句一：Israelis will wake up to see their new leader shaking hands with Trump. 以色列人一觉醒来，会看到新领袖与川总握手的照片。<br>例句二：Companies are waking up to the risks of cross-border data rules. 企业开始意识到跨境数据规则的风险。</div>
+        <div class="note-item" id="n-p12-2"><b>shake hands with</b> /ʃeɪk hændz wɪð/ phrase<br>英文释义：to shake hands with someone means to take their right hand and move it up and down as a greeting or a sign of agreement<br>中文释义："晃手致意"，语境核心义为与……握手<br>文中意：hands 一定是复数——两人各伸一只手，英语用复数装车；换成shake sb's hand 才对，shake hand with sb 错。同类：make friends with、change clothes<br>例句一：The photograph showed the two men shaking hands by the pool. 照片里，两个人在池边握手。<br>例句二：They shook hands on the deal before any paper was signed. 纸还没签，他们先握了手。</div>
+        <div class="note-item" id="n-p12-3"><b>photo op</b> /ˈfəʊtəʊ ɒp/ n.<br>英文释义：a photo op (photo opportunity) is an arranged occasion for famous people to be photographed, especially to look good in the news<br>中文释义："拍照机会"（photo 照片+ op 是opportunity 的口语简称），政治语境核心义为摆拍、拍照环节、露脸照<br>文中意：它天生带一点"好看，但未必真"的味道——公关时代的产物。作者让奥伦用它，是半个嘲讽加半句实话：你要的不是协议，是那张画<br>例句一：The photo op is what you really want. 你要的，其实就是那张照片。<br>例句二：Critics dismissed the visit as a photo op with no substance. 批评者称这次访问只是一场没内容的摆拍。</div>
+        <div class="note-item" id="n-p12-4"><b>personal</b> /ˈpɜːsənl/ adj.<br>英文释义：personal (adj.) means relating to one particular person, not official or public<br>中文释义："属于我这个人的"（拉丁语persona 面具、角色，同根person、personality），政治语境核心义为个人的、私人的<br>例句一：The meeting will be brief, informal and very personal. 这场会面很短、很随意，也非常私人。<br>例句二：He was accused of using public funds for personal gain. 他被指用公款谋取个人好处。</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 右侧查询面板 ==================== -->
+  <aside class="side" id="side-panel">
+    <div class="side-inner">
+      <div class="side-head">
+        <h2>查询面板</h2>
+        <button class="side-collapse" onclick="toggleSide()">收起面板</button>
+      </div>
+
+      <div class="side-body" id="side-body">
+
+        <div class="search-box">
+          <input type="text" id="search-input" placeholder="输入单词 / 短语，实时检索全文…"
+                 oninput="doSearch(this.value)">
+          <div class="search-result" id="search-result"></div>
+        </div>
+
+        <div class="tab-panes">
+          <div class="tab-pane active" id="tab-1">
+            <div class="tab-list" id="vocab-list">
+<div class="row" id="v-1"><div class="row-top"><span class="w en">seek to</span><span class="ph en">/siːk tu/</span><a class="src" href="#p-headline">标题</a></div><div class="def">英文释义：seek to do something means to try to do it, especially when it takes effort or a long time</div></div>
+<div class="row" id="v-2"><div class="row-top"><span class="w en">rebuild</span><span class="ph en">/ˌriːˈbɪld/</span><a class="src" href="#p-headline">标题</a></div><div class="def">英文释义：rebuild (v.) means to build something again after it has been damaged, or to make a relationship or system strong again</div></div>
+<div class="row" id="v-3"><div class="row-top"><span class="w en">frayed</span><span class="ph en">/freɪd/</span><a class="src" href="#p-headline">标题</a></div><div class="def">英文释义：frayed (adj.) means (of cloth, rope or a relationship) damaged because the edges have been worn away by rubbing or by long conflict</div></div>
+<div class="row" id="v-4"><div class="row-top"><span class="w en">frustration</span><span class="ph en">/frʌˈstreɪʃn/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：frustration (n.) means the feeling of being upset or annoyed because you cannot achieve what you want, especially because something keeps blocking you</div></div>
+<div class="row" id="v-5"><div class="row-top"><span class="w en">in power</span><span class="ph en">/ɪn ˈpaʊə(r)/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：in power means holding political control of a country or government</div></div>
+<div class="row" id="v-6"><div class="row-top"><span class="w en">be set to</span><span class="ph en">/bi ˈset tu/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：be set to do something means to be ready or scheduled to do it very soon</div></div>
+<div class="row" id="v-7"><div class="row-top"><span class="w en">confront</span><span class="ph en">/kənˈfrʌnt/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：confront (v.) means to face a difficult problem or opponent directly and have to deal with it</div></div>
+<div class="row" id="v-8"><div class="row-top"><span class="w en">unfinished</span><span class="ph en">/ʌnˈfɪnɪʃt/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：unfinished (adj.) means not completed or not brought to an end</div></div>
+<div class="row" id="v-9"><div class="row-top"><span class="w en">stalled</span><span class="ph en">/stɔːld/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：stalled (adj.) means stopped moving or making progress, and unable to continue</div></div>
+<div class="row" id="v-10"><div class="row-top"><span class="w en">inaugural</span><span class="ph en">/ɪˈnɔːɡjərəl/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：inaugural (adj.) means relating to the beginning of a new job, organisation or period, especially with a formal ceremony</div></div>
+<div class="row" id="v-11"><div class="row-top"><span class="w en">long-serving</span><span class="ph en">/ˌlɒŋ ˈsɜːvɪŋ/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：long-serving (adj.) means having worked in a particular job or position for a long time</div></div>
+<div class="row" id="v-12"><div class="row-top"><span class="w en">predecessor</span><span class="ph en">/ˈpriːdɪsesə(r)/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：predecessor (n.) means the person who had a job or position before someone else</div></div>
+<div class="row" id="v-13"><div class="row-top"><span class="w en">voice</span><span class="ph en">/vɔɪs/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：voice (v.) means to express a feeling, opinion or complaint publicly and clearly</div></div>
+<div class="row" id="v-14"><div class="row-top"><span class="w en">insistence</span><span class="ph en">/ɪnˈsɪstəns/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：insistence (n.) means the act of saying very firmly that something must happen or is true</div></div>
+<div class="row" id="v-15"><div class="row-top"><span class="w en">wage war</span><span class="ph en">/weɪdʒ ˈwɔː(r)/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：wage war means to start and continue a war or a campaign against someone</div></div>
+<div class="row" id="v-16"><div class="row-top"><span class="w en">proceed</span><span class="ph en">/prəˈsiːd/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：proceed (v.) means to continue doing something that has already started, especially in an orderly way</div></div>
+<div class="row" id="v-17"><div class="row-top"><span class="w en">relative</span><span class="ph en">/ˈrelətɪv/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：relative (adj.) means true only when compared with something else, not absolute</div></div>
+<div class="row" id="v-18"><div class="row-top"><span class="w en">newcomer</span><span class="ph en">/ˈnjuːkʌmə(r)/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：a newcomer is a person who has recently arrived in a place or started an activity</div></div>
+<div class="row" id="v-19"><div class="row-top"><span class="w en">front</span><span class="ph en">/frʌnt/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：a front is a particular area of activity, or a line where fighting takes place</div></div>
+<div class="row" id="v-20"><div class="row-top"><span class="w en">whip up</span><span class="ph en">/wɪp ʌp/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：whip up (phrasal v.) means to deliberately make people feel strong emotions, especially anger or excitement</div></div>
+<div class="row" id="v-21"><div class="row-top"><span class="w en">fragile</span><span class="ph en">/ˈfrædʒaɪl/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：fragile (adj.) means easily broken or damaged; (of a situation or government) weak and easily destroyed</div></div>
+<div class="row" id="v-22"><div class="row-top"><span class="w en">denounce</span><span class="ph en">/dɪˈnaʊns/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：denounce (v.) means to publicly criticise someone or something as wrong or bad</div></div>
+<div class="row" id="v-23"><div class="row-top"><span class="w en">beholden to</span><span class="ph en">/bɪˈhəʊldən tu/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：beholden to someone means owing them something for the help they have given you, and therefore not free to act independently</div></div>
+<div class="row" id="v-24"><div class="row-top"><span class="w en">run-up</span><span class="ph en">/ˈrʌnʌp/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：the run-up is the period of time just before an important event</div></div>
+<div class="row" id="v-25"><div class="row-top"><span class="w en">tumultuous</span><span class="ph en">/tjuːˈmʌltʃuəs/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：tumultuous (adj.) means very noisy, confused and full of disorder and change</div></div>
+<div class="row" id="v-26"><div class="row-top"><span class="w en">pose a threat</span><span class="ph en">/pəʊz ə θret/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：pose a threat means to be or create a danger to someone or something</div></div>
+<div class="row" id="v-27"><div class="row-top"><span class="w en">imminent</span><span class="ph en">/ˈɪmɪnənt/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：imminent (adj.) means (especially of something bad) likely to happen very soon</div></div>
+<div class="row" id="v-28"><div class="row-top"><span class="w en">topple</span><span class="ph en">/ˈtɒpl/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：topple (v.) means to make someone lose power, or to fall from power</div></div>
+<div class="row" id="v-29"><div class="row-top"><span class="w en">regime</span><span class="ph en">/reɪˈʒiːm/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：a regime is a government in power, especially one that is not democratic or that the speaker disapproves of</div></div>
+<div class="row" id="v-30"><div class="row-top"><span class="w en">urge caution</span><span class="ph en">/ɜːdʒ ˈkɔːʃn/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：urge caution means to strongly advise people to be careful and not to act too quickly</div></div>
+<div class="row" id="v-31"><div class="row-top"><span class="w en">resume</span><span class="ph en">/rɪˈzjuːm/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：resume (v.) means to begin again after a pause or interruption</div></div>
+<div class="row" id="v-32"><div class="row-top"><span class="w en">hostilities</span><span class="ph en">/hɒˈstɪlətiz/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：hostilities (n. plural) means acts of war or fighting between opposing forces</div></div>
+<div class="row" id="v-33"><div class="row-top"><span class="w en">disinclined</span><span class="ph en">/ˌdɪsɪnˈklaɪnd/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：disinclined (adj.) means not willing to do something</div></div>
+<div class="row" id="v-34"><div class="row-top"><span class="w en">stall</span><span class="ph en">/stɔːl/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：stall (v.) means to stop something from making progress, or to stop making progress</div></div>
+<div class="row" id="v-35"><div class="row-top"><span class="w en">base</span><span class="ph en">/beɪs/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：a politician's base is the group of loyal supporters who vote for them and give them money</div></div>
+<div class="row" id="v-36"><div class="row-top"><span class="w en">constraint</span><span class="ph en">/kənˈstreɪnt/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：a constraint is something that limits what you can do</div></div>
+<div class="row" id="v-37"><div class="row-top"><span class="w en">coalition</span><span class="ph en">/ˌkəʊəˈlɪʃn/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：a coalition is a government formed by two or more parties working together</div></div>
+<div class="row" id="v-38"><div class="row-top"><span class="w en">wind down</span><span class="ph en">/waɪnd daʊn/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：wind down (phrasal v.) means to gradually bring something to an end in a controlled and orderly way</div></div>
+<div class="row" id="v-39"><div class="row-top"><span class="w en">reconstruction</span><span class="ph en">/ˌriːkənˈstrʌkʃn/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：reconstruction (n.) means the process of rebuilding something that has been damaged or destroyed</div></div>
+<div class="row" id="v-40"><div class="row-top"><span class="w en">brief</span><span class="ph en">/briːf/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：brief (v.) means to give someone information or instructions about a situation, usually in a short meeting</div></div>
+<div class="row" id="v-41"><div class="row-top"><span class="w en">anonymity</span><span class="ph en">/ˌænəˈnɪməti/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：anonymity (n.) means the state of having no name or of not being identified</div></div>
+<div class="row" id="v-42"><div class="row-top"><span class="w en">be used to</span><span class="ph en">/bi ˈjuːst tu/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：be used to something means to be familiar with it and to accept it as normal</div></div>
+<div class="row" id="v-43"><div class="row-top"><span class="w en">his word is his word</span><span class="ph en">/hɪz wɜːd ɪz hɪz wɜːd/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：his word is his word means he can be relied on: what he promises is what he will do</div></div>
+<div class="row" id="v-44"><div class="row-top"><span class="w en">agenda</span><span class="ph en">/əˈʒendə/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：the agenda is the list of things to be discussed or dealt with, especially at a meeting</div></div>
+<div class="row" id="v-45"><div class="row-top"><span class="w en">uncompromising</span><span class="ph en">/ʌnˈkɒmprəmaɪzɪŋ/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：uncompromising (adj.) means unwilling to change your opinions or to make concessions</div></div>
+<div class="row" id="v-46"><div class="row-top"><span class="w en">prevent … from</span><span class="ph en">/prɪˈvent frəm/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：prevent someone from doing something means to stop them from doing it</div></div>
+<div class="row" id="v-47"><div class="row-top"><span class="w en">reach for</span><span class="ph en">/riːtʃ fɔː/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：reach for something means to stretch out your hand to try to take it</div></div>
+<div class="row" id="v-48"><div class="row-top"><span class="w en">win over</span><span class="ph en">/wɪn ˈəʊvə/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：win someone over means to persuade them to support you by making them like or trust you</div></div>
+<div class="row" id="v-49"><div class="row-top"><span class="w en">legacy</span><span class="ph en">/ˈleɡəsi/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：legacy (n.) means something important that a person or a period leaves behind for the future</div></div>
+<div class="row" id="v-50"><div class="row-top"><span class="w en">hold the key to</span><span class="ph en">/həʊld ðə ˈkiː tu/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：to hold the key to something means to be the person or thing that makes it possible</div></div>
+<div class="row" id="v-51"><div class="row-top"><span class="w en">initiative</span><span class="ph en">/ɪˈnɪʃətɪv/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：an initiative is a new plan or action to solve a problem; it also means the ability to act first</div></div>
+<div class="row" id="v-52"><div class="row-top"><span class="w en">disclose</span><span class="ph en">/dɪsˈkləʊz/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：disclose (v.) means to make something that was secret or hidden known to people</div></div>
+<div class="row" id="v-53"><div class="row-top"><span class="w en">swearing-in</span><span class="ph en">/ˌsweərɪŋ ˈɪn/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：a swearing-in is a ceremony at which someone officially takes up a new position by making an oath</div></div>
+<div class="row" id="v-54"><div class="row-top"><span class="w en">block</span><span class="ph en">/blɒk/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：block (v.) means to stop something from happening or moving by putting something in the way</div></div>
+<div class="row" id="v-55"><div class="row-top"><span class="w en">incoming</span><span class="ph en">/ˈɪnkʌmɪŋ/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：incoming (adj.) means about to take up a job or position, or arriving soon</div></div>
+<div class="row" id="v-56"><div class="row-top"><span class="w en">pressure</span><span class="ph en">/ˈpreʃə(r)/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：pressure (v.) means to try to make someone do something by persuading or threatening them</div></div>
+<div class="row" id="v-57"><div class="row-top"><span class="w en">stipulate</span><span class="ph en">/ˈstɪpjuleɪt/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：stipulate (v.) means to state clearly in an agreement or law that something must be done</div></div>
+<div class="row" id="v-58"><div class="row-top"><span class="w en">delicate</span><span class="ph en">/ˈdelɪkət/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：delicate (adj.) means easily damaged, or needing very careful treatment</div></div>
+<div class="row" id="v-59"><div class="row-top"><span class="w en">set fire</span><span class="ph en">/set ˈfaɪə(r)/</span><a class="src" href="#p10">¶10</a></div><div class="def">英文释义：set fire to something (or set something on fire) means to make it start burning deliberately</div></div>
+<div class="row" id="v-60"><div class="row-top"><span class="w en">reluctant</span><span class="ph en">/rɪˈlʌktənt/</span><a class="src" href="#p11">¶11</a></div><div class="def">英文释义：reluctant (adj.) means unwilling to do something, so that you do it slowly or with difficulty</div></div>
+<div class="row" id="v-61"><div class="row-top"><span class="w en">stabilize</span><span class="ph en">/ˈsteɪbəlaɪz/</span><a class="src" href="#p11">¶11</a></div><div class="def">英文释义：stabilize (v.) means to make something steady and unlikely to change or fail</div></div>
+<div class="row" id="v-62"><div class="row-top"><span class="w en">be on fire</span><span class="ph en">/bi ɒn ˈfaɪə(r)/</span><a class="src" href="#p11">¶11</a></div><div class="def">英文释义：to be on fire means to be burning; in informal use it also means to be full of energy or extremely successful</div></div>
+<div class="row" id="v-63"><div class="row-top"><span class="w en">tout</span><span class="ph en">/taʊt/</span><a class="src" href="#p11">¶11</a></div><div class="def">英文释义：tout (v.) means to praise or advertise something repeatedly, especially to persuade people to buy it</div></div>
+<div class="row" id="v-64"><div class="row-top"><span class="w en">dismiss</span><span class="ph en">/dɪsˈmɪs/</span><a class="src" href="#p11">¶11</a></div><div class="def">英文释义：dismiss (v.) means to refuse to consider someone or something as important, or to send someone away from a job</div></div>
+<div class="row" id="v-65"><div class="row-top"><span class="w en">wake up to</span><span class="ph en">/weɪk ʌp tu/</span><a class="src" href="#p12">¶12</a></div><div class="def">英文释义：wake up to something means to wake up and find it happening, or to gradually realise it</div></div>
+<div class="row" id="v-66"><div class="row-top"><span class="w en">shake hands with</span><span class="ph en">/ʃeɪk hændz wɪð/</span><a class="src" href="#p12">¶12</a></div><div class="def">英文释义：to shake hands with someone means to take their right hand and move it up and down as a greeting or a sign of agreement</div></div>
+<div class="row" id="v-67"><div class="row-top"><span class="w en">photo op</span><span class="ph en">/ˈfəʊtəʊ ɒp/</span><a class="src" href="#p12">¶12</a></div><div class="def">英文释义：a photo op (photo opportunity) is an arranged occasion for famous people to be photographed, especially to look good in the news</div></div>
+<div class="row" id="v-68"><div class="row-top"><span class="w en">personal</span><span class="ph en">/ˈpɜːsənl/</span><a class="src" href="#p12">¶12</a></div><div class="def">英文释义：personal (adj.) means relating to one particular person, not official or public</div></div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="tab-2">
+            <div class="tab-list" id="proper-list">
+<div class="row" id="pn-1"><div class="row-top"><span class="w">Gadi Eisenkot</span></div><div class="def">简要介绍：以色列国防军第21 任总参谋长（2015–2019），退役后于2022 年进入政坛，2026 年12 月10 日宣誓就任总理。生于1960 年，1978 年入伍，在戈拉尼旅从一名普通士兵一路升至军队最高职务，军旅四十余年。2023 年加沙战事中，他的儿子加尔与一名侄子相继阵亡；以色列总统赫尔佐格在组阁授权仪式上曾当众提到他"灵魂上的那道疤"。<br>本文中的意思：全文主角。文章同时压给他两个身份：在世界舞台上是被加了缓冲垫的"相对新人"（a relative newcomer），在国内却是一届要靠外部票才站得住的"脆弱政府"的头。这两个身份同时成立，才是他这趟出行"别扭"的全部来源。</div></div>
+<div class="row" id="pn-2"><div class="row-top"><span class="w">Benjamin Netanyahu</span></div><div class="def">简要介绍：以色列任期最长的总理：1996–1999、2009–2021、2022–2026，三十年间执政十九年。生于1949 年，早年服役于总参侦察营。2026 年10 月27 日大选后下台，转任反对派领袖，其领导的利库德集团仍是议会第一大党。下台后他公开呼吁支持者上街，指责新政府"靠阿拉伯裔政党的票上台"，不具合法性。<br>本文中的意思：全文的"前情"与变量。文章给他记了两笔账——执意对伊朗开战（insistence）、拒不放行加沙方案（refusal），这正是川总"憋闷"的来源；12 月9 日他在交权前一天下令打击一事被曝光，则是他对新人最重的一次出手。</div></div>
+<div class="row" id="pn-3"><div class="row-top"><span class="w">Avigdor Liberman</span></div><div class="def">简要介绍：以色列政坛老手，生于苏联时期的摩尔多瓦，1978 年移居以色列；曾任外交部长、国防部长、财政部长等职，长期以"对阿拉伯强硬"著称。本文中是艾森科特政府的候任国防部长。<br>本文中的意思：全篇最反讽的一笔——12 月9 日拦住那道打击命令的，正是一位以鹰派出名的候任部长。一个鹰派，拦住了一场鹰派要打的仗。</div></div>
+<div class="row" id="pn-4"><div class="row-top"><span class="w">Avner Golov</span></div><div class="def">简要介绍：以色列国家安全委员会前高级官员，2018–2023 年主管外交政策，现为一家以色列战略智库的副总裁。2025 年10 月曾在《外交事务》撰文，主张以色列应把战场上的成果换成一张地区和平图景——与沙特、黎巴嫩、叙利亚逐个谈下来。<br>本文中的意思：文章"点题"的那张嘴。他替川总算了一笔账：总统心里想的是legacy，而钥匙在艾森科特手里；内塔尼亚胡是"战争的搭档"，艾森科特可以当"和平与地区倡议的搭档"。</div></div>
+<div class="row" id="pn-5"><div class="row-top"><span class="w">Michael Oren</span></div><div class="def">简要介绍：历史学者出身，1955 年生于美国新泽西，代表作《六日战争》（2002）长期是美以关系叙事的畅销书。2009–2013 年任以色列驻美大使，后进入议会，并在内塔尼亚胡政府中任负责公共外交的副部长。<br>本文中的意思：全文的"冷眼人"。一句"It is a reluctant visit"给这趟访问定了性；六个词的"The streets of Tel Aviv are on fire"是全篇最有画面的句子；最后把结论收到photoop 这个词上的是他：你要的其实是那张照片。他曾是内塔尼亚胡亲自派出去的人——这一点，让他的每一句话分量都不同。</div></div>
+<div class="row" id="pn-6"><div class="row-top"><span class="w">Mar-a-Lago</span></div><div class="def">简要介绍：川总在佛罗里达州棕榈滩的私人庄园，1927 年由通用食品公司女继承人玛乔丽·梅里韦瑟·波斯特建成；1973 年她遗嘱将其捐给美国政府，作"总统冬季休养地"，因维护费过高长期闲置；1985 年被川总买下，后改为私人俱乐部，川总任总统后有"冬季白宫"（Winter White House）之称。2017 年中美两国元首会晤即在此举行。<br>本文中的意思：不只是一处地址，是一种姿态——他在自己家里见你，等于"我拿你当自己人"，同时"这儿是我主场"。结尾"It's at Mar-a-Lago, and it's very personal"的分量，全靠这个地名。</div></div>
+<div class="row" id="pn-7"><div class="row-top"><span class="w">Gaza Strip</span></div><div class="def">简要介绍：地中海东南岸的狭长地带，面积约365 平方公里，人口约两百万，2007 年起由哈马斯实际控制，与以色列、埃及的边界长期封锁。2023 年10 月爆发全面战事，2025年10 月停火。据联合国、欧盟与世界银行的联合评估，未来十年加沙的恢复与重建需求约700 亿美元。<br>本文中的意思：两条战线中"熄了火"的那一条。方案卡住的两个死结——哈马斯不缴枪、以色列右翼不让步——恰好是内塔尼亚胡"拿盟友当理由"的那只手。</div></div>
+<div class="row" id="pn-8"><div class="row-top"><span class="w">Tehran</span></div><div class="def">简要介绍：伊朗首都，位于伊朗北部、厄尔布尔士山南麓，市区人口约九百万，是伊朗的政治、经济与文化中心。1979 年伊斯兰革命后，伊朗的最高决策机构与权力中心都集中于此。<br>本文中的意思：不是城市，是国家——英语新闻常用的转喻（metonymy）：Washington说美国，the White House 说总统，the Pentagon 说国防部，Tehran 说伊朗。"wagingwar against Tehran"直译是"对德黑兰开战"，翻顺了就是"对伊朗开战"。</div></div>
+<div class="row" id="pn-9"><div class="row-top"><span class="w">Israel Defense Forces / IDF</span></div><div class="def">简要介绍：以色列的常备军，1948 年建国后组建，实行义务兵役制（男性三年、女性两年左右），预备役规模庞大。军队一把手称总参谋长（Chief of the General Staff），艾森科特是第21 任。<br>本文中的意思：第3 段那句骂人的话里，the former military chief 指的就是艾森科特——他退役前是这支军队的一把手。读清这层，才知道"被前总理这样骂"有多重。</div></div>
+<div class="row" id="pn-10"><div class="row-top"><span class="w">Knesset</span></div><div class="def">简要介绍：以色列一院制议会，120 席，全国单一选区、比例代表制，政党得票须超约3.25% 门槛方可入席。历史上从无单一政党过半，因此每届政府都由多个政党组团（coalition）构成，过半需要61 席。<br>本文中的意思：全文"脆弱政府"的结构根源。第3 段的fragile government、第5 段的coalition、第10 段抗议者聚集的coalition partners，都从这120 个座位长出来。</div></div>
+<div class="row" id="pn-11"><div class="row-top"><span class="w">Arab-Israeli parties</span></div><div class="def">简要介绍：以色列阿拉伯裔公民约占总人口两成，在议会拥有自己的政党（如拉阿姆、哈达什等）。长期以来阿拉伯政党被排除在执政联盟之外；2021 年拉阿姆（Ra'am）首次加入执政联盟，成为以色列政治史上的一个节点。<br>本文中的意思：那句最狠的骂人话的底牌。"beholden to Arabs"不只是一句贬损——它指的是新政府需要阿拉伯裔政党的票才过得去，所以右翼才敢说"你对伊朗软，是因为你欠着人家的情"。</div></div>
+<div class="row" id="pn-12"><div class="row-top"><span class="w">Israel's National Security Council</span></div><div class="def">简要介绍：设于总理府内的政策协调机构，负责为总理汇集外交、军事、情报系统的建议，形成统一的安全政策判断。<br>本文中的意思：戈洛夫的出身之地（2018–2023 年主管外交政策）。他说的不是评论员意见，是一套做过的方案：把加沙、叙利亚、黎巴嫩拼成一份"地区倡议"，去换白宫的支持。</div></div>
+<div class="row" id="pn-13"><div class="row-top"><span class="w">the 20-point plan</span></div><div class="def">简要介绍：2025 年9 月29 日，川总与内塔尼亚胡在白宫共同公布的加沙方案，共二十条：全部被扣人员72 小时内获释；哈马斯及各派不得参与加沙治理；加沙在国际监督下解除军事化；成立"和平委员会"（川总任主席，英国前首相布莱尔参与）；随后启动重建。内塔尼亚胡当日表示，该方案符合以色列的战争目标。<br>本文中的意思：一份"他站台说过支持、如今却拖着"的方案。第5 段里艾森科特公开表态支持它（voiced support），内塔尼亚胡拖着它（stalled）——一个在推，一个在拖，差别不在人品，在椅子。</div></div>
+<div class="row" id="pn-14"><div class="row-top"><span class="w">the Abraham Accords</span></div><div class="def">简要介绍：2020 年9 月，以色列与阿联酋、巴林在白宫签署关系正常化协议，此后摩洛哥、苏丹相继加入。这是阿拉伯国家与以色列关系上的一次历史性突破，被川总视为第一任期最重要的外交成果。<br>本文中的意思：理解legacy 一词的背景。第二任期他想再大一号——沙特进来，叙利亚、黎巴嫩跟上；而这把钥匙，文章说，握在艾森科特手里。</div></div>
+<div class="row" id="pn-15"><div class="row-top"><span class="w">U.S.-Israel security assistance MOU</span></div><div class="def">简要介绍：2016 年9 月签署、覆盖2019–2028 财年的十年备忘录，总额约380 亿美元；每年约38 亿美元，其中33 亿为外国军事融资（FMF），5 亿为导弹防御专项合作。这是美国历史上对单一国家规模最大的一笔军事援助承诺。这类援助大部分须用于购买美制装备。<br>本文中的意思：第9 段艾森科特所求——"按2019 年协议走到2028 年"。这不是一句议程注脚，是一条底线：别让这纸合同提前作废。</div></div>
+<div class="row" id="pn-16"><div class="row-top"><span class="w">Saudi-Israel normalization</span></div><div class="def">简要介绍：沙特与以色列长期没有外交关系。2023 年之前双方曾就建交展开谈判，条件之一与巴勒斯坦问题挂钩；加沙战事爆发后谈判中断，华盛顿近年一直推动重启。<br>本文中的意思：文章里那个始终没有出场、却始终在场的"终极目标"——只要加沙能动，沙特就可能跟上；沙特一签，川总那份legacy 才算有了门面。</div></div>
+<div class="row" id="pn-17"><div class="row-top"><span class="w">Syria and Lebanon</span></div><div class="def">简要介绍：以色列与叙利亚、黎巴嫩长期处于敌对状态：与叙争议戈兰高地，与黎长期对峙真主党武装。近年以方与两边的接触、谈判都在推进，核心议题包括边境军事降级、真主党解除武装与以军分阶段撤离。<br>本文中的意思：第7 段那句补充语——艾森科特手里不只有加沙，还有"叙利亚和黎巴嫩这两份和约的可能"。这才是他真正能拿去"换"川总的筹码。</div></div>
+<div class="row" id="pn-18"><div class="row-top"><span class="w">Mission Accomplished</span></div><div class="def">简要介绍：2003 年5 月1 日，美国前总统小布什乘海军舰载机降落在"林肯"号航母上，在写有Mission Accomplished 的巨型横幅前宣布伊拉克主要战事结束。此后战事又持续多年，这张照片成了教科书里"宣传先行于事实"的经典案例。<br>本文中的意思：photo op 的反面教材。懂它，就懂奥伦那句"The photo op is what youreally want"的半讽半实话——拍得越好看，越要多问一句：里面那件事，是成了，还是只是那一张？</div></div>
+<div class="row" id="pn-19"><div class="row-top"><span class="w">Tel Aviv</span></div><div class="def">简要介绍：以色列第二大城市、经济与金融中心，1909 年由一群犹太移民在沙丘上建起；国际社会普遍不承认其为首都（以色列宣称耶路撒冷为首都）。2023 年那场规模巨大的司法改革抗议，就发生在该市卡普兰街。<br>本文中的意思：全文的"另一张照片"。一边是海湖庄园的握手，一边是特拉维夫的主干道起火；报道靠这个并置，把外交的体面与内政的失控摆在同一张纸上。以色列新总理首访美国：2027，伊朗、加沙问题会迎来转机吗？<div class="def role">依据《华盛顿邮报》2026-12-23 报道。</div></div></div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="tab-3">
+            <div class="p-nav">
+<a href="#p-headline">标题 · 华盛顿邮报<span class="hint">以色列新总理首访美国：2027，伊朗、加沙问题会迎来转机吗？</span></a>
+<a href="#p1">Paragraph 1<span class="hint">Israel's new prime minister is lik…</span></a>
+<a href="#p2">Paragraph 2<span class="hint">President Donald Trump is set to m…</span></a>
+<a href="#p3">Paragraph 3<span class="hint">In his inaugural overseas visit, P…</span></a>
+<a href="#p4">Paragraph 4<span class="hint">While Eisenkot, a relative newcome…</span></a>
+<a href="#p5">Paragraph 5<span class="hint">For months in the run-up to Israel…</span></a>
+<a href="#p6">Paragraph 6<span class="hint">“Eisenkot wants to build trust wit…</span></a>
+<a href="#p7">Paragraph 7<span class="hint">Avner Golov, a former senior offic…</span></a>
+<a href="#p8">Paragraph 8<span class="hint">Just this week, Netanyahu disclose…</span></a>
+<a href="#p9">Paragraph 9<span class="hint">Eisenkot is also expected to discu…</span></a>
+<a href="#p10">Paragraph 10<span class="hint">For Eisenkot, the foreign visit co…</span></a>
+<a href="#p11">Paragraph 11<span class="hint">“It is a reluctant visit,” said Mi…</span></a>
+<a href="#p12">Paragraph 12<span class="hint">On Wednesday, Israelis probably wi…</span></a>
+              </div>
+          </div>
+        </div>
+
+        <div class="tab-bar">
+          <button class="tab-btn active" onclick="showTab(1,this)">1 词汇</button>
+          <button class="tab-btn" onclick="showTab(2,this)">2 专有名词</button>
+          <button class="tab-btn" onclick="showTab(3,this)">3 段落导航</button>
+        </div>
+
+      </div><!-- /side-body -->
+    </div>
+  </aside>
+
+</div><!-- /layout -->
+
+<!-- ==================== 底部翻译练习 ==================== -->
+<section class="practice" id="practice">
+  <h2>练习</h2>
+
+  <div class="fold" id="fold-exercise">
+    <button class="fold-head" onclick="toggleFold('fold-exercise')">
+      <span>练习题</span><span class="arrow">▶</span>
+    </button>
+    <div class="fold-body">以色列新总理首访美国：2027，伊朗、加沙问题会迎来转机吗？请将以下中文句子翻译为英文（参考答案见后）1. 艾森科特将会见川总，力图重建一段已经磨出毛边的美以关系。2. 艾森科特在国际舞台上还算个新人，此行多半会在两条战线上都递出合作；可他在国内同样要面对层层重压：内塔尼亚胡已煽起针对他这届脆弱政府的暴力抗议，又痛斥这位前军队一把手在伊朗问题上软弱、在阿拉伯人面前低头。3. 内塔尼亚胡在加沙拖着不放，搬出的理由是右翼盟友和基本盘的压力；艾森科特这头，执政联盟的束缚却少得多，并且已公开表态支持川总那份二十点方案：让这场冲突慢慢收住，再着手重建。4. “川总想的是自己的政治遗产，而打开它的钥匙在艾森科特手里，”戈洛夫说。内塔尼亚胡“是他打战争时候的搭档。艾森科特可以成为他求和平、推地区倡议的搭档。”5. 就在本周，内塔尼亚胡披露，他曾在12 月9 日下令对伊朗实施一次“大规模打击”——那正是艾森科特宣誓就职的前一天——但这一命令被艾森科特及其即将上任的国防部长阿维格多·利伯曼拦了下来。6. “你要的，其实就是那张照片，”奥伦说。“地点在海湖庄园，而且非常私人。这已经在以色列国造出一个新的现实：我们有了一位新总理。”</div>
+  </div>
+
+  <div class="fold" id="fold-answer">
+    <button class="fold-head" onclick="toggleFold('fold-answer')">
+      <span>参考答案</span><span class="arrow">▶</span>
+    </button>
+    <div class="fold-body">参考答案<br><br>1. Eisenkot to meet Trump as he seeks to rebuild frayed U.S.-Israeli relationship 2. While Eisenkot, a relative newcomer on the world stage, is likely to offer his cooperation on both fronts, he also will face pressures back home, where Netanyahu has whipped up violent protests against Eisenkot’s fragile government, and denounced the former military chief as weak on Iran and beholden to Arabs. 3. And while Netanyahu stalled progress in Gaza, citing pressure from his right-wing allies and base, Eisenkot faces fewer constraints from his coalition, and has voiced his support for Trump’s 20-point proposal to wind down the conflict and begin reconstruction. 4. “Trump is thinking about his legacy, and Eisenkot holds the key to it,” Golov said. Netanyahu “was his partner for war. Eisenkot can be his partner for peace and for a regional initiative.” 5. Just this week, Netanyahu disclosed that he had ordered a “massive strike” on Iran on Dec. 9 — a day before Eisenkot’s swearing-in ceremony — but it was blocked by Eisenkot and his incoming defense minister, Avigdor Liberman. 6. “The photo op is what you really want,” Oren said. “It’s at Mar-a-Lago, and it’s very personal. That already is creating a new reality in the state of Israel, that there’s a new prime minister.”</div>
+  </div>
+</section>
+
+<script>
+/* ========== 极简原生 JS：折叠 / 搜索高亮 / 面板显隐 ========== */
+
+/* ========== 打印：桌面 / iPad / Android 直调；iPhone 走分享菜单；微信先回浏览器 ========== */
+function printTip(msg, ms){
+  var old = document.getElementById('print-tip');
+  if(old && old.parentNode) old.parentNode.removeChild(old);
+  var t = document.createElement('div');
+  t.id = 'print-tip';
+  t.className = 'print-tip';
+  t.textContent = msg;
+  document.body.appendChild(t);
+  void t.offsetHeight;            /* 强制 reflow：不依赖 rAF，任何环境都能上过渡 */
+  t.classList.add('show');
+  setTimeout(function(){
+    t.classList.remove('show');
+    setTimeout(function(){ if(t.parentNode) t.parentNode.removeChild(t); }, 300);
+  }, ms || 4600);
+}
+
+function legacyCopy(text, cb){
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.setAttribute('readonly','');
+  ta.style.position = 'fixed';
+  ta.style.left = '-9999px';
+  document.body.appendChild(ta);
+  ta.select();
+  try{ document.execCommand('copy'); }catch(e){}
+  document.body.removeChild(ta);
+  if(cb) cb();
+}
+
+function copyPageLink(){
+  var url = location.href;
+  var done = function(){ printTip('链接已复制，粘到 Safari 里打开就能打印。', 3200); };
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(done, function(){ legacyCopy(url, done); });
+  }else{
+    legacyCopy(url, done);
+  }
+}
+
+function closePrintGuide(){
+  var m = document.getElementById('pg-mask');
+  if(!m) return;
+  m.classList.remove('show');
+  setTimeout(function(){ if(m.parentNode) m.parentNode.removeChild(m); }, 240);
+}
+
+/* opts: {title, desc, steps:[...], primaryLabel, primaryAction} */
+function openPrintGuide(opts){
+  closePrintGuide();
+  var m = document.createElement('div');
+  m.id = 'pg-mask';
+  m.className = 'pg-mask';
+
+  var card = document.createElement('div');
+  card.className = 'pg-card';
+
+  var h = document.createElement('h3');
+  h.textContent = opts.title;
+  card.appendChild(h);
+
+  var p = document.createElement('p');
+  p.textContent = opts.desc;
+  card.appendChild(p);
+
+  var ol = document.createElement('ol');
+  (opts.steps || []).forEach(function(s){
+    var li = document.createElement('li');
+    li.textContent = s;
+    ol.appendChild(li);
+  });
+  card.appendChild(ol);
+
+  var acts = document.createElement('div');
+  acts.className = 'pg-acts';
+  if(opts.primaryLabel && opts.primaryAction){
+    var b1 = document.createElement('button');
+    b1.className = 'pg-primary';
+    b1.textContent = opts.primaryLabel;
+    b1.onclick = function(){ closePrintGuide(); opts.primaryAction(); };
+    acts.appendChild(b1);
+  }
+  var b2 = document.createElement('button');
+  b2.className = 'pg-ghost';
+  b2.textContent = opts.primaryLabel ? '取消' : '知道了';
+  b2.onclick = closePrintGuide;
+  acts.appendChild(b2);
+  card.appendChild(acts);
+
+  m.appendChild(card);
+  document.body.appendChild(m);
+  void m.offsetHeight;            /* 强制 reflow：不依赖 rAF */
+  m.classList.add('show');
+  m.addEventListener('click', function(e){ if(e.target === m) closePrintGuide(); });
+}
+
+/* ========== 打印视图兜底：任何入口打印前切到 print-sheet 视图，打完恢复 ========== */
+window.addEventListener('beforeprint', function(){ document.body.classList.add('print-sheet'); });
+window.addEventListener('afterprint', function(){ document.body.classList.remove('print-sheet'); });
+/* print-sheet-safety：万一浏览器不触发 afterprint，用户再碰页面就自动恢复 */
+document.addEventListener('pointerdown', function(){ document.body.classList.remove('print-sheet'); }, true);
+
+function doPrint(){
+  var ua = navigator.userAgent || '';
+  var inWX = /MicroMessenger|WeChat/i.test(ua);
+  var isIPhone = /iPhone|iPod/i.test(ua);
+  var isIPad = /iPad/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/i.test(ua);
+  var isHarmony = /HarmonyOS/i.test(ua);
+  /* 0) 首页弹窗（iframe）里：打印的是外层首页（日历+弹窗叠加），必须先去独立页面 */
+  var inFrame = false;
+  try{ inFrame = (window.self !== window.top); }catch(e){ inFrame = true; }
+  if(inFrame && (inWX || isIPhone || isIPad || isAndroid || isHarmony)){
+    openPrintGuide({
+      title: '先去独立页面再打印',
+      desc: '你现在是在首页的弹窗里看这篇精读页，在这里打印会把首页的日历一起印出来。',
+      steps: [
+        '点下面的「前往独立页面」',
+        '页面会跳到精读页本体（不在弹窗里）',
+        '再点一次「🖨 打印」，按提示操作'
+      ],
+      primaryLabel: '前往独立页面',
+      primaryAction: function(){
+        try{ window.top.location.href = location.href; }
+        catch(e){ copyPageLink(); }        /* 跨域被拦时退回复制链接 */
+      }
+    });
+    return;
+  }
+
+  /* 1) 微信内置浏览器：打印接口被屏蔽，先请用户回到系统浏览器 */
+  if(inWX){
+    openPrintGuide({
+      title: '微信里打不了印',
+      desc: '微信内置浏览器屏蔽了打印功能，换到 Safari 或系统浏览器里打开就能用。',
+      steps: [
+        '点右上角 ···',
+        '选「在默认浏览器打开」（找不到就先把链接复制出来）',
+        '在浏览器里再点一次「🖨 打印」'
+      ],
+      primaryLabel: '复制链接',
+      primaryAction: copyPageLink
+    });
+    return;
+  }
+
+  /* 2) iPhone Safari：window.print() 静默失败，只能走系统分享菜单 */
+  if(isIPhone && !isIPad){
+    if(navigator.share){
+      openPrintGuide({
+        title: '在 iPhone 上打印',
+        desc: 'iPhone 的 Safari 不响应网页里的直接打印，从系统的「分享」两步就到。',
+        steps: [
+          '点下面的「打开分享菜单」',
+          '在弹出面板里向下滑，找到并点「打印」',
+          '只要 PDF：在打印预览里双指放大，即可「存储到文件」'
+        ],
+        primaryLabel: '打开分享菜单',
+        primaryAction: function(){
+          document.body.classList.add('print-sheet');   /* beforeprint 之外的冗余保险 */
+          var sheetDone = false;
+          var cleanup = function(){ if(sheetDone) return; sheetDone = true; document.body.classList.remove('print-sheet'); };
+          try{ window.addEventListener('afterprint', cleanup, {once:true}); }catch(e){}
+          try{
+            var pr = navigator.share({ title: document.title, url: location.href });
+            /* share-cleanup-safe-v1：分享面板一关就撤样式，Safari 会在排版打印预览时回流，
+               分页错位、多出一张空白页。改成 afterprint 或 120s 后再恢复。 */
+            var later = function(){ setTimeout(cleanup, 120000); };
+            if(pr && pr.then){ pr.then(later, later); }
+            else{ setTimeout(cleanup, 120000); }
+          }catch(e){ cleanup(); }
+        }
+      });
+    }else{
+      openPrintGuide({
+        title: '在 iPhone 上打印',
+        desc: '这个浏览器没有开放网页打印，用 Safari 打开后按下面两步操作。',
+        steps: [
+          '点 Safari 工具栏中间的「分享」图标 ⤴',
+          '向下滑找到「打印」；只要 PDF 就在预览里双指放大后「存储到文件」'
+        ],
+        primaryLabel: '复制链接',
+        primaryAction: copyPageLink
+      });
+    }
+    return;
+  }
+
+  /* 3) iPad / Android / 鸿蒙 / 桌面：直接调起 */
+  if(isIPad || isAndroid || isHarmony){
+    printTip('正在调起打印…若没反应，请用浏览器菜单里的「打印 / 存为 PDF」。', 4200);
+    try{ window.print(); }catch(e){}
+    return;
+  }
+  try{
+    window.print();
+  }catch(e){
+    printTip('当前浏览器没有响应打印，请用浏览器菜单里的「打印 / 存为 PDF」。');
+  }
+}
+
+function toggleNotes(btn){
+  btn.nextElementSibling.classList.toggle('open');
+  btn.textContent = btn.nextElementSibling.classList.contains('open')
+    ? '收起本段注释' : '查看本段注释';
+}
+
+/* 右侧面板分页：1 词汇总表 / 2 专有名词表 / 3 段落导航 */
+function showTab(n, btn){
+  [1,2,3].forEach(function(i){
+    var pane = document.getElementById('tab-'+i);
+    if(pane) pane.classList.toggle('active', i === n);
+  });
+  var bar = document.querySelector('.tab-bar');
+  if(bar){
+    var btns = bar.querySelectorAll('.tab-btn');
+    for(var k=0;k<btns.length;k++){
+      btns[k].classList.toggle('active', k === n-1);
+    }
+  }
+  /* 若面板处于收起状态，切换分页时自动展开 */
+  var body = document.getElementById('side-body');
+  if(body && body.classList.contains('hidden')) setSide(true, false);
+  var panes = document.querySelector('.tab-panes');
+  if(panes && !btn) panes.scrollTop = 0;
+}
+
+function toggleFold(id){
+  document.getElementById(id).classList.toggle('open');
+}
+
+/* 导图双版本切换：矢量版 / 手绘版 */
+function showMindmap(mode, btn){
+  MM_VIEWS.forEach(function(m){
+    var el = document.getElementById('mm-' + m);
+    if(el) el.style.display = (m === mode) ? '' : 'none';
+  });
+  document.querySelectorAll('.mm-btn').forEach(function(b){ b.classList.remove('active'); });
+  if(btn) btn.classList.add('active');
+}
+
+/* 导图视图清单（共读页会多出 extra=课件原图） */
+var MM_VIEWS = ['vector', 'image', 'extra'];
+
+
+/* 矢量导图：点击分支标题折叠 / 展开子节点 */
+var MM_BRANCHES = ['bc1','bc2','bc3','bc4'];
+function toggleBranch(id){
+  var kids = document.getElementById(id);
+  var collapsed = kids.classList.toggle('collapsed');
+  var arrow = document.querySelector('.mm-arrow[data-for="'+id+'"]');
+  if(arrow) arrow.textContent = collapsed ? '▸' : '▾';
+  syncAllBtn();
+}
+/* shouldExpand = true 全部展开；false 全部收起 */
+function setAllBranches(shouldExpand){
+  MM_BRANCHES.forEach(function(id){
+    var isCollapsed = document.getElementById(id).classList.contains('collapsed');
+    if(shouldExpand && isCollapsed) toggleBranch(id);
+    if(!shouldExpand && !isCollapsed) toggleBranch(id);
+  });
+}
+function syncAllBtn(){
+  var anyCollapsed = MM_BRANCHES.some(function(id){
+    return document.getElementById(id).classList.contains('collapsed');
+  });
+  document.getElementById('mm-all-btn').textContent = anyCollapsed ? '全部展开' : '全部收起';
+}
+function toggleAllMindmap(){
+  /* 若当前显示手绘版，先切回矢量版再操作 */
+  if(document.getElementById('mm-vector').style.display === 'none'){
+    showMindmap('vector', document.getElementById('mm-vector-btn'));
+  }
+  var anyCollapsed = MM_BRANCHES.some(function(id){
+    return document.getElementById(id).classList.contains('collapsed');
+  });
+  /* 有收起的 → 全部展开；全展开 → 全部收起 */
+  setAllBranches(anyCollapsed);
+  syncAllBtn();
+}
+document.querySelectorAll('.mm-branch').forEach(function(g){
+  g.addEventListener('click', function(){ toggleBranch(g.getAttribute('data-target')); });
+});
+
+/* ========== 右侧面板开合：宽屏默认收成竖条，点击展开；偏好记入 localStorage ========== */
+var SIDE_PREF = 'outward-side-open-v1';
+function sideWide(){ return window.matchMedia('(min-width:768px)').matches; }
+function sideHidden(){
+  var b = document.getElementById('side-body');
+  return !!b && b.classList.contains('hidden');
+}
+function syncSideBtn(){
+  var btn = document.querySelector('.side-collapse');
+  if(!btn) return;
+  if(sideWide() && sideHidden()){
+    btn.textContent = '展开查询面板';
+    btn.title = '点击展开查询面板，与正文并排显示';
+  }else{
+    btn.textContent = sideHidden() ? '展开面板' : '收起面板';
+    btn.title = '';
+  }
+}
+function setSide(open, remember){
+  var body = document.getElementById('side-body');
+  if(!body) return;
+  body.classList.toggle('hidden', !open);
+  document.body.classList.toggle('side-collapsed', !open);
+  if(remember){ try{ localStorage.setItem(SIDE_PREF, open ? '1' : '0'); }catch(e){} }
+  syncSideBtn();
+  if(typeof syncHeaderHeight === 'function') syncHeaderHeight();
+}
+function toggleSide(){
+  setSide(sideHidden(), true);   /* 收起状态点一下就展开 */
+}
+(function initSide(){
+  var saved = null;
+  try{ saved = localStorage.getItem(SIDE_PREF); }catch(e){}
+  /* 手机保持展开（面板在页面底部）；电脑 / iPad 首次访问默认收起，之后按用户上次的选择 */
+  var open = sideWide() ? (saved === '1') : true;
+  setSide(open, false);
+  window.addEventListener('resize', syncSideBtn);
+})();
+
+/* 实时搜索：高亮全文英文块 + 标记表格命中行 + 列出跳转链接 */
+var lastMarks = [];
+function clearMarks(){
+  lastMarks.forEach(function(m){
+    var parent = m.parentNode;
+    parent.replaceChild(document.createTextNode(m.textContent), m);
+    parent.normalize();
+  });
+  lastMarks = [];
+  document.querySelectorAll('tr.row-hit').forEach(function(r){ r.classList.remove('row-hit'); });
+}
+
+function doSearch(q){
+  clearMarks();
+  var result = document.getElementById('search-result');
+  q = q.trim();
+  if(!q){ result.textContent = ''; return; }
+
+  /* 1) 高亮左侧正文英文块 */
+  var hitParas = [];
+  document.querySelectorAll('.en-block').forEach(function(block){
+    var marksBefore = lastMarks.length;   /* 本段新增的高亮数，用于按段统计 */
+    var walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT, null, false);
+    var nodes = [];
+    while(walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function(node){
+      var text = node.nodeValue, lower = text.toLowerCase(), needle = q.toLowerCase();
+      var idx = lower.indexOf(needle);
+      if(idx === -1) return;
+      var frag = document.createDocumentFragment(), pos = 0;
+      while(idx !== -1){
+        frag.appendChild(document.createTextNode(text.slice(pos, idx)));
+        var mark = document.createElement('mark');
+        mark.className = 'hl';
+        mark.textContent = text.slice(idx, idx + q.length);
+        frag.appendChild(mark);
+        lastMarks.push(mark);
+        pos = idx + q.length;
+        idx = lower.indexOf(needle, pos);
+      }
+      frag.appendChild(document.createTextNode(text.slice(pos)));
+      node.parentNode.replaceChild(frag, node);
+    });
+    if(lastMarks.length > marksBefore){
+      var para = block.closest('.paragraph');
+      if(para) hitParas.push(para.id);
+    }
+  });
+
+  /* 2) 词汇总表 / 专有名词表：命中行加底色 */
+  var vocabHit = false, properHit = false;
+  ['vocab-list','proper-list'].forEach(function(tid){
+    document.querySelectorAll('#'+tid+' .row').forEach(function(row){
+      if(row.textContent.toLowerCase().indexOf(q.toLowerCase()) !== -1){
+        row.classList.add('row-hit');
+        if(tid === 'vocab-list') vocabHit = true; else properHit = true;
+      }
+    });
+  });
+
+  /* 3) 结果区：跳转链接 */
+  var links = hitParas.map(function(pid){
+    var label = pid === 'p-headline' ? '标题' : ('¶ ' + pid.replace('p',''));
+    return '<a href="#'+pid+'">'+label+'</a>';
+  }).join('');
+  result.innerHTML = (links || vocabHit || properHit)
+    ? ('命中 ' + hitParas.length + ' 段：' + links +
+       (vocabHit ? '<a href="javascript:void(0)" onclick="showTab(1)">→ 词汇表</a>' : '') +
+       (properHit ? '<a href="javascript:void(0)" onclick="showTab(2)">→ 专名表</a>' : ''))
+    : '未找到匹配内容';
+
+  /* 4) 自动翻到有命中的分页：保证「查到了就看得见」 */
+  if(vocabHit) showTab(1);
+  else if(properHit) showTab(2);
+}
+
+/* ========== 顶部固定栏高度校准（供侧栏 sticky 与锚点补偿使用） ========== */
+function syncHeaderHeight(){
+  var hd = document.querySelector('header');
+  if(hd) document.documentElement.style.setProperty('--header-h', hd.offsetHeight + 'px');
+}
+syncHeaderHeight();
+window.addEventListener('load', syncHeaderHeight);
+window.addEventListener('resize', syncHeaderHeight);
+
+/* ========== 点击正文中高亮的单词：展开本段注释并定位到该词条 ========== */
+document.addEventListener('click', function(e){
+  var m = e.target.closest ? e.target.closest('mark.voc') : null;
+  if(!m) return;
+  var id = m.getAttribute('data-note');
+  var item = id ? document.getElementById(id) : null;
+  if(!item) return;
+  var group = item.closest('.notes-group');
+  if(group && !group.classList.contains('open')){
+    group.classList.add('open');
+    var btn = group.previousElementSibling;
+    if(btn && btn.classList.contains('notes-toggle')) btn.textContent = '收起本段注释';
+  }
+  item.classList.add('flash');
+  item.scrollIntoView({behavior:'smooth', block:'center'});
+  setTimeout(function(){ item.classList.remove('flash'); }, 1800);
+});
+/* ===== 逐段朗读 para-audio-v3 ===== */
+var PARA_AUDIO_BASE = 'audio/2026-12-23';
+var PARA_AUDIO_ENABLED = true;   // 预习原文阶段为 false：不注入朗读按钮，避免点开 404
+var paraAudioEl = null, paraPlayingBtn = null;
+function stopParaAudio(){
+  if(paraAudioEl){ paraAudioEl.pause(); try{paraAudioEl.currentTime = 0;}catch(e){} }
+  if(paraPlayingBtn){ paraPlayingBtn.classList.remove('playing'); paraPlayingBtn = null; }
+}
+function toggleParaAudio(btn, n){
+  if(paraPlayingBtn === btn){ stopParaAudio(); return; }
+  stopParaAudio();
+  if(!paraAudioEl) paraAudioEl = new Audio();
+  paraAudioEl.src = PARA_AUDIO_BASE + '/uk-p' + n + '.m4a';
+  paraAudioEl.onended = stopParaAudio;
+  paraAudioEl.onerror = function(){
+    stopParaAudio(); btn.classList.add('error'); btn.title = '本段音频未生成';
+  };
+  paraAudioEl.play().catch(function(){});
+  paraPlayingBtn = btn; btn.classList.add('playing');
+}
+(function initParaAudio(){
+  if(!PARA_AUDIO_ENABLED) return;
+  var SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    + 'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    + '<path d="M11 5 L6.5 9 H3.5 V15 H6.5 L11 19 Z"/>'
+    + '<path class="pa-w1" d="M14.8 9.4 A4 4 0 0 1 14.8 14.6"/>'
+    + '<path class="pa-w2" d="M17.4 7 A7.6 7.6 0 0 1 17.4 17"/></svg>';
+  document.querySelectorAll('section.paragraph').forEach(function(sec){
+    var m = (sec.id || '').match(/^p(\d+)$/);
+    if(!m) return;
+    var label = sec.querySelector('.p-label');
+    if(!label || label.querySelector('.p-audio')) return;
+    label.innerHTML = '<span class="p-label-text">' + label.innerHTML + '</span>';
+    var btn = document.createElement('button');
+    btn.className = 'p-audio'; btn.type = 'button';
+    btn.setAttribute('aria-label', '朗读本段'); btn.title = '朗读本段（英音）';
+    btn.innerHTML = SVG;
+    btn.addEventListener('click', function(){ toggleParaAudio(btn, m[1]); });
+    label.appendChild(btn);
+  });
+})();
+/* ===== 标题朗读 + 连续播放 para-audio-title-v2 ===== */
+var paChain = false;
+try{ paChain = localStorage.getItem('pa-chain') === '1'; }catch(e){}
+var paOrder = [], paCur = -1, paPre = null;
+
+function paSrcOf(btn){
+  var sec = btn.closest('section');
+  var m = sec && (sec.id || '').match(/^p(\d+)$/);
+  return PARA_AUDIO_BASE + (m ? '/uk-p' + m[1] : '/uk-title') + '.m4a';
+}
+function paPreload(i){
+  var nxt = paOrder[i + 1];
+  if(!nxt) return;
+  if(!paPre) paPre = new Audio();
+  paPre.preload = 'auto';
+  paPre.src = paSrcOf(nxt);
+}
+function paAttachWatch(){
+  if(paraAudioEl && !paraAudioEl.__paWatch){
+    paraAudioEl.__paWatch = 1;
+    paraAudioEl.addEventListener('ended', function(){
+      if(!paChain || paCur < 0) return;
+      var nxt = paOrder[paCur + 1];
+      if(nxt) nxt.click();          // 复用按钮点击：状态/动画/滚动全部走同一入口
+    });
+  }
+}
+function toggleTitleAudio(btn){
+  if(paraPlayingBtn === btn){ stopParaAudio(); return; }
+  stopParaAudio();
+  if(!paraAudioEl) paraAudioEl = new Audio();
+  paraAudioEl.src = PARA_AUDIO_BASE + '/uk-title.m4a';
+  paraAudioEl.onended = stopParaAudio;
+  paraAudioEl.onerror = function(){
+    stopParaAudio(); btn.classList.add('error'); btn.title = '标题音频未生成';
+  };
+  paraAudioEl.play().catch(function(){});
+  paraPlayingBtn = btn; btn.classList.add('playing');
+}
+(function initTitleAudioV2(){
+  if(!PARA_AUDIO_ENABLED) return;
+  var sec = document.getElementById('p-headline');
+  if(!sec) return;
+  var label = sec.querySelector('.p-label');
+  if(!label) return;
+  var SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    + 'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    + '<path d="M11 5 L6.5 9 H3.5 V15 H6.5 L11 19 Z"/>'
+    + '<path class="pa-w1" d="M14.8 9.4 A4 4 0 0 1 14.8 14.6"/>'
+    + '<path class="pa-w2" d="M17.4 7 A7.6 7.6 0 0 1 17.4 17"/></svg>';
+  var titleBtn;
+  if(label.querySelector('.p-audio')){          // v1 已注入过喇叭，直接复用
+    titleBtn = label.querySelector('.p-audio');
+  }else{
+    label.innerHTML = '<span class="p-label-text">' + label.innerHTML + '</span>';
+    titleBtn = document.createElement('button');
+    titleBtn.className = 'p-audio'; titleBtn.type = 'button';
+    titleBtn.setAttribute('aria-label', '朗读标题'); titleBtn.title = '朗读标题（英音）';
+    titleBtn.innerHTML = SVG;
+    titleBtn.addEventListener('click', function(){ toggleTitleAudio(titleBtn); });
+    label.appendChild(titleBtn);
+  }
+  // 「听全文」开关（放在标题喇叭右侧）
+  var loop = document.createElement('button');
+  loop.className = 'pa-loop' + (paChain ? ' on' : '');
+  loop.type = 'button'; loop.textContent = '听全文';
+  loop.title = '听全文：从当前位置按顺序播完整篇';
+  loop.setAttribute('aria-pressed', String(paChain));
+  loop.addEventListener('click', function(){
+    paChain = !paChain;
+    loop.classList.toggle('on', paChain);
+    loop.setAttribute('aria-pressed', String(paChain));
+    try{ localStorage.setItem('pa-chain', paChain ? '1' : '0'); }catch(e){}
+  });
+  label.appendChild(loop);
+
+  // 播放序列：标题 → 各段（DOM 顺序；排除标题区自身——它的 class 也含 paragraph）
+  paOrder = [titleBtn];
+  document.querySelectorAll('section.paragraph').forEach(function(s2){
+    if(!/^p\d+$/.test(s2.id || '')) return;
+    var b = s2.querySelector('.p-audio');
+    if(b) paOrder.push(b);
+  });
+
+  // 捕获阶段监听任意喇叭点击：记录听全文起点 / 滚动跟随 / 预载下一段
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('.p-audio') : null;
+    if(!b) return;
+    paCur = paOrder.indexOf(b);
+    setTimeout(paAttachWatch, 0);               // paraAudioEl 可能刚由 v3 创建
+    if(paChain){
+      var s2 = b.closest('section');
+      if(s2 && s2.scrollIntoView) s2.scrollIntoView({behavior:'smooth', block:'center'});
+      paPreload(paCur);
+    }
+  }, true);
+})();
+</script>
+<script id="search-jump">
+/* 搜全文跳转：?q=关键词 → 定位到该句并橙色高亮（#ffc078，与列表页黄色区分） */
+(function(){
+  try{
+    var q=(new URLSearchParams(location.search)).get('q');
+    if(!q||!q.trim())return;
+    var parts=q.trim().split(/\s+/).map(function(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')});
+    var re=new RegExp(parts.join('\\s+'),'i');
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,
+      {acceptNode:function(n){return n.nodeValue.trim()?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
+    var nodes=[],nd;while((nd=walker.nextNode()))nodes.push(nd);
+    var full='',spans=[];
+    nodes.forEach(function(x){spans.push([full.length,full.length+x.nodeValue.length,x]);full+=x.nodeValue});
+    var m=full.match(re);
+    function toView(el){try{el.scrollIntoView({behavior:'smooth',block:'center'})}catch(e){el.scrollIntoView()}}
+    if(m){
+      var s=m.index,e=s+m[0].length,done=null;
+      spans.forEach(function(sp){
+        var a=sp[0],b=sp[1],x=sp[2];
+        if(b<=s||a>=e)return;
+        try{
+          var rng=document.createRange();
+          rng.setStart(x,Math.max(s,a)-a);rng.setEnd(x,Math.min(e,b)-a);
+          var mk=document.createElement('mark');
+          mk.style.background='#ffc078';mk.style.color='inherit';
+          rng.surroundContents(mk);
+          if(!done)done=mk;
+        }catch(err){}
+      });
+      if(done)toView(done);
+    }else{
+      /* 关键词跨标签拼接无法整体匹配时：退而定位到包含它的最小块级元素，橙框提示 */
+      var els=document.querySelectorAll('div,p,h1,h2,h3,li');
+      for(var i=0;i<els.length;i++){var el=els[i];
+        if(el.querySelector('div,p,li'))continue;
+        if(re.test(el.textContent)){
+          el.style.outline='3px solid #ffc078';el.style.outlineOffset='2px';
+          toView(el);break;
+        }
+      }
+    }
+  }catch(e){}
+})();
+</script></body>
+</html>
