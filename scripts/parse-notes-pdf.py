@@ -260,17 +260,17 @@ def detect_lede(clean, para_end, is_head):
             'head': re.sub(r'\s+', ' ', head).strip()}
 
 
-def _irregular_forms():
-    """复用 auto-publish.py 的不规则变形表，避免两处口径不一致。"""
+def _token_variants():
+    """复用 auto-publish.py 的 token_variants（含不规则与常规屈折），避免两处口径不一致。"""
     try:
         import importlib.util
         from pathlib import Path
-        spec = importlib.util.spec_from_file_location("_ap_irregular", Path(__file__).with_name("auto-publish.py"))
+        spec = importlib.util.spec_from_file_location("_ap_variants", Path(__file__).with_name("auto-publish.py"))
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
-        return mod.IRREGULAR
+        return mod.token_variants
     except Exception:
-        return {}
+        return lambda t: {t}
 
 
 def split_lead_cards(cards, head_text):
@@ -280,16 +280,17 @@ def split_lead_cards(cards, head_text):
     （valuation / blockbuster / IPO），另一部分注释的是导语句
     （PBC / fully diluted valuation / in a bid to），必须按实际词形归位。
     撇号按等价类匹配：词卡常写直撇号 '（U+0027），PDF 标题用弯引号 ’（U+2019）。
-    不规则动词按变形表匹配：词卡 take strength 对应标题 Took Strength（20261221 案例）。
+    不规则动词及常规屈折按 auto-publish.token_variants 匹配：词卡 take strength 对应
+    标题 Took Strength（20261221 案例），seek to 对应标题 seeks to（20261223 案例）。
     """
     quote_class = "['’‘ʼ]"
-    irreg = _irregular_forms()
+    variants = _token_variants()
     head, body = [], []
     for c in cards:
         base = c['w'].split(' / ')[0]
         parts = []
         for t in base.split():
-            forms = {t} | set(irreg.get(t.lower(), []))
+            forms = set(variants(t))
             seg = r'(?:' + r'|'.join(re.escape(v) for v in sorted(forms, key=len, reverse=True)) + r')'
             parts.append(seg)
         pat = r'\s+'.join(parts)
