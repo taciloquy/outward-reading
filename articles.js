@@ -1,6 +1,13 @@
 // ===== 文章数据库（独立静态资源；正文全文见 search-index.js） =====
     const ARTICLES = [
       {
+        title: "The words that defined 2026 tell a story about our anxieties, and aspirations",
+        publishDate: "2026-12-24",
+        fileKey: "2026-12-24_001",
+        readingPath: "/outward-reading/articles/2026/12/2026-12-24_001.reading.html",
+        source: "Los Angeles Times"
+      },
+      {
         title: "Eisenkot to meet Trump as he seeks to rebuild frayed U.S.-Israeli relationship",
         publishDate: "2026-12-23",
         fileKey: "2026-12-23_001",

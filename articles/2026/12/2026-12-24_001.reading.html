@@ -1,0 +1,1460 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The words that defined 2026 tell a story about our anxieties, and aspirations —— 美国《洛杉矶时报》外刊讲解第1268天</title>
+<style>
+/* ========== 全局变量：改这里即可换配色 ========== */
+:root{
+  --bg: #f7f5f0;
+  --paper: #ffffff;
+  --paper-trans: #f0ede6;
+  --ink: #3d3a34;
+  --ink-light: #8a857c;
+  --accent: #6b8f71;
+  --accent-light: #e6efe7;
+  --line: #e2ddd3;
+  --hl: #f5e6a8;
+  --voc: #eef3d8;          /* 正文中「有注释的单词」底色 */
+  --voc-line: #c3d19b;
+  --radius: 10px;
+  --side-w: clamp(288px,30%,404px); /* 侧栏宽度 */
+  --header-h: 116px;       /* 顶部固定栏高度，JS 会实时校准 */
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  line-height:1.75;
+}
+.en, .mono{font-family:Menlo, Monaco, "Courier New", monospace}
+
+/* ========== 页面头部 ========== */
+/* 顶部标题栏：固定在页面顶端，滚动时不动 */
+header{
+  position:sticky; top:0; z-index:60;
+  max-width:1400px;margin:0 auto;
+  padding:0 clamp(36px,5vw,80px); /* header-gutter-v5：可见栏占满内容区整宽，左缘对正文、右缘对查询面板 */
+}
+.head-inner{
+  max-width:100%;
+  padding:14px 20px 12px; /* header-inner-gutter-v1：与 headline 卡片内边距对齐，页头两头不顶格 */
+  background:rgba(255,255,255,.95);
+  -webkit-backdrop-filter:saturate(180%) blur(10px);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.meta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:baseline}
+h1{font-size:22px;font-weight:700}
+.meta{color:var(--ink-light);font-size:13px}
+.meta span{margin-right:14px}
+.tool-row{display:flex;align-items:center;gap:10px;margin-top:10px}
+.anchors{display:flex;flex-wrap:wrap;gap:8px;flex:1;min-width:0}
+.anchors a{
+  text-decoration:none;font-size:13px;color:var(--accent);
+  background:var(--accent-light);padding:4px 12px;border-radius:999px;
+}
+.anchors a:hover{filter:brightness(.96)}
+
+/* ========== 左右分栏 ========== */
+.layout{
+  display:flex;gap:24px;align-items:flex-start;
+  max-width:1400px;margin:0 auto;padding:24px clamp(36px,5vw,80px);
+}
+.main{flex:7;min-width:0}
+/* 右侧面板：固定悬浮，高度不超一屏 */
+.side{
+  flex:0 0 var(--side-w);min-width:0;
+  position:sticky; top:calc(var(--header-h) + 12px);
+  height:calc(100vh - var(--header-h) - 24px);
+  display:flex;
+}
+
+/* ========== 左侧主阅读区 ========== */
+.mindmap{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 14px 16px;color:var(--ink-light);font-size:14px;margin-bottom:24px;
+}
+.mindmap img{max-width:100%;border-radius:8px}
+/* 导图双版本切换 */
+.mm-switch{display:flex;justify-content:flex-end;gap:8px;margin-bottom:10px}
+.mm-btn{
+  font-size:13.5px;padding:4px 14px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-light);
+}
+.mm-btn:hover{border-color:var(--accent)}
+.mm-btn.active{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:600}
+.mm-view img{width:100%;display:block;border-radius:8px}
+/* 矢量导图交互：分支可点击折叠 */
+.mm-branch rect,.mm-branch text,.mm-arrow{cursor:pointer}
+.mm-branch:hover rect{stroke-width:2.5}
+.mm-children.collapsed{display:none}
+.mm-arrow{font-size:12.5px;user-select:none}
+
+.headline-block{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;margin-bottom:22px;
+}
+.headline-en{font-size:19.5px;font-weight:700;line-height:1.6;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+.headline-sub{display:block;font-size:15px;font-weight:400;color:var(--ink-light);margin-top:6px}
+
+.paragraph{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;margin-bottom:22px;
+}
+.p-label{
+  font-size:12.5px;color:var(--ink-light);letter-spacing:.08em;
+  margin-bottom:8px;text-transform:uppercase;
+}
+.en-block{
+  background:var(--paper);border-radius:6px;padding:4px 0;
+  font-size:17px;line-height:1.9;white-space:pre-wrap;
+}
+.zh-block{
+  background:var(--paper-trans);border-radius:8px;padding:12px 16px;
+  margin-top:10px;font-size:15.5px;color:#55524b;white-space:pre-wrap;
+}
+mark.hl{background:var(--hl);border-radius:3px;padding:0 1px}
+/* 正文中「有注释的单词」：淡绿底 + 虚线下划线，点击跳到该词注释 */
+mark.voc{
+  background:var(--voc);border-bottom:1px dashed var(--voc-line);
+  border-radius:3px;padding:0 1px;cursor:pointer;color:inherit;
+}
+mark.voc:hover{background:#e0eabf;border-bottom-color:var(--accent)}
+.note-item.flash{background:#fdf6db;border-radius:6px;box-shadow:0 0 0 6px #fdf6db}
+
+/* —— 本段注释组（默认收起） —— */
+.notes-toggle{
+  margin-top:12px;font-size:13.5px;color:var(--accent);background:none;
+  border:1px solid var(--accent);border-radius:6px;padding:4px 12px;cursor:pointer;
+}
+.notes-group{display:none;margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}
+.notes-group.open{display:block}
+.note-item{font-size:15px;margin-bottom:14px;line-height:1.8}
+.note-item b{color:var(--accent)}
+
+/* 锚点跳转补偿：不被固定标题栏挡住 */
+.paragraph,.headline-block,#practice,#main-reading,.mindmap,#side-panel{
+  scroll-margin-top:calc(var(--header-h) + 16px);
+}
+
+/* ========== 右侧查询面板（固定悬浮 + 分页） ========== */
+.side-inner{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px;display:flex;flex-direction:column;width:100%;height:100%;overflow:hidden;
+}
+.side-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;flex:none}
+.side-head h2{font-size:15px}
+.side-collapse{font-size:12px;color:var(--accent);background:var(--accent-light);border:none;border-radius:6px;padding:4px 10px;cursor:pointer}
+.side-body{display:flex;flex-direction:column;flex:1;min-height:0}
+.side-body.hidden{display:none}
+
+.search-box{margin-bottom:10px;flex:none}
+.search-box input{
+  width:100%;border:1px solid var(--line);border-radius:8px;
+  padding:9px 12px;font-size:15.5px;background:var(--bg);color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--accent-light);border-color:var(--accent)}
+.search-result{font-size:13.5px;color:var(--ink-light);margin-top:6px;line-height:1.9}
+.search-result a{color:var(--accent);text-decoration:none;margin-right:10px}
+
+/* 分页内容区：只有这一块滚动，搜索框与分页按钮固定 */
+.tab-panes{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;padding-right:2px}
+.tab-pane{display:none}
+.tab-pane.active{display:block}
+.tab-list{display:flex;flex-direction:column}
+.row{padding:7px 8px;border-radius:7px;border-bottom:1px solid var(--bg)}
+.row.row-hit{background:var(--hl)}
+.row:hover{background:#faf8f3}
+.row-top{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.row-top .w{font-weight:700;font-size:15px;color:var(--ink)}
+.row-top .ph{font-size:12.5px;color:var(--ink-light)}
+.row-top .src{
+  margin-left:auto;font-size:11.5px;color:var(--accent);text-decoration:none;
+  background:var(--accent-light);padding:1px 7px;border-radius:5px;white-space:nowrap;
+}
+.row .def{font-size:13.5px;color:#55524b;line-height:1.76;margin-top:4px}
+.row .def.role{color:var(--ink-light);border-left:2px solid var(--accent-light);padding-left:8px;margin-top:6px}
+
+/* 段落导航（第 3 页） */
+.p-nav{display:flex;flex-direction:column;gap:2px}
+.p-nav a{
+  display:block;padding:7px 10px;border-radius:6px;text-decoration:none;
+  color:var(--ink);font-size:14px;border-left:2px solid transparent;
+}
+.p-nav a:hover{background:var(--accent-light);border-left-color:var(--accent)}
+.p-nav a.sub{font-size:13.5px;color:var(--ink-light);padding-left:22px}
+.p-nav a .hint{display:block;font-size:12px;color:var(--ink-light);margin-top:1px;font-family:Menlo,monospace}
+
+/* 底部分页按钮 1 / 2 / 3 */
+.tab-bar{
+  flex:none;display:flex;gap:6px;margin-top:10px;padding-top:10px;
+  border-top:1px solid var(--line);
+}
+.tab-btn{
+  flex:1;font-size:12.5px;padding:8px 4px;border-radius:7px;cursor:pointer;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-light);
+  font-family:inherit;white-space:nowrap;
+}
+.tab-btn:hover{border-color:var(--accent);color:var(--accent)}
+.tab-btn.active{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:600}
+
+/* ========== 底部：翻译练习 ========== */
+.practice{
+  max-width:1400px;margin:0 auto;padding:0 clamp(36px,5vw,80px) 40px;
+}
+.practice h2{font-size:18px;margin-bottom:12px}
+.fold{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:12px;overflow:hidden;
+}
+.fold-head{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:12px 18px;font-size:14.5px;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;
+}
+.fold-body{display:none;padding:0 18px 16px;font-size:14.5px;white-space:pre-wrap}
+.fold.open .fold-body{display:block}
+.fold.open .fold-head .arrow{transform:rotate(90deg)}
+.fold-head .arrow{color:var(--ink-light);font-size:12px;transition:transform .2s}
+
+/* ========== 移动端自适应 ========== */
+@media (max-width:767px){
+  header{padding:0 clamp(24px,5.5vw,40px)}
+  header .head-inner{max-width:none}
+  .layout{flex-direction:column}
+  .main{flex:none;width:100%}
+  /* 窄屏：面板下沉页面底部，不再固定高度 */
+  .side{flex:none;width:100%;position:static;order:2;height:auto;display:block}
+  .side-inner{height:auto}
+  .tab-panes{max-height:56vh}
+  .practice{order:3}
+  header{padding:12px clamp(24px,5.5vw,40px) 10px}
+  .layout,.practice{padding-left:clamp(24px,5.5vw,40px);padding-right:clamp(24px,5.5vw,40px)}
+}
+
+/* ========== 手机（≤700px）：头部不再固定，压缩高度，把屏幕留给正文 ========== */
+@media (max-width:700px){
+  header{position:static;padding:12px clamp(24px,5.5vw,40px) 10px}
+  h1{font-size:17px;line-height:1.45}
+  .meta-row{display:block}
+  .meta{font-size:12px;margin-top:5px}
+  .meta span{margin-right:10px}
+  .tool-row{margin-top:8px;gap:8px}
+  .anchors{flex-wrap:nowrap;overflow-x:auto;gap:6px;padding-bottom:2px;-webkit-overflow-scrolling:touch}
+  .anchors::-webkit-scrollbar{display:none}
+  .anchors a{flex:none;font-size:12.5px;padding:4px 10px}
+  .print-btn{font-size:15px;padding:5px 9px;border-radius:999px}
+  .paragraph,.headline-block,#practice,#main-reading,.mindmap,#side-panel{scroll-margin-top:10px}
+  .layout{padding-top:14px}
+  .mindmap{padding:10px;margin-bottom:16px}
+  .paragraph,.headline-block{padding:14px}
+  header .head-inner{padding:14px}
+}
+
+/* ========== 打印按钮（屏幕显示） ========== */
+.print-btn{
+  flex:none;
+  border:1px solid var(--line);background:var(--paper);color:var(--ink-light);
+  font-size:15px;line-height:1;border-radius:8px;padding:6px 10px;cursor:pointer;
+  font-family:inherit;white-space:nowrap;
+}
+.print-btn:hover{color:var(--accent);border-color:var(--accent)}
+
+/* ========== 打印提示条：手机 / 微信内兜底 ========== */
+.print-tip{
+  position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));
+  transform:translate(-50%,10px);
+  max-width:min(92vw,460px);width:max-content;
+  background:rgba(28,32,38,.94);color:#f5f2ec;
+  font-size:13px;line-height:1.6;letter-spacing:.01em;
+  padding:10px 14px;border-radius:12px;
+  box-shadow:0 8px 24px rgba(0,0,0,.22);
+  z-index:9999;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;
+  text-align:center;
+}
+.print-tip.show{opacity:1;transform:translate(-50%,0)}
+
+/* ========== 打印引导卡片：iPhone / 微信内 ========== */
+.pg-mask{
+  position:fixed;inset:0;z-index:10000;
+  background:rgba(28,24,20,.44);
+  display:flex;align-items:flex-end;justify-content:center;
+  opacity:0;transition:opacity .22s ease;
+}
+.pg-mask.show{opacity:1}
+.pg-card{
+  width:100%;max-width:480px;
+  background:var(--paper,#fbf8f2);color:var(--ink,#2b2622);
+  border-radius:18px 18px 0 0;
+  padding:20px 20px calc(20px + env(safe-area-inset-bottom));
+  box-shadow:0 -10px 34px rgba(0,0,0,.2);
+  transform:translateY(16px);transition:transform .26s ease;
+  font-family:-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;
+}
+.pg-mask.show .pg-card{transform:translateY(0)}
+.pg-card h3{margin:0 0 6px;font-size:16px;font-weight:600;letter-spacing:.01em}
+.pg-card p{margin:0 0 12px;font-size:13px;line-height:1.7;color:var(--ink-light,#6b6259)}
+.pg-card ol{margin:0 0 16px;padding-left:20px;font-size:13.5px;line-height:1.85}
+.pg-card ol li{margin-bottom:2px}
+.pg-acts{display:flex;gap:10px}
+.pg-acts button{
+  flex:1;font-size:14px;padding:11px 0;border-radius:10px;cursor:pointer;
+  font-family:inherit;-webkit-tap-highlight-color:transparent;
+}
+.pg-primary{border:1px solid var(--accent,#8a6b4f);background:var(--accent,#8a6b4f);color:#fff}
+.pg-ghost{border:1px solid var(--line,#e2dad0);background:transparent;color:var(--ink-light,#6b6259)}
+@media print{.print-tip{display:none !important}.pg-mask{display:none !important}}
+
+/* ========== 打印样式：A4，仅标题 + 英文正文（v3 / Safari 兼容） ========== */
+@page{size:A4 portrait;margin:14mm 13mm}
+
+@media print{
+  html,body{
+    width:auto !important;max-width:none !important;
+    margin:0 !important;padding:0 !important;
+    background:#fff !important;color:#111 !important;
+    -webkit-text-size-adjust:100% !important;text-size-adjust:100% !important;
+  }
+  /* 一律不打印：导航 / 元信息 / 按钮 / 导图 / 侧栏 / 译文 / 注释 / 练习 / 提示层 */
+  .anchors,.meta,.tool-row,.print-btn,.mindmap,.side,.practice,
+  .zh-block,.notes-toggle,.notes-group,.mm-switch,
+  .print-tip,.pg-mask{display:none !important}
+  .meta-row{display:block !important;margin:0 !important}
+  header{
+    position:static !important;display:block !important;
+    background:#fff !important;border:none !important;box-shadow:none !important;
+    padding:0 0 6pt !important;margin:0 !important;
+  }
+  h1{font-size:17pt !important;line-height:1.35 !important;margin:0 0 5pt !important;color:#111 !important}
+  .layout{
+    display:block !important;max-width:none !important;
+    padding:0 !important;margin:0 !important;gap:0 !important;
+  }
+  .main,main{width:100% !important;max-width:none !important;flex:none !important;min-width:0 !important}
+  .paragraph,.headline-block{
+    background:#fff !important;border:none !important;border-radius:0 !important;
+    box-shadow:none !important;padding:0 !important;margin:0 0 8pt !important;
+  }
+  .p-label{font-size:8.5pt !important;color:#777 !important;letter-spacing:.06em !important;margin:0 0 3pt !important}
+  .en-block{
+    background:#fff !important;border:none !important;border-left:2px solid #ccc !important;
+    border-radius:0 !important;box-shadow:none !important;
+    padding:1pt 0 1pt 8pt !important;
+    font-size:10pt !important;line-height:1.55 !important;color:#111 !important;
+  }
+  mark.voc{
+    background:transparent !important;border-bottom:none !important;
+    padding:0 !important;color:inherit !important;font-weight:600 !important;
+  }
+  .headline-en{font-size:12pt !important;line-height:1.45 !important;color:#111 !important}
+  .headline-sub{font-size:9.5pt !important;color:#444 !important;font-style:italic !important;margin-top:3pt !important}
+  h2,h3{page-break-after:avoid}
+  a{color:#111 !important;text-decoration:none !important}
+}
+
+/* 紧凑打印：段落数较多（≥11）时启用，把打印从 3 页压回 2 页，只改间距不改内容 */
+@media print{
+  body.print-compact .paragraph,body.print-compact .headline-block{margin:0 0 4pt !important}
+  body.print-compact .p-label{margin:0 0 2pt !important}
+  body.print-compact .en-block{line-height:1.44 !important;padding:1pt 0 1pt 7pt !important}
+  body.print-compact h1{margin:0 0 4pt !important}
+}
+
+
+/* ========== 打印视图兜底：body.print-sheet（普通规则，任何 WebKit 都生效） ========== */
+body.print-sheet{background:#fff !important;margin:0 !important;padding:0 !important}
+body.print-sheet .layout{display:block !important}
+body.print-sheet .side,body.print-sheet .mindmap,body.print-sheet .practice,
+body.print-sheet .zh-block,body.print-sheet .notes-toggle,body.print-sheet .notes-group,
+body.print-sheet .mm-switch,body.print-sheet .anchors,body.print-sheet .tool-row,
+body.print-sheet .meta,body.print-sheet .print-tip,body.print-sheet .pg-mask{display:none !important}
+body.print-sheet .meta-row{display:block !important}
+body.print-sheet .main{width:100% !important;max-width:100% !important;margin:0 !important;padding:0 !important}
+body.print-sheet header,body.print-sheet .headline-block{background:none !important;border:none !important;box-shadow:none !important;padding:0 0 5pt !important;margin:0 0 8pt !important}
+body.print-sheet .paragraph{background:none !important;border:none !important;border-radius:0 !important;box-shadow:none !important;padding:0 0 8pt !important;color:#000 !important}
+body.print-sheet .paragraph .en-block{font-size:10pt !important;line-height:1.55 !important;color:#000 !important}
+body.print-sheet mark,body.print-sheet mark.voc{background:none !important;color:inherit !important}
+body.print-sheet .p-label{color:#555 !important}
+
+/* 打印分页控制：段落序号 / 标题不孤悬页底 */
+.p-label{break-after:avoid !important;page-break-after:avoid !important}
+h1,.headline-block{break-after:avoid !important;page-break-after:avoid !important}
+
+/* 返回日历入口：文章页独立打开时（首页点击直达），顶部提供回日历链接 */
+.back-cal{display:inline-block;font-size:13px;color:#4a6fa5;text-decoration:none;padding:0 0 8px}
+.back-cal:hover{color:#2c4a7c}
+.back-cal:active{opacity:.55}
+/* 上一篇 / 下一篇 跳转 */
+.seq-nav{display:flex;gap:14px;margin:2px 0 8px;font-size:13px;flex-wrap:wrap}
+.seq-nav a{display:inline-flex;flex-direction:column;max-width:48%;text-decoration:none;color:#4a6fa5;padding:5px 12px;border:1px solid #d8e0ec;border-radius:9px;background:#f7f9fc;transition:.15s}
+.seq-nav a:hover{color:#2c4a7c;border-color:#9fb6d6;background:#eef3fa}
+.seq-nav .seq-l{font-weight:600;font-size:12px;color:#6b7d97;letter-spacing:.5px}
+.seq-nav .seq-t{font-size:13px;color:#33475f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;margin-top:1px}
+.seq-nav .seq-next{text-align:right;align-items:flex-end;margin-left:auto}
+@media print{.back-cal,.seq-nav{display:none !important}}
+body.print-sheet .back-cal,body.print-sheet .seq-nav{display:none !important}
+
+/* ===== print-hardened-v1：WebKit / Safari 打印分页加固，勿删 ===== */
+@media print{
+  html,body{height:auto !important;min-height:0 !important;overflow:visible !important}
+  /* 非正文块彻底移出流：固定定位 / 视口高元素是 Safari 空白页的头号来源 */
+  .side,.mindmap,.mm-switch,.mm-legend,.practice,.anchors,.tool-row,.meta,
+  .zh-block,.notes-toggle,.notes-group,.print-tip,.pg-mask,.back-cal,.print-btn{
+    display:none !important;position:static !important;
+    height:0 !important;min-height:0 !important;max-height:0 !important;
+    margin:0 !important;padding:0 !important;border:0 !important;
+    overflow:hidden !important;
+  }
+  /* flex 容器分页在 WebKit 上不可靠，一律摊成块级文档流 */
+  .layout,.main,main,.paragraph,.headline-block,header,section,.en-block{
+    display:block !important;float:none !important;
+    width:auto !important;max-width:none !important;
+  }
+  header{
+    position:static !important;
+    -webkit-backdrop-filter:none !important;backdrop-filter:none !important;
+  }
+  header .head-inner{
+    position:static !important;max-width:none !important;margin:0 !important;padding:0 !important;
+    background:none !important;border:0 !important;
+    -webkit-backdrop-filter:none !important;backdrop-filter:none !important;
+  }
+  /* 分页控制：只留低风险的 avoid，高块不 avoid */
+  h1{break-after:avoid !important;page-break-after:avoid !important}
+  .headline-block{break-after:auto !important;page-break-after:auto !important;
+                   break-inside:auto !important;page-break-inside:auto !important}
+  .paragraph,.en-block{break-inside:auto !important;page-break-inside:auto !important}
+  .p-label{break-after:avoid !important;page-break-after:avoid !important}
+  p{orphans:2 !important;widows:2 !important}
+}
+body.print-sheet header{position:static !important;
+  -webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+body.print-sheet .head-inner{background:none!important;border:0!important;padding:0!important;max-width:none!important}
+body.print-sheet .layout,body.print-sheet .main{display:block !important}
+/* ========== 右侧查询面板：宽屏默认收成竖条，点击展开（side-rail-v1） ========== */
+/* 平板（768–1080）：展开态是右侧抽屉浮层，正文宽度不变、不重排，只盖住右侧一小条 */
+@media (min-width:768px) and (max-width:1080px){
+  body:not(.side-collapsed) .side{
+    position:fixed;z-index:70;right:12px;
+    top:calc(var(--header-h) + 12px);
+    width:min(360px,64vw);height:calc(100vh - var(--header-h) - 24px);
+    flex:none;min-width:0;
+  }
+  body:not(.side-collapsed) .side-inner{
+    box-shadow:0 16px 40px rgba(24,25,28,.22),0 2px 8px rgba(24,25,28,.10);
+  }
+  body:not(.side-collapsed) .side-collapse{font-size:12.5px;padding:4px 8px}
+  header .head-inner{max-width:none}
+}
+@media (min-width:768px){
+  body.side-collapsed .layout{gap:14px}
+  body.side-collapsed .side{flex:0 0 60px;width:60px;min-width:0;height:auto}
+  body.side-collapsed .side-inner{
+    background:transparent;border:0;padding:0;height:auto;display:block;overflow:visible;
+  }
+  body.side-collapsed .side-head{margin:0;padding:0;display:block}
+  body.side-collapsed .side-head h2{display:none}
+  body.side-collapsed .side-collapse{
+    writing-mode:vertical-rl;-webkit-writing-mode:vertical-rl;
+    display:block;margin:0 auto;width:38px;height:auto;padding:18px 0;
+    border-radius:999px;border:1px solid var(--line);
+    background:var(--accent-light);color:var(--accent);
+    font-size:13px;letter-spacing:.2em;line-height:1;
+  }
+  body.side-collapsed .side-collapse:hover{border-color:var(--accent);filter:brightness(.98)}
+  body.side-collapsed .side-body{display:none}
+}
+/* ===== 逐段朗读 para-audio-v3 ===== */
+.p-label{display:flex;align-items:center;gap:8px}
+.p-label .p-label-text{flex:none}
+.p-audio{appearance:none;border:none;background:transparent;cursor:pointer;
+  padding:3px;line-height:0;color:var(--ink-light);border-radius:6px;
+  transition:color .15s,background .15s}
+.p-audio:hover{color:#0F6E56;background:rgba(15,110,86,.08)}
+.p-audio:focus-visible{outline:2px solid #0F6E56;outline-offset:1px}
+.p-audio svg{width:16px;height:16px;display:block}
+.p-audio .pa-w1,.p-audio .pa-w2{opacity:.45;transition:opacity .15s}
+.p-audio:hover .pa-w1,.p-audio:hover .pa-w2{opacity:.75}
+.p-audio.playing{color:#0F6E56}
+.p-audio.playing .pa-w1{opacity:1;animation:paWave 1.2s ease-in-out infinite}
+.p-audio.playing .pa-w2{opacity:1;animation:paWave 1.2s ease-in-out infinite reverse}
+@keyframes paWave{0%,100%{opacity:.2}50%{opacity:1}}
+.p-audio.error{color:#b3543e}
+@media print{.p-audio{display:none !important}}
+/* ===== 连续播放 para-audio-title-v2 ===== */
+.pa-loop{appearance:none;border:1px solid rgba(24,25,28,.25);background:transparent;cursor:pointer;
+  font:inherit;font-size:12px;line-height:1;color:var(--ink-light);
+  padding:4px 9px;border-radius:999px;transition:color .15s,background .15s,border-color .15s;
+  white-space:nowrap;flex:none}
+.pa-loop:hover{color:#0F6E56;border-color:#0F6E56;background:rgba(15,110,86,.08)}
+.pa-loop.on{color:#fff;background:#0F6E56;border-color:#0F6E56}
+.pa-loop:focus-visible{outline:2px solid #0F6E56;outline-offset:1px}
+@media print{.pa-loop{display:none !important}}
+</style>
+<style id="print-compact">@media print{
+  .paragraph,.headline-block{margin:0 0 5pt !important}
+  .p-label{margin:0 0 2pt !important}
+  .en-block{line-height:1.48 !important}
+  h1{margin:0 0 4pt !important}
+}</style>
+<style id="pager-css">
+/* 上一篇 / 下一篇：与「返回日历」同行，右侧双箭头，悬停出字 */
+.head-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.pager{display:flex;align-items:center;gap:6px;flex:none;margin:0}
+.pg-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;
+  width:30px;height:30px;border-radius:50%;flex:none;
+  color:#4a6fa5;background:rgba(74,111,165,.10);text-decoration:none;
+  font:600 15px/1 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-tap-highlight-color:transparent;transition:background .15s,color .15s,transform .15s}
+.pg-btn:hover,.pg-btn:focus-visible{background:#4a6fa5;color:#fff;transform:translateY(-1px)}
+.pg-btn:active{transform:translateY(0)}
+.pg-btn.is-off{background:transparent;color:#cfc9bd;pointer-events:none;cursor:default}
+.pg-tip{position:absolute;top:calc(100% + 7px);left:50%;
+  transform:translateX(-50%) translateY(-4px);
+  padding:4px 9px;border-radius:6px;background:#3d3a34;color:#fff;
+  font:500 12px/1.3 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  white-space:nowrap;opacity:0;visibility:hidden;pointer-events:none;z-index:90;
+  transition:opacity .15s,visibility .15s,transform .15s}
+.pg-tip:before{content:"";position:absolute;bottom:100%;left:50%;transform:translateX(-50%);
+  border:5px solid transparent;border-bottom-color:#3d3a34}
+.pg-btn:hover .pg-tip,.pg-btn:focus-visible .pg-tip{opacity:1;visibility:visible;
+  transform:translateX(-50%) translateY(0)}
+@media print{.pager{display:none !important}}
+body.print-sheet .pager{display:none !important}
+</style>
+</head>
+<body class="print-compact">
+
+<!-- ==================== 页面头部 ==================== -->
+<header>
+  <div class="head-inner">
+  <div class="head-top"><a class="back-cal" href="../../../index.html?d=2026-12-24" onclick="try{var h=new URL(this.href,location.href),r=document.referrer?new URL(document.referrer):null,f=function(p){return p.replace(/index\.html$/,'').replace(/\/$/,'')};if(history.length-1&&r&&r.origin===location.origin&&f(r.pathname)===f(h.pathname)){event.preventDefault();setTimeout(function(){history.back()},0)}}catch(e){}">← 返回日历</a><nav class="pager" aria-label="文章翻页"><a class="pg-btn pg-prev" href="/outward-reading/articles/2026/12/2026-12-23_001.reading.html" aria-label="上一篇"><span class="pg-ico" aria-hidden="true">←</span><span class="pg-tip" role="tooltip">上一篇</span></a><span class="pg-btn pg-next is-off" aria-hidden="true"><span class="pg-ico">→</span></span></nav></div>
+  <div class="meta-row">
+    <h1>The words that defined 2026 tell a story about our anxieties, and aspirations</h1>
+    <div class="meta">
+      <span>日期：2026-12-24</span>
+      <span>分类：美国《洛杉矶时报》外刊讲解 第1268天</span>
+      <span>阅读时长：约 12 分钟</span>
+    </div>
+  </div>
+  <div class="tool-row">
+    <nav class="anchors">
+      <a href="#main-reading">正文</a>
+      <a href="#side-panel" onclick="showTab(1)">词汇</a>
+      <a href="#side-panel" onclick="showTab(2)">专有名词</a>
+      <a href="#practice">练习</a>
+    </nav>
+    <button class="print-btn" onclick="doPrint()" title="A4 打印：仅标题与英文正文" aria-label="打印">🖨</button>
+  </div>
+  </div>
+</header>
+
+<div class="layout">
+
+  <!-- ==================== 左侧主阅读区 ==================== -->
+  <main class="main" id="main-reading">
+
+    <!-- 思维导图 -->
+        <section class="paragraph headline-block" id="p-headline">
+      <div class="p-label">洛杉矶时报 · 标题</div>
+      <div class="headline-en">The words that defined 2026 <mark class="voc" data-note="n-p-headline-1">tell a story about</mark> our <mark class="voc" data-note="n-p-headline-2">anxieties</mark>, and <mark class="voc" data-note="n-p-headline-3">aspirations</mark></div>
+      <div class="zh-block">全球五大词典公布2026年度词汇：读懂这几个单词，就读懂了这一年。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看标题注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p-headline-1"><b>tell a story about</b> /tel ə ˈstɔːri əˈbaʊt/ phr.<br>英文释义：To reveal information about a situation or help people understand something through particular facts or details.<br>中文释义：讲述关于……的故事；揭示；反映<br>文中意：通过年度词汇揭示人们内心的焦虑与渴望，反映社会的真实状态。例句1：The empty shops tell a story about the decline of the local economy. 那些空荡荡的商铺折射出当地经济的衰退。例句2：The clothes we wear often tell a story about our identity. 我们穿的衣服往往反映着我们的身份认同。</div>
+        <div class="note-item" id="n-p-headline-2"><b>anxiety</b> /æŋˈzaɪəti/ n.<br>英文释义：A feeling of worry, nervousness or fear about something that might happen in the future.<br>中文释义：焦虑；忧虑；不安；令人担忧的事<br>文中意：人们对人工智能发展、经济压力以及人类未来等问题产生的种种焦虑。此处使用复数形式，指不同方面的忧虑。例句1：There is growing anxiety about the impact of artificial intelligence on employment. 人们对人工智能给就业带来的影响日益感到担忧。例句2：The novel reflects the fears and anxieties of modern society. 这部小说反映了现代社会的恐惧与焦虑。</div>
+        <div class="note-item" id="n-p-headline-3"><b>aspiration</b> /ˌæspəˈreɪʃən/ n.<br>英文释义：A strong desire or ambition to achieve something important in the future.<br>中文释义：渴望；抱负；志向；追求<br>文中意：人们对自我提升、掌握自身命运以及拥有更美好未来的种种渴望与追求。例句1：She has always had aspirations to become a successful writer. 她一直怀有成为一名成功作家的抱负。例句2：The film captures the hopes and aspirations of a younger generation. 这部电影展现了年轻一代的希望与追求。</div>
+      </div>
+    </section>
+
+    <!-- Paragraph 1 -->
+        <section class="paragraph" id="p1">
+      <div class="p-label">Paragraph 1</div>
+      <div class="en-block en">Dictionary publishers are <mark class="voc" data-note="n-p1-1">looking to</mark> sum up 2026 in one word — and <mark class="voc" data-note="n-p1-2">landed on</mark> references ranging from artificial intelligence, a <mark class="voc" data-note="n-p1-3">collective</mark> sense of <mark class="voc" data-note="n-p1-4">doom</mark> and some of the internet’s greatest hits. From “<mark class="voc" data-note="n-p1-5">slopaganda</mark>” to “<mark class="voc" data-note="n-p1-6">agency</mark>,” anxieties around AI are <mark class="voc" data-note="n-p1-7">taking center stage</mark>, along with existential questions about <mark class="voc" data-note="n-p1-8">where</mark> humans stand in a world increasingly dominated by technology. Meanwhile, some <mark class="voc" data-note="n-p1-9">slang</mark> popularized by social media keeps <mark class="voc" data-note="n-p1-10">cementing</mark> its place in the record books, with a particular focus on “<mark class="voc" data-note="n-p1-11">maxxing</mark>” every part of your life.</div>
+      <div class="zh-block">各大词典出版商正试图用一个词来概括2026年，而他们最终选出的词汇涉及人工智能、集体性的末日感，以及互联网上一些最热门的流行事物。从“AI垃圾宣传”到“自主行动能力”，围绕人工智能的焦虑正成为关注的焦点，与此同时，人们也开始思考一些关乎自身存在的根本性问题：在一个日益由技术主导的世界里，人类究竟处于怎样的位置？与此同时，一些经由社交媒体流行起来的俚语，也在不断巩固自己在历史记录中的地位，其中尤为引人注目的是将生活的方方面面都“优化到极致”。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p1-1"><b>look to do sth.</b> /lʊk tə duː ˈsʌmθɪŋ/ phr.<br>英文释义：To intend, expect or try to do something.<br>中文释义：打算做某事；试图做某事；希望做某事<br>文中意：各大词典出版商试图用一个词来概括整个2026年。例句1：The company is looking to expand into overseas markets. 这家公司正计划拓展海外市场。例句2：Many young people are looking to achieve financial independence. 许多年轻人都希望实现经济独立。</div>
+        <div class="note-item" id="n-p1-2"><b>land on</b> /lænd ɑːn/ phr.v.<br>英文释义：To finally choose or decide on something after considering different possibilities.<br>中文释义：落在……上；最终选定；最终决定<br>文中意：各大词典出版商经过一番考量后，最终选定了各自的年度词汇。例句1：After hours of discussion, we finally landed on a solution. 经过数小时的讨论，我们最终确定了一个解决方案。例句2：They considered dozens of names before landing on this one. 他们考虑了几十个名字后，最终选定了这一个。</div>
+        <div class="note-item" id="n-p1-3"><b>collective</b> /kəˈlektɪv/ adj.<br>英文释义：Shared by or involving all members of a particular group.<br>中文释义：集体的；共同的；共有的<br>文中意：由社会中的许多人共同感受到的、具有群体性的情绪。例句1：Climate change requires collective action. 应对气候变化需要集体行动。例句2：The tragedy remains deeply rooted in the nation's collective memory. 这场悲剧依然深深扎根于这个民族的集体记忆之中。</div>
+        <div class="note-item" id="n-p1-4"><b>doom</b> /duːm/ n.<br>英文释义：Death, destruction or a terrible fate that is considered difficult or impossible to avoid.<br>中文释义：厄运；毁灭；劫难；末日<br>文中意：人们对未来可能发生严重灾难或走向毁灭的悲观预期。例句1：The report predicted economic doom for the country. 这份报告预测该国经济将面临灾难。例句2：The constant stream of bad news filled him with a sense of doom. 接连不断的坏消息让他充满了大难临头的感觉。</div>
+        <div class="note-item" id="n-p1-5"><b>slopaganda</b> /ˌslɑːpəˈɡændə/ n.<br>英文释义：Low-quality AI-generated content used to spread propaganda or influence public opinion.<br>中文释义：AI垃圾宣传；利用人工智能生成的低质量内容进行的舆论宣传<br>文中意：由slop（低质量的AI生成内容）和propaganda（宣传）构成的混成词，指利用人工智能批量制造低质量内容，以传播特定观点或影响公众舆论的现象。例句1：Social media platforms are struggling to control the spread of slopaganda. 社交媒体平台正努力遏制AI垃圾宣传的传播。例句2：Slopaganda can make it harder for people to distinguish fact from fiction. AI垃圾宣传可能让人们更难分辨事实与虚构。</div>
+        <div class="note-item" id="n-p1-6"><b>agency</b> /ˈeɪdʒənsi/ n.<br>英文释义：The ability to make independent choices and act according to one's own intentions.<br>中文释义：代理机构；专门机构；自主行动能力；能动性；主体性<br>文中意：人类独立思考、自主做出决定并付诸行动的能力，强调人在技术时代对自身行为和命运的掌控。例句1：Education can give individuals a greater sense of agency. 教育可以让个人获得更强的自主感。例句2：People fear that excessive reliance on technology will undermine human agency. 人们担心过度依赖技术会削弱人类的自主行动能力。</div>
+        <div class="note-item" id="n-p1-7"><b>take center stage</b> /teɪk ˈsentər steɪdʒ/ phr.<br>英文释义：To become the most important or noticeable subject of attention.<br>中文释义：占据舞台中央；成为关注的焦点；成为核心议题<br>文中意：围绕人工智能的焦虑成为今年年度词汇评选中最受关注的议题。例句1：Economic issues took center stage during the election. 经济问题在选举期间成为关注的焦点。例句2：Climate change is expected to take center stage at the upcoming summit. 气候变化预计将成为即将举行的峰会的核心议题。</div>
+        <div class="note-item" id="n-p1-8"><b>where sb. stands</b> /wer ˈsʌmbədi stændz/ phr.<br>英文释义：The position, status or situation that someone has in relation to other people or things.<br>中文释义：某人所处的位置；某人的地位；某人的立场；某人的处境<br>文中意：在一个日益由技术主导的世界中，人类究竟占据怎样的地位、扮演怎样的角色。例句1：I need to know where I stand in this relationship. 我需要知道自己在这段关系中究竟处于什么位置。例句2：The company is trying to understand where it stands in the global market. 这家公司正试图弄清自己在全球市场中所处的地位。</div>
+        <div class="note-item" id="n-p1-9"><b>slang</b> /slæŋ/ n.<br>英文释义：Very informal words and expressions used by particular groups of people, especially in conversation.<br>中文释义：俚语；俗语；非正式流行用语<br>文中意：在社交媒体及特定网络群体中广泛使用并逐渐流行起来的网络用语。例句1：Teenagers often use slang that their parents cannot understand. 青少年经常使用父母听不懂的俚语。例句2：Much of today's internet slang originates from online communities. 如今许多网络俚语都起源于网络社群。</div>
+        <div class="note-item" id="n-p1-10"><b>cement one's place in</b> /sɪˈment wʌnz pleɪs ɪn/ phr.<br>英文释义：To firmly establish one's position or importance in a particular field, group or period of history.<br>中文释义：巩固某人在……中的地位；确立某人在……中的重要位置<br>文中意：网络流行语通过获得权威词典的认可，进一步确立了自己在语言历史记录中的地位。例句1：The discovery cemented her place in scientific history. 这一发现巩固了她在科学史上的地位。例句2：The film cemented his place in Hollywood as a leading actor. 这部电影巩固了他作为一线演员在好莱坞的地位。</div>
+        <div class="note-item" id="n-p1-11"><b>maxxing</b> /ˈmæksɪŋ/ n.<br>英文释义：The practice of pursuing an activity to the fullest or optimizing a particular aspect of one's life as much as possible.<br>中文释义：极致优化；最大化；将某件事做到极致<br>文中意：一种强调通过各种方式将个人生活的方方面面提升至最佳状态的网络流行概念，源自 maximize（使最大化）。例句1：The trend of maxxing every aspect of life can put enormous pressure on young people. 将生活的方方面面都优化到极致的潮流可能给年轻人带来巨大的压力。例句2：Some people see maxxing as a path to self-improvement, while others find it exhausting. 一些人将极致优化视为自我提升的途径，而另一些人则觉得这令人精疲力竭。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p2">
+      <div class="p-label">Paragraph 2</div>
+      <div class="en-block en">Word of the year selections aren’t an exact science. Between dictionary lookups and public votes or wider trends, publishers each have different methods for determining what to put in <mark class="voc" data-note="n-p2-1">the top spot</mark>. No one term can serve as a sweeping definition of society, and most of this year’s choices have a longer history. But they’re perhaps seeing new curiosity and meanings, or simply “show that a lot of people suddenly needed a handy way to describe something,” explains <mark class="voc" data-note="n-p2-2">linguist</mark> Daria Bahtina, a lecturer at UCLA.</div>
+      <div class="zh-block">年度词汇的评选并不是一门精确的科学。从词典查询次数到公众投票，再到更广泛的社会趋势，各家出版机构都有自己不同的方法来决定哪个词能够拔得头筹。没有任何一个词能够全面概括整个社会的面貌，而且今年入选的大多数词汇都有着更为悠久的历史。不过，这些词汇或许正在引发人们新的好奇心，也被赋予了新的含义，或者它们仅仅“表明许多人突然需要一种简便的方式来描述某种事物”，加州大学洛杉矶分校的讲师、语言学家达里娅·巴赫蒂娜解释道。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p2-1"><b>the top spot</b> /ðə tɑːp spɑːt/ n.<br>英文释义：The highest or most important position in a ranking or competition.<br>中文释义：首位；榜首；第一名；最高位置<br>文中意：年度词汇评选中的第一名，即最终获得年度词汇称号的位置。例句1：The song remained in the top spot for six consecutive weeks. 这首歌连续六周位居榜首。例句2：Several companies are competing for the top spot in the global smartphone market. 多家公司正在争夺全球智能手机市场的头把交椅。</div>
+        <div class="note-item" id="n-p2-2"><b>linguist</b> /ˈlɪŋɡwɪst/ n.<br>英文释义：A person who studies language, including its structure, development and use.<br>中文释义：语言学家；语言研究者；通晓多种语言的人<br>文中意：专门研究语言的结构、演变及其社会使用情况的学者，此处指达里娅·巴赫蒂娜。例句1：Linguists study how languages change over time. 语言学家研究语言如何随着时间的推移而发生变化。例句2：Many linguists are interested in the influence of social media on language. 许多语言学家对社交媒体给语言带来的影响感兴趣。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p3">
+      <div class="p-label">Paragraph 3</div>
+      <div class="en-block en">At least three of 2026’s words of the year <mark class="voc" data-note="n-p3-1">nod to</mark> AI’s <mark class="voc" data-note="n-p3-2">growing grip on</mark> the world. Oxford University Press <mark class="voc" data-note="n-p3-3">went with</mark> “slopaganda” — referring to online “slop,” now widely known as low-quality content made with generative AI, and its use to <mark class="voc" data-note="n-p3-4">amplify</mark> <mark class="voc" data-note="n-p3-5">propaganda</mark>. Merriam-Webster selected “agency” to reflect humans’ ability (and an aim of some machines they’ve created) to <mark class="voc" data-note="n-p3-6">act on</mark> their own. And Cambridge Dictionary chose the word “human,” specifically as an adjective, during a time where so much of what we see is saturated by AI.</div>
+      <div class="zh-block">2026年的年度词汇中，至少有三个反映了人工智能对世界日益增强的掌控力。牛津大学出版社选择了“slopaganda”（AI垃圾宣传）一词，它指的是互联网上的“slop”——如今人们普遍将其理解为利用生成式人工智能制作的低质量内容——以及利用这些内容来扩大宣传影响力的做法。韦氏词典选择了“agency”（自主行动能力）一词，以体现人类自主采取行动的能力（这也是人类所创造的某些机器试图实现的目标）。而在我们所看到的大量内容都充斥着人工智能的时代，剑桥词典选择了“human”（人类的）一词，具体而言，是它作为形容词时的用法。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p3-1"><b>nod to</b> /nɑːd tə/ phr.v.<br>英文释义：To acknowledge or make an indirect reference to someone or something.<br>中文释义：向……点头；向……致意；呼应；间接反映<br>文中意：这些年度词汇以各自不同的方式反映了人工智能对世界日益增强的影响力。例句1：The film nods to several classic Hollywood movies. 这部电影向多部好莱坞经典影片致敬。例句2：The new policy nods to growing public concerns about privacy. 这项新政策在一定程度上回应了公众对隐私问题日益增长的担忧。</div>
+        <div class="note-item" id="n-p3-2"><b>one's growing grip on sth.</b> /wʌnz ˈɡroʊɪŋ ɡrɪp ɑːn ˈsʌmθɪŋ/ phr.<br>英文释义：The increasing power, control or influence that someone or something has over a particular thing.<br>中文释义：对……日益增强的掌控力；对……不断加强的控制<br>文中意：grip本义为“紧握、抓紧”，此处比喻人工智能对整个世界日益增强的掌控力，隐含着一种越来越难以摆脱的意味。例句1：The company's growing grip on the global market has raised concerns about fair competition. 这家公司对全球市场日益增强的掌控力引发了人们对公平竞争的担忧。例句2：Many parents are worried about social media's growing grip on their children's lives. 许多父母担心社交媒体对孩子生活的掌控越来越强。</div>
+        <div class="note-item" id="n-p3-3"><b>go with</b> /ɡoʊ wɪð/ phr.v.<br>英文释义：To choose or accept a particular option after considering different possibilities.<br>中文释义：与……相配；伴随；选择；决定采用<br>文中意：牛津大学出版社经过考量后，最终选择了slopaganda作为年度词汇。例句1：After considering all the alternatives, we decided to go with the original plan. 在考虑了所有备选方案之后，我们决定采用最初的计划。例句2：The director went with an unknown actor for the leading role. 导演最终选择了一位名不见经传的演员出演主角。</div>
+        <div class="note-item" id="n-p3-4"><b>amplify</b> /ˈæmplɪfaɪ/ v.<br>英文释义：To increase the strength, effect, importance or reach of something.<br>中文释义：放大；增强；扩大；加强；扩大……的影响力<br>文中意：利用人工智能生成的低质量内容扩大宣传信息的传播范围，增强其对公众舆论的影响力。例句1：Social media can amplify both accurate information and false rumors. 社交媒体既可以扩大准确信息的传播，也可以放大虚假谣言的影响。例句2：The economic crisis amplified existing social inequalities. 经济危机加剧了原本就存在的社会不平等。</div>
+        <div class="note-item" id="n-p3-5"><b>propaganda</b> /ˌprɑːpəˈɡændə/ n.<br>英文释义：Information, ideas or opinions spread deliberately to influence people's beliefs or behavior, often in a biased or misleading way.<br>中文释义：宣传；鼓吹；带有倾向性或误导性的宣传信息；政治宣传<br>文中意：为了影响公众的思想、态度或行为而有目的地传播的信息，通常具有较强的立场倾向，在本文中带有贬义色彩。例句1：The government used propaganda to gain public support for the war. 政府利用宣传来争取公众对战争的支持。例句2：It can be difficult to distinguish genuine news from political propaganda. 人们有时很难区分真实新闻与政治宣传。</div>
+        <div class="note-item" id="n-p3-6"><b>act on one's own</b> /ækt ɑːn wʌnz oʊn/ phr.<br>英文释义：To be completely filled or heavily influenced by a particular substance, thing or quality.<br>中文释义：被……浸透；充斥着……；遍布……；深受……影响<br>文中意：saturate本义为“使浸透、使饱和”，此处比喻人工智能已经广泛渗透到人们日常接触的大量信息和内容之中。例句1：The soil was saturated with water after several days of heavy rain. 连日暴雨过后，土壤已经被雨水浸透了。例句2：Our digital environment is increasingly saturated with AI-generated content. 我们的数字环境中正充斥着越来越多由人工智能生成的内容。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p4">
+      <div class="p-label">Paragraph 4</div>
+      <div class="en-block en">“Mass quantities of AI-generated content are <mark class="voc" data-note="n-p4-1">vying for</mark> our attention in a way that’s <mark class="voc" data-note="n-p4-2">sort of</mark> unlike anything we’ve seen before,” said Melissa Baese-Berk, professor of <mark class="voc" data-note="n-p4-3">linguistics</mark> at the University of Chicago. Many are learning how to “<mark class="voc" data-note="n-p4-4">verbalize</mark> our concerns about these tools,” she explained, such as through terms like “slopaganda.” <mark class="voc" data-note="n-p4-5">Grappling with</mark> how to talk about this technology arrives as wider AI <mark class="voc" data-note="n-p4-6">doomsday</mark> fears <mark class="voc" data-note="n-p4-7">pile up</mark>. And for Baese-Berk, the “human” and “agency” selections also help <mark class="voc" data-note="n-p4-8">pivot the focus back to</mark> people. Instead of “what can the technology do?” the key question is “what can humans do?” she explains — and perhaps an intention to prevent AI from taking over certain tasks.</div>
+      <div class="zh-block">“大量由人工智能生成的内容正以一种我们过去几乎从未见过的方式争夺着我们的注意力，”芝加哥大学语言学教授梅丽莎·⻉斯-伯克说道。她解释说，许多人正在学习如何“用语言表达我们对这些工具的担忧”，例如通过“slopaganda”这样的词汇。正当人们努力思索该如何谈论这项技术时，社会上对于人工智能可能带来末日灾难的恐惧也在不断累积。在⻉斯-伯克看来，“human”和“agency”的当选也有助于将关注的焦点重新转回人类自身。她解释说，关键问题不再是“这项技术能做什么？”，而是“人类能做什么？”——这其中或许还蕴含着一种意愿，即阻止人工智能接管某些任务。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p4-1"><b>vie for</b> /vaɪ fɔːr/ phr.v.<br>英文释义：To compete with other people or things in order to obtain or achieve something.<br>中文释义：争夺；竞争；竞相争取<br>文中意：大量由人工智能生成的内容相互竞争，试图吸引并占据人们有限的注意力。vie的现在分词形式为vying，过去式和过去分词为vied。例句1：Several major companies are vying for a share of the emerging market. 几家大型公司正在争夺这一新兴市场的份额。例句2：Countless advertisements vie for our attention every day. 每天都有无数的广告争夺着我们的注意力。</div>
+        <div class="note-item" id="n-p4-2"><b>sort of</b> /sɔːrt əv/ phr.<br>英文释义：Used to make a statement less direct, less certain or less strong.<br>中文释义：有点儿；某种程度上；可以说是；算是<br>文中意：在口语中起缓和语气的作用，使说话者关于这种现象前所未见的判断不至于过于绝对。例句1：I felt sort of uncomfortable talking about my personal life. 谈论自己的私生活让我感到有些不自在。例句2：The experience sort of changed the way I see the world. 这段经历在某种程度上改变了我看待世界的方式。</div>
+        <div class="note-item" id="n-p4-3"><b>linguistics</b> /lɪŋˈɡwɪstɪks/ n.<br>英文释义：The scientific study of language, including its structure, meaning, development and use.<br>中文释义：语言学<br>文中意：研究语言的结构、含义、演变及使用规律的学科。虽然以-s结尾，但作为学科名称时通常视为单数。例句1：Linguistics helps us understand how human language works. 语言学帮助我们理解人类语言的运作方式。例句2：She developed an interest in linguistics while studying foreign languages. 她在学习外语的过程中对语言学产生了兴趣。</div>
+        <div class="note-item" id="n-p4-4"><b>verbalize</b> /ˈvɜːrbəlaɪz/ v.<br>英文释义：To express thoughts, feelings or ideas in words.<br>中文释义：用语言表达；用言语表述；将想法或感受说出来<br>文中意：将人们内心原本模糊、难以描述的对人工智能的担忧转化为具体的语言表达。由verbal （言语的）加动词后缀-ize构成。例句1：Children often find it difficult to verbalize their emotions. 孩子们常常发现自己很难用语言表达情绪。例句2：Learning to verbalize your fears can be the first step toward overcoming them. 学会用语言表达自己的恐惧，可能是克服恐惧的第一步。</div>
+        <div class="note-item" id="n-p4-5"><b>grapple with</b> /ˈɡræpəl wɪð/ phr.v.<br>英文释义：To make a determined effort to understand or deal with a difficult problem or situation.<br>中文释义：与……搏斗；努力解决；费力应对；苦苦思索<br>文中意：人们正在努力思考应该如何用恰当的语言来描述和讨论人工智能这项技术。grapple本义为“扭打、搏斗”，引申为与复杂的问题作斗争。例句1：Governments around the world are grappling with the challenges of an aging population. 世界各国政府都在努力应对人口老龄化带来的挑战。例句2：Many young people grapple with the question of what gives their lives meaning. 许多年轻人都在苦苦思索究竟是什么赋予了自己的人生意义。</div>
+        <div class="note-item" id="n-p4-6"><b>doomsday</b> /ˈduːmzdeɪ/ n.<br>英文释义：The day when the world is believed to end, or a time when a terrible disaster is expected to happen.<br>中文释义：世界末日；最后审判日；大灾难；毁灭之日<br>文中意：在AI doomsday fears中作名词定语，指人们担心人工智能可能给人类带来毁灭性灾难的恐惧。由doom（毁灭、厄运）和day（一天）构成。例句1：The film presents a doomsday scenario in which machines take control of the world. 这部电影描绘了一幅机器掌控世界的末日景象。例句2：Some scientists have warned against exaggerated doomsday predictions. 一些科学家提醒人们警惕夸大其词的末日预言。</div>
+        <div class="note-item" id="n-p4-7"><b>pile up</b> /paɪl ʌp/ phr.v.<br>英文释义：To increase in number or amount, often to a level that becomes difficult to manage.<br>中文释义：堆积；积压；不断累积；越积越多<br>文中意：社会上对于人工智能可能引发末日灾难的恐惧正在不断累积，强调负面情绪逐渐加剧。例句1：Unpaid bills began to pile up after he lost his job. 他失业之后，未支付的账单开始越积越多。例句2：Evidence of the harmful effects of excessive screen time continues to pile up. 有关长时间使用电子屏幕所带来危害的证据不断增多。</div>
+        <div class="note-item" id="n-p4-8"><b>pivot the focus back to</b> /ˈpɪvət ðə ˈfoʊkəs bæk tə/ phr.<br>英文释义：To deliberately redirect attention toward someone or something that was previously the center of discussion.<br>中文释义：将关注的焦点重新转向；将注意力重新引回<br>文中意：通过评选human和agency这两个词，将公众原本集中在人工智能技术上的注意力重新引回人类自身。pivot本义为“以……为轴旋转”，引申为“转变方向、调整重心”。例句1：The government tried to pivot the focus back to economic growth. 政府试图将关注的焦点重新转向经济增长。例句2：The discussion helped pivot the focus back to the needs of ordinary people. 这场讨论有助于将关注的焦点重新转向普通民众的需求。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p5">
+      <div class="p-label">Paragraph 5</div>
+      <div class="en-block en">None of these words was born in 2026, but they are adopting new understandings in the AI era. Bahtina also points to the adjective “human” — which, as Cambridge noted in its selection, is increasingly being used to describe <mark class="voc" data-note="n-p5-1">traits</mark> or something created by people (and not AI) in a way that might have been <mark class="voc" data-note="n-p5-2">taken for granted</mark> just a few years ago. The phrase “human-made” now accompanies art, music and writing — something linguists call a <mark class="voc" data-note="n-p5-3">retronym</mark>. Examples include “<mark class="voc" data-note="n-p5-4">landline</mark>,” <mark class="voc" data-note="n-p5-5">coined</mark> after the introduction of mobile phones, or “<mark class="voc" data-note="n-p5-6">acoustic guitar</mark>,” popularized once musicians started <mark class="voc" data-note="n-p5-7">plugging in</mark> their instruments, Bahtina said. “These words don’t just say, ‘Hey, technology is everywhere,’” she said. “They help us describe our relationship with the technology, which can be complicated.”</div>
+      <div class="zh-block">这些词汇没有一个诞生于2026年，但在人工智能时代，它们正在被赋予新的内涵。巴赫蒂娜还特别提到了形容词“human”（人类的）——正如剑桥词典在评选说明中指出的那样，人们越来越多地使用这个词来描述人类的特质，或是由人类（而非人工智能）创作的事物，而就在几年前，这一点或许还被视为理所当然。如今，艺术、音乐和文学创作中开始出现“human-made”（人类创作的）这样的标注——语言学家将这种现象中的新称谓称为“回溯词”。巴赫蒂娜表示，类似的例子还包括在移动电话问世之后才被创造出来的“landline”（固定电话），以及在音乐家们开始将乐器接通电源之后才逐渐流行起来的“acousticguitar”（原声吉他）。“这些词不仅仅是在告诉我们，‘嘿，技术无处不在，’”她说道，“它们还帮助我们描述自己与技术之间的关系，而这种关系可能十分复杂。”</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p5-1"><b>trait</b> /treɪt/ n.<br>英文释义：A particular quality or characteristic of a person, group or thing.<br>中文释义：特征；特性；特质；性格特点<br>文中意：指人类所具有的某些特质，例如情感、创造力、同理心等，在人工智能时代，人们越来越需要明确强调这些特质属于人类。例句1：Patience is one of the most important personality traits of a good teacher. 耐心是一名优秀教师最重要的性格特质之一。例句2：The ability to empathize with others is often considered a uniquely human trait. 理解并体会他人情感的能力常常被视为人类独有的特质。</div>
+        <div class="note-item" id="n-p5-2"><b>take sth. for granted</b> /teɪk ˈsʌmθɪŋ fər ˈɡræntɪd/ phr.<br>英文释义：To accept something as true or certain without questioning it, or to fail to appreciate something because it is always available.<br>中文释义：认为……理所当然；想当然地认为；因习以为常而不懂得珍惜<br>文中意：就在几年前，人们还会理所当然地认为艺术、音乐和文字作品是由人类创作的，无须特别强调创作者是人类。原文使用被动形式be taken for granted。例句1：We often take clean drinking water for granted. 我们常常认为拥有干净的饮用水是理所当然的。例句2：People once took it for granted that every painting was created by a human artist. 人们曾经理所当然地认为每一幅画都出自人类艺术家之手。</div>
+        <div class="note-item" id="n-p5-3"><b>retronym</b> /ˈretrənɪm/ n.<br>英文释义：A new name given to an existing thing in order to distinguish it from a newer version or development.<br>中文释义：回溯词；回称词；追溯性命名<br>文中意：指某种新事物出现后，为了将原有事物与新事物区分开来，人们重新为原有事物创造的称谓。例如有了移动电话之后，原来的电话才需要被称为“固定电话”。由retro-（向后、回溯）和-onym（名称、词）构成。例句1：The term “digital camera” led to the wider use of the retronym “film camera.”“数码相机”这一称谓的出现使“胶片相机”这一回溯词得到更广泛的使用。例句2：“Snail mail” is a retronym that became popular after the rise of email. “蜗牛邮件”是电子邮件兴起后流行起来的一个回溯词，用于指传统邮寄的信件。</div>
+        <div class="note-item" id="n-p5-4"><b>landline</b> /ˈlændlaɪn/ n.<br>英文释义：A telephone connection that uses physical wires rather than a mobile network, or a telephone connected to such a line.<br>中文释义：固定电话；座机；固定电话线路<br>文中意：文章列举的一种回溯词。在移动电话出现之前，人们通常直接使用telephone或phone，后来为了与移动电话区分，才需要特别强调固定电话这一概念。例句1：Many households no longer have a landline. 许多家庭已经不再安装固定电话了。例句2：Before mobile phones became widespread, most people relied on landlines to stay in touch. 在移动电话普及之前，大多数人依靠固定电话保持联系。</div>
+        <div class="note-item" id="n-p5-5"><b>coin</b> /kɔɪn/ v.<br>英文释义：To invent a new word or phrase, especially one that is later used by many people.<br>中文释义：铸造硬币；创造（新词或短语）；杜撰<br>文中意：指为了区分移动电话与传统电话，人们创造了landline这一称谓。此处coined为过去分词，修饰前面的landline，相当于which was coined。例句1：Shakespeare coined many expressions that are still used today. 莎士比亚创造了许多至今仍在使用的表达。例句2：The term was coined to describe a growing social phenomenon. 人们创造了这个词，用来描述一种日益普遍的社会现象。</div>
+        <div class="note-item" id="n-p5-6"><b>acoustic guitar</b> /əˈkuːstɪk ɡɪˈtɑːr/ n.<br>英文释义：A guitar that produces sound through the natural vibration of its strings and body without requiring electrical amplification.<br>中文释义：原声吉他；木吉他<br>文中意：文章列举的另一种回溯词。当电吉他出现并逐渐普及后，人们开始使用acoustic guitar 来指代传统的、依靠琴弦振动和琴身共鸣发声的吉他。例句1：She prefers the warm, natural sound of an acoustic guitar. 她更喜欢原声吉他温暖而自然的音色。例句2：He performed the entire song with nothing but an acoustic guitar. 他仅用一把原声吉他就完成了整首歌的演奏。</div>
+        <div class="note-item" id="n-p5-7"><b>plug in</b> /plʌɡ ɪn/ phr.v.<br>英文释义：To connect a piece of electrical equipment to a power supply or another device by inserting a plug.<br>中文释义：插上插头；接通电源；将设备连接到其他装置<br>文中意：指音乐家们开始将乐器连接到扩音器等电子设备上，通过电子设备放大声音。例句1：I forgot to plug in my laptop before the meeting. 开会之前我忘了给笔记本电脑接上电源。例句2：The guitarist plugged his instrument into an amplifier. 吉他手将自己的乐器连接到了扩音器上。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p6">
+      <div class="p-label">Paragraph 6</div>
+      <div class="en-block en">Some of 2026’s word of the year choices <mark class="voc" data-note="n-p6-1">found life</mark> on the internet. Dictionary.com chose “<mark class="voc" data-note="n-p6-2">maxxing</mark>,” which it describes as “pursuing an activity to the fullest or optimizing a certain aspect of your life.” Collins Dictionary went with “<mark class="voc" data-note="n-p6-3">mogging</mark>,” which focuses on outperforming others (often by appearance). “Maxxing” and “mogging” have been <mark class="voc" data-note="n-p6-4">circulating</mark> online for some time. Bahtina says both terms <mark class="voc" data-note="n-p6-5">point back to</mark> controversial roots related to attractiveness in <mark class="voc" data-note="n-p6-6">manosphere</mark> communities — but have since grown drastically in scope.</div>
+      <div class="zh-block">2026年入选的部分年度词汇是在互联网上兴起的。Dictionary.com选择了“maxxing”（极致优化），并将其定义为“将某项活动做到极致，或对生活中的某个方面进行优化”。柯林斯词典则选择了“mogging”（碾压他人），这个词强调的是在某些方面胜过他人（通常是凭借外貌）。“maxxing”和“mogging”这两个词已经在网络上流传了一段时间。巴赫蒂娜表示，这两个词都可以追溯到网络男性圈层中与外貌吸引力有关、且颇具争议的起源——但自那以后，它们的使用范围已经极大地扩展了。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p6-1"><b>find life</b> /faɪnd laɪf/ phr.<br>英文释义：To come into existence, become active or begin to gain popularity in a particular environment.<br>中文释义：诞生；兴起；获得生命力；开始流行<br>文中意：指部分年度词汇在互联网环境中逐渐兴起并获得广泛传播。作者将词汇拟人化，仿佛它们在互联网上获得了生命。例句1：Many traditional art forms have found new life on social media. 许多传统艺术形式在社交媒体上焕发了新的生机。例句2：The idea first found life in a small online community. 这一想法最初兴起于一个小型网络社群。</div>
+        <div class="note-item" id="n-p6-2"><b>maxxing</b> /ˈmæksɪŋ/ n.<br>英文释义：The practice of pursuing an activity to the fullest or optimizing a particular aspect of one's life.<br>中文释义：极致优化；最大化；将某件事做到极致<br>文中意：一种强调通过各种方式将个人生活中的某个方面提升至最佳状态的网络流行概念。源自 maximize（使最大化），常作为构词成分与其他单词结合，例如looksmaxxing（外貌优化）、 moneymaxxing（财富最大化）。例句1：The obsession with maxxing every aspect of life can lead to unnecessary stress. 对生活方方面面进行极致优化的执念可能带来不必要的压力。例句2：For some young people, maxxing has become a way of approaching self- improvement. 对一些年轻人而言，极致优化已经成为一种自我提升的方式。</div>
+        <div class="note-item" id="n-p6-3"><b>mogging</b> /ˈmɑːɡɪŋ/ n.<br>英文释义：The act of making another person appear inferior by being more attractive, impressive or successful than they are.<br>中文释义：碾压他人；艳压；凭借自身优势使他人相形见绌<br>文中意：指一个人凭借自身的优势，尤其是外貌、身高或身材等方面的优势，使其他人在比较之下显得逊色，强调人与人之间的相对优势。例句1：The concept of mogging encourages people to compare their appearance with others. “外貌碾压”这一概念促使人们将自己的外貌与他人进行比较。例句2：Some influencers use the term “mogging” to describe someone who stands out in a group photo. 一些网络博主用mogging来形容某个人在合照中凭借外貌艳压众人的现象。</div>
+        <div class="note-item" id="n-p6-4"><b>circulate</b> /ˈsɜːrkjəleɪt/ v.<br>英文释义：To spread or pass from one person or place to another, especially when referring to information, ideas or stories.<br>中文释义：循环；流通；传播；流传；散布<br>文中意：指maxxing和mogging这两个网络流行语已经在人们之间传播和使用了一段时间。原文使用现在完成进行时have been circulating，强调这种传播从过去持续至今。例句1：Rumors about his resignation began to circulate online. 有关他辞职的传闻开始在网上流传。例句2：The video has been circulating on social media for several weeks. 这段视频已经在社交媒体上流传了好几个星期。</div>
+        <div class="note-item" id="n-p6-5"><b>point back to</b> /pɔɪnt bæk tə/ phr.v.<br>英文释义：To indicate or suggest an earlier source, origin or cause of something.<br>中文释义：指向……的源头；追溯到；表明……的起源<br>文中意：指这两个网络流行语的起源都可以追溯到特定网络男性群体中有关外貌吸引力的讨论。例句1：The origins of many modern traditions point back to ancient religious practices. 许多现代传统的起源都可以追溯到古代的宗教习俗。例句2：The evidence points back to a series of decisions made decades ago. 现有证据表明，问题的根源可以追溯到几十年前做出的一系列决定。</div>
+        <div class="note-item" id="n-p6-6"><b>manosphere</b> /ˈmænəsfɪr/ n.<br>英文释义：A collection of online communities that discuss masculinity, men's issues and gender relations, some of which promote hostility toward women.<br>中文释义：男性圈层；网络男性圈；男性主义网络社群<br>文中意：指互联网上围绕男性身份、男性气质、外貌吸引力及两性关系等话题展开讨论的社群，其中部分社群因宣扬厌女观念或极端性别立场而备受争议。由man（男性）和-sphere（领域、圈层）组合而成。例句1：Researchers are studying the influence of the manosphere on teenage boys. 研究人员正在研究网络男性圈层对青春期男孩的影响。例句2：Some expressions that originated in the manosphere have entered mainstream internet culture. 一些起源于网络男性圈层的表达已经进入主流互联网文化。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p7">
+      <div class="p-label">Paragraph 7</div>
+      <div class="en-block en">Online <mark class="voc" data-note="n-p7-1">algorithms</mark> are incredibly powerful <mark class="voc" data-note="n-p7-2">when it comes to</mark> “making certain words popular or not popular,” Bahtina explains. And “maxxing” is being applied to numerous aspects of everyday life, from finance-focused “moneymaxxing,” to <mark class="voc" data-note="n-p7-3">health crazes</mark> to AI adoption pushes. By contrast, “<mark class="voc" data-note="n-p7-4">friction-maxxing</mark>” <mark class="voc" data-note="n-p7-5">sprung up</mark> as a term to describe less convenient experiences tied to technology (such as <mark class="voc" data-note="n-p7-6">swapping out</mark> a smartphone for a “dumb phone”).</div>
+      <div class="zh-block">巴赫蒂娜解释说，在“决定某些词汇是否流行”这件事上，网络算法拥有极其强大的影响力。如今，“maxxing”正被应用于日常生活的诸多方面，从专注于财务管理的“moneymaxxing”（财富最大化），到各种健康热潮，再到推动人工智能普及的种种举措。相比之下，“friction-maxxing”（主动增加生活阻力）这一说法应运而生，用来描述与科技相关、却不那么便利的体验（例如将智能手机换成一部“非智能手机”）。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p7-1"><b>algorithm</b> /ˈælɡərɪðəm/ n.<br>英文释义：A set of rules or instructions followed by a computer to solve a problem or perform a particular task.<br>中文释义：算法；运算法则<br>文中意：指网络平台用于筛选、推荐和分发内容的算法，这些算法能够在很大程度上影响某些词汇能否获得广泛传播。例句1：Social media algorithms determine much of what we see online. 社交媒体算法在很大程度上决定了我们在网上看到的内容。例句2：The algorithm recommends videos based on users' viewing habits. 该算法根据用户的观看习惯推荐视频。</div>
+        <div class="note-item" id="n-p7-2"><b>when it comes to</b> /wen ɪt kʌmz tə/ phr.<br>英文释义：Used to introduce a particular subject or area that is being discussed.<br>中文释义：当谈到……时；说到……；在……方面；就……而言<br>文中意：在影响某些词汇能否流行起来这件事上，网络算法具有极大的影响力。此处to为介词，后接名词、代词或动名词。例句1：When it comes to learning a foreign language, consistency matters more than talent. 说到学习外语，坚持比天赋更加重要。例句2：She is extremely cautious when it comes to spending money. 在花钱这件事上，她极其谨慎。</div>
+        <div class="note-item" id="n-p7-3"><b>health craze</b> /helθ kreɪz/ n.<br>英文释义：A sudden and widespread enthusiasm for a particular activity, product or practice believed to improve health.<br>中文释义：健康热潮；养生热潮；风靡一时的健康风尚<br>文中意：指社会上流行起来的各种追求身体健康、优化身体状态的潮流。craze表示一时风靡的事物，通常带有热度高、持续时间可能较短的意味。例句1：The latest health craze has taken social media by storm. 最新的养生热潮迅速席卷了社交媒体。例句2：Many health crazes disappear as quickly as they emerge. 许多养生热潮来得快，去得也快。</div>
+        <div class="note-item" id="n-p7-4"><b>friction-maxxing</b> /ˈfrɪkʃənˌmæksɪŋ/ n.<br>英文释义：The deliberate practice of introducing more effort or inconvenience into everyday activities, particularly those involving technology.<br>中文释义：阻力最大化；主动增加生活阻力；刻意选择不便利的生活方式<br>文中意：由friction（摩擦力、阻力）和maxxing（最大化）组合而成的网络流行语，指人们主动选择在科技使用方面不那么便利的体验，例如放弃智能手机，改用功能简单的传统手机。 friction在此比喻完成某件事所需要额外付出的时间和精力。例句1：For some people, friction-maxxing means writing letters instead of sending instant messages. 对一些人而言，主动增加生活阻力意味着放弃发送即时消息，转而手写书信。例句2：Friction-maxxing encourages people to reconsider their dependence on digital convenience. 主动增加生活阻力这一做法促使人们重新审视自己对数字便利的依赖。</div>
+        <div class="note-item" id="n-p7-5"><b>spring up</b> /sprɪŋ ʌp/ phr.v.<br>英文释义：To appear, develop or come into existence suddenly and quickly.<br>中文释义：突然出现；迅速兴起；涌现；应运而生<br>文中意：指friction-maxxing这一新兴网络表达随着相关生活趋势的出现而迅速产生。spring的标准过去式为sprang，过去分词为sprung，原文使用了sprung作为过去式的变体。例句1：New coffee shops have sprung up all over the city. 新的咖啡馆如雨后春笋般出现在城市各处。例句2：A number of online communities sprang up during the pandemic. 疫情期间涌现出了许多网络社群。</div>
+        <div class="note-item" id="n-p7-6"><b>swap out A for B</b> /swɑːp aʊt eɪ fər biː/ phr.v.<br>英文释义：To remove one thing and replace it with another.<br>中文释义：将A换成B；用B替换A；更换<br>文中意：将原本使用的智能手机换成功能更加简单的非智能手机。注意A为被替换掉的事物，B 为新换上的事物。例句1：She swapped out her morning coffee for green tea. 她把早晨喝的咖啡换成了绿茶。例句2：He decided to swap out his car for a bicycle to reduce his living expenses. 为了降低生活开支，他决定把汽车换成自行车。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p8">
+      <div class="p-label">Paragraph 8</div>
+      <div class="en-block en">The <mark class="voc" data-note="n-p8-1">runners-up</mark> for word of the year provided additional mile markers for 2026, and even more organizations are expected to publish their own year-end findings soon. “Affordability” made Dictionary.com’s shortlist, arriving at a time when household budgets are strained in the U.S. and around the world. Merriam-Webster said it added the word “trillionaire” back into its dictionary over the summer after Elon Musk — the world’s richest man — saw his net worth surge into the 13 digits for the first time. Christopher Nolan’s <mark class="voc" data-note="n-p8-2">blockbuster</mark> movie also sparked lookups of the word “<mark class="voc" data-note="n-p8-3">odyssey</mark>,” while the New York Knicks’ championship win renewed interest in “<mark class="voc" data-note="n-p8-4">Knickerbocker</mark>,” and a <mark class="voc" data-note="n-p8-5">parasite outbreak</mark> affecting lettuce upped “<mark class="voc" data-note="n-p8-6">cyclospora</mark>” searches. Oxford University Press had “doomerism” among its top 2026 words, <mark class="voc" data-note="n-p8-7">underlining</mark> <mark class="voc" data-note="n-p8-8">pessimism</mark> about potential “<mark class="voc" data-note="n-p8-9">catastrophic damage</mark> to humanity” overall.</div>
+      <div class="zh-block">那些在年度词汇评选中惜败的候选词，也为2026年提供了更多具有标志性的时代印记，预计不久后还将有更多机构公布各自的年终研究结果。“Affordability”（可负担性）入围了Dictionary.com的候选名单，而此时，美国乃至世界各地的家庭预算都承受着巨大压力。韦氏词典表示，今年夏天，在世界首富埃隆·马斯克的个人净资产首次飙升至13位数之后，该词典重新收录了“trillionaire”（万亿富翁）一词。克里斯托弗·诺兰执导的大片也带动了人们对“odyssey”（奥德赛；漫长而曲折的旅程）一词的查询，而纽约尼克斯队夺得总冠军则重新激发了人们对“Knickerbocker”一词的兴趣，一场波及生菜的寄生虫疫情也使得“cyclospora”（环孢子虫）的搜索量有所上升。牛津大学出版社将“doomerism”（末日悲观主义）列为2026年的热门词汇之一，凸显了人们对于整个人类可能遭受“灾难性损害”的悲观情绪。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p8-1"><b>runner-up</b> /ˌrʌnər ˈʌp/ n.<br>英文释义：A person or thing that finishes second in a competition or comes close to winning.<br>中文释义：亚军；排名第二者；惜败者；未能胜出的热门候选者<br>文中意：指在年度词汇评选中进入候选名单、受到广泛关注但最终未能当选的词汇。其复数形式为runners-up，复数标记加在中心名词runner之后。例句1：She finished as the runner-up in the national singing competition. 她在全国歌唱比赛中获得了亚军。例句2：The runners-up will also receive cash prizes. 其他名列前茅的参赛者也将获得现金奖励。</div>
+        <div class="note-item" id="n-p8-2"><b>blockbuster</b> /ˈblɑːkbʌstər/ n.<br>英文释义：A film, book or other product that is extremely popular or commercially successful.<br>中文释义：轰动一时的作品；卖座大片；畅销作品；重磅产品<br>文中意：指克里斯托弗·诺兰执导的、引发广泛关注的商业大片。原文中blockbuster作定语修饰 movie，强调影片的巨大影响力和商业吸引力。例句1：The low-budget film unexpectedly became a global blockbuster. 这部低成本电影出人意料地成为了一部风靡全球的卖座大片。例句2：The studio is preparing to release its biggest summer blockbuster. 这家电影公司正准备推出其暑期档最重磅的大片。</div>
+        <div class="note-item" id="n-p8-3"><b>odyssey</b> /ˈɑːdəsi/ n.<br>英文释义：A long and eventful journey or experience, often involving many difficulties, adventures and changes.<br>中文释义：《奥德赛》；漫长而曲折的旅程；充满艰险的历程<br>文中意：原指古希腊史诗《奥德赛》，讲述英雄奥德修斯在特洛伊战争结束后经历重重磨难、踏上漫长归乡之旅的故事。后来引申为任何漫长、曲折且充满挑战的旅程或人生经历。例句1：Her journey from poverty to international fame was a remarkable odyssey. 她从贫困走向国际知名的人生历程堪称一段非凡的传奇。例句2：The family began a ten-year odyssey in search of a place to call home. 这个家庭踏上了长达十年的漫漫旅程，寻找一个可以称之为家的地方。</div>
+        <div class="note-item" id="n-p8-4"><b>Knickerbocker</b> /ˈnɪkərˌbɑːkər/ n.<br>英文释义：A person from New York, especially a descendant of the early Dutch settlers of New York.<br>中文释义：纽约人；早期荷兰移民的后裔；纽约尼克斯队队名的来源<br>文中意：指与纽约历史及文化密切相关的称谓，也是纽约尼克斯队完整队名New York Knickerbockers的组成部分。球队常用名称Knicks便是Knickerbockers的缩写。例句1：The term “Knickerbocker” was once closely associated with New York's Dutch heritage. Knickerbocker一词曾与纽约的荷兰文化遗产密切相关。例句2：Many basketball fans are curious about the origin of the name “Knickerbockers.”许多篮球迷对Knickerbockers这个名字的由来感到好奇。</div>
+        <div class="note-item" id="n-p8-5"><b>parasite outbreak</b> /ˈpærəsaɪt ˈaʊtbreɪk/ n.<br>英文释义：A sudden increase in the number of infections caused by a parasite within a particular population or area.<br>中文释义：寄生虫疫情；寄生虫感染暴发<br>文中意：指一场涉及生菜的寄生虫感染事件。parasite意为“寄生虫、寄生生物”，outbreak常用于表示疾病、战争或暴力事件等的突然暴发。例句1：The parasite outbreak was linked to contaminated food. 这场寄生虫疫情与受到污染的食品有关。例句2：Health officials launched an investigation into the outbreak. 卫生部门官员对这场疫情展开了调查。</div>
+        <div class="note-item" id="n-p8-6"><b>cyclospora</b> /ˌsaɪkloʊˈspɔːrə/ n.<br>英文释义：A type of microscopic parasite that can cause intestinal illness in humans through contaminated food or water.<br>中文释义：环孢子虫；环孢子虫属<br>文中意：指与文中生菜相关寄生虫疫情有关的一种微小寄生虫，这场疫情使公众对该专业词汇的查询量有所增加。例句1：The report mentioned Cyclospora as a possible source of the outbreak. 报告提到环孢子虫可能是此次疫情的源头。例句2：The news prompted many people to search for information about Cyclospora. 这则新闻促使许多人搜索有关环孢子虫的信息。</div>
+        <div class="note-item" id="n-p8-7"><b>underline</b> /ˌʌndərˈlaɪn/ v.<br>英文释义：To emphasize something or make its importance more noticeable.<br>中文释义：在……下面画线；强调；凸显；突出表明<br>文中意：doomerism入围牛津年度热门词汇，凸显了人们对于人类未来可能遭受严重灾难的悲观情绪。此处使用现在分词underlining作状语，补充说明这一评选结果所反映的社会现象。例句1：The incident underlines the importance of effective communication. 这一事件凸显了有效沟通的重要性。例句2：The latest figures underline the growing gap between rich and poor. 最新数据凸显了日益扩大的贫富差距。</div>
+        <div class="note-item" id="n-p8-8"><b>pessimism</b> /ˈpesəmɪzəm/ n.<br>英文释义：A tendency to believe that bad things are more likely to happen than good things or that the worst possible outcome will occur.<br>中文释义：悲观；悲观情绪；悲观主义<br>文中意：指人们对人类未来发展前景所持有的悲观态度，尤其是对潜在灾难性后果的担忧。其反义词为optimism（乐观主义），形容词为pessimistic（悲观的）。例句1：There is growing pessimism about the global economic outlook. 人们对全球经济前景的悲观情绪与日俱增。例句2：His initial optimism gradually gave way to pessimism. 他最初的乐观情绪逐渐被悲观情绪所取代。</div>
+        <div class="note-item" id="n-p8-9"><b>catastrophic damage</b> /ˌkætəˈstrɑːfɪk ˈdæmɪdʒ/ n.<br>英文释义：Extremely serious destruction or harm that has devastating consequences.<br>中文释义：灾难性破坏；毁灭性损害；极其严重的损失<br>文中意：指人类社会未来可能遭受的规模极大、后果极其严重的损害。catastrophic源自名词 catastrophe（大灾难、浩劫），强调后果的严重性和破坏性。例句1：The earthquake caused catastrophic damage to the city's infrastructure. 这场地震对该市的基础设施造成了毁灭性破坏。例句2：A nuclear war could cause catastrophic damage to human civilization. 一场核战争可能对人类文明造成灾难性的破坏。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p9">
+      <div class="p-label">Paragraph 9</div>
+      <div class="en-block en">Linguists <mark class="voc" data-note="n-p9-1">stress the importance of</mark> finding words to verbalize our fears. In the publisher’s announcement earlier this month, Oxford Languages President Casper Grathwohl called language “a sign of a growing awareness” — and said describing a term like “slopaganda,” Oxford’s word of the year, “is the first step toward resisting and challenging” digital tactics used to influence public opinion. “Language never <mark class="voc" data-note="n-p9-2">stands still</mark>,” he added. “It’s always evolving and responding to the changing world around us.”</div>
+      <div class="zh-block">语言学家强调，找到合适的词汇来表达我们内心的恐惧至关重要。在该出版机构本月早些时候发布的公告中，牛津语言部门总裁卡斯珀·格拉思沃尔将语言称为“人们的认知不断增强的一种体现”。他还表示，对牛津年度词汇“slopaganda”（AI垃圾宣传）这样的词语作出解释，是“抵制和质疑”那些被用来影响公众舆论的数字化手段的第一步。“语言从来不会停滞不前，”他补充道，“它始终在不断演变，回应着我们周围这个不断变化的世界。”</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p9-1"><b>stress the importance of</b> /stres ði ɪmˈpɔːrtns əv/ phr.<br>英文释义：To emphasize how necessary, valuable or significant something is.<br>中文释义：强调……的重要性；着重指出……的重要意义<br>文中意：语言学家强调，找到恰当的词汇来表达内心的恐惧具有重要意义。stress在此作动词，表示“强调、着重指出”。例句1：The professor stressed the importance of independent thinking. 这位教授强调了独立思考的重要性。例句2：Experts stress the importance of developing critical thinking skills in the digital age. 专家强调了在数字时代培养批判性思维能力的重要性。</div>
+        <div class="note-item" id="n-p9-2"><b>stand still</b> /stænd stɪl/ phr.v.<br>英文释义：To remain unchanged or stop developing, progressing or moving.<br>中文释义：站着不动；静止不动；停滞不前；停止发展<br>文中意：Language never stands still意为“语言从未停止发展”，强调语言始终处于动态变化之中，会随着社会和时代的发展而不断发生变化。例句1：Technology never stands still, and neither should education. 技术从未停止发展，教育也不应停滞不前。例句2：For a moment, it felt as though time had stood still. 有那么一瞬间，时间仿佛静止了。</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 右侧查询面板 ==================== -->
+  <aside class="side" id="side-panel">
+    <div class="side-inner">
+      <div class="side-head">
+        <h2>查询面板</h2>
+        <button class="side-collapse" onclick="toggleSide()">收起面板</button>
+      </div>
+
+      <div class="side-body" id="side-body">
+
+        <div class="search-box">
+          <input type="text" id="search-input" placeholder="输入单词 / 短语，实时检索全文…"
+                 oninput="doSearch(this.value)">
+          <div class="search-result" id="search-result"></div>
+        </div>
+
+        <div class="tab-panes">
+          <div class="tab-pane active" id="tab-1">
+            <div class="tab-list" id="vocab-list">
+<div class="row" id="v-1"><div class="row-top"><span class="w en">tell a story about</span><span class="ph en">/tel ə ˈstɔːri əˈbaʊt/</span><a class="src" href="#p-headline">标题</a></div><div class="def">英文释义：To reveal information about a situation or help people understand something through particular facts or details.</div></div>
+<div class="row" id="v-2"><div class="row-top"><span class="w en">anxiety</span><span class="ph en">/æŋˈzaɪəti/</span><a class="src" href="#p-headline">标题</a></div><div class="def">英文释义：A feeling of worry, nervousness or fear about something that might happen in the future.</div></div>
+<div class="row" id="v-3"><div class="row-top"><span class="w en">aspiration</span><span class="ph en">/ˌæspəˈreɪʃən/</span><a class="src" href="#p-headline">标题</a></div><div class="def">英文释义：A strong desire or ambition to achieve something important in the future.</div></div>
+<div class="row" id="v-4"><div class="row-top"><span class="w en">look to do sth.</span><span class="ph en">/lʊk tə duː ˈsʌmθɪŋ/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：To intend, expect or try to do something.</div></div>
+<div class="row" id="v-5"><div class="row-top"><span class="w en">land on</span><span class="ph en">/lænd ɑːn/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：To finally choose or decide on something after considering different possibilities.</div></div>
+<div class="row" id="v-6"><div class="row-top"><span class="w en">collective</span><span class="ph en">/kəˈlektɪv/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：Shared by or involving all members of a particular group.</div></div>
+<div class="row" id="v-7"><div class="row-top"><span class="w en">doom</span><span class="ph en">/duːm/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：Death, destruction or a terrible fate that is considered difficult or impossible to avoid.</div></div>
+<div class="row" id="v-8"><div class="row-top"><span class="w en">slopaganda</span><span class="ph en">/ˌslɑːpəˈɡændə/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：Low-quality AI-generated content used to spread propaganda or influence public opinion.</div></div>
+<div class="row" id="v-9"><div class="row-top"><span class="w en">agency</span><span class="ph en">/ˈeɪdʒənsi/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：The ability to make independent choices and act according to one's own intentions.</div></div>
+<div class="row" id="v-10"><div class="row-top"><span class="w en">take center stage</span><span class="ph en">/teɪk ˈsentər steɪdʒ/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：To become the most important or noticeable subject of attention.</div></div>
+<div class="row" id="v-11"><div class="row-top"><span class="w en">where sb. stands</span><span class="ph en">/wer ˈsʌmbədi stændz/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：The position, status or situation that someone has in relation to other people or things.</div></div>
+<div class="row" id="v-12"><div class="row-top"><span class="w en">slang</span><span class="ph en">/slæŋ/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：Very informal words and expressions used by particular groups of people, especially in conversation.</div></div>
+<div class="row" id="v-13"><div class="row-top"><span class="w en">cement one's place in</span><span class="ph en">/sɪˈment wʌnz pleɪs ɪn/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：To firmly establish one's position or importance in a particular field, group or period of history.</div></div>
+<div class="row" id="v-14"><div class="row-top"><span class="w en">maxxing</span><span class="ph en">/ˈmæksɪŋ/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：The practice of pursuing an activity to the fullest or optimizing a particular aspect of one's life as much as possible.</div></div>
+<div class="row" id="v-15"><div class="row-top"><span class="w en">the top spot</span><span class="ph en">/ðə tɑːp spɑːt/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：The highest or most important position in a ranking or competition.</div></div>
+<div class="row" id="v-16"><div class="row-top"><span class="w en">linguist</span><span class="ph en">/ˈlɪŋɡwɪst/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：A person who studies language, including its structure, development and use.</div></div>
+<div class="row" id="v-17"><div class="row-top"><span class="w en">nod to</span><span class="ph en">/nɑːd tə/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：To acknowledge or make an indirect reference to someone or something.</div></div>
+<div class="row" id="v-18"><div class="row-top"><span class="w en">one's growing grip on sth.</span><span class="ph en">/wʌnz ˈɡroʊɪŋ ɡrɪp ɑːn ˈsʌmθɪŋ/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：The increasing power, control or influence that someone or something has over a particular thing.</div></div>
+<div class="row" id="v-19"><div class="row-top"><span class="w en">go with</span><span class="ph en">/ɡoʊ wɪð/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：To choose or accept a particular option after considering different possibilities.</div></div>
+<div class="row" id="v-20"><div class="row-top"><span class="w en">amplify</span><span class="ph en">/ˈæmplɪfaɪ/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：To increase the strength, effect, importance or reach of something.</div></div>
+<div class="row" id="v-21"><div class="row-top"><span class="w en">propaganda</span><span class="ph en">/ˌprɑːpəˈɡændə/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：Information, ideas or opinions spread deliberately to influence people's beliefs or behavior, often in a biased or misleading way.</div></div>
+<div class="row" id="v-22"><div class="row-top"><span class="w en">act on one's own</span><span class="ph en">/ækt ɑːn wʌnz oʊn/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：To be completely filled or heavily influenced by a particular substance, thing or quality.</div></div>
+<div class="row" id="v-23"><div class="row-top"><span class="w en">vie for</span><span class="ph en">/vaɪ fɔːr/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：To compete with other people or things in order to obtain or achieve something.</div></div>
+<div class="row" id="v-24"><div class="row-top"><span class="w en">sort of</span><span class="ph en">/sɔːrt əv/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：Used to make a statement less direct, less certain or less strong.</div></div>
+<div class="row" id="v-25"><div class="row-top"><span class="w en">linguistics</span><span class="ph en">/lɪŋˈɡwɪstɪks/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：The scientific study of language, including its structure, meaning, development and use.</div></div>
+<div class="row" id="v-26"><div class="row-top"><span class="w en">verbalize</span><span class="ph en">/ˈvɜːrbəlaɪz/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：To express thoughts, feelings or ideas in words.</div></div>
+<div class="row" id="v-27"><div class="row-top"><span class="w en">grapple with</span><span class="ph en">/ˈɡræpəl wɪð/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：To make a determined effort to understand or deal with a difficult problem or situation.</div></div>
+<div class="row" id="v-28"><div class="row-top"><span class="w en">doomsday</span><span class="ph en">/ˈduːmzdeɪ/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：The day when the world is believed to end, or a time when a terrible disaster is expected to happen.</div></div>
+<div class="row" id="v-29"><div class="row-top"><span class="w en">pile up</span><span class="ph en">/paɪl ʌp/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：To increase in number or amount, often to a level that becomes difficult to manage.</div></div>
+<div class="row" id="v-30"><div class="row-top"><span class="w en">pivot the focus back to</span><span class="ph en">/ˈpɪvət ðə ˈfoʊkəs bæk tə/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：To deliberately redirect attention toward someone or something that was previously the center of discussion.</div></div>
+<div class="row" id="v-31"><div class="row-top"><span class="w en">trait</span><span class="ph en">/treɪt/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：A particular quality or characteristic of a person, group or thing.</div></div>
+<div class="row" id="v-32"><div class="row-top"><span class="w en">take sth. for granted</span><span class="ph en">/teɪk ˈsʌmθɪŋ fər ˈɡræntɪd/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：To accept something as true or certain without questioning it, or to fail to appreciate something because it is always available.</div></div>
+<div class="row" id="v-33"><div class="row-top"><span class="w en">retronym</span><span class="ph en">/ˈretrənɪm/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：A new name given to an existing thing in order to distinguish it from a newer version or development.</div></div>
+<div class="row" id="v-34"><div class="row-top"><span class="w en">landline</span><span class="ph en">/ˈlændlaɪn/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：A telephone connection that uses physical wires rather than a mobile network, or a telephone connected to such a line.</div></div>
+<div class="row" id="v-35"><div class="row-top"><span class="w en">coin</span><span class="ph en">/kɔɪn/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：To invent a new word or phrase, especially one that is later used by many people.</div></div>
+<div class="row" id="v-36"><div class="row-top"><span class="w en">acoustic guitar</span><span class="ph en">/əˈkuːstɪk ɡɪˈtɑːr/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：A guitar that produces sound through the natural vibration of its strings and body without requiring electrical amplification.</div></div>
+<div class="row" id="v-37"><div class="row-top"><span class="w en">plug in</span><span class="ph en">/plʌɡ ɪn/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：To connect a piece of electrical equipment to a power supply or another device by inserting a plug.</div></div>
+<div class="row" id="v-38"><div class="row-top"><span class="w en">find life</span><span class="ph en">/faɪnd laɪf/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：To come into existence, become active or begin to gain popularity in a particular environment.</div></div>
+<div class="row" id="v-39"><div class="row-top"><span class="w en">maxxing</span><span class="ph en">/ˈmæksɪŋ/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：The practice of pursuing an activity to the fullest or optimizing a particular aspect of one's life.</div></div>
+<div class="row" id="v-40"><div class="row-top"><span class="w en">mogging</span><span class="ph en">/ˈmɑːɡɪŋ/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：The act of making another person appear inferior by being more attractive, impressive or successful than they are.</div></div>
+<div class="row" id="v-41"><div class="row-top"><span class="w en">circulate</span><span class="ph en">/ˈsɜːrkjəleɪt/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：To spread or pass from one person or place to another, especially when referring to information, ideas or stories.</div></div>
+<div class="row" id="v-42"><div class="row-top"><span class="w en">point back to</span><span class="ph en">/pɔɪnt bæk tə/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：To indicate or suggest an earlier source, origin or cause of something.</div></div>
+<div class="row" id="v-43"><div class="row-top"><span class="w en">manosphere</span><span class="ph en">/ˈmænəsfɪr/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：A collection of online communities that discuss masculinity, men's issues and gender relations, some of which promote hostility toward women.</div></div>
+<div class="row" id="v-44"><div class="row-top"><span class="w en">algorithm</span><span class="ph en">/ˈælɡərɪðəm/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：A set of rules or instructions followed by a computer to solve a problem or perform a particular task.</div></div>
+<div class="row" id="v-45"><div class="row-top"><span class="w en">when it comes to</span><span class="ph en">/wen ɪt kʌmz tə/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：Used to introduce a particular subject or area that is being discussed.</div></div>
+<div class="row" id="v-46"><div class="row-top"><span class="w en">health craze</span><span class="ph en">/helθ kreɪz/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：A sudden and widespread enthusiasm for a particular activity, product or practice believed to improve health.</div></div>
+<div class="row" id="v-47"><div class="row-top"><span class="w en">friction-maxxing</span><span class="ph en">/ˈfrɪkʃənˌmæksɪŋ/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：The deliberate practice of introducing more effort or inconvenience into everyday activities, particularly those involving technology.</div></div>
+<div class="row" id="v-48"><div class="row-top"><span class="w en">spring up</span><span class="ph en">/sprɪŋ ʌp/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：To appear, develop or come into existence suddenly and quickly.</div></div>
+<div class="row" id="v-49"><div class="row-top"><span class="w en">swap out A for B</span><span class="ph en">/swɑːp aʊt eɪ fər biː/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：To remove one thing and replace it with another.</div></div>
+<div class="row" id="v-50"><div class="row-top"><span class="w en">runner-up</span><span class="ph en">/ˌrʌnər ˈʌp/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：A person or thing that finishes second in a competition or comes close to winning.</div></div>
+<div class="row" id="v-51"><div class="row-top"><span class="w en">blockbuster</span><span class="ph en">/ˈblɑːkbʌstər/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：A film, book or other product that is extremely popular or commercially successful.</div></div>
+<div class="row" id="v-52"><div class="row-top"><span class="w en">odyssey</span><span class="ph en">/ˈɑːdəsi/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：A long and eventful journey or experience, often involving many difficulties, adventures and changes.</div></div>
+<div class="row" id="v-53"><div class="row-top"><span class="w en">Knickerbocker</span><span class="ph en">/ˈnɪkərˌbɑːkər/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：A person from New York, especially a descendant of the early Dutch settlers of New York.</div></div>
+<div class="row" id="v-54"><div class="row-top"><span class="w en">parasite outbreak</span><span class="ph en">/ˈpærəsaɪt ˈaʊtbreɪk/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：A sudden increase in the number of infections caused by a parasite within a particular population or area.</div></div>
+<div class="row" id="v-55"><div class="row-top"><span class="w en">cyclospora</span><span class="ph en">/ˌsaɪkloʊˈspɔːrə/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：A type of microscopic parasite that can cause intestinal illness in humans through contaminated food or water.</div></div>
+<div class="row" id="v-56"><div class="row-top"><span class="w en">underline</span><span class="ph en">/ˌʌndərˈlaɪn/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：To emphasize something or make its importance more noticeable.</div></div>
+<div class="row" id="v-57"><div class="row-top"><span class="w en">pessimism</span><span class="ph en">/ˈpesəmɪzəm/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：A tendency to believe that bad things are more likely to happen than good things or that the worst possible outcome will occur.</div></div>
+<div class="row" id="v-58"><div class="row-top"><span class="w en">catastrophic damage</span><span class="ph en">/ˌkætəˈstrɑːfɪk ˈdæmɪdʒ/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：Extremely serious destruction or harm that has devastating consequences.</div></div>
+<div class="row" id="v-59"><div class="row-top"><span class="w en">stress the importance of</span><span class="ph en">/stres ði ɪmˈpɔːrtns əv/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：To emphasize how necessary, valuable or significant something is.</div></div>
+<div class="row" id="v-60"><div class="row-top"><span class="w en">stand still</span><span class="ph en">/stænd stɪl/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：To remain unchanged or stop developing, progressing or moving.</div></div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="tab-2">
+            <div class="tab-list" id="proper-list">
+<div class="row" id="pn-1"><div class="row-top"><span class="w">Attention Economy / 注意力经济</span></div><div class="def">在互联网时代，信息可以被大量生产，但每个人每天能够投入的时间和注意力仍然有限，这就形成了所谓的“注意力经济”。短视频平台、新闻媒体、广告商和内容创作者都在争夺用户有限的注意力。人工智能进一步降低了文字、图片和视频的生产成本，使内容的供给量急剧增加。一个普通人可能需要几天才能制作完成的视频，借助AI可以在更短时间内生成多个版本。文章中使用vie for our attention（争夺我们的注意力），体现了这种竞争关系。信息越丰富，人类注意力的稀缺性就越突出。<div class="def role">依据《洛杉矶时报》2026-12-24 报道。</div></div></div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="tab-3">
+            <div class="p-nav">
+<a href="#p-headline">标题 · 洛杉矶时报<span class="hint">全球五大词典公布2026年度词汇：读懂这几个单词，就读懂了这一年。</span></a>
+<a href="#p1">Paragraph 1<span class="hint">Dictionary publishers are looking …</span></a>
+<a href="#p2">Paragraph 2<span class="hint">Word of the year selections aren’t…</span></a>
+<a href="#p3">Paragraph 3<span class="hint">At least three of 2026’s words of …</span></a>
+<a href="#p4">Paragraph 4<span class="hint">“Mass quantities of AI-generated c…</span></a>
+<a href="#p5">Paragraph 5<span class="hint">None of these words was born in 20…</span></a>
+<a href="#p6">Paragraph 6<span class="hint">Some of 2026’s word of the year ch…</span></a>
+<a href="#p7">Paragraph 7<span class="hint">Online algorithms are incredibly p…</span></a>
+<a href="#p8">Paragraph 8<span class="hint">The runners-up for word of the yea…</span></a>
+<a href="#p9">Paragraph 9<span class="hint">Linguists stress the importance of…</span></a>
+              </div>
+          </div>
+        </div>
+
+        <div class="tab-bar">
+          <button class="tab-btn active" onclick="showTab(1,this)">1 词汇</button>
+          <button class="tab-btn" onclick="showTab(2,this)">2 专有名词</button>
+          <button class="tab-btn" onclick="showTab(3,this)">3 段落导航</button>
+        </div>
+
+      </div><!-- /side-body -->
+    </div>
+  </aside>
+
+</div><!-- /layout -->
+
+<!-- ==================== 底部翻译练习 ==================== -->
+<section class="practice" id="practice">
+  <h2>练习</h2>
+
+  <div class="fold" id="fold-exercise">
+    <button class="fold-head" onclick="toggleFold('fold-exercise')">
+      <span>练习题</span><span class="arrow">▶</span>
+    </button>
+    <div class="fold-body">请根据今天学习的文章，用 80–100个英文单词复述文章内容。<br><br>1. 2026年的年度词汇反映了人们的焦虑与渴望，其中人工智能成为关注的焦点。（anxiety, aspiration, take center stage）<br><br>2. 牛津、韦氏和剑桥词典分别选择了slopaganda、agency和human，反映了人工智能对世界日益增强的掌控力。（slopaganda, agency, human, growing grip on）<br><br>3. 随着大量人工智能生成的内容争夺人们的注意力，人们开始重新思考人类自身的价值和自主行动能力。（AI-generated content, vie for, human agency）<br><br>4. 与此同时，maxxing和mogging等网络流行语反映了人们对自我优化以及超越他人的追求。（slang, optimize, outperform）<br><br>5. 生活成本压力、财富增长以及对人类未来的悲观情绪，也体现在其他候选词汇之中。（affordability, trillionaire, doomerism, household budgets）<br><br>请根据今天学习的文章，用 80–100个英文单词复述文章内容。<br><br>6. 语言学家认为，语言始终在不断演变，帮助人们表达内心的恐惧，并回应不断变化的世界。（evolve, verbalize one's fears, respond to）<br><br>思考题<br><br>In a world increasingly dominated by artificial intelligence, why do you think the word “human” has become a word of the year? What do you think makes us uniquely human?<br><br>在一个日益由人工智能主导的世界里，你认为为什么“人类的”这个词会成为年度词汇？你认为人类真正独特的地方在哪里？</div>
+  </div>
+
+  <div class="fold" id="fold-answer">
+    <button class="fold-head" onclick="toggleFold('fold-answer')">
+      <span>参考答案</span><span class="arrow">▶</span>
+    </button>
+    <div class="fold-body">参考答案：<br><br>The words of the year for 2026 reflect our anxieties and aspirations. Artificial intelligence takes center stage, with words like “slopaganda,” “agency” and “human” reflecting its growing grip on the world. As AI-generated content vies for our attention, people are reconsidering human agency. Meanwhile, internet slang like “maxxing” and “mogging” reflects the desire to optimize our lives and outperform others. Other words, including “affordability,” “trillionaire” and “doomerism,” highlight economic pressures, wealth and fears about the future. Linguists believe that language constantly evolves, helping us verbalize our fears and respond to the changing world around us.<br><br>2026年的年度词汇反映了我们的焦虑与渴望。人工智能成为关注的焦点，“AI垃圾宣传”“自主行动能力”和“人类的”等词汇反映了人工智能对世界日益增强的掌控力。随着人工智能生成的内容争夺我们的注意力，人们开始重新思考人类的自主行动能力。与此同时，“极致优化”和“碾压他人”等网络流行语反映了人们优化自身生活、超越他人的渴望。其他词汇，包括“可负担性”“万亿富翁”和“末日悲观主义”，则凸显了经济压力、财富以及人们对未来的恐惧。语言学家认为，语言始终在不断演变，帮助我们表达内心的恐惧，并回应身边不断变化的世界。<br><br>参考答案：(思考题）<br><br>I think “human” became a word of the year because AI has made us question things we once took for granted. For example, AI can write a beautiful love letter, but it has never experienced the joy of falling in love or the pain of losing someone. What makes us uniquely human is our ability to feel, remember and give meaning to our experiences. Technology may imitate our words, but our stories belong to us.<br><br>我认为，“人类的”之所以成为年度词汇，是因为人工智能让我们开始重新审视那些曾经理所当然的事情。例如，人工智能可以写出一封优美的情书，但它从未体验过坠入爱河的喜悦，也从未体会过失去一个人的痛苦。人类真正独特的地方，在于我们能够感受、铭记，并赋予自身经历以意义。技术或许能够模仿我们的语言，但我们的故事属于我们自己。</div>
+  </div>
+</section>
+
+<script>
+/* ========== 极简原生 JS：折叠 / 搜索高亮 / 面板显隐 ========== */
+
+/* ========== 打印：桌面 / iPad / Android 直调；iPhone 走分享菜单；微信先回浏览器 ========== */
+function printTip(msg, ms){
+  var old = document.getElementById('print-tip');
+  if(old && old.parentNode) old.parentNode.removeChild(old);
+  var t = document.createElement('div');
+  t.id = 'print-tip';
+  t.className = 'print-tip';
+  t.textContent = msg;
+  document.body.appendChild(t);
+  void t.offsetHeight;            /* 强制 reflow：不依赖 rAF，任何环境都能上过渡 */
+  t.classList.add('show');
+  setTimeout(function(){
+    t.classList.remove('show');
+    setTimeout(function(){ if(t.parentNode) t.parentNode.removeChild(t); }, 300);
+  }, ms || 4600);
+}
+
+function legacyCopy(text, cb){
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.setAttribute('readonly','');
+  ta.style.position = 'fixed';
+  ta.style.left = '-9999px';
+  document.body.appendChild(ta);
+  ta.select();
+  try{ document.execCommand('copy'); }catch(e){}
+  document.body.removeChild(ta);
+  if(cb) cb();
+}
+
+function copyPageLink(){
+  var url = location.href;
+  var done = function(){ printTip('链接已复制，粘到 Safari 里打开就能打印。', 3200); };
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(done, function(){ legacyCopy(url, done); });
+  }else{
+    legacyCopy(url, done);
+  }
+}
+
+function closePrintGuide(){
+  var m = document.getElementById('pg-mask');
+  if(!m) return;
+  m.classList.remove('show');
+  setTimeout(function(){ if(m.parentNode) m.parentNode.removeChild(m); }, 240);
+}
+
+/* opts: {title, desc, steps:[...], primaryLabel, primaryAction} */
+function openPrintGuide(opts){
+  closePrintGuide();
+  var m = document.createElement('div');
+  m.id = 'pg-mask';
+  m.className = 'pg-mask';
+
+  var card = document.createElement('div');
+  card.className = 'pg-card';
+
+  var h = document.createElement('h3');
+  h.textContent = opts.title;
+  card.appendChild(h);
+
+  var p = document.createElement('p');
+  p.textContent = opts.desc;
+  card.appendChild(p);
+
+  var ol = document.createElement('ol');
+  (opts.steps || []).forEach(function(s){
+    var li = document.createElement('li');
+    li.textContent = s;
+    ol.appendChild(li);
+  });
+  card.appendChild(ol);
+
+  var acts = document.createElement('div');
+  acts.className = 'pg-acts';
+  if(opts.primaryLabel && opts.primaryAction){
+    var b1 = document.createElement('button');
+    b1.className = 'pg-primary';
+    b1.textContent = opts.primaryLabel;
+    b1.onclick = function(){ closePrintGuide(); opts.primaryAction(); };
+    acts.appendChild(b1);
+  }
+  var b2 = document.createElement('button');
+  b2.className = 'pg-ghost';
+  b2.textContent = opts.primaryLabel ? '取消' : '知道了';
+  b2.onclick = closePrintGuide;
+  acts.appendChild(b2);
+  card.appendChild(acts);
+
+  m.appendChild(card);
+  document.body.appendChild(m);
+  void m.offsetHeight;            /* 强制 reflow：不依赖 rAF */
+  m.classList.add('show');
+  m.addEventListener('click', function(e){ if(e.target === m) closePrintGuide(); });
+}
+
+/* ========== 打印视图兜底：任何入口打印前切到 print-sheet 视图，打完恢复 ========== */
+window.addEventListener('beforeprint', function(){ document.body.classList.add('print-sheet'); });
+window.addEventListener('afterprint', function(){ document.body.classList.remove('print-sheet'); });
+/* print-sheet-safety：万一浏览器不触发 afterprint，用户再碰页面就自动恢复 */
+document.addEventListener('pointerdown', function(){ document.body.classList.remove('print-sheet'); }, true);
+
+function doPrint(){
+  var ua = navigator.userAgent || '';
+  var inWX = /MicroMessenger|WeChat/i.test(ua);
+  var isIPhone = /iPhone|iPod/i.test(ua);
+  var isIPad = /iPad/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/i.test(ua);
+  var isHarmony = /HarmonyOS/i.test(ua);
+  /* 0) 首页弹窗（iframe）里：打印的是外层首页（日历+弹窗叠加），必须先去独立页面 */
+  var inFrame = false;
+  try{ inFrame = (window.self !== window.top); }catch(e){ inFrame = true; }
+  if(inFrame && (inWX || isIPhone || isIPad || isAndroid || isHarmony)){
+    openPrintGuide({
+      title: '先去独立页面再打印',
+      desc: '你现在是在首页的弹窗里看这篇精读页，在这里打印会把首页的日历一起印出来。',
+      steps: [
+        '点下面的「前往独立页面」',
+        '页面会跳到精读页本体（不在弹窗里）',
+        '再点一次「🖨 打印」，按提示操作'
+      ],
+      primaryLabel: '前往独立页面',
+      primaryAction: function(){
+        try{ window.top.location.href = location.href; }
+        catch(e){ copyPageLink(); }        /* 跨域被拦时退回复制链接 */
+      }
+    });
+    return;
+  }
+
+  /* 1) 微信内置浏览器：打印接口被屏蔽，先请用户回到系统浏览器 */
+  if(inWX){
+    openPrintGuide({
+      title: '微信里打不了印',
+      desc: '微信内置浏览器屏蔽了打印功能，换到 Safari 或系统浏览器里打开就能用。',
+      steps: [
+        '点右上角 ···',
+        '选「在默认浏览器打开」（找不到就先把链接复制出来）',
+        '在浏览器里再点一次「🖨 打印」'
+      ],
+      primaryLabel: '复制链接',
+      primaryAction: copyPageLink
+    });
+    return;
+  }
+
+  /* 2) iPhone Safari：window.print() 静默失败，只能走系统分享菜单 */
+  if(isIPhone && !isIPad){
+    if(navigator.share){
+      openPrintGuide({
+        title: '在 iPhone 上打印',
+        desc: 'iPhone 的 Safari 不响应网页里的直接打印，从系统的「分享」两步就到。',
+        steps: [
+          '点下面的「打开分享菜单」',
+          '在弹出面板里向下滑，找到并点「打印」',
+          '只要 PDF：在打印预览里双指放大，即可「存储到文件」'
+        ],
+        primaryLabel: '打开分享菜单',
+        primaryAction: function(){
+          document.body.classList.add('print-sheet');   /* beforeprint 之外的冗余保险 */
+          var sheetDone = false;
+          var cleanup = function(){ if(sheetDone) return; sheetDone = true; document.body.classList.remove('print-sheet'); };
+          try{ window.addEventListener('afterprint', cleanup, {once:true}); }catch(e){}
+          try{
+            var pr = navigator.share({ title: document.title, url: location.href });
+            /* share-cleanup-safe-v1：分享面板一关就撤样式，Safari 会在排版打印预览时回流，
+               分页错位、多出一张空白页。改成 afterprint 或 120s 后再恢复。 */
+            var later = function(){ setTimeout(cleanup, 120000); };
+            if(pr && pr.then){ pr.then(later, later); }
+            else{ setTimeout(cleanup, 120000); }
+          }catch(e){ cleanup(); }
+        }
+      });
+    }else{
+      openPrintGuide({
+        title: '在 iPhone 上打印',
+        desc: '这个浏览器没有开放网页打印，用 Safari 打开后按下面两步操作。',
+        steps: [
+          '点 Safari 工具栏中间的「分享」图标 ⤴',
+          '向下滑找到「打印」；只要 PDF 就在预览里双指放大后「存储到文件」'
+        ],
+        primaryLabel: '复制链接',
+        primaryAction: copyPageLink
+      });
+    }
+    return;
+  }
+
+  /* 3) iPad / Android / 鸿蒙 / 桌面：直接调起 */
+  if(isIPad || isAndroid || isHarmony){
+    printTip('正在调起打印…若没反应，请用浏览器菜单里的「打印 / 存为 PDF」。', 4200);
+    try{ window.print(); }catch(e){}
+    return;
+  }
+  try{
+    window.print();
+  }catch(e){
+    printTip('当前浏览器没有响应打印，请用浏览器菜单里的「打印 / 存为 PDF」。');
+  }
+}
+
+function toggleNotes(btn){
+  btn.nextElementSibling.classList.toggle('open');
+  btn.textContent = btn.nextElementSibling.classList.contains('open')
+    ? '收起本段注释' : '查看本段注释';
+}
+
+/* 右侧面板分页：1 词汇总表 / 2 专有名词表 / 3 段落导航 */
+function showTab(n, btn){
+  [1,2,3].forEach(function(i){
+    var pane = document.getElementById('tab-'+i);
+    if(pane) pane.classList.toggle('active', i === n);
+  });
+  var bar = document.querySelector('.tab-bar');
+  if(bar){
+    var btns = bar.querySelectorAll('.tab-btn');
+    for(var k=0;k<btns.length;k++){
+      btns[k].classList.toggle('active', k === n-1);
+    }
+  }
+  /* 若面板处于收起状态，切换分页时自动展开 */
+  var body = document.getElementById('side-body');
+  if(body && body.classList.contains('hidden')) setSide(true, false);
+  var panes = document.querySelector('.tab-panes');
+  if(panes && !btn) panes.scrollTop = 0;
+}
+
+function toggleFold(id){
+  document.getElementById(id).classList.toggle('open');
+}
+
+/* 导图双版本切换：矢量版 / 手绘版 */
+function showMindmap(mode, btn){
+  MM_VIEWS.forEach(function(m){
+    var el = document.getElementById('mm-' + m);
+    if(el) el.style.display = (m === mode) ? '' : 'none';
+  });
+  document.querySelectorAll('.mm-btn').forEach(function(b){ b.classList.remove('active'); });
+  if(btn) btn.classList.add('active');
+}
+
+/* 导图视图清单（共读页会多出 extra=课件原图） */
+var MM_VIEWS = ['vector', 'image', 'extra'];
+
+
+/* 矢量导图：点击分支标题折叠 / 展开子节点 */
+var MM_BRANCHES = ['bc1','bc2','bc3','bc4'];
+function toggleBranch(id){
+  var kids = document.getElementById(id);
+  var collapsed = kids.classList.toggle('collapsed');
+  var arrow = document.querySelector('.mm-arrow[data-for="'+id+'"]');
+  if(arrow) arrow.textContent = collapsed ? '▸' : '▾';
+  syncAllBtn();
+}
+/* shouldExpand = true 全部展开；false 全部收起 */
+function setAllBranches(shouldExpand){
+  MM_BRANCHES.forEach(function(id){
+    var isCollapsed = document.getElementById(id).classList.contains('collapsed');
+    if(shouldExpand && isCollapsed) toggleBranch(id);
+    if(!shouldExpand && !isCollapsed) toggleBranch(id);
+  });
+}
+function syncAllBtn(){
+  var anyCollapsed = MM_BRANCHES.some(function(id){
+    return document.getElementById(id).classList.contains('collapsed');
+  });
+  document.getElementById('mm-all-btn').textContent = anyCollapsed ? '全部展开' : '全部收起';
+}
+function toggleAllMindmap(){
+  /* 若当前显示手绘版，先切回矢量版再操作 */
+  if(document.getElementById('mm-vector').style.display === 'none'){
+    showMindmap('vector', document.getElementById('mm-vector-btn'));
+  }
+  var anyCollapsed = MM_BRANCHES.some(function(id){
+    return document.getElementById(id).classList.contains('collapsed');
+  });
+  /* 有收起的 → 全部展开；全展开 → 全部收起 */
+  setAllBranches(anyCollapsed);
+  syncAllBtn();
+}
+document.querySelectorAll('.mm-branch').forEach(function(g){
+  g.addEventListener('click', function(){ toggleBranch(g.getAttribute('data-target')); });
+});
+
+/* ========== 右侧面板开合：宽屏默认收成竖条，点击展开；偏好记入 localStorage ========== */
+var SIDE_PREF = 'outward-side-open-v1';
+function sideWide(){ return window.matchMedia('(min-width:768px)').matches; }
+function sideHidden(){
+  var b = document.getElementById('side-body');
+  return !!b && b.classList.contains('hidden');
+}
+function syncSideBtn(){
+  var btn = document.querySelector('.side-collapse');
+  if(!btn) return;
+  if(sideWide() && sideHidden()){
+    btn.textContent = '展开查询面板';
+    btn.title = '点击展开查询面板，与正文并排显示';
+  }else{
+    btn.textContent = sideHidden() ? '展开面板' : '收起面板';
+    btn.title = '';
+  }
+}
+function setSide(open, remember){
+  var body = document.getElementById('side-body');
+  if(!body) return;
+  body.classList.toggle('hidden', !open);
+  document.body.classList.toggle('side-collapsed', !open);
+  if(remember){ try{ localStorage.setItem(SIDE_PREF, open ? '1' : '0'); }catch(e){} }
+  syncSideBtn();
+  if(typeof syncHeaderHeight === 'function') syncHeaderHeight();
+}
+function toggleSide(){
+  setSide(sideHidden(), true);   /* 收起状态点一下就展开 */
+}
+(function initSide(){
+  var saved = null;
+  try{ saved = localStorage.getItem(SIDE_PREF); }catch(e){}
+  /* 手机保持展开（面板在页面底部）；电脑 / iPad 首次访问默认收起，之后按用户上次的选择 */
+  var open = sideWide() ? (saved === '1') : true;
+  setSide(open, false);
+  window.addEventListener('resize', syncSideBtn);
+})();
+
+/* 实时搜索：高亮全文英文块 + 标记表格命中行 + 列出跳转链接 */
+var lastMarks = [];
+function clearMarks(){
+  lastMarks.forEach(function(m){
+    var parent = m.parentNode;
+    parent.replaceChild(document.createTextNode(m.textContent), m);
+    parent.normalize();
+  });
+  lastMarks = [];
+  document.querySelectorAll('tr.row-hit').forEach(function(r){ r.classList.remove('row-hit'); });
+}
+
+function doSearch(q){
+  clearMarks();
+  var result = document.getElementById('search-result');
+  q = q.trim();
+  if(!q){ result.textContent = ''; return; }
+
+  /* 1) 高亮左侧正文英文块 */
+  var hitParas = [];
+  document.querySelectorAll('.en-block').forEach(function(block){
+    var marksBefore = lastMarks.length;   /* 本段新增的高亮数，用于按段统计 */
+    var walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT, null, false);
+    var nodes = [];
+    while(walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function(node){
+      var text = node.nodeValue, lower = text.toLowerCase(), needle = q.toLowerCase();
+      var idx = lower.indexOf(needle);
+      if(idx === -1) return;
+      var frag = document.createDocumentFragment(), pos = 0;
+      while(idx !== -1){
+        frag.appendChild(document.createTextNode(text.slice(pos, idx)));
+        var mark = document.createElement('mark');
+        mark.className = 'hl';
+        mark.textContent = text.slice(idx, idx + q.length);
+        frag.appendChild(mark);
+        lastMarks.push(mark);
+        pos = idx + q.length;
+        idx = lower.indexOf(needle, pos);
+      }
+      frag.appendChild(document.createTextNode(text.slice(pos)));
+      node.parentNode.replaceChild(frag, node);
+    });
+    if(lastMarks.length > marksBefore){
+      var para = block.closest('.paragraph');
+      if(para) hitParas.push(para.id);
+    }
+  });
+
+  /* 2) 词汇总表 / 专有名词表：命中行加底色 */
+  var vocabHit = false, properHit = false;
+  ['vocab-list','proper-list'].forEach(function(tid){
+    document.querySelectorAll('#'+tid+' .row').forEach(function(row){
+      if(row.textContent.toLowerCase().indexOf(q.toLowerCase()) !== -1){
+        row.classList.add('row-hit');
+        if(tid === 'vocab-list') vocabHit = true; else properHit = true;
+      }
+    });
+  });
+
+  /* 3) 结果区：跳转链接 */
+  var links = hitParas.map(function(pid){
+    var label = pid === 'p-headline' ? '标题' : ('¶ ' + pid.replace('p',''));
+    return '<a href="#'+pid+'">'+label+'</a>';
+  }).join('');
+  result.innerHTML = (links || vocabHit || properHit)
+    ? ('命中 ' + hitParas.length + ' 段：' + links +
+       (vocabHit ? '<a href="javascript:void(0)" onclick="showTab(1)">→ 词汇表</a>' : '') +
+       (properHit ? '<a href="javascript:void(0)" onclick="showTab(2)">→ 专名表</a>' : ''))
+    : '未找到匹配内容';
+
+  /* 4) 自动翻到有命中的分页：保证「查到了就看得见」 */
+  if(vocabHit) showTab(1);
+  else if(properHit) showTab(2);
+}
+
+/* ========== 顶部固定栏高度校准（供侧栏 sticky 与锚点补偿使用） ========== */
+function syncHeaderHeight(){
+  var hd = document.querySelector('header');
+  if(hd) document.documentElement.style.setProperty('--header-h', hd.offsetHeight + 'px');
+}
+syncHeaderHeight();
+window.addEventListener('load', syncHeaderHeight);
+window.addEventListener('resize', syncHeaderHeight);
+
+/* ========== 点击正文中高亮的单词：展开本段注释并定位到该词条 ========== */
+document.addEventListener('click', function(e){
+  var m = e.target.closest ? e.target.closest('mark.voc') : null;
+  if(!m) return;
+  var id = m.getAttribute('data-note');
+  var item = id ? document.getElementById(id) : null;
+  if(!item) return;
+  var group = item.closest('.notes-group');
+  if(group && !group.classList.contains('open')){
+    group.classList.add('open');
+    var btn = group.previousElementSibling;
+    if(btn && btn.classList.contains('notes-toggle')) btn.textContent = '收起本段注释';
+  }
+  item.classList.add('flash');
+  item.scrollIntoView({behavior:'smooth', block:'center'});
+  setTimeout(function(){ item.classList.remove('flash'); }, 1800);
+});
+/* ===== 逐段朗读 para-audio-v3 ===== */
+var PARA_AUDIO_BASE = 'audio/2026-12-24';
+var PARA_AUDIO_ENABLED = true;   // 预习原文阶段为 false：不注入朗读按钮，避免点开 404
+var paraAudioEl = null, paraPlayingBtn = null;
+function stopParaAudio(){
+  if(paraAudioEl){ paraAudioEl.pause(); try{paraAudioEl.currentTime = 0;}catch(e){} }
+  if(paraPlayingBtn){ paraPlayingBtn.classList.remove('playing'); paraPlayingBtn = null; }
+}
+function toggleParaAudio(btn, n){
+  if(paraPlayingBtn === btn){ stopParaAudio(); return; }
+  stopParaAudio();
+  if(!paraAudioEl) paraAudioEl = new Audio();
+  paraAudioEl.src = PARA_AUDIO_BASE + '/uk-p' + n + '.m4a';
+  paraAudioEl.onended = stopParaAudio;
+  paraAudioEl.onerror = function(){
+    stopParaAudio(); btn.classList.add('error'); btn.title = '本段音频未生成';
+  };
+  paraAudioEl.play().catch(function(){});
+  paraPlayingBtn = btn; btn.classList.add('playing');
+}
+(function initParaAudio(){
+  if(!PARA_AUDIO_ENABLED) return;
+  var SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    + 'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    + '<path d="M11 5 L6.5 9 H3.5 V15 H6.5 L11 19 Z"/>'
+    + '<path class="pa-w1" d="M14.8 9.4 A4 4 0 0 1 14.8 14.6"/>'
+    + '<path class="pa-w2" d="M17.4 7 A7.6 7.6 0 0 1 17.4 17"/></svg>';
+  document.querySelectorAll('section.paragraph').forEach(function(sec){
+    var m = (sec.id || '').match(/^p(\d+)$/);
+    if(!m) return;
+    var label = sec.querySelector('.p-label');
+    if(!label || label.querySelector('.p-audio')) return;
+    label.innerHTML = '<span class="p-label-text">' + label.innerHTML + '</span>';
+    var btn = document.createElement('button');
+    btn.className = 'p-audio'; btn.type = 'button';
+    btn.setAttribute('aria-label', '朗读本段'); btn.title = '朗读本段（英音）';
+    btn.innerHTML = SVG;
+    btn.addEventListener('click', function(){ toggleParaAudio(btn, m[1]); });
+    label.appendChild(btn);
+  });
+})();
+/* ===== 标题朗读 + 连续播放 para-audio-title-v2 ===== */
+var paChain = false;
+try{ paChain = localStorage.getItem('pa-chain') === '1'; }catch(e){}
+var paOrder = [], paCur = -1, paPre = null;
+
+function paSrcOf(btn){
+  var sec = btn.closest('section');
+  var m = sec && (sec.id || '').match(/^p(\d+)$/);
+  return PARA_AUDIO_BASE + (m ? '/uk-p' + m[1] : '/uk-title') + '.m4a';
+}
+function paPreload(i){
+  var nxt = paOrder[i + 1];
+  if(!nxt) return;
+  if(!paPre) paPre = new Audio();
+  paPre.preload = 'auto';
+  paPre.src = paSrcOf(nxt);
+}
+function paAttachWatch(){
+  if(paraAudioEl && !paraAudioEl.__paWatch){
+    paraAudioEl.__paWatch = 1;
+    paraAudioEl.addEventListener('ended', function(){
+      if(!paChain || paCur < 0) return;
+      var nxt = paOrder[paCur + 1];
+      if(nxt) nxt.click();          // 复用按钮点击：状态/动画/滚动全部走同一入口
+    });
+  }
+}
+function toggleTitleAudio(btn){
+  if(paraPlayingBtn === btn){ stopParaAudio(); return; }
+  stopParaAudio();
+  if(!paraAudioEl) paraAudioEl = new Audio();
+  paraAudioEl.src = PARA_AUDIO_BASE + '/uk-title.m4a';
+  paraAudioEl.onended = stopParaAudio;
+  paraAudioEl.onerror = function(){
+    stopParaAudio(); btn.classList.add('error'); btn.title = '标题音频未生成';
+  };
+  paraAudioEl.play().catch(function(){});
+  paraPlayingBtn = btn; btn.classList.add('playing');
+}
+(function initTitleAudioV2(){
+  if(!PARA_AUDIO_ENABLED) return;
+  var sec = document.getElementById('p-headline');
+  if(!sec) return;
+  var label = sec.querySelector('.p-label');
+  if(!label) return;
+  var SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    + 'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    + '<path d="M11 5 L6.5 9 H3.5 V15 H6.5 L11 19 Z"/>'
+    + '<path class="pa-w1" d="M14.8 9.4 A4 4 0 0 1 14.8 14.6"/>'
+    + '<path class="pa-w2" d="M17.4 7 A7.6 7.6 0 0 1 17.4 17"/></svg>';
+  var titleBtn;
+  if(label.querySelector('.p-audio')){          // v1 已注入过喇叭，直接复用
+    titleBtn = label.querySelector('.p-audio');
+  }else{
+    label.innerHTML = '<span class="p-label-text">' + label.innerHTML + '</span>';
+    titleBtn = document.createElement('button');
+    titleBtn.className = 'p-audio'; titleBtn.type = 'button';
+    titleBtn.setAttribute('aria-label', '朗读标题'); titleBtn.title = '朗读标题（英音）';
+    titleBtn.innerHTML = SVG;
+    titleBtn.addEventListener('click', function(){ toggleTitleAudio(titleBtn); });
+    label.appendChild(titleBtn);
+  }
+  // 「听全文」开关（放在标题喇叭右侧）
+  var loop = document.createElement('button');
+  loop.className = 'pa-loop' + (paChain ? ' on' : '');
+  loop.type = 'button'; loop.textContent = '听全文';
+  loop.title = '听全文：从当前位置按顺序播完整篇';
+  loop.setAttribute('aria-pressed', String(paChain));
+  loop.addEventListener('click', function(){
+    paChain = !paChain;
+    loop.classList.toggle('on', paChain);
+    loop.setAttribute('aria-pressed', String(paChain));
+    try{ localStorage.setItem('pa-chain', paChain ? '1' : '0'); }catch(e){}
+  });
+  label.appendChild(loop);
+
+  // 播放序列：标题 → 各段（DOM 顺序；排除标题区自身——它的 class 也含 paragraph）
+  paOrder = [titleBtn];
+  document.querySelectorAll('section.paragraph').forEach(function(s2){
+    if(!/^p\d+$/.test(s2.id || '')) return;
+    var b = s2.querySelector('.p-audio');
+    if(b) paOrder.push(b);
+  });
+
+  // 捕获阶段监听任意喇叭点击：记录听全文起点 / 滚动跟随 / 预载下一段
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('.p-audio') : null;
+    if(!b) return;
+    paCur = paOrder.indexOf(b);
+    setTimeout(paAttachWatch, 0);               // paraAudioEl 可能刚由 v3 创建
+    if(paChain){
+      var s2 = b.closest('section');
+      if(s2 && s2.scrollIntoView) s2.scrollIntoView({behavior:'smooth', block:'center'});
+      paPreload(paCur);
+    }
+  }, true);
+})();
+</script>
+<script id="search-jump">
+/* 搜全文跳转：?q=关键词 → 定位到该句并橙色高亮（#ffc078，与列表页黄色区分） */
+(function(){
+  try{
+    var q=(new URLSearchParams(location.search)).get('q');
+    if(!q||!q.trim())return;
+    var parts=q.trim().split(/\s+/).map(function(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')});
+    var re=new RegExp(parts.join('\\s+'),'i');
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,
+      {acceptNode:function(n){return n.nodeValue.trim()?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
+    var nodes=[],nd;while((nd=walker.nextNode()))nodes.push(nd);
+    var full='',spans=[];
+    nodes.forEach(function(x){spans.push([full.length,full.length+x.nodeValue.length,x]);full+=x.nodeValue});
+    var m=full.match(re);
+    function toView(el){try{el.scrollIntoView({behavior:'smooth',block:'center'})}catch(e){el.scrollIntoView()}}
+    if(m){
+      var s=m.index,e=s+m[0].length,done=null;
+      spans.forEach(function(sp){
+        var a=sp[0],b=sp[1],x=sp[2];
+        if(b<=s||a>=e)return;
+        try{
+          var rng=document.createRange();
+          rng.setStart(x,Math.max(s,a)-a);rng.setEnd(x,Math.min(e,b)-a);
+          var mk=document.createElement('mark');
+          mk.style.background='#ffc078';mk.style.color='inherit';
+          rng.surroundContents(mk);
+          if(!done)done=mk;
+        }catch(err){}
+      });
+      if(done)toView(done);
+    }else{
+      /* 关键词跨标签拼接无法整体匹配时：退而定位到包含它的最小块级元素，橙框提示 */
+      var els=document.querySelectorAll('div,p,h1,h2,h3,li');
+      for(var i=0;i<els.length;i++){var el=els[i];
+        if(el.querySelector('div,p,li'))continue;
+        if(re.test(el.textContent)){
+          el.style.outline='3px solid #ffc078';el.style.outlineOffset='2px';
+          toView(el);break;
+        }
+      }
+    }
+  }catch(e){}
+})();
+</script></body>
+</html>
