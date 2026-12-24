@@ -54,7 +54,10 @@ SOURCE_EN = {
     "斯坦福日报": "The Stanford Daily", "美联社": "AP", "AP美联社": "AP", "路透社": "Reuters",
     "世界报": "Le Monde", "南华早报": "South China Morning Post",
     "边缘": "The Verge", "美国《商业内幕》": "Business Insider",
+    "洛杉矶日报": "Los Angeles Times", "洛杉矶时报": "Los Angeles Times",
 }
+# 文件名里的媒体别名 → PDF 页眉里的正式媒体名（20261224 文件名误写「洛杉矶日报」）
+SOURCE_ALIAS = {"洛杉矶日报": "洛杉矶时报"}
 UI_WORDS = ["朗读", "连播", "译文", "翻译练习", "生词", "导图", "返回日历", "下一篇"]
 # 媒体所属国家/地区。之前只有 7 条，其余一律落到默认值「英国」，把《华尔街日报》
 # 《时代周刊》《斯坦福日报》《大西洋月刊》全标成了英国（2026-12-12 全部订正）。
@@ -64,7 +67,7 @@ COUNTRY = {
     "国家报": "西班牙", "华尔街日报": "美国", "时代周刊": "美国",
     "大西洋月刊": "美国", "斯坦福日报": "美国", "美联社": "美国", "AP美联社": "美国", "边缘": "美国",
     "路透社": "英国", "BBC": "英国", "世界报": "法国", "南华早报": "中国香港",
-    "美国《商业内幕》": "美国",
+    "美国《商业内幕》": "美国", "洛杉矶日报": "美国", "洛杉矶时报": "美国",
 }
 
 # 不规则动词/名词变形；用于把词卡自动定位到正文里的实际写法。
@@ -112,6 +115,7 @@ IRREGULAR = {
     "stick": ["stuck", "sticking"], "swim": ["swam", "swum", "swimming"],
     "tear": ["tore", "torn", "tearing"], "wake": ["woke", "woken", "waking"],
     "wear": ["wore", "worn", "wearing"], "weave": ["wove", "woven", "weaving"],
+    "vie": ["vying", "vied", "vies"],
 }
 
 
@@ -130,6 +134,8 @@ MARK_SURFACE_OVERRIDE = {
     "mistake A for B": "mistaken for",
     # not particularly：正文作 didn't particularly sound，否定词与副词被拆开，取 particularly。20261221 案例。
     "not particularly": "particularly",
+    # one's growing grip on sth.：正文作 AI's growing grip on the world，取特质短语 growing grip on。20261224 案例。
+    "one's growing grip on sth.": "growing grip on",
 }
 
 
@@ -276,6 +282,14 @@ def token_variants(tok):
     for v in vs:
         if v:
             out.add(v[0].upper() + v[1:])
+    # 连字符复合词：复数/变形通常落在首词（runner-up → runners-up），
+    # 整体加 -s 会漏掉正文实际写法（20261224 案例）。
+    if "-" in tok:
+        head, rest = tok.split("-", 1)
+        for hv in token_variants(head):
+            out.add(f"{hv}-{rest}")
+            if hv:
+                out.add(f"{hv[0].upper() + hv[1:]}-{rest}")
     return [v for v in out if v]
 
 
@@ -417,6 +431,12 @@ def extract_headline(pdf_path, preview=False):
     # 标题词卡（strip / granny / province）散落在标题与 deck 两处，漏掉 deck 会导致定位失败。
     if not deck_en:
         for pi in range(1, min(6, len(doc))):
+            ptext = doc[pi].get_text()
+            # 词卡页不是 deck；遇到编号正文段说明 deck 已不存在，提前停止
+            if re.search(r"英文释义|英⽂释义|\bphr\.\s*/|\b(?:n|v|adj|adv)\.\s*/", ptext):
+                continue
+            if re.search(r"^\d{1,2}\.\s+[A-Z]", ptext, re.M):
+                break
             rows = []
             for block in doc[pi].get_text("dict")["blocks"]:
                 if block.get("type") != 0:
@@ -731,7 +751,8 @@ def stage_notes(date, pdf, stage):
     json.dump(p, open(parsed, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     title_en, title_zh, deck_en, deck_zh, day = extract_headline(pdf)
     m = re.search(r"【来源：([^】]+)】", pdf.name)
-    source_label = m.group(1) if m else "经济学人"
+    raw_source = m.group(1) if m else "经济学人"
+    source_label = SOURCE_ALIAS.get(raw_source, raw_source)
     day = day or next_day(date)
     common = make_common(date, source_label, title_en, title_zh, day)
     headline_en = title_en + ("|" + deck_en if deck_en else "")
@@ -807,7 +828,8 @@ def stage_preview(date, pdf, stage):
     skip_norm = {re.sub(r"\s+", "", s) for s in (title_en, deck_en) if s}
     paras = [p for p in paras if re.sub(r"\s+", "", p) not in skip_norm]
     m = re.search(r"【来源：([^】]+)】", pdf.name)
-    source_label = m.group(1) if m else "经济学人"
+    raw_source = m.group(1) if m else "经济学人"
+    source_label = SOURCE_ALIAS.get(raw_source, raw_source)
     day = day or next_day(date)
     common = make_common(date, source_label, title_en, title_zh, day)
     if len(paras) >= 11:
