@@ -1,6 +1,13 @@
 // ===== 文章数据库（独立静态资源；正文全文见 search-index.js） =====
     const ARTICLES = [
       {
+        title: "U.S. Ramps Up Planning for Possible Strikes on Cuba The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.",
+        publishDate: "2026-12-26",
+        fileKey: "2026-12-26_001",
+        readingPath: "/outward-reading/articles/2026/12/2026-12-26_001.reading.html",
+        source: "The New York Times"
+      },
+      {
         title: "As billionaire-bashing rises, ultra-wealthy turn to Trump Accounts",
         publishDate: "2026-12-25",
         fileKey: "2026-12-25_001",
