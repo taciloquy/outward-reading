@@ -58,7 +58,7 @@ SOURCE_EN = {
     "美国《政治报》": "Politico",
 }
 # 文件名里的媒体别名 → PDF 页眉里的正式媒体名（20261224 文件名误写「洛杉矶日报」）
-SOURCE_ALIAS = {"洛杉矶日报": "洛杉矶时报"}
+SOURCE_ALIAS = {"洛杉矶日报": "洛杉矶时报", "政治报": "美国《政治报》"}
 UI_WORDS = ["朗读", "连播", "译文", "翻译练习", "生词", "导图", "返回日历", "下一篇"]
 # 媒体所属国家/地区。之前只有 7 条，其余一律落到默认值「英国」，把《华尔街日报》
 # 《时代周刊》《斯坦福日报》《大西洋月刊》全标成了英国（2026-12-12 全部订正）。
@@ -622,7 +622,7 @@ def find_verbatim_pages(pdf_path):
                  if not (re.fullmatch(r"\d{1,3}", l.strip()) and int(l.strip()) == i + 1)
                  and not (date_prefix and l.strip().startswith(date_prefix))
                  and not re.search(r"早安英|Morning English", l)]
-        texts.append("\n".join(lines))
+        texts.append(load_fix_radicals()("\n".join(lines)))
     ex_start = None
     for i, t in enumerate(texts):
         if any(k in t for k in (
@@ -633,8 +633,11 @@ def find_verbatim_pages(pdf_path):
             break
     an_start = None
     for i, t in enumerate(texts):
-        # 练习页引导语可能写「参考答案见后」，故只认页面以「参考答案」开头
-        if t.strip().startswith("参考答案") and i > len(texts) // 2:
+        # 练习页引导语可能写「参考答案见后」；页眉标题折行可能残留在页首，
+        # 故认「参考答案」独占行开头，且该页不含练习引导语。
+        if (any(l.strip().startswith("参考答案") for l in t.splitlines())
+                and i > len(texts) // 2
+                and not any(k in t for k in ("请根据今天学习的", "请将以下中文句子翻译为英文", "请将以下句子翻译为英文", "复述文章内容"))):
             an_start = i
             break
     if ex_start is None or an_start is None or an_start <= ex_start:
