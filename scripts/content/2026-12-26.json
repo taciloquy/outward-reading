@@ -1,76 +1,786 @@
 {
- "date": "2026-12-26",
- "title_tag": "U.S. Ramps Up Planning for Possible Strikes on Cuba The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet. —— 美国《纽约时报》外刊讲解第1270天",
- "h1": "U.S. Ramps Up Planning for Possible Strikes on Cuba The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.",
- "source_label": "纽约时报",
- "category": "美国《纽约时报》外刊讲解 第1270天",
- "read_minutes": 12,
- "nav_hint": "美国正加紧制定计划，准备对古巴实施可能的打击。",
- "audio": false,
- "headline": {
-  "en_html": "",
-  "zh": "",
-  "notes": []
- },
- "paragraphs": [
-  {
-   "en_html": "The United States is ramping up planning for possible military or covert strikes in Cuba, potentially including attacks on Cuba’s fleet of drones, American officials say, intensifying the Trump administration’s pressure campaign against the government in Havana. As part of that effort, the United States has increased surveillance flights near the island in recent weeks.",
-   "zh": "",
-   "notes": []
+  "date": "2026-12-26",
+  "title_tag": "U.S. Ramps Up Planning for Possible Strikes on Cuba —— 美国《华尔街日报》外刊讲解第1270天",
+  "h1": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+  "source_label": "华尔街日报",
+  "category": "美国《华尔街日报》外刊讲解 第1270天",
+  "read_minutes": 12,
+  "nav_hint": "美国加紧筹备对古巴的军事行动，川下一步要做什么？",
+  "headline": {
+    "en_html": "<span>U.S. <mark class=\"voc\">Ramps Up</mark> Planning for Possible <mark class=\"voc\">Strikes</mark> on Cuba</span><span class=\"headline-sub\">The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.</span>",
+    "zh": "美国加紧筹备对古巴的军事行动，川下一步要做什么？五角大楼正调派兵力前往关塔那摩湾海军基地举行演习，同时加大侦察飞行力度；而官员们仍在权衡，是否对古巴无人机机队等目标实施打击。美国加紧筹备对古巴的军事行动，川下一步要做什么？美国纽约时报外刊讲解第1270天",
+    "notes": [
+      {
+        "w": "ramp up",
+        "ipa": "/ræmp ʌp/",
+        "pos": "phrasal v.",
+        "en": "ramp up (phrasal v.) means to increase the amount, level or intensity of something, especially gradually and in stages",
+        "zh": "“顺着斜坡往上走”（ramp 是斜坡、匝道，源自古法语rampe；up 向上），商业与政策语境核心义为逐步加码、提速、升级",
+        "ctx": "",
+        "ex1": "The administration is ramping up pressure on the island through sanctions and surveillance. 政府正通过制裁和侦察加大对这座岛屿的施压。",
+        "ex2": "The factory will ramp up output in the second half of the year. 这家工厂将在下半年逐步提高产量。"
+      },
+      {
+        "w": "strike",
+        "ipa": "/straɪk/",
+        "pos": "n.",
+        "en": "strike (n.) means a military attack, especially one carried out by aircraft or missiles",
+        "zh": "“打、击”（古英语strican 意为“划过、抚摸”，后转指“打中”），军事语境核心义为打击、空袭",
+        "ctx": "",
+        "ex1": "The report said the military was preparing possible strikes on the country's air defenses. 报道称军方正在准备对该国防空系统实施可能的打击。",
+        "ex2": "A drone strike destroyed the warehouse before dawn. 一次无人机打击在黎明前摧毁了那座仓库。"
+      }
+    ]
   },
-  {
-   "en_html": "Details of discussions among top administration leaders about possible military action are being tightly held. President Trump has not made any final decisions, officials said. When asked by reporters last week whether Americans would support military intervention in Cuba, Mr. Trump said that the United States “wouldn’t take it lightly” if it saw Cuba building weapons or drones. It is unclear how serious a threat Cuba’s drones pose to the United States. The timing of any military or covert action is unclear, and the latest round of planning is playing out against the backdrop of a campaign of sanctions intended to choke off the Cuban economy.",
-   "zh": "",
-   "notes": []
+  "paragraphs": [
+    {
+      "en_html": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and <mark class=\"voc\">stepping up</mark> <mark class=\"voc\">surveillance flights</mark> as officials <mark class=\"voc\">weigh</mark> attacks on targets like Cuba’s <mark class=\"voc\">drone fleet</mark>.",
+      "zh": "五角大楼正调派兵力前往关塔那摩湾海军基地举行演习，同时加大侦察飞行力度；而官员们仍在权衡，是否对古巴无人机机队等目标实施打击。",
+      "notes": [
+        {
+          "w": "step up",
+          "ipa": "/step ʌp/",
+          "pos": "phrasal v.",
+          "en": "step up (phrasal v.) means to increase the amount, speed or intensity of something",
+          "zh": "“往前跨一步、踩上一级台阶”（step 台阶+ up 向上），施压语境核心义为加大、加强",
+          "ctx": "同一句副标题里，前面是sending forces，这里是stepping up surveillance flights，最后是weigh attacks——三个动作一路往上。step up 比 ramp up 轻、比increase 有画面；标题用ramp up、副标题用step up，是“同一个意思的第二次换词”：外刊最忌重复，换词就是在给读者递梯子",
+          "ex1": "The agency stepped up surveillance flights over the coast last month. 该机构上个月加大了沿海侦察飞行的力度。",
+          "ex2": "Police have stepped up patrols around the stadium. 警方加强了体育场周边的巡逻。"
+        },
+        {
+          "w": "surveillance flight",
+          "ipa": "/sərˈveɪləns flaɪt/",
+          "pos": "n.",
+          "en": "surveillance flight (n.) means a flight made to watch and gather information about an area or a target",
+          "zh": "“在上头盯着看”（surveillance＝sur-“在上”＋古法语veiller“守夜、看守”，与vigil、vigilant 同根；flight 是飞行），情报语境核心义为侦察飞行",
+          "ctx": "",
+          "ex1": "U.S. aircraft have flown surveillance flights near the island for weeks. 美国飞机已在该岛附近执行侦察飞行数周。",
+          "ex2": "The suspect had been under police surveillance for months. 那名嫌疑人已被警方监视了数月。"
+        },
+        {
+          "w": "weigh",
+          "ipa": "/weɪ/",
+          "pos": "v.",
+          "en": "weigh (v.) means to consider carefully which course of action to take",
+          "zh": "“用天平称重”（古英语wegan 意为“抬起、搬运”，与weight 同源），决策语境核心义为掂量、权衡",
+          "ctx": "",
+          "ex1": "Officials are weighing whether to send more troops to the region. 官员们正在权衡是否向该地区增派兵力。",
+          "ex2": "She weighed the offer for a week before accepting it. 她把这份提议掂量了一个星期才接受。"
+        },
+        {
+          "w": "drone fleet",
+          "ipa": "/droʊn fliːt/",
+          "pos": "n.",
+          "en": "drone fleet (n.) means a group of unmanned aircraft operated together",
+          "zh": "“一群嗡嗡飞的雄蜂”（drone 原指雄蜂，因嗡嗡声得名；1935 年英国把靶机命名为Queen Bee，无人机便借了drone 这个词）；fleet 原指“船队”，现也指机群；军事语境核心义为无人机机群 =",
+          "ctx": "",
+          "ex1": "Officials said the country had acquired a fleet of military drones from abroad. 官员称该国已从国外获得了一批军用无人机。",
+          "ex2": "The company uses a drone fleet to inspect its pipelines. 这家公司用无人机机群巡检管道。"
+        }
+      ]
+    },
+    {
+      "en_html": "The United States is ramping up planning for possible military or <mark class=\"voc\">covert</mark> strikes in Cuba, potentially including attacks on Cuba’s fleet of drones, American officials say, <mark class=\"voc\">intensifying</mark> the Trump administration’s <mark class=\"voc\">pressure campaign</mark> against the government in Havana. As part of that effort, the United States has increased surveillance flights near the island in recent weeks.",
+      "zh": "美国正在加紧制定计划，准备对古巴实施可能的军事打击或秘密袭击，其中可能包括攻击古巴的无人机机队。据美国官员说，此举正在加剧川总政府对哈瓦那政府的施压行动。作为这场行动的一部分，美国最近几周加大了古巴岛附近的侦察飞行。",
+      "notes": [
+        {
+          "w": "covert",
+          "ipa": "/ˈkoʊvərt/",
+          "pos": "adj.",
+          "en": "covert (adj.) means secret or hidden, especially because it would be illegal or unpopular if known",
+          "zh": "“被盖住的”（古法语covert，源自拉丁语cooperire：co-“一起”＋ operire“盖上”，与cover 同源），情报语境核心义为秘密的、隐蔽的",
+          "ctx": "",
+          "ex1": "The agency has run covert operations in the region for decades. 该机构在该地区已开展秘密行动数十年。",
+          "ex2": "The report describes a covert attempt to influence the vote. 这份报告描述了一次暗中影响投票的企图。"
+        },
+        {
+          "w": "intensify",
+          "ipa": "/ɪnˈtensɪfaɪ/",
+          "pos": "v.",
+          "en": "intensify (v.) means to become stronger or more extreme, or to make something stronger",
+          "zh": "“把弦绷得更紧”（intense 源自拉丁语intendere“拉紧”，-ify 是“使……”），施压语境核心义为加剧、强化",
+          "ctx": "",
+          "ex1": "The latest sanctions are intended to intensify pressure on the government. 最新一轮制裁意在加大对政府的施压。",
+          "ex2": "Fighting intensified along the border overnight. 边境沿线的战斗在夜间加剧。"
+        },
+        {
+          "w": "pressure campaign",
+          "ipa": "/ˈpreʃər kæmˈpeɪn/",
+          "pos": "n.",
+          "en": "pressure campaign (n.) means a sustained series of actions designed to force someone to change their behavior",
+          "zh": "“一场野外作战”（campaign 源自拉丁语campus“田野”，最初指军队在野外打的一整季仗，后引申为竞选、广告、促销等“一连串有组织的行动”），本文核心义为施压行动",
+          "ctx": "这是全篇的关键词，导语、第二段、第四段、第七段反复出现。作者不用 pressure 一个词，偏用pressure campaign——因为campaign 是“赛季”：不是一锤子买卖，是一整套排好档期的动作：侦察、增兵、演习、制裁、放话，一样接一样。读懂campaign，就读懂了这篇的节奏",
+          "ex1": "The administration has launched a pressure campaign against the island's government. 政府已对这座岛屿的政府发起了一场施压行动。",
+          "ex2": "The ad campaign ran for six weeks across three networks. 这场广告攻势在三大电视网播了六周。"
+        }
+      ]
+    },
+    {
+      "en_html": "Details of discussions among top administration leaders about <mark class=\"voc\">poss</mark>ible military action are being <mark class=\"voc\">tightly held</mark>. President Trump has not made any final decisions, officials said. When asked by reporters last week whether Americans would support <mark class=\"voc\">military intervention</mark> in Cuba, Mr. Trump said that the United States “wouldn’t <mark class=\"voc\">take it lightly</mark>” if it saw Cuba building weapons or drones. It is unclear how serious a threat Cuba’s drones pose to the United States. The <mark class=\"voc\">timing</mark> of any military or covert action is unclear, and the latest round of planning is <mark class=\"voc\">playing out</mark> <mark class=\"voc\">against the backdrop of</mark> a campaign of <mark class=\"voc\">sanctions</mark> intended to <mark class=\"voc\">choke off</mark> the Cuban economy.",
+      "zh": "高层政府领导人之间关于可能采取军事行动的讨论，细节被严格保密。官员们说，川总尚未作出任何最终决定。上周有记者问，美国人是否会支持对古巴进行军事干预，川总说，如果美国看到古巴在制造武器或无人机，美国\"不会掉以轻心\"。古巴的无人机对美国的威胁究竟有多大，目前并不清楚。任何军事或秘密行动的时间点也不清楚；而最新一轮规划，正在一场旨在掐断古巴经济的制裁行动的大背景下展开。",
+      "notes": [
+        {
+          "w": "pose a threat",
+          "ipa": "/poʊz ə θret/",
+          "pos": "phrase",
+          "en": "pose a threat means to be likely to cause harm or danger to someone or something",
+          "zh": "“摆出一个威胁的架势”（pose 源自古法语poser“放置”，与position 同根； threat 古英语þrēat“人群、压力”），安全语境核心义为构成威胁",
+          "ctx": "",
+          "ex1": "It is unclear how serious a threat Cuba's drones pose to the United States. 目前尚不清楚古巴的无人机对美国构成的威胁有多严重。",
+          "ex2": "The new law could pose a threat to small businesses. 这项新法可能对小企业构成威胁。"
+        },
+        {
+          "w": "tightly held",
+          "ipa": "/ˈtaɪtli held/",
+          "pos": "phrase",
+          "en": "tightly held means kept strictly secret and shared with very few people",
+          "zh": "“被攥得紧紧的”（tight 紧，源自古英语þiht；held 是hold 的过去分词“握住”），保密语境核心义为严格保密、捂得死死的",
+          "ctx": "",
+          "ex1": "Details of the talks are being tightly held by a handful of aides. 会谈细节正被少数几名幕僚严格保密。",
+          "ex2": "The company's financial data is tightly held by its founders. 公司的财务数据被创始人牢牢攥在手里。"
+        },
+        {
+          "w": "military intervention",
+          "ipa": "/ˈmɪlɪtəri ˌɪntərˈvenʃn/",
+          "pos": "n.",
+          "en": "military intervention (n.) means the use of armed forces by one country in another country's affairs",
+          "zh": "“走到中间来”（inter-“在……之间”＋venire“来”，与convene、 prevent 同根），国际政治语境核心义为军事干预",
+          "ctx": "",
+          "ex1": "Polls show most Americans oppose military intervention in Cuba. 民调显示多数美国人反对对古巴进行军事干预。",
+          "ex2": "The crisis prompted calls for international intervention. 这场危机引发了国际干预的呼声。"
+        },
+        {
+          "w": "take it lightly",
+          "ipa": "/teɪk ɪt ˈlaɪtli/",
+          "pos": "phrase",
+          "en": "take it lightly means to treat something as unimportant or not serious",
+          "zh": "“拿得轻飘飘的”（light 轻＋-ly 地；take sth lightly 把某事看轻），态度语境核心义为掉以轻心、不当回事",
+          "ctx": "wouldn't take it lightly——“如果看到古巴在造武器或无人机，我们不会掉以轻心”。这句听着硬，其实是全篇最含糊的硬话：没说打，没说制裁，也没给时间表，只说“会当回事”。would、if、过去式saw 三层软垫一垫，硬话就变成了假设",
+          "ex1": "The United States “wouldn't take it lightly” if Cuba were building such weapons.如果古巴在造这类武器，美国“不会掉以轻心”。",
+          "ex2": "Food safety is not something we take lightly.食品安全不是我们会掉以轻心的事。"
+        },
+        {
+          "w": "timing",
+          "ipa": "/ˈtaɪmɪŋ/",
+          "pos": "n.",
+          "en": "timing (n.) means the time at which something is planned to happen or is likely to happen",
+          "zh": "“选在什么时辰”（time 时间＋-ing，指“安排时机”这门功夫），新闻语境核心义为时间安排、时机",
+          "ctx": "",
+          "ex1": "The timing of any military or covert action is unclear. 任何军事或秘密行动的时间安排都不明朗。",
+          "ex2": "The timing of the announcement surprised everyone. 这份声明的发布时机让所有人都感到意外。"
+        },
+        {
+          "w": "play out",
+          "ipa": "/pleɪ aʊt/",
+          "pos": "phrasal v.",
+          "en": "play out (phrasal v.) means to happen or develop, especially over a period of time and in a particular way",
+          "zh": "“（把戏）演出来”（play 演＋out 出来），事态语境核心义为展开、上演、一步步发展",
+          "ctx": "the latest round of planning is playing out against the backdrop of...——“最新一轮筹划正在……的背景下上演”。play out 是戏台上的词：不是“发生”，是“一幕一幕演出来”，还带着“结局尚未写好”的悬念。作者用它，把白宫内部的筹划写成了一场正在进行的戏",
+          "ex1": "The latest round of planning is playing out against the backdrop of sanctions.最新一轮筹划正在制裁行动的背景下展开。",
+          "ex2": "The drama is still playing out in court.这场戏还在法庭上一幕幕演着。"
+        },
+        {
+          "w": "against the backdrop of",
+          "ipa": "/əˈɡenst ðə ˈbækdrɒp əv/",
+          "pos": "phrase",
+          "en": "against the backdrop of means in the context of a particular situation or set of conditions",
+          "zh": "“在舞台背景幕前面”（backdrop＝back 后＋drop 幕布，指舞台后方的布景），新闻语境核心义为在……的背景下",
+          "ctx": "",
+          "ex1": "The talks took place against the backdrop of a deepening economic crisis. 会谈是在经济危机不断加深的背景下举行的。",
+          "ex2": "The latest round of planning is playing out against the backdrop of sanctions. 最新一轮筹划正围绕着制裁行动这一背景展开。"
+        },
+        {
+          "w": "sanctions",
+          "ipa": "/ˈsæŋkʃnz/",
+          "pos": "n.",
+          "en": "sanctions (n., plural) means official penalties, such as trade restrictions, imposed on a country to force it to change its behavior",
+          "zh": "“神圣的裁定”（拉丁语sanctio，源自sancire“使神圣、批准”），国际政治语境核心义为制裁",
+          "ctx": "",
+          "ex1": "The administration has been building a campaign of sanctions against the Cuban economy. 政府一直在加大对古巴经济的制裁行动。",
+          "ex2": "The council voted to lift the sanctions after the agreement. 协议达成后，安理会投票解除了制裁。"
+        },
+        {
+          "w": "choke off",
+          "ipa": "/tʃoʊk ɔːf/",
+          "pos": "phrasal v.",
+          "en": "choke off (phrasal v.) means to prevent something from continuing or developing, especially by cutting off its supply",
+          "zh": "“掐住喉咙、掐断”（choke 源自古英语cēoce“脸颊、咽喉”；off 断开），经济语境核心义为扼杀、掐断",
+          "ctx": "sanctions intended to choke off the Cuban economy——不是cut （砍一刀），不是hurt（伤一下），是choke off：一只手直接扣在经济的气管上。作者一字不评，却用这个词把制裁的狠劲写出来了：目的不是惩罚，是让你喘不上气",
+          "ex1": "The sanctions are intended to choke off the Cuban economy. 这些制裁意在扼杀古巴经济。",
+          "ex2": "The blockade was meant to choke off the rebels' supplies. 封锁意在掐断叛军的补给。"
+        }
+      ]
+    },
+    {
+      "en_html": "Speaking at the Group of 20 summit in Florida last week, Mr. Trump said, “Cuba is a failed nation right now, a very, very failed nation, it’s <mark class=\"voc\">doing</mark> very poorly.” He continued, “Something’s going to happen with Cuba over the next two years, I believe, and it’ll be very positive for the people of Cuba.” “It’s going to be a process, not a <mark class=\"voc\">singular</mark> event,” he said on Fox News. “It’s a failed state and it has to change. And the question is, does it change now or does it <mark class=\"voc\">suffer</mark> for another five years before it decides it needs to change. Our hope is that they’ll do it now. We’re going to do everything we can to <mark class=\"voc\">accelerate</mark> that.”",
+      "zh": "上周，在佛罗里达的二十国集团峰会上，川总说：\"古巴现在是一个失败的国家，一个非常非常失败的国家，它干的每一件事都很糟。\"他接着说：\"未来两年，古巴那边会有事情发生，我相信，而且对古巴人民来说会非常正面。\"\"这会是一个过程，而不是单一的一件事，\"他在福克斯新闻上说。\"这是个失败的国家，它必须变。问题在于：它是现在就变，还是再熬五年，熬到自己觉得该变？我们希望他们现在就动手。我们会竭尽所能，去加速这件事。\"",
+      "notes": [
+        {
+          "w": "do poorly",
+          "ipa": "/duː ˈpʊrli/",
+          "pos": "phrase",
+          "en": "do poorly means to be in a bad situation, or to perform badly",
+          "zh": "“过得差、做得差”（do 表状态或表现，poorly 是poor 的副词），本文核心义为过得很惨、处境糟糕",
+          "ctx": "",
+          "ex1": "The economy is doing very poorly after years of blackouts and shortages. 连年停电和物资短缺之后，这个国家的经济状况非常糟糕。",
+          "ex2": "He did poorly on the test because he had barely studied. 他几乎没复习，所以考得很差。"
+        },
+        {
+          "w": "singular",
+          "ipa": "/ˈsɪŋɡjələr/",
+          "pos": "adj.",
+          "en": "singular (adj.) here means single, a single event, as opposed to a process or series",
+          "zh": "“一个、单个的”（拉丁语singularis，源自singulus“一”），本文核心义为单一的、单独的",
+          "ctx": "a process, not a singular event——这是本段骨架：不是“一件事”，是“一段过程”。易错点：singular 还有“非凡的、出众的”一义（a singular honor 莫大的荣誉），但这里跟process 对举，只能是“单一的”。一个词两条路，先看对手是谁",
+          "ex1": "It will be a process, not a singular event. 这将是一个过程，而不是单一的某个事件。",
+          "ex2": "She showed singular courage in a moment of panic. 在一阵慌乱之中，她表现出非凡的勇气。"
+        },
+        {
+          "w": "suffer",
+          "ipa": "/ˈsʌfər/",
+          "pos": "v.",
+          "en": "suffer (v.) means to experience pain, hardship or a bad situation",
+          "zh": "“在下面扛着”（拉丁语sufferre：sub-“在下面”＋ferre“扛、承受”），本文核心义为受苦、熬、遭受",
+          "ctx": "does it suffer for another five years before it decides it needs to change——suffer 是不及物“受苦”，意思是“熬”；同段里它的主语是it（古巴这个国家），受苦的是国家，也是人。这个词把上一句“为你的人民好”撕开了一道口子：不改变的代价，由谁承受",
+          "ex1": "Cuba would suffer for another five years before it decides it needs to change. 古巴会再熬上五年，然后才决定必须改变。",
+          "ex2": "Millions of people are suffering from the prolonged blackouts. 数百万人正因漫长的停电而受苦。"
+        },
+        {
+          "w": "accelerate",
+          "ipa": "/əkˈseləreɪt/",
+          "pos": "v.",
+          "en": "accelerate (v.) means to make something happen sooner or faster",
+          "zh": "“使更快”（拉丁语accelerare：ad-“向”＋celer“快”，同根celerity“敏捷”），本文核心义为加速、推动",
+          "ctx": "",
+          "ex1": "We're going to do everything we can to accelerate that. 我们会尽一切努力加快这一进程。",
+          "ex2": "The new policy is meant to accelerate economic recovery. 这项新政策意在加速经济复苏。"
+        }
+      ]
+    },
+    {
+      "en_html": "Even if Mr. Trump does not give the order for military action, current and former U.S. military and intelligence officials say, the intensifying planning and <mark class=\"voc\">exercises</mark> put additional psychological pressure on the Cuban government. “We have to <mark class=\"voc\">distinguish between</mark> military pressure and military operations,” said Brian Fonseca, a former senior analyst at the military’s Southern Command. “Right now, I see the U.S. military threat <mark class=\"voc\">primarily</mark> as part of a broader U.S. pressure campaign.”",
+      "zh": "就算川总不下达采取军事行动的命令，现任和前任的美国军方及情报官员说，正在加码的规划与演习，照样会给古巴政府平添一层心理压力。\"我们必须把军事压力和军事行动区分开来，\"美国军方南方司令部前高级分析员布莱恩·方塞卡说。\"眼下，我主要把美军这一威胁，看成美国一场更大范围施压行动的一部分。\"",
+      "notes": [
+        {
+          "w": "exercise",
+          "ipa": "/ˈeksərsaɪz/",
+          "pos": "n.",
+          "en": "exercise (n.) here means a military training operation in which troops practise moving, fighting or landing",
+          "zh": "“反复操练”（拉丁语exercere：ex-“出”＋arcere“围住、使忙碌”，即把牲口赶出来反复使唤），军事语境核心义为演习",
+          "ctx": "",
+          "ex1": "The training exercise could provoke jittery Cuban forces. 这场训练演习可能刺激到神经紧绷的古巴军队。",
+          "ex2": "The two navies will hold joint exercises next month. 两国海军下月将举行联合演习。"
+        },
+        {
+          "w": "distinguish between A and B",
+          "ipa": "/dɪˈstɪŋɡwɪʃ bɪˈtwiːn/",
+          "pos": "phrase",
+          "en": "distinguish between A and B means to recognize the difference between two things",
+          "zh": "“刺开来分辨”（拉丁语distinguere：dis-“分开”＋stinguere“刺”，原指把东西刺开作标记），本文核心义为区分",
+          "ctx": "",
+          "ex1": "We have to distinguish between military pressure and military operations. 我们必须区分“军事压力”和“军事行动”。",
+          "ex2": "Young children cannot always distinguish between fantasy and reality. 小孩子并不总能分清真幻。"
+        },
+        {
+          "w": "primarily",
+          "ipa": "/praɪˈmerəli/",
+          "pos": "adv.",
+          "en": "primarily (adv.) means mainly, for the most part",
+          "zh": "“排第一地”（拉丁语primus“第一”，同根primary、prime），本文核心义为主要地、首要地",
+          "ctx": "primarily as part of——注意它后面的“但书”：主要是，但不全是。一个副词给自己留了余地，也给整句话降了温。对比partly（部分是）、mostly（大部分是），primarily 最书面",
+          "ex1": "The threat is primarily part of a pressure campaign, he said. 他说，这种威胁主要是施压行动的一部分。",
+          "ex2": "The fund is primarily aimed at small farmers. 这笔基金主要面向小农户。"
+        }
+      ]
+    },
+    {
+      "en_html": "But some analysts worry that an <mark class=\"voc\">extensive</mark> American training exercise — particularly an <mark class=\"voc\">amphibious</mark> landing rehearsal or <mark class=\"voc\">mock raid</mark> — could <mark class=\"voc\">provoke</mark> <mark class=\"voc\">jittery</mark> Cuban forces, giving the administration a <mark class=\"voc\">pretext</mark> to <mark class=\"voc\">escalate</mark>. Among the options being considered, officials say U.S. military and other American planners are weighing attacks on <mark class=\"voc\">weaponry</mark>, air defenses and military equipment that could threaten the United States or American forces, particularly drones that Cuba has reportedly acquired from Russia and Iran.",
+      "zh": "但一些分析人士担心，一场大规模的美国训练演习——尤其是两栖登陆彩排或模拟突袭这样的课目——可能激怒本就神经紧绷的古巴部队，从而给政府递上一个升级的名头。在正被考虑的各个选项当中，官员们说，美军及其他美方规划人员正在权衡对武器装备、防空系统和军事装备发动打击，而这些装备正是可能威胁美国本土或美军的，尤其是据说古巴从俄罗斯和伊朗弄到手的那些无人机。",
+      "notes": [
+        {
+          "w": "extensive",
+          "ipa": "/ɪkˈstensɪv/",
+          "pos": "adj.",
+          "en": "extensive (adj.) means large in amount, range or scale",
+          "zh": "“铺得开的”（拉丁语extendere：ex-“向外”＋tendere“伸展”，同根 extend、extension），本文核心义为大规模的、广泛的",
+          "ctx": "",
+          "ex1": "Analysts worry that an extensive training exercise could provoke Cuban forces.分析人士担心，一场大规模训练演习可能刺激古巴军队。",
+          "ex2": "The storm caused extensive damage along the coast.这场风暴给沿海造成了大规模破坏。"
+        },
+        {
+          "w": "amphibious",
+          "ipa": "/æmˈfɪbiəs/",
+          "pos": "adj.",
+          "en": "amphibious (adj.) means able to live or operate both on land and in water",
+          "zh": "“两边都能活的”（希腊语amphi“两边”＋bios“生命”，指青蛙这类两栖动物），军事语境核心义为两栖的",
+          "ctx": "an amphibious landing rehearsal——两栖登陆彩排：从海上往岸上冲的那一下。这是最刺激人的演练科目：登陆意味着“我打算上岸”。amphi 这个词根一辈子记住：amphibian 两栖动物、amphitheater 圆形剧场（两边都能坐）",
+          "ex1": "The exercise includes an amphibious landing rehearsal and a mock raid. 演习包括一次两栖登陆彩排和一次模拟突袭。",
+          "ex2": "The unit is trained for amphibious operations in shallow waters. 这支部队受过浅水区两栖作战训练。"
+        },
+        {
+          "w": "mock raid",
+          "ipa": "/mɑːk reɪd/",
+          "pos": "n.",
+          "en": "mock raid (n.) means a simulated attack, carried out as practice or as a warning",
+          "zh": "“假打的突袭”（mock 源自古法语mocquer“嘲笑”，作形容词是“模拟的、假的”，如mock exam 模拟考、mock trial 模拟法庭；raid 源自苏格兰语reid“骑马出行”，后指突袭），本文核心义为模拟突袭",
+          "ctx": "",
+          "ex1": "The exercise includes an amphibious landing rehearsal or mock raid. 演习包括一次两栖登陆彩排或模拟突袭。",
+          "ex2": "Thousands of students sat the mock exam on Saturday. 数千名学生周六参加了模拟考试。"
+        },
+        {
+          "w": "provoke",
+          "ipa": "/prəˈvoʊk/",
+          "pos": "v.",
+          "en": "provoke (v.) means to cause a strong reaction, especially anger or a violent response",
+          "zh": "“喊出来、挑起来”（拉丁语provocare：pro-“向前”＋vocare“喊、叫”，与vocation、revoke 同根），本文核心义为刺激、激怒、挑起",
+          "ctx": "",
+          "ex1": "The exercise could provoke jittery Cuban forces into firing first. 这场演习可能刺激神经紧绷的古巴军队先开火。",
+          "ex2": "His remarks provoked an angry response from the crowd. 他的话激起了人群的愤怒反应。"
+        },
+        {
+          "w": "jittery",
+          "ipa": "/ˈdʒɪtəri/",
+          "pos": "adj.",
+          "en": "jittery (adj.) means nervous and anxious, unable to stay calm",
+          "zh": "“发抖的、坐不住的”（jitter 是抖动，20 世纪40 年代美式口语；the jitters 是“紧张不安”），本文核心义为神经紧绷的、惊弓之鸟的",
+          "ctx": "jittery Cuban forces——为什么不用nervous？nervous 是手心出汗、anxious 是对未来发愁、jumpy 是一惊一乍，jittery 是手抖：手上按着扳机，越抖越容易走火。一个词把“为什么会出事”交代了",
+          "ex1": "Jittery Cuban forces could react badly to a mock raid. 神经紧绷的古巴军队可能会对模拟突袭作出过激反应。",
+          "ex2": "Investors are jittery ahead of the central bank's decision. 央行决议出炉前，投资者惴惴不安。"
+        },
+        {
+          "w": "pretext",
+          "ipa": "/ˈpriːtekst/",
+          "pos": "n.",
+          "en": "pretext (n.) means a false reason given to justify an action that one already wants to take",
+          "zh": "“预先编好的花纹”（拉丁语praetexere：prae-“在前”＋texere“编织”， text、textile 一家；古罗马托加袍上的紫边praetexta 就是“织在前面、挂在外面给人看的那一圈”），本文核心义为借口、托词",
+          "ctx": "",
+          "ex1": "The exercise could give the administration a pretext to escalate. 这场演习可能给政府一个升级事态的借口。",
+          "ex2": "He left the meeting on the pretext of an urgent phone call.他借口有个紧急电话离开了会议。"
+        },
+        {
+          "w": "escalate",
+          "ipa": "/ˈeskəleɪt/",
+          "pos": "v.",
+          "en": "escalate (v.) means to become more serious or intense, especially a conflict or dispute",
+          "zh": "“顺着梯子往上爬”（拉丁语scala“梯子”，动词scandere“攀登”；自动扶梯escalator 在1900 年曾是商标），本文核心义为升级、逐步恶化",
+          "ctx": "",
+          "ex1": "A single shot could escalate the crisis into a war. 一声枪响就可能让这场危机升级为战争。",
+          "ex2": "Both sides are accused of escalating tensions. 双方都被指加剧了紧张局势。"
+        },
+        {
+          "w": "weaponry",
+          "ipa": "/ˈwepənri/",
+          "pos": "n.",
+          "en": "weaponry (n.) means all the weapons of a particular group or country, considered as a whole",
+          "zh": "“武器总称”（weapon 武器＋-ry 表集合的名词后缀，类似machinery、 jewelry），本文核心义为武器（总称）",
+          "ctx": "attacks on weaponry, air defenses and military equipment——清单第一类：武器。用集合名词weaponry，不说guns 或missiles，把“打什么型号”的细节全糊过去；后面equipment 不可数（一件装备a piece of equipment），都是考点",
+          "ex1": "Planners are weighing attacks on Cuban weaponry and air defenses. 规划人员正在权衡对古巴武器和防空系统的打击。",
+          "ex2": "The country has poured money into advanced weaponry. 该国把大量资金投向了先进武器。"
+        }
+      ]
+    },
+    {
+      "en_html": "In Mr. Trump’s comments on Dec. 13 about not taking lightly any <mark class=\"voc\">intelligence</mark> showing that Cuba was building drones or other weapons, the president did not <mark class=\"voc\">specify</mark> what actions his administration would take and offered no public evidence that Cuba was actively <mark class=\"voc\">manufacturing</mark> weapons or drones on the island. The Pentagon said in a statement that it does not comment on possible future operations.",
+      "zh": "在川总12月13日的那番表态中，他说不会对任何显示古巴正在制造无人机或其他武器的情报掉以轻心；然而这位总统并未说明他的政府将采取何种行动，也没有拿出任何公开证据，证明古巴当时确实正在岛上制造武器或无人机。五角大楼在一份声明中表示，不对未来可能采取的行动置评。",
+      "notes": [
+        {
+          "w": "intelligence",
+          "ipa": "/ɪnˈtelɪdʒəns/",
+          "pos": "n.",
+          "en": "intelligence (n.) means secret information about an enemy or a foreign country, especially military information",
+          "zh": "“从中读出信息”（拉丁语intelligere：inter-“在……之间”＋legere“挑、读”），军事语境核心义为情报",
+          "ctx": "",
+          "ex1": "Officials said they had no public evidence showing Cuba was actively manufacturing drones. 官员称没有公开证据显示古巴正在积极制造无人机。",
+          "ex2": "The agency gathered intelligence on the drone fleet for months. 该机构花了数月收集有关这支无人机机群的情报。"
+        },
+        {
+          "w": "specify",
+          "ipa": "/ˈspesɪfaɪ/",
+          "pos": "v.",
+          "en": "specify (v.) means to state something exactly and in detail",
+          "zh": "“说清是哪一种”（拉丁语species“种类、外观”＋facere“做”，specific 是“具体的”），本文核心义为具体说明、指明",
+          "ctx": "",
+          "ex1": "The president did not specify what actions his administration would take. 总统没有具体说明他的政府会采取什么行动。",
+          "ex2": "Please specify the color and size when you order. 下单时请注明颜色和尺寸。"
+        },
+        {
+          "w": "manufacture",
+          "ipa": "/ˌmænjəˈfæktʃər/",
+          "pos": "v.",
+          "en": "manufacture (v.) means to make goods in large numbers, especially in a factory",
+          "zh": "“用手做出来的”（拉丁语manu factura：manus“手”＋facere“做”，同根manual、factory），本文核心义为制造、生产",
+          "ctx": "actively manufacturing weapons or drones——不是make，也不是 build，是manufacture：成规模、成批量、有厂房有产线的那种造。这个词一用，分量就从“敲敲打打”升到“工业化军工”了，指控的性质也跟着变重",
+          "ex1": "There is no public evidence that the country manufactures drones in factories. 没有公开证据显示该国在工厂里成批制造无人机。",
+          "ex2": "The firm manufactures parts for aircraft engines. 这家公司生产飞机发动机零部件。"
+        }
+      ]
+    },
+    {
+      "en_html": "A military strike on Cuban weaponry would be considered an <mark class=\"voc\">act of war</mark>. A covert attack would achieve the same <mark class=\"voc\">objective</mark> but give the administration <mark class=\"voc\">deniability</mark>. Late last December, the C.I.A. <mark class=\"voc\">conducted</mark> a drone strike on a port facility in Venezuela as part of the administration’s pressure campaign against the Maduro government. The strike was on a <mark class=\"voc\">dock</mark> where U.S. officials believed Tren de Aragua, a Venezuelan <mark class=\"voc\">gang</mark>, was storing <mark class=\"voc\">narcotics</mark> and potentially preparing to move the drugs onto boats.",
+      "zh": "对古巴武器装备发动军事打击，会被视为战争行为。而一次秘密打击可以达到同样的目的，却能让政府留住可否认的余地。去年12月底，中情局就对委内瑞拉的一个港口设施实施过一次无人机打击，那是政府向马杜罗政府施压行动的一部分。被打的是一座码头，美国官员认为，委内瑞拉黑帮\"阿拉瓜列车\"正在那里存放毒品，并很可能正准备把毒品装上船运走。",
+      "notes": [
+        {
+          "w": "act of war",
+          "ipa": "/ækt əv wɔːr/",
+          "pos": "n.",
+          "en": "act of war (n.) means a hostile action that is serious enough to be considered a declaration of armed conflict",
+          "zh": "“战争的动作”（act 源自拉丁语agere“做、行动”），国际法语境核心义为战争行为",
+          "ctx": "",
+          "ex1": "A military strike on Cuban weaponry would be considered an act of war. 对古巴武器实施军事打击会被视为战争行为。",
+          "ex2": "A 1974 U.N. resolution defined aggression as the most serious form of the illegal use of force. 1974 年联合国的一项决议将侵略定为非法使用武力中最严重的形式。"
+        },
+        {
+          "w": "objective",
+          "ipa": "/əbˈdʒektɪv/",
+          "pos": "n.",
+          "en": "objective (n.) means something that you are trying to achieve, especially a military goal",
+          "zh": "“摆在面前的东西”（拉丁语objectum：ob-“在前”＋jacere“扔、投”，同根object、inject），军事语境核心义为目标、目的",
+          "ctx": "",
+          "ex1": "A covert attack would achieve the same objective. 秘密袭击也能达成同样的目标。",
+          "ex2": "The primary objective was to destroy the drone fleet. 首要目标是摧毁无人机机群。"
+        },
+        {
+          "w": "deniability",
+          "ipa": "/dɪˌnaɪəˈbɪləti/",
+          "pos": "n.",
+          "en": "deniability (n.) means the ability to claim that one did not know about or authorize an action",
+          "zh": "“可以说不的能力”（deny 源自拉丁语denegare：de-“彻底”＋negare“否认”，-able“能”＋-ity 名词后缀），情报语境核心义为可否认性、推诿余地",
+          "ctx": "",
+          "ex1": "A covert attack would achieve the same objective but give the administration deniability. 而秘密袭击能达成同样的目标，却能让政府保留推诿否认的余地。",
+          "ex2": "The layers of contractors were designed to maintain plausible deniability. 层层承包商的设计，就是为了保住可推诿的空间。"
+        },
+        {
+          "w": "conduct",
+          "ipa": "/kənˈdʌkt/",
+          "pos": "v.",
+          "en": "conduct (v.) means to organize and carry out a particular activity",
+          "zh": "“带领着一起做”（拉丁语conducere：con-“一起”＋ducere“带领”，同根introduce、produce），本文核心义为实施、进行",
+          "ctx": "",
+          "ex1": "Late last December, the C.I.A. conducted a drone strike on a port facility in Venezuela. 去年12 月底，中情局对委内瑞拉的一处港口设施实施了无人机打击。",
+          "ex2": "The agency conducted a full review of the incident. 该机构对这起事件进行了全面审查。"
+        },
+        {
+          "w": "dock",
+          "ipa": "/dɑːk/",
+          "pos": "n.",
+          "en": "dock (n.) means a structure built over water where ships load, unload or are repaired",
+          "zh": "“水池、船坞”（来自低地国家语言，如荷兰语dok“水槽、池”），港口语境核心义为码头",
+          "ctx": "",
+          "ex1": "The strike hit a dock where the gang was storing narcotics. 这次打击击中的是一处码头，该团伙正在那里存放毒品。",
+          "ex2": "The ship is due to arrive at the dock at noon. 这艘船定于中午靠码头。"
+        },
+        {
+          "w": "gang",
+          "ipa": "/ɡæŋ/",
+          "pos": "n.",
+          "en": "gang (n.) means an organized group of criminals",
+          "zh": "“一起走的一伙人”（古英语gang“行走、一群人”，与go 同源），犯罪语境核心义为帮派、团伙",
+          "ctx": "Tren de Aragua, a Venezuelan gang——同位语，一句话定性。gang 不写组织全名、不写“恐怖组织”，只写“帮派”，字数最少、定性最重。这也是为什么这段要打“码头”而不是“军营”：打的是一个犯罪团伙的地盘，听起来像缉毒，不像宣战",
+          "ex1": "The group is described by U.S. officials as a Venezuelan gang. 美国官员称该组织是委内瑞拉的一个帮派。",
+          "ex2": "Police say the two gangs have fought for control of the docks. 警方称两个帮派一直在争夺码头的控制权。"
+        },
+        {
+          "w": "narcotics",
+          "ipa": "/nɑːrˈkɑːtɪks/",
+          "pos": "n.",
+          "en": "narcotics (n., plural) means illegal drugs, especially when discussed in a legal or official context",
+          "zh": "“让人麻木的东西”（希腊语narkōtikos“麻醉的”，词根narkē“麻木”，与narcotic 同源），法律语境核心义为毒品",
+          "ctx": "was storing narcotics and potentially preparing to move the drugs onto boats——注意换词：先narcotics（法律味的毒品），后the drugs（日常味的毒品），作者连“毒品”都不肯重复。narcotics 常出现在正式报道：narcotics trafficking、narcotics officers。一个词的正式度，决定这句话像新闻还是像起诉书",
+          "ex1": "Officials believed the gang was storing narcotics at the dock. 官员认为该团伙正在码头存放毒品。",
+          "ex2": "He was arrested on narcotics charges last year. 他去年因毒品罪名被捕。"
+        }
+      ]
+    },
+    {
+      "en_html": "<mark class=\"voc\">Marines</mark> and <mark class=\"voc\">Special Operations forces</mark> are <mark class=\"voc\">flowing into</mark> the area around Guantánamo Bay, the U.S. base in Cuba, in the next few weeks on ships and planes for what is expected to <mark class=\"voc\">be</mark> a <mark class=\"voc\">monthlong</mark> training exercise, according to several people briefed on the mission. U.S. forces on the base at Guantánamo have never been in direct conflict with the Cuban forces on the other side of a <mark class=\"voc\">fence line</mark> that is guarded by Marines and 21st-century surveillance systems.",
+      "zh": "据几位了解这项任务的人士说，海军陆战队和特种作战部队正乘船、乘飞机，在未来几周内源源开进关塔那摩湾周边——那是美国在古巴的基地——为的是参加一场预计为期一个月的训练演习。驻扎在关塔那摩基地的美军，与那条围栏线另一边由海军陆战队和21世纪监控系统看守着的古巴部队，从未发生过直接冲突。",
+      "notes": [
+        {
+          "w": "Marines",
+          "ipa": "/məˈriːnz/",
+          "pos": "n.",
+          "en": "Marines (n., plural, often capitalized) means members of the U.S. Marine Corps, a branch of the armed forces trained for amphibious operations",
+          "zh": "“海上的人”（marine 源自拉丁语marinus、mare“海”），军种语境核心义为海军陆战队（队员）",
+          "ctx": "硬考点：Marines 不是海军（Navy），不是水兵（sailor），是海军陆战队——美军独立军种，两栖登陆是它的看家本领，正好接上第五段的amphibious。字母也要看：小写marine 是“海洋的”（marine biology 海洋生物学），大写复数才是陆战队。下一句21st-century surveillance 前面又出现一次Marines：一次是“他们来了”，一次是“他们本来就站在那”",
+          "ex1": "Marines and Special Operations forces are flowing into the area. 海军陆战队和特种作战部队正源源不断开进该地区。",
+          "ex2": "The Marine Corps is trained for amphibious landings. 海军陆战队专为两栖登陆而训练。"
+        },
+        {
+          "w": "Special Operations forces",
+          "ipa": "/ˈspeʃl ˌɑːpəˈreɪʃnz ˈfɔːrsɪz/",
+          "pos": "n.",
+          "en": "Special Operations forces (n., plural) means military units trained for unconventional missions such as raids, sabotage and rescue",
+          "zh": "“执行特殊任务的部队”（special 源自拉丁语specialis“个别种类的”； operation 源自拉丁语opus“工作”，operari“做事”），军事语境核心义为特种作战部队 ・Special Operations forces are also taking part in the exercise. 特种作战部队也参加了此次演习。 ・The rescue was carried out by special operations units.这次营救由特种作战部队执行",
+          "ctx": "",
+          "ex1": "Special Operations forces are also taking part in the exercise. 特种作战部队也参加了此次演习。",
+          "ex2": "The rescue was carried out by special operations units.这次营救由特种作战部队执行。"
+        },
+        {
+          "w": "flow into",
+          "ipa": "/floʊ ˈɪntuː/",
+          "pos": "phrasal v.",
+          "en": "flow into (phrasal v.) means to move into a place continuously and in large numbers",
+          "zh": "“流进去”（flow 古英语flōwan“流”，同源flood），本文核心义为源源不断开进、涌入",
+          "ctx": "",
+          "ex1": "Marines are flowing into the area around Guantánamo Bay. 海军陆战队员正源源不断进入关塔那摩湾周边地区。",
+          "ex2": "A steady flow of supplies has reached the island. 一批批物资持续不断地运抵该岛。"
+        },
+        {
+          "w": "be briefed on",
+          "ipa": "/bi brɪft ɑːn/",
+          "pos": "phrase",
+          "en": "be briefed on means to be given information about something, especially before a task or decision",
+          "zh": "“被简短交代”（brief 源自拉丁语brevis“短”，作动词是“给……作简报、交底”；briefing 是“简报会”），本文核心义为听取了……的情况、被交过底",
+          "ctx": "",
+          "ex1": "Several people briefed on the mission described the exercise. 几名了解这次任务简报的人士描述了演习情况。",
+          "ex2": "The president was briefed on the strike before dawn. 总统在黎明前听取了有关此次打击的简报。"
+        },
+        {
+          "w": "monthlong",
+          "ipa": "/ˈmʌnθlɔːŋ/",
+          "pos": "adj.",
+          "en": "monthlong (adj.) means lasting for a month",
+          "zh": "“长一个月的”（month 月＋long 长，复合形容词），本文核心义为为期一个月的",
+          "ctx": "what is expected to be a monthlong training exercise——连“一个月”都是预计的（expected to be）。构词考点：时间名词＋long 可造weeklong（为期一周的）、yearlong（长达一年的）；但“三天的”是three-day（用连字符，不用 long）。且monthlong 作定语不带s",
+          "ex1": "The deployment is for what is expected to be a monthlong training exercise. 这次部署是为了参加一场预计为期一个月的训练演习。",
+          "ex2": "They went on a monthlong tour of the region. 他们对该地区进行了为期一个月的访问。"
+        },
+        {
+          "w": "fence line",
+          "ipa": "/ˈfens laɪn/",
+          "pos": "n.",
+          "en": "fence line (n.) means the line formed by a fence, marking a boundary",
+          "zh": "“围栏的线”（fence 是defense 的缩写，源自defence→fens“防卫、围栏”； line 线），本文核心义为栅栏线、围栏边界",
+          "ctx": "on the other side of a fence line——不是墙（wall），是栅栏线（fence line）：一条线，两边都是兵。这个词选得极准：墙是隔绝，线是相邻。外刊里fence line 还常出现在边境、农场、军事基地的描写里",
+          "ex1": "The Cuban forces are on the other side of a fence line. 古巴军队就在栅栏线的另一边。",
+          "ex2": "Marines guard the fence line around the base. 海军陆战队员守卫着基地四周的栅栏线。"
+        }
+      ]
+    },
+    {
+      "en_html": "According to one person briefed on the matter, who spoke <mark class=\"voc\">on condition of anonymity</mark> because they <mark class=\"voc\">were</mark> not authorized to speak publicly, U.S. officials have been for some time planning a “<mark class=\"voc\">raid rehearsal</mark> in Guantánamo for one month with Marines.” NBC News previously reported the <mark class=\"voc\">forthcoming</mark> training exercise.",
+      "zh": "据一位了解此事的人士说——此人以匿名方式发言，因为他未获授权公开发言——美国官员已经有一段时间一直在筹划一场\"在关塔那摩进行、为期一个月、有陆战队参与的突袭彩排\"。NBC新闻此前报道过这场即将举行的训练演习。",
+      "notes": [
+        {
+          "w": "on condition of anonymity",
+          "ipa": "/ɑːn kənˈdɪʃn əv ˌænəˈnɪməti/",
+          "pos": "phrase",
+          "en": "on condition of anonymity means with the understanding that one's name will not be made public",
+          "zh": "“在匿名的条件下”（anonymity＝an-“无”＋希腊语onoma“名字”，同根 anonymous、pseudonym、synonym），新闻语境核心义为在匿名的条件下、要求匿名",
+          "ctx": "",
+          "ex1": "The official spoke on condition of anonymity because they were not authorized to speak publicly. 这名官员因未获授权公开表态而要求匿名发言。",
+          "ex2": "The report relies on three sources who spoke on condition of anonymity. 这份报道的依据是三名要求匿名的消息人士。"
+        },
+        {
+          "w": "be authorized to",
+          "ipa": "/bi ˈɔːθəraɪzd tuː/",
+          "pos": "phrase",
+          "en": "be authorized to means to have official permission to do something",
+          "zh": "“被赋予权威”（authorize 源自拉丁语auctor“创造者、发起人”，与 author 同根，-ize 动词后缀“使……有权威”），本文核心义为获准、被授权",
+          "ctx": "",
+          "ex1": "They were not authorized to speak publicly about the exercise. 他们未获授权公开谈论这次演习。",
+          "ex2": "Only the president can authorize a covert operation. 只有总统才能授权秘密行动。"
+        },
+        {
+          "w": "raid rehearsal",
+          "ipa": "/reɪd rɪˈhɜːrsl/",
+          "pos": "n.",
+          "en": "raid rehearsal (n.) means a practice run of a sudden attack on a target",
+          "zh": "“突袭的彩排”（rehearsal 源自rehercier：re-“反复”＋herse“耙子”，用耙子来回耙地→ 反复练；raid 源自苏格兰语reid“骑马出行”→ 突袭），本文核心义为突袭彩排",
+          "ctx": "",
+          "ex1": "Officials have been planning a raid rehearsal at Guantánamo for one month with Marines. 官员们早就计划在关塔那摩搞一场为期一个月、有海军陆战队参加的突袭彩排。",
+          "ex2": "The final rehearsal went badly and the show was canceled. 最后一次彩排很糟，演出取消了。"
+        },
+        {
+          "w": "forthcoming",
+          "ipa": "/ˌfɔːrθˈkʌmɪŋ/",
+          "pos": "adj.",
+          "en": "forthcoming (adj.) means going to happen or appear soon",
+          "zh": "“向前冒出来的”（forth“向前”＋coming“来”），新闻语境核心义为即将到来的、将要举行的",
+          "ctx": "",
+          "ex1": "NBC News previously reported the forthcoming training exercise. 全国广播公司新闻部此前报道了这次即将举行的训练演习。",
+          "ex2": "The forthcoming summit will be held in Florida. 即将举行的峰会将在佛罗里达举行。"
+        }
+      ]
+    },
+    {
+      "en_html": "More U.S. military <mark class=\"voc\">assets</mark> are expected to begin arriving <mark class=\"voc\">off the</mark> Cuban coast as early as this week, the person briefed on the matter said, adding that U.S. government agencies had been <mark class=\"voc\">instructed</mark> not to speak publicly about the exercise to “<mark class=\"voc\">amp up</mark> the <mark class=\"voc\">anxiety</mark>.” The person described the <mark class=\"voc\">imminent</mark> operation as an exercise meant to <mark class=\"voc\">transmit</mark> the message to Havana that U.S. forces were prepared and capable of conducting a raid in the country.",
+      "zh": "据这位了解此事的人士说，预计最早本周就会有更多美军装备开始抵达古巴近海；他还说，美国政府各机构已被要求不得就这次演习公开表态，为的是\"把焦虑放大\"。这位人士把这场迫在眉睫的行动形容为一次演习，意在向哈瓦那传递一条信息：美军已经做好准备，并且有能力在古巴境内发动突袭。",
+      "notes": [
+        {
+          "w": "asset",
+          "ipa": "/ˈæset/",
+          "pos": "n.",
+          "en": "asset (n.) means a valuable thing, person or resource that a group or country can use",
+          "zh": "“足够、可用的东西”（古法语asetz，源自拉丁语ad satis“足够”），军事语境核心义为装备、可动用的资源",
+          "ctx": "",
+          "ex1": "More U.S. military assets are expected to begin arriving off the Cuban coast. 预计更多美军装备最早将于本周开始抵达古巴近海。",
+          "ex2": "Her language skills are a real asset to the team. 她的语言能力是团队的宝贵财富。"
+        },
+        {
+          "w": "off the coast",
+          "ipa": "/ɔːf ðə koʊst/",
+          "pos": "phrase",
+          "en": "off the coast means in the sea near the coast, but not on land",
+          "zh": "“离了岸的那片水”（off 离开、偏离；coast 源自拉丁语costa“肋骨、侧边”→ 海岸线），本文核心义为在近海、在……沿海",
+          "ctx": "arriving off the Cuban coast——不是on the coast（上了岸），不是 near（泛泛的附近），是off the coast：飘在你家门外的海上，没进你家，但谁都看得见。一个off，把“分寸”和“压力”同时写出来了",
+          "ex1": "More U.S. military assets are expected to begin arriving off the Cuban coast this week.预计更多美军装备最早本周开始抵达古巴近海。",
+          "ex2": "A tanker caught fire off the coast of Florida. 一艘油轮在佛罗里达近海起火。"
+        },
+        {
+          "w": "instruct",
+          "ipa": "/ɪnˈstrʌkt/",
+          "pos": "v.",
+          "en": "instruct (v.) means to officially order or tell someone to do something",
+          "zh": "“在里头搭好”（拉丁语instruere：in-“在……里”＋struere“搭建”，与 construct、structure 同根），本文核心义为指示、命令",
+          "ctx": "",
+          "ex1": "U.S. government agencies had been instructed not to speak publicly about the exercise. 美国政府各部门已被要求不得公开谈论这次演习。",
+          "ex2": "Staff were instructed to keep the meeting confidential. 工作人员被要求对会议内容保密。"
+        },
+        {
+          "w": "amp up",
+          "ipa": "/æmp ʌp/",
+          "pos": "phrasal v.",
+          "en": "amp up (phrasal v.) means to increase the intensity or volume of something, often in a dramatic way",
+          "zh": "“把放大器拧大”（amp 原本是ampere“安培”的缩写，也是amplifier“放大器”的缩写；口语里amp up = 把音量、情绪调大），本文核心义为放大、拉满、把气氛炒上去",
+          "ctx": "",
+          "ex1": "The agencies were told not to speak publicly in order to amp up the anxiety. 各部门被告知不要公开谈论，就是为了放大对方的焦虑。",
+          "ex2": "The trailer amps up the suspense with a pounding soundtrack. 预告片用重击配乐把悬念拉满。"
+        },
+        {
+          "w": "anxiety",
+          "ipa": "/æŋˈzaɪəti/",
+          "pos": "n.",
+          "en": "anxiety (n.) means a feeling of worry, nervousness or unease about something",
+          "zh": "“掐住、喘不上气”（拉丁语anxietas，源自angere“掐住、使窒息”，与 angina、angst 近亲），本文核心义为焦虑、不安",
+          "ctx": "",
+          "ex1": "The silence was designed to amp up the anxiety in Havana. 这种沉默就是设计好的，为的是放大哈瓦那的焦虑。",
+          "ex2": "The blackouts have caused widespread anxiety on the island. 接连停电在这座岛上引发了普遍的焦虑。"
+        },
+        {
+          "w": "imminent",
+          "ipa": "/ˈɪmɪnənt/",
+          "pos": "adj.",
+          "en": "imminent (adj.) means likely to happen very soon, especially something dangerous or unpleasant",
+          "zh": "“悬在头顶”（拉丁语imminere：in-“在上”＋minere“突出、悬垂”），本文核心义为迫在眉睫的、随时可能发生的",
+          "ctx": "",
+          "ex1": "The person described the imminent operation as an exercise. 这位知情者把这场即将展开的行动称为一场演习。",
+          "ex2": "The town was warned of an imminent flood. 这个镇接到了洪水将至的警报。"
+        },
+        {
+          "w": "transmit",
+          "ipa": "/trænzˈmɪt/",
+          "pos": "v.",
+          "en": "transmit (v.) means to send out a signal, message or information to a place or person",
+          "zh": "“送到对面”（拉丁语transmittere：trans-“越过”＋mittere“送、放”，同根mission、submit、emit、permit），本文核心义为传递、传达",
+          "ctx": "meant to transmit the message to Havana that...——不是send （发），是transmit（传导、输送）：像信号一样送过去，强调“送达到”。后面跟同位语从句that U.S. forces were prepared and capable of...，把话的内容说全：有准备、有能力在古巴境内搞突袭。能力＋意愿＋把话传到，这就是威慑的三件套",
+          "ex1": "The exercise is meant to transmit a message to Havana. 这场演习意在向哈瓦那传递一个信号。",
+          "ex2": "The station transmits the signal across the island. 这家电台把信号传遍全岛。"
+        }
+      ]
+    }
+  ],
+  "proper": [
+    {
+      "name": "Cuba",
+      "def": "简要介绍：加勒比海最大的岛国，面积约11 万平方公里，人口约1100 万，距美国佛罗里达半岛最近处仅约145 公里（90 英里）。1959 年卡斯特罗领导革命推翻巴蒂斯塔政权，1961 年发生猪湾事件，1962 年爆发导弹危机，同年起美国对古巴实施全面经济、金融封锁和贸易禁运，至今已六十多年。2026 年美国又加码石油封锁与新一轮制裁，古巴国内停电、物资短缺严重，据媒体估计五年间约四分之一人口外流。现任国家主席迪亚斯-卡内尔，革命领袖劳尔·卡斯特罗已95 岁。<br>本文中的意思：全文的对象国。文章里它被叫成Cuba、Cuban、the island、Havana 等好几个名字，每一个都在换视角：有的是国家，有的是地理，有的是首都代指政府。读懂这些换称，才知道作者笔下的“古巴”有时指政权、有时指那片土地、有时指岛上的人。"
+    },
+    {
+      "name": "Havana",
+      "def": "简要介绍：古巴首都，人口约200 万，位于古巴岛西北部海岸，是政治、经济与文化中心。外刊新闻里常用首都指代一国政府——Washington 指美国政府、Moscow 指俄罗斯、Beijing 指中国、Havana 指古巴政府。<br>本文中的意思：全文两次出现：the government in Havana（哈瓦那政府）、transmitthe message to Havana（向哈瓦那传话）。作者不说“古巴政府”，偏说“哈瓦那”，一是避免重复，二是把距离感做出来：消息不是发给一个国家，是发到对面那座城。"
+    },
+    {
+      "name": "Guantánamo Bay",
+      "def": "简要介绍：古巴岛东南端的一个天然良港。1898 年美西战争后美军在此登陆；1903 年2月23 日，美国依据《普拉特修正案》与古巴签订租约，取得海湾一部分土地作海军基地；1934 年条约把租期改成无固定期限——除非双方同意废止或美国主动放弃。基地面积约117 平方公里（45 平方英里）。年租金最初为2000 美元金币，1974 年起折算为4085美元；1959 年古巴革命后，古巴政府一直拒绝接收租金，视该基地为非法占领。2002 年起，基地内设拘留营，因关押反恐战争嫌疑人及虐囚丑闻而全球闻名。<br>本文中的意思：副标题里“派兵去演习”的那个地方——一块位于古巴领土、却由美国管了一百二十多年的地。理解这一点，才能理解为什么美国能“在古巴家门口”派兵：它不是从外面打进去，是本来就待在里面。"
+    },
+    {
+      "name": "Guantánamo Bay naval base",
+      "def": "简要介绍：美国在古巴领土上的海军基地，常被称为“美国唯一设在敌对社会主义国家领土上的军事基地”。基地与古巴控制区之间有一条边界线（即文中的fence line），两侧各自设哨。2026 年5 月，美军南方司令部司令与古巴军方将领曾在边界线附近会面；同年12月，五角大楼宣布向该基地及周边增派数百名海军陆战队员和特种作战部队，举行海上拦截、两栖作战等训练。<br>本文中的意思：第九段“美军从未与栅栏另一侧的古巴军队直接冲突”讲的就是它。一道栅栏，两边都是兵，几十年没开过枪——现在其中一边要在院子里练“突袭彩排”。"
+    },
+    {
+      "name": "the Pentagon",
+      "def": "简要介绍：美国国防部所在地，位于弗吉尼亚州阿灵顿，1943 年1 月启用，是全球最大的单体办公建筑之一，占地约650 万平方英尺，约有2.3 万名军职与文职人员在此办公。因形状为五边形得名，新闻里常直接代指美国国防部。2025 年9 月，川总签署行政令，为国防部加挂“战争部”（Department of War）这个历史名称。<br>本文中的意思：副标题里“派兵、搞演习”的操盘手；第七段里“表示不评论可能的未来行动”的发言人。它说“不评论”，读者千万别听成“否认”——既不确认也不否认，那个空间是故意留着的。"
+    },
+    {
+      "name": "U.S. Southern Command",
+      "def": "简要介绍：美军九大联合作战司令部之一，总部设在佛罗里达州多拉尔，责任区覆盖中南美洲和加勒比地区30 多个国家，负责关塔那摩湾基地及相关行动。司令部司令为海军上将，2026 年任内为多诺万上将。<br>本文中的意思：第五段那位分析师方塞卡的前东家。有意思的巧合：南方司令部总部所在的多拉尔，正是川总办G20 峰会的那座度假村所在的同一个镇——管拉美的那套班子，和打古巴的那场峰会，隔几步路。"
+    },
+    {
+      "name": "Brian Fonseca",
+      "def": "简要介绍：曾在美国南方司令部任高级分析师，长期研究古巴、委内瑞拉与拉美安全问题，现于佛罗里达国际大学从事公共政策与安全研究。在本文中，他是唯一被指名道姓的分析人士。<br>本文中的意思：第五段那两句关键判断的出处：“我们必须区分军事压力和军事行动”、“这种军事威胁主要是更大范围施压行动的一部分”。注意作者的做法：批评和判断都挂上名字，说“可能要打什么”时反而全部匿名——越接近批评，越敢署名；越接近敏感细节，越是匿名。信源的温度计。"
+    },
+    {
+      "name": "Group of 20 / G20 summit",
+      "def": "简要介绍：由19 个主要经济体、欧盟和非盟（2023 年加入）组成的国际经济合作论坛，1999 年为应对金融危机设立，2008 年起升格为领导人峰会。2026 年峰会于12 月14 日至15 日在美国佛罗里达州迈阿密的多拉尔举行，美国担任轮值主席国，又逢美国建国250周年。<br>本文中的意思：第四段那句“失败国家”讲话的场合——“Speaking at the Groupof 20 summit in Florida last week”。一个讨论全球经济合作的场子，被他用来给邻国下判词；作者点名这个场合，本身就有戏。"
+    },
+    {
+      "name": "Trump National Doral",
+      "def": "简要介绍：川总名下位于迈阿密多拉尔的高尔夫度假村，占地数百英亩，是川总集团的核心物业之一。2026 年G20 峰会正是在这里举办。多拉尔同时也是美国南方司令部总部所在地。<br>本文中的意思：原文只写了in Florida，没说具体在哪——它其实就是川总自家的度假村。地点一还原，画面感就出来了：他站在自家门口，对着世界说另一个国家“非常非常失败”。"
+    },
+    {
+      "name": "C.I.A.",
+      "def": "简要介绍：1947 年根据《国家安全法》设立的美国情报机构，负责收集外国情报并开展“秘密行动”（covert action）。现任局长为拉特克利夫（John Ratcliffe）。秘密行动须由总统授权并通知国会，事后可以否认——这正是它与军方公开行动的根本区别。<br>本文中的意思：第八段“去年12 月底中情局用无人机打了委内瑞拉一处港口设施”的执行者。它一出现，前文“military or covert strikes”里的covert 那一半就对上了：军方干公开的活，中情局干秘密的活；前者一动手就是“战争行为”，后者动手还能说“不是我”。"
+    },
+    {
+      "name": "Venezuela",
+      "def": "简要介绍：南美洲北部国家，石油储量居世界第一，长期与美国关系紧张。2026 年1 月，美军对委内瑞拉采取军事行动，抓捕总统马杜罗。同年，美国又对古巴发出“下一个是古巴”的威胁。<br>本文中的意思：先例。第八段那场中情局无人机打击就发生在委内瑞拉，被打击的还是一处港口码头；它证明“秘密打击”这条路美国已经走过，而且当时保住了“不承认”的空间。"
+    },
+    {
+      "name": "Nicolás Maduro",
+      "def": "简要介绍：委内瑞拉总统（2013 年起接替查韦斯），长期被美国指控腐败、独裁并遭受制裁。2026 年1 月美军行动中被捕。在本文写作的2026 年12 月之前，他所领导的政府一直是美国施压行动的对象。<br>本文中的意思：第五段/第八段“the Maduro government”所指。文章写的是“对马杜罗政府的施压行动”，其实是在讲一整套已经跑通的套路：先在委内瑞拉用，再在古巴照着演。"
+    },
+    {
+      "name": "Tren de Aragua",
+      "def": "简要介绍：委内瑞拉跨国犯罪集团，约2014 年前后从阿拉瓜州的托科隆监狱起家，随后随移民潮扩散至哥伦比亚、秘鲁、智利、美国等国。2025 年2 月，美国将其列为外国恐怖组织。“阿拉瓜”是委内瑞拉一个州的名字，“火车”则是其名称的字面意思。<br>本文中的意思：原文顺带的一句同位语a Venezuelan gang（一个委内瑞拉帮派），它据称在那座码头存放毒品、准备装上船。这是记者的一次“目标定性”：被打的不是军方设施，而是毒贩的地盘——于是这次秘密打击听起来更像执法，而不是开战。"
+    },
+    {
+      "name": "NBC News",
+      "def": "简要介绍：美国全国广播公司（NBC）的新闻采编部门，是美国主要电视新闻机构之一。本文提到的“此前报道”指其率先披露五角大楼向关塔那摩增兵演习一事。<br>本文中的意思：第十段末句“NBC News previously reported the forthcoming trainingexercise”——媒体之间的互相致谢：承认别人报得早，也告诉读者“这不是我们的独家”。新闻伦理里，“先来后到”不能吞。"
+    },
+    {
+      "name": "Fox News",
+      "def": "简要介绍：美国福克斯新闻频道，1996 年开播，长期位居美国有线新闻收视前列，受众偏保守派，是川总最常看、也最常选择的媒体之一。<br>本文中的意思：第四段那句“过程，不是单一事件”的出处——“he said on Fox News”。同一个人的话，在G20 峰会上是对世界说，在福克斯是对国内说；场合一换，话的分量也就不一样了。作者把平台标出来，是在提醒你：这句是说给谁听的。"
+    },
+    {
+      "name": "Russia",
+      "def": "简要介绍：苏联解体后，俄罗斯与古巴仍保持密切的军事与能源合作，长期是古巴石油、武器与军事技术的主要供应方。2026 年，古巴无人机据称有相当部分与俄罗斯有关。<br>本文中的意思：第五段“drones that Cuba has reportedly acquired from Russia andIran”——两个来源之一，但请注意reportedly：是“据称”，不是“证实”。记者用一个副词，把指控的责任推给了“别人说”。"
+    },
+    {
+      "name": "Iran",
+      "def": "简要介绍：中东国家，多年来发展出廉价无人机技术（如“迁徙者”系列）并向外扩散，这是美国与伊朗之间长期摩擦的焦点之一。2026 年，美国又对伊朗发起军事行动。<br>本文中的意思：与俄罗斯并列的另一个“据称”来源。文章说古巴“据称从俄罗斯和伊朗获得无人机”，却没给任何公开证据——这正是第七段“美国没有拿出公开证据”那句话的注脚。"
+    },
+    {
+      "name": "Title 10 / Title 50",
+      "def": "简要介绍：美国法律对“谁有权动手”的两种分工。第十编（Title 10）规定武装力量的组织与行动，对应“公开的军事行动”；第五十编（Title 50）涉及战争与国防，涵盖中央情报局的秘密行动（covert action），需由总统认定并通知国会。军方的行动与情报机关的covert action，法律依据不同、后果也不同。<br>本文中的意思：理解“military or covertstrikes”和“deniability”的制度背景。公开打击算act of war，责任是美国的；秘密打击能达成同样目标，却给政府留出“不知道、没授权”的空间——第八段全段都是这张制度地图。"
+    },
+    {
+      "name": "Bay of Pigs invasion",
+      "def": "简要介绍：1961 年4 月17 日至19 日，美国中央情报局训练并资助的约1400 名古巴流亡者在古巴南部猪湾登陆，试图推翻卡斯特罗政权，三日内失败，1000 余人被俘。该行动由肯尼迪政府批准，但白宫始终留出“可否认”的余地。它是冷战时期covert action 与deniability 的经典案例。<br>本文中的意思：不在原文，但第五段covert、第八段deniability讲的就是这条历史脉络：秘密行动能做成多少事不好说，但它能让总统在记者会上说“我们不知道”——这个“不知道”，就是deniability 的全部生意。"
+    },
+    {
+      "name": "failed state",
+      "def": "简要介绍：政治学与国际关系中的定性标签，指无法向国民提供基本安全与公共服务、丧失对领土有效控制的政权。该说法兴起于上世纪90 年代初，1992 年《外交政策》杂志刊出《拯救失败国家》一文；2005 年起该杂志与和平基金会每年发布“失败国家指数”，2014 年改名“脆弱国家指数”。<br>本文中的意思：第四段川总三度给古巴下判词：failed nation、very, very failednation、failed state——同一个标签换着花样说。作者不评一字，只是把他这三个词原样照录。一个学术术语，被当作外交定语使用，本身就是态度。"
+    },
+    {
+      "name": "Marco Rubio",
+      "def": "简要介绍：美国国务卿（2025 年起），古巴移民后裔，长期主张对古巴、委内瑞拉等拉美左翼政权强硬。据美媒报道，他是川总政府这轮对古巴施压行动的主要设计者，2026 年12 月又宣布新一轮对古制裁。<br>本文中的意思：原文没有点他的名字，但第一段那句pressure campaign、第四段那句campaign 的真正操盘手就是他。了解这层背景，才知道为什么这场施压既讲“力量”，又讲“节奏”——设计者出身于古巴流亡家庭，他比谁都清楚这套打法要打给谁看。"
+    }
+  ],
+  "sources_note": "依据《华尔街日报》2026-12-26 报道。",
+  "practice": {
+    "intro": "",
+    "items": [],
+    "critical_en": "",
+    "critical_zh": "",
+    "answer": "",
+    "exercise_verbatim": "美国加紧筹备对古巴的军事行动，川下一步要做什么？请将以下中文句子翻译为英文（参考答案见后）1. 美国官员称，美国正在加紧筹划可能对古巴实施的军事或秘密打击，其中或许包括袭击古巴的无人机机群，此举正在加剧川总政府对哈瓦那政府的施压行动。2. 目前尚不清楚古巴的无人机对美国构成的威胁有多严重。3. 任何军事或秘密行动的时间安排都不明朗，而最新一轮筹划，正围绕着一场旨在扼杀古巴经济的制裁行动展开。4. 但一些分析人士担心，一场大规模的美军训练演习——尤其是一次两栖登陆彩排或模拟突袭——可能刺激本就神经紧绷的古巴军队，从而给政府提供一个升级事态的借口。5. 而秘密袭击同样能达成目标，却能让政府保有推诿否认的余地。6. 这名知情者把这场迫在眉睫的行动说成一场演习，而演习意在向哈瓦那传递一个信号：美军已经做好准备，也有能力在古巴境内实施突袭。",
+    "answer_verbatim": "参考答案<br><br>1. The United States is ramping up planning for possible military or covert strikes in Cuba, potentially including attacks on Cuba’s fleet of drones, American officials say, intensifying the Trump administration’s pressure campaign against the government in Havana. 2. It is unclear how serious a threat Cuba’s drones pose to the United States. 3. The timing of any military or covert action is unclear, and the latest round of planning is playing out against the backdrop of a campaign of sanctions intended to choke off the Cuban economy. 4. But some analysts worry that an extensive American training exercise — particularly an amphibious landing rehearsal or mock raid — could provoke jittery Cuban forces, giving the administration a pretext to escalate. 5. A covert attack would achieve the same objective but give the administration deniability. 6. The person described the imminent operation as an exercise meant to transmit the message to Havana that U.S. forces were prepared and capable of conducting a raid in the country."
   },
-  {
-   "en_html": "Speaking at the Group of 20 summit in Florida last week, Mr. Trump said, “Cuba is a failed nation right now, a very, very failed nation, it’s doing very poorly.” He continued, “Something’s going to happen with Cuba over the next two years, I believe, and it’ll be very positive for the people of Cuba.” “It’s going to be a process, not a singular event,” he said on Fox News. “It’s a failed state and it has to change. And the question is, does it change now or does it suffer for another five years before it decides it needs to change. Our hope is that they’ll do it now. We’re going to do everything we can to accelerate that.”",
-   "zh": "",
-   "notes": []
+  "mindmap": {
+    "aria": "",
+    "alt": "",
+    "svg": "",
+    "img": ""
   },
-  {
-   "en_html": "Even if Mr. Trump does not give the order for military action, current and former U.S. military and intelligence officials say, the intensifying planning and exercises put additional psychological pressure on the Cuban government. “We have to distinguish between military pressure and military operations,” said Brian Fonseca, a former senior analyst at the military’s Southern Command. “Right now, I see the U.S. military threat primarily as part of a broader U.S. pressure campaign.”",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "But some analysts worry that an extensive American training exercise — particularly an amphibious landing rehearsal or mock raid — could provoke jittery Cuban forces, giving the administration a pretext to escalate. Among the options being considered, officials say U.S. military and other American planners are weighing attacks on weaponry, air defenses and military equipment that could threaten the United States or American forces, particularly drones that Cuba has reportedly acquired from Russia and Iran.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "In Mr. Trump’s comments on Dec. 13 about not taking lightly any intelligence showing that Cuba was building drones or other weapons, the president did not specify what actions his administration would take and offered no public evidence that Cuba was actively manufacturing weapons or drones on the island. The Pentagon said in a statement that it does not comment on possible future operations.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "A military strike on Cuban weaponry would be considered an act of war. A covert attack would achieve the same objective but give the administration deniability. Late last December, the C.I.A. conducted a drone strike on a port facility in Venezuela as part of the administration’s pressure campaign against the Maduro government. The strike was on a dock where U.S. officials believed Tren de Aragua, a Venezuelan gang, was storing narcotics and potentially preparing to move the drugs onto boats.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "Marines and Special Operations forces are flowing into the area around Guantánamo Bay, the U.S. base in Cuba, in the next few weeks on ships and planes for what is expected to be a monthlong training exercise, according to several people briefed on the mission. U.S. forces on the base at Guantánamo have never been in direct conflict with the Cuban forces on the other side of a fence line that is guarded by Marines and 21st-century surveillance systems.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "According to one person briefed on the matter, who spoke on condition of anonymity because they were not authorized to speak publicly, U.S. officials have been for some time planning a “raid rehearsal in Guantánamo for one month with Marines.” NBC News previously reported the forthcoming training exercise.",
-   "zh": "",
-   "notes": []
-  },
-  {
-   "en_html": "More U.S. military assets are expected to begin arriving off the Cuban coast as early as this week, the person briefed on the matter said, adding that U.S. government agencies had been instructed not to speak publicly about the exercise to “amp up the anxiety.” The person described the imminent operation as an exercise meant to transmit the message to Havana that U.S. forces were prepared and capable of conducting a raid in the country.",
-   "zh": "",
-   "notes": []
-  }
- ],
- "proper": [],
- "sources_note": "依据《纽约时报》2026-12-26 报道。",
- "practice": {},
- "mindmap": {
-  "aria": "",
-  "alt": "",
-  "svg": "",
-  "img": ""
- }
+  "audio": true
 }
