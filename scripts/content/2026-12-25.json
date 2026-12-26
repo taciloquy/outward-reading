@@ -5,67 +5,708 @@
  "source_label": "美国《政治报》",
  "category": "美国《美国《政治报》》外刊讲解 第1269天",
  "read_minutes": 12,
- "nav_hint": "从洛克菲勒到马斯克：富豪们如何用慈善改写自己的名声？",
- "audio": false,
+ "nav_hint": "马斯克开始给美国儿童送SpaceX股票，7000万个儿童投资账户背后，美国富豪在",
  "headline": {
-  "en_html": "",
-  "zh": "",
-  "notes": []
+  "en_html": "<span>As billionaire-<mark class=\"voc\">bashing</mark> rises, ultra-wealthy turn to <mark class=\"voc\">Trump Accounts</mark></span><span class=\"headline-sub\">1.The Trump Account program was designed to create nest eggs for kids, but it’s also offering something valuable to the billionaires who donate to the savings initiative. The program gives the wealthiest Americans — under fire from Democrats — a novel way to push back on their criticism, by making a splashy show of gifts to millions of children. And that very public display of generosity could come in handy at a time when Democrats are promising stiff tax hikes, including a possible wealth tax, and antipathy towards the ultra-rich is running hot.</span>",
+  "zh": "马斯克开始给美国儿童送SpaceX股票，7000万个儿童投资账户背后，美国富豪在谋划什么？中文释义：储备金；为将来积攒的一笔钱；备用积蓄文中意：为儿童未来的生活和发展而提前积攒的一笔储蓄。例句1：She spent twenty years building up a substantial nest egg for her retirement.她花了二十年时间为退休积攒了一笔可观的储蓄。例句2：Even small monthly contributions can grow into a sizeable nest egg over time.即使每月只存入少量资金，随着时间的推移，也能积累成一笔可观的储蓄。中文释义：受到猛烈批评；遭到抨击；遭受炮火攻击文中意：美国最富有的人群正遭到民主党人的猛烈抨击。例句1：The company came under fire for its treatment of factory workers.这家公司因对待工厂工人的方式而遭到猛烈抨击。例句2：The president is under fire from opposition lawmakers over his handling of the总统因处理危机的方式而受到反对党议员的猛烈批评。",
+  "notes": [
+   {
+    "w": "bash",
+    "ipa": "/bæʃ/",
+    "pos": "v.",
+    "en": "",
+    "zh": "猛烈抨击；严厉批评；猛击",
+    "ctx": "猛烈抨击亿万富豪，带有较强的攻击性色彩。例句1：The media have repeatedly bashed the government over its economic policies. 媒体多次猛烈抨击政府的经济政策。例句2：It is easy to bash successful people without understanding the sacrifices they have made. 在不了解成功人士所做牺牲的情况下，人们很容易对他们横加指责。",
+    "ex1": "",
+    "ex2": ""
+   },
+   {
+    "w": "Trump Accounts",
+    "ipa": "/trʌmp əˈkaʊnts/",
+    "pos": "n.",
+    "en": "",
+    "zh": "特朗普账户；美国儿童储蓄与投资账户计划",
+    "ctx": "由美国政府推出、以特朗普名字命名的儿童储蓄与投资计划，旨在帮助儿童为未来积累财富。例句1：Several billionaires have announced large donations to Trump Accounts. 几位亿万富豪已经宣布向特朗普账户进行大额捐赠。例句2：The program encourages families to build long-term savings for their children through Trump Accounts. 该计划鼓励家庭通过特朗普账户为子女积累长期储蓄。",
+    "ex1": "",
+    "ex2": ""
+   }
+  ]
  },
  "paragraphs": [
   {
-   "en_html": "The Trump Account program was designed to create nest eggs for kids, but it’s also offering something valuable to the billionaires who donate to the savings initiative. The program gives the wealthiest Americans — under fire from Democrats — a novel way to push back on their criticism, by making a splashy show of gifts to millions of children. And that very public display of generosity could come in handy at a time when Democrats are promising stiff tax hikes, including a possible wealth tax, and antipathy towards the ultra-rich is running hot.",
-   "zh": "",
-   "notes": []
+   "en_html": "The Trump Account program was designed to create <mark class=\"voc\">nest eggs</mark> for kids, but it’s also offering something valuable to the billionaires who donate to the savings initiative. The program gives the wealthiest Americans — <mark class=\"voc\">under fire</mark> from Democrats — a novel way to push back on their criticism, by <mark class=\"voc\">making a</mark> <mark class=\"voc\">splashy</mark> show of gifts to millions of children. And that very public display of generosity could <mark class=\"voc\">come in handy</mark> at a time when Democrats are promising <mark class=\"voc\">stiff</mark> <mark class=\"voc\">tax hikes</mark>, including a possible wealth tax, and <mark class=\"voc\">antipathy</mark> towards the ultra-rich is <mark class=\"voc\">running hot</mark>.",
+   "zh": "特朗普账户计划原本旨在为儿童积攒一笔未来可用的储蓄，但它也在为那些向这项储蓄计划捐款的亿万富豪提供某种宝贵的东西。这项计划为正遭受民主党人猛烈抨击的美国最富有人群提供了一种新颖的方式来回击这些批评，即通过高调展示他们向数百万儿童捐赠的行为。而在民主党人承诺大幅加税，甚至可能征收财富税，同时社会对超级富豪的反感情绪日益高涨之际，这种极其公开的慷慨展示或许恰好能够派上用场。",
+   "notes": [
+    {
+     "w": "nest egg",
+     "ipa": "/ˈnest eɡ/",
+     "pos": "n.",
+     "en": "",
+     "zh": "储备金；为将来积攒的一笔钱；备用积蓄",
+     "ctx": "为儿童未来的生活和发展而提前积攒的一笔储蓄。例句1：She spent twenty years building up a substantial nest egg for her retirement. 她花了二十年时间为退休积攒了一笔可观的储蓄。例句2：Even small monthly contributions can grow into a sizeable nest egg over time. 即使每月只存入少量资金，随着时间的推移，也能积累成一笔可观的储蓄。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "under fire",
+     "ipa": "/ˈʌndər ˈfaɪər/",
+     "pos": "phr.",
+     "en": "",
+     "zh": "受到猛烈批评；遭到抨击；遭受炮火攻击",
+     "ctx": "美国最富有的人群正遭到民主党人的猛烈抨击。例句1：The company came under fire for its treatment of factory workers. 这家公司因对待工厂工人的方式而遭到猛烈抨击。例句2：The president is under fire from opposition lawmakers over his handling of the crisis. 总统因处理危机的方式而受到反对党议员的猛烈批评。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "make a show of sth.",
+     "ipa": "/meɪk ə ʃoʊ əv/",
+     "pos": "phr.",
+     "en": "",
+     "zh": "刻意展示；故意表现出；大张旗鼓地表现",
+     "ctx": "富豪们刻意让公众看到自己向数百万儿童捐赠的行为，带有一定的作秀意味。例句1：He made a show of checking his watch to let us know that he was in a hurry. 他故意看了看手表，让我们知道他赶时间。例句2：Some celebrities make a show of their generosity whenever cameras are around. 有些名人每当镜头在场时，都会刻意表现出自己的慷慨。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "splashy",
+     "ipa": "/ˈsplæʃi/",
+     "pos": "adj.",
+     "en": "",
+     "zh": "引人注目的；高调的；张扬的；奢华的",
+     "ctx": "富豪们以吸引公众注意力的高调方式展示自己的捐赠行为。例句1：The company organized a splashy event to launch its latest product. 这家公司举办了一场声势浩大的活动来发布其最新产品。例句2：The billionaire made a splashy announcement about his plans to give away his fortune. 这位亿万富豪高调宣布了捐出自己财富的计划。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "come in handy",
+     "ipa": "/kʌm ɪn ˈhændi/",
+     "pos": "phr.",
+     "en": "",
+     "zh": "派上用场；在需要时发挥作用",
+     "ctx": "在富豪面临加税压力和公众反感之际，公开展示慷慨或许能够帮助他们改善处境。例句1：The money she had saved came in handy when she unexpectedly lost her job. 当她意外失业时，之前攒下的钱派上了用场。例句2：The negotiation skills he developed at university came in handy later in his career. 他在大学期间培养的谈判技巧在后来的职业生涯中派上了用场。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "stiff",
+     "ipa": "/stɪf/",
+     "pos": "adj.",
+     "en": "",
+     "zh": "严厉的；高昂的；激烈的；僵硬的",
+     "ctx": "形容民主党人承诺的加税措施幅度较大、力度较强。例句1：Companies that violate environmental regulations could face stiff penalties. 违反环境法规的公司可能面临严厉的处罚。例句2：Domestic manufacturers are facing stiff competition from overseas rivals. 国内制造商正面临来自海外竞争对手的激烈竞争。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "tax hike",
+     "ipa": "/tæks haɪk/",
+     "pos": "n.",
+     "en": "",
+     "zh": "加税；税率上调；税收增加",
+     "ctx": "民主党人承诺采取的大幅提高税收的措施。例句1：The proposed tax hike has sparked widespread opposition among business owners. 拟议中的加税措施引发了企业主的广泛反对。例句2：The government announced a tax hike on luxury goods. 政府宣布提高奢侈品税。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "antipathy",
+     "ipa": "/ænˈtɪpəθi/",
+     "pos": "n.",
+     "en": "",
+     "zh": "强烈的反感；厌恶；敌意",
+     "ctx": "美国社会对超级富豪日益强烈的反感和抵触情绪。例句1：Years of economic hardship have fueled public antipathy towards the ruling elite. 多年的经济困境加剧了公众对统治精英的反感。例句2：She has always had a deep antipathy towards any form of discrimination. 她一直对任何形式的歧视深恶痛绝。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "run hot",
+     "ipa": "/rʌn hɑːt/",
+     "pos": "phr.",
+     "en": "",
+     "zh": "处于高涨状态；情绪强烈；持续升温",
+     "ctx": "美国社会对超级富豪的反感情绪正处于十分强烈的状态。例句1：Emotions were running hot during the debate over immigration. 在有关移民问题的辩论中，各方情绪十分激动。例句2：Public anger ran hot after the details of the scandal were revealed. 丑闻细节曝光后，公众的愤怒情绪高涨。",
+     "ex1": "",
+     "ex2": ""
+    }
+   ]
   },
   {
-   "en_html": "Those donations got another high-profile plug Monday, when President Donald Trump hosted a roundtable event at Mar-a-Lago to tout contributions from the likes of Dell Technologies founder Michael Dell; Anthropic co-founder Tom Brown; and venture capitalist Brad Gerstner, among others. It came the same day as Elon Musk and his company SpaceX began donating shares to every active Trump Account, with more stock to be donated as more parents claim accounts for their kids.",
-   "zh": "",
-   "notes": []
+   "en_html": "Those donations got another <mark class=\"voc\">high-profile</mark> <mark class=\"voc\">plug</mark> Monday, when President Donald Trump hosted a <mark class=\"voc\">roundtable</mark> event at Mar-a-Lago to <mark class=\"voc\">tout</mark> contributions from <mark class=\"voc\">the likes of</mark> Dell Technologies founder Michael Dell; Anthropic co-founder Tom Brown; and venture capitalist Brad Gerstner, <mark class=\"voc\">among others</mark>. It came the same day as Elon Musk and his company SpaceX began donating shares to every active Trump Account, with more stock to be donated as more parents claim accounts for their kids.",
+   "zh": "周一，这些捐赠再次获得了高调宣传。当天，美国总统唐纳德·特朗普在海湖庄园主持了一场圆桌会议，大力宣传戴尔科技创始人迈克尔·戴尔、Anthropic联合创始人汤姆·布朗以及风险投资家布拉德·格斯特纳等人的捐赠。就在同一天，埃隆·马斯克及其公司SpaceX开始向每一个已激活的特朗普账户捐赠股票，随着越来越多的家长为孩子认领账户，还将有更多股票被捐出。",
+   "notes": [
+    {
+     "w": "high-profile",
+     "ipa": "/ˌhaɪ ˈproʊfaɪl/",
+     "pos": "adj.",
+     "en": "",
+     "zh": "备受瞩目的；引人注目的；高调的",
+     "ctx": "这些富豪的捐赠行为通过总统主持的活动再次获得了广泛的公众和媒体关注。例句1：The lawyer has been involved in several high-profile criminal cases. 这位律师参与过几起备受瞩目的刑事案件。例句2：The company hired a high-profile celebrity to promote its new product. 这家公司聘请了一位备受瞩目的名人为其新产品做宣传。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "plug",
+     "ipa": "/plʌɡ/",
+     "pos": "n.",
+     "en": "",
+     "zh": "宣传；推介；公开推荐；插头；塞子",
+     "ctx": "特朗普通过公开活动为富豪们的捐赠行为进行宣传。例句1：The actor gave his latest film a plug during a television interview. 这位演员在一次电视采访中宣传了自己的最新电影。例句2：The small business received a valuable plug from a popular social media influencer. 这家小企业获得了一位知名社交媒体博主颇有价值的宣传推荐。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "roundtable",
+     "ipa": "/ˈraʊndˌteɪbəl/",
+     "pos": "n.",
+     "en": "",
+     "zh": "圆桌会议；圆桌讨论会",
+     "ctx": "特朗普在海湖庄园主持的一场围绕特朗普账户捐赠事宜展开的圆桌会议。例句1：The president hosted a roundtable with business leaders to discuss economic growth. 总统与商界领袖举行了一场圆桌会议，讨论经济增长问题。例句2：Experts from different fields gathered for a roundtable discussion on artificial intelligence. 来自不同领域的专家齐聚一堂，就人工智能问题展开圆桌讨论。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "tout",
+     "ipa": "/taʊt/",
+     "pos": "v.",
+     "en": "",
+     "zh": "大力宣传；极力推介；吹捧",
+     "ctx": "特朗普通过圆桌会议大力宣传多位富豪对特朗普账户计划所作的捐赠。例句1：The government has repeatedly touted the benefits of its new economic policy. 政府一再大力宣传其新经济政策的好处。例句2：The technology was once touted as a solution to the global energy crisis. 这项技术一度被大力宣传为解决全球能源危机的办法。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "the likes of",
+     "ipa": "/ðə laɪks əv/",
+     "pos": "phr.",
+     "en": "",
+     "zh": "像……这样的人或事物；诸如……之类",
+     "ctx": "列举迈克尔·戴尔、汤姆·布朗和布拉德·格斯特纳等具有代表性的捐赠者。例句1：The conference attracted the likes of Bill Gates and Elon Musk. 这场会议吸引了比尔·盖茨和埃隆·马斯克等知名人士。例句2：Small retailers struggle to compete with the likes of Amazon and Walmart. 小型零售商很难与亚马逊和沃尔玛这样的企业竞争。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "among others",
+     "ipa": "/əˌmʌŋ ˈʌðərz/",
+     "pos": "phr.",
+     "en": "",
+     "zh": "其中包括；以及其他人或事物；等等",
+     "ctx": "除了文章列举的三位富豪之外，还有其他捐赠者参与了这项计划。例句1：The event was attended by scientists, educators and business leaders, among others. 出席此次活动的人员包括科学家、教育工作者和商界领袖等。例句2：The organization provides support for refugees and homeless people, among others. 该组织为难民、无家可归者等群体提供帮助。",
+     "ex1": "",
+     "ex2": ""
+    }
+   ]
   },
   {
-   "en_html": "Lawmakers in both parties have long been sensitive to complaints that tax-law changes could hurt charitable giving, but Democrats scoff at the idea that contributions to Trump Accounts, also known as Section 530A accounts, might dampen their enthusiasm for tax increases.",
-   "zh": "",
-   "notes": []
+   "en_html": "Lawmakers in both parties have long been sensitive to complaints that tax-law changes could hurt <mark class=\"voc\">charitable giving</mark>, but Democrats <mark class=\"voc\">scoff at</mark> the idea that contributions to Trump Accounts, also known as Section 530A accounts, might <mark class=\"voc\">dampen</mark> their enthusiasm for tax increases.",
+   "zh": "长期以来，两党议员都十分在意人们对于税法调整可能损害慈善捐赠的抱怨。然而，对于向特朗普账户（又称第530A条账户）捐款可能会削弱民主党人加税热情的说法，民主党人却嗤之以鼻。",
+   "notes": [
+    {
+     "w": "charitable giving",
+     "ipa": "/ˈtʃerətəbəl ˈɡɪvɪŋ/",
+     "pos": "n.",
+     "en": "",
+     "zh": "慈善捐赠；公益捐助；慈善施予",
+     "ctx": "个人或企业出于慈善目的向公益事业或有需要的人提供资金及其他资源的行为。例句1：Charitable giving tends to decline during periods of economic uncertainty. 在经济不确定时期，慈善捐赠往往会减少。例句2：The government introduced tax incentives to encourage charitable giving. 政府推出了税收优惠措施，以鼓励慈善捐赠。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "scoff at phr.",
+     "ipa": "/skɔːf æt/",
+     "pos": "v.",
+     "en": "",
+     "zh": "对……嗤之以鼻；嘲笑；讥讽；对……不屑一顾",
+     "ctx": "民主党人对富豪捐款可能动摇他们加税决心的说法嗤之以鼻，认为这种想法十分荒谬。例句1：Many experts initially scoffed at the idea of humans living on Mars. 许多专家起初对人类能够在火星上生活的想法嗤之以鼻。例句2：The billionaire scoffed at suggestions that he was donating money merely to improve his public image. 对于他捐钱仅仅是为了改善公众形象的说法，这位亿万富豪嗤之以鼻。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "dampen",
+     "ipa": "/ˈdæmpən/",
+     "pos": "v.",
+     "en": "",
+     "zh": "削弱；抑制；使减弱；使潮湿",
+     "ctx": "富豪向特朗普账户捐款可能会削弱民主党人推动加税的热情。例句1：The disappointing results failed to dampen her enthusiasm for scientific research. 令人失望的结果并未削弱她对科学研究的热情。例句2：Rising housing costs have dampened demand among first-time buyers. 不断上涨的住房成本抑制了首次购房者的需求。",
+     "ex1": "",
+     "ex2": ""
+    }
+   ]
   },
   {
-   "en_html": "The rise of Trump Accounts, a creation of Republicans’ 2025 megabill, comes as a long-running debate in Washington over income inequality is set to become much louder next year when Democrats take control of Congress. It also sets up a split-screen effect, with Democrats saying they’ll tackle the issue through tax increases targeted at those at the top — while Trump Account donors say the program is building wealth from the bottom up, with the administration celebrating their gifts with news conferences, social media posts and other announcements like Monday ’ s. Democrats have long supported similar “baby bond” style initiatives designed to build savings for kids, though most have said relatively little about the president’s eponymous program.",
-   "zh": "",
-   "notes": []
+   "en_html": "The rise of Trump Accounts, a creation of Republicans’ 2025 <mark class=\"voc\">megabill</mark>, comes as a <mark class=\"voc\">long-running</mark> debate in Washington over income inequality is set to become much louder next year when Democrats take control of Congress. It also <mark class=\"voc\">sets up</mark> a split-screen effect, with Democrats saying they’ll <mark class=\"voc\">tackle</mark> the issue through tax increases targeted at <mark class=\"voc\">those at the top</mark> — while Trump Account donors say the program is building wealth <mark class=\"voc\">from the bottom up</mark>, with the administration celebrating their gifts with news conferences, social media posts and other announcements like Monday’s. Democrats have long supported similar “baby bond” style initiatives designed to build savings for kids, though most have said relatively little about the president’s <mark class=\"voc\">eponymous</mark> program.",
+   "zh": "特朗普账户是共和党2025年大规模综合法案的产物。随着民主党明年掌控国会，华盛顿围绕收入不平等问题持续多年的争论预计将变得更加激烈，而特朗普账户恰好在这一背景下兴起。这也形成了一种分屏式的鲜明对照：民主党人表示，他们将通过针对最富有人群的加税措施来解决这一问题，而特朗普账户的捐赠者则表示，该计划正在自下而上地帮助人们积累财富。与此同时，政府通过新闻发布会、社交媒体帖子以及类似周一活动的其他公告，大力宣传他们的捐赠。民主党人长期以来一直支持类似的“婴儿债券”式计划，旨在帮助儿童积累储蓄，不过大多数民主党人对这项以总统本人名字命名的计划却鲜少表态。早安英文MORNINGENGLISH20261222",
+   "notes": [
+    {
+     "w": "megabill",
+     "ipa": "/ˈmeɡəbɪl/",
+     "pos": "n.",
+     "en": "",
+     "zh": "大型综合法案；涉及多项政策的庞大法案",
+     "ctx": "共和党在2025年推出的涵盖多项政策的大规模综合法案，特朗普账户是其中的一项内容。例句1：The megabill includes major changes to taxation, healthcare and government spending. 这项大型综合法案涉及税收、医疗保健和政府支出等方面的重大调整。例句2：Lawmakers spent weeks debating the controversial megabill. 议员们花了数周时间辩论这项备受争议的大型综合法案。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "long-running",
+     "ipa": "/ˌlɔːŋ ˈrʌnɪŋ/",
+     "pos": "adj.",
+     "en": "",
+     "zh": "长期持续的；旷日持久的；由来已久的",
+     "ctx": "美国政界围绕收入不平等问题持续多年的争论。例句1：The two companies finally settled their long-running legal dispute. 这两家公司终于解决了旷日持久的法律纠纷。例句2：The incident has reignited a long-running debate over freedom of speech. 这一事件重新引发了一场由来已久的有关言论自由的争论。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "set up phr.",
+     "ipa": "/set ʌp/",
+     "pos": "v.",
+     "en": "",
+     "zh": "促成；造成；为……创造条件；建立",
+     "ctx": "特朗普账户的兴起促成了两种解决收入不平等问题的方式之间的鲜明对照。例句1：The election results set up a confrontation between the president and Congress. 选举结果为总统与国会之间的对抗埋下了伏笔。例句2：The opening chapter sets up a conflict between ambition and morality. 开篇第一章为野心与道德之间的冲突作了铺垫。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "tackle",
+     "ipa": "/ˈtækəl/",
+     "pos": "v.",
+     "en": "",
+     "zh": "着手处理；努力解决；应对",
+     "ctx": "民主党人计划通过针对富人的加税措施来解决收入不平等问题。例句1：The government has introduced new measures to tackle unemployment. 政府出台了新的措施来解决失业问题。例句2：International cooperation is essential to tackling climate change. 国际合作对于应对气候变化至关重要。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "those at the top",
+     "ipa": "/ðoʊz æt ðə tɑːp/",
+     "pos": "phr.",
+     "en": "",
+     "zh": "处于顶层的人；社会上层人士；处于最高层级的人群",
+     "ctx": "处于美国收入和财富分配体系顶端的富裕人群。例句1：The economic recovery has primarily benefited those at the top. 经济复苏主要惠及了处于社会顶层的人群。例句2：The gap between those at the top and those at the bottom continues to widen. 社会顶层与底层人群之间的差距仍在不断扩大。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "from the bottom up",
+     "ipa": "/frəm ðə ˌbɑːtəm ˈʌp/",
+     "pos": "phr.",
+     "en": "",
+     "zh": "自下而上地；从基层开始；从底层着手",
+     "ctx": "通过直接帮助普通家庭和儿童积累资产，从社会经济体系的底层入手推动财富增长。例句1：The organization believes that lasting social change must come from the bottom up. 该组织认为，持久的社会变革必须自下而上地进行。例句2：The policy aims to strengthen the economy from the bottom up by supporting low-income households. 这项政策旨在通过扶持低收入家庭，自下而上地增强经济实力。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "eponymous",
+     "ipa": "/ɪˈpɑːnɪməs/",
+     "pos": "adj.",
+     "en": "",
+     "zh": "以某人的名字命名的；同名的",
+     "ctx": "特朗普账户这一计划以美国总统唐纳德·特朗普本人的名字命名。例句1：Coco Chanel founded her eponymous fashion brand in France. 可可·香奈儿在法国创立了以自己名字命名的时尚品牌。例句2：The singer released her eponymous debut album at the age of nineteen. 这位歌手在十九岁时发行了自己的首张同名专辑。",
+     "ex1": "",
+     "ex2": ""
+    }
+   ]
   },
   {
-   "en_html": "There are many reasons why wealthy people give away their money — from altruism to tax advantages — but burnishing their public images has long been part of the formula. John D. Rockefeller was once the most hated man in America, especially after the Ludlow Massacre in 1914 when a strike over working conditions at one of Rockefeller ’ s coal mines in Colorado was put down violently by guards, with more than 20 deaths. But Rockefeller’s public image gradually changed in the wake of his huge donations to schools, medical research, public health campaigns, churches and other causes, said Benjamin Soskis, a historian of philanthropy and senior research associate at the Urban Institute. “ Rockefeller went from being really incredibly unpopular, as the embodiment of corporate malfeasance, to being known almost entirely as a philanthropist late in his life,” he said.",
-   "zh": "",
-   "notes": []
+   "en_html": "There are many reasons why wealthy people give away their money — from <mark class=\"voc\">altruism</mark> to tax advantages — but <mark class=\"voc\">burnishing</mark> their public images has long been <mark class=\"voc\">part of the formula</mark>. John D. Rockefeller was once the most hated man in America, especially after the Ludlow <mark class=\"voc\">Massacre</mark> in 1914 when a strike over working conditions at one of Rockefeller’s coal mines in Colorado was <mark class=\"voc\">put down</mark> violently by guards, with more than 20 deaths. But Rockefeller’s public image gradually changed <mark class=\"voc\">in the wake of</mark> his huge donations to schools, medical research, public health campaigns, churches and other <mark class=\"voc\">causes</mark>, said Benjamin Soskis, a historian of <mark class=\"voc\">philanthropy</mark> and <mark class=\"voc\">senior research associate</mark> at the Urban Institute. “Rockefeller went from being really incredibly unpopular, as the <mark class=\"voc\">embodiment</mark> of corporate <mark class=\"voc\">malfeasance</mark>, to being known almost entirely as a philanthropist <mark class=\"voc\">late in</mark> his life,” he said.",
+   "zh": "富人捐出自己财富的原因有很多，从利他主义到税收优惠，但改善公众形象长期以来也是其中的一个因素。约翰·D·洛克菲勒一度是美国最受憎恨的人，尤其是在1914年勒德洛大屠杀之后。当时，科罗拉多州洛克菲勒旗下的一座煤矿发生了因工作条件而引发的罢工，罢工遭到警卫的暴力镇压，造成20多人死亡。但城市研究所的慈善史学家兼高级研究员本杰明·索斯基斯表示，随着洛克菲勒向学校、医学研究、公共卫生运动、教会以及其他公益事业进行巨额捐赠，他的公众形象逐渐发生了变化。他说：“洛克菲勒曾经极不受欢迎，被视为企业不法行为的化身，而到了晚年，人们认识他几乎完全是因为他的慈善家身份。”",
+   "notes": [
+    {
+     "w": "altruism",
+     "ipa": "/ˈæltruɪzəm/",
+     "pos": "n.",
+     "en": "",
+     "zh": "利他主义；无私奉献；无私精神",
+     "ctx": "富人出于帮助他人、增进社会福祉的无私动机而捐赠财富。例句1：True altruism involves helping others without expecting anything in return. 真正的利他主义意味着帮助他人而不求任何回报。例句2：His decision to donate a large portion of his income was motivated by genuine altruism. 他决定捐出自己很大一部分收入，源于真正的利他精神。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "burnish",
+     "ipa": "/ˈbɝːnɪʃ/",
+     "pos": "v.",
+     "en": "",
+     "zh": "改善；提升；美化；擦亮；磨光",
+     "ctx": "富人通过慈善捐赠改善自己在公众心目中的形象，提升个人声誉。例句1：The company launched an environmental campaign to burnish its public image. 这家公司发起了一场环保运动，以改善其公众形象。例句2：The politician hoped to burnish his reputation as a defender of ordinary people. 这位政治家希望提升自己作为普通民众权益捍卫者的声誉。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "part of the formula",
+     "ipa": "/pɑːrt əv ðə ˈfɔːrmjələ/",
+     "pos": "phr.",
+     "en": "",
+     "zh": "其中的一个组成部分；构成某种做法的因素之一",
+     "ctx": "改善公众形象长期以来一直是富人进行慈善捐赠的动机之一。例句1：Building trust with customers is an essential part of the formula for business success. 与顾客建立信任是企业取得成功的重要因素之一。例句2：Talent is only part of the formula for becoming a successful writer. 天赋只是成为一名成功作家所需的因素之一。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "massacre",
+     "ipa": "/ˈmæsəkər/",
+     "pos": "n.",
+     "en": "",
+     "zh": "大屠杀；大规模残杀",
+     "ctx": "指1914年发生在美国科罗拉多州的勒德洛大屠杀，当时一场煤矿工人罢工遭到暴力镇压，造成20多人死亡。例句1：The massacre sparked widespread outrage across the country. 这场大屠杀在全国范围内引发了广泛的愤怒。例句2：A memorial was built to honor the victims of the massacre. 人们修建了一座纪念碑，以悼念这场大屠杀的遇难者。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "put down phr.",
+     "ipa": "/pʊt daʊn/",
+     "pos": "v.",
+     "en": "",
+     "zh": "镇压；平息；制止；放下；贬低",
+     "ctx": "警卫使用暴力手段镇压煤矿工人发起的罢工行动。例句1：The government sent troops to put down the rebellion. 政府派遣军队镇压叛乱。例句2：The workers' protest was violently put down by security forces. 工人的抗议活动遭到了安全部队的暴力镇压。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "in the wake of",
+     "ipa": "/ɪn ðə weɪk əv/",
+     "pos": "phr.",
+     "en": "",
+     "zh": "在……之后；紧随……而来；随着……而发生",
+     "ctx": "随着洛克菲勒进行大规模慈善捐赠，他在公众心目中的形象逐渐发生了变化。例句1：Thousands of people lost their jobs in the wake of the financial crisis. 金融危机过后，数千人失去了工作。例句2：The government introduced stricter safety regulations in the wake of the accident. 事故发生后，政府出台了更加严格的安全规定。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "cause",
+     "ipa": "/kɔːz/",
+     "pos": "n.",
+     "en": "",
+     "zh": "事业；公益事业；值得支持的目标或理念；原因",
+     "ctx": "除学校、医学研究、公共卫生运动和教会之外，洛克菲勒捐款支持的其他公益事业。例句1：She devoted her entire life to the cause of women's education. 她将自己的一生奉献给了女性教育事业。例句2：Many celebrities use their influence to raise money for worthy causes. 许多名人利用自身影响力为值得支持的公益事业筹集资金。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "philanthropy",
+     "ipa": "/fɪˈlænθrəpi/",
+     "pos": "n.",
+     "en": "",
+     "zh": "慈善事业；公益事业；博爱精神",
+     "ctx": "富人通过捐赠财富支持教育、医疗和公共卫生等事业的慈善活动，也是本杰明·索斯基斯所研究的历史领域。例句1：The foundation has played an important role in the history of American philanthropy. 该基金会在美国慈善事业的发展史上发挥了重要作用。例句2：He decided to devote the rest of his life to philanthropy after retiring from business. 退出商界后，他决定将余生奉献给慈善事业。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "senior research associate",
+     "ipa": "/ˈsiːniər ˈriːsɝːtʃ əˈsoʊsiət/",
+     "pos": "n.",
+     "en": "",
+     "zh": "高级研究员；资深研究人员",
+     "ctx": "本杰明·索斯基斯在美国城市研究所担任的研究职位。例句1：She works as a senior research associate at an independent economic institute. 她在一家独立经济研究机构担任高级研究员。例句2：The senior research associate published a report on the growing wealth gap. 这位高级研究员发表了一份关于贫富差距日益扩大的报告。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "embodiment",
+     "ipa": "/ɪmˈbɑːdimənt/",
+     "pos": "n.",
+     "en": "",
+     "zh": "化身；体现；具体表现",
+     "ctx": "洛克菲勒曾被公众视为企业违法失德行为的典型代表。例句1：She was regarded as the embodiment of elegance and grace. 她被视为优雅与风度的化身。例句2：For many immigrants, he was the embodiment of the American dream. 对于许多移民而言，他是美国梦的化身。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "malfeasance",
+     "ipa": "/mælˈfiːzəns/",
+     "pos": "n.",
+     "en": "",
+     "zh": "不法行为；违法失职行为；渎职行为",
+     "ctx": "指企业在经营过程中出现的违法或不正当行为，洛克菲勒曾被视为这类行为的化身。例句1：The investigation uncovered widespread corporate malfeasance. 调查揭露了广泛存在的企业不法行为。例句2：Several government officials were accused of financial malfeasance. 多名政府官员被指控存在财务方面的不法行为。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "late in one's life",
+     "ipa": "/leɪt ɪn wʌnz laɪf/",
+     "pos": "phr.",
+     "en": "",
+     "zh": "在某人的晚年；在人生的后期",
+     "ctx": "洛克菲勒在人生的最后阶段，主要以慈善家的身份为公众所熟知。例句1：He discovered his passion for painting late in his life. 他在晚年发现了自己对绘画的热爱。例句2：She achieved international recognition as a writer late in her life. 她在晚年作为一名作家获得了国际认可。",
+     "ex1": "",
+     "ex2": ""
+    }
+   ]
   },
   {
-   "en_html": "Today, Bill Gates is known as much for his campaign to reduce disease and poverty in poor countries as for his leadership of Microsoft, during which he was criticized around the world as a monopolist. When it comes to public relations, Trump Accounts, also known as Section 530A accounts, offer some advantages over other types of giving. Unlike contributing to a hospital or a university, donors can give directly to potentially millions of people — and have their gifts trumpeted by the federal government.",
-   "zh": "",
-   "notes": []
+   "en_html": "Today, Bill Gates is known as much for his campaign to reduce disease and poverty in poor countries as for his leadership of Microsoft, during which he was criticized around the world as a <mark class=\"voc\">monopolist</mark>. When it comes to public relations, Trump Accounts, also known as Section 530A accounts, offer some advantages over other types of giving. Unlike contributing to a hospital or a university, donors can give directly to potentially millions of people — and have their gifts trumpeted by the federal government.",
+   "zh": "如今，比尔·盖茨因致力于减少贫困国家的疾病与贫困而闻名，其知名程度丝毫不亚于他因执掌微软而获得的名声。在执掌微软期间，他曾因被视为垄断者而受到世界各地的批评。谈到公共关系，特朗普账户（又称第530A条账户）相较于其他形式的捐赠具有一些优势。与向医院或大学捐款不同，捐赠者可以直接向可能多达数百万的人捐赠，而且还能让联邦政府大力宣传他们的善举。",
+   "notes": [
+    {
+     "w": "monopolist",
+     "ipa": "/məˈnɑːpəlɪst/",
+     "pos": "n.",
+     "en": "",
+     "zh": "垄断者；垄断企业；市场垄断者",
+     "ctx": "比尔·盖茨在执掌微软期间，因微软在相关市场中的支配地位及其商业行为而被批评为垄断者。例句1：A monopolist may have the power to raise prices without fear of competition. 垄断者可能有能力在不必担心竞争的情况下提高价格。例句2：The technology giant was accused of acting as a monopolist and restricting consumer choice. 这家科技巨头被指控实施垄断行为，限制消费者的选择。",
+     "ex1": "",
+     "ex2": ""
+    }
+   ]
   },
   {
-   "en_html": "The administration’s decision to allow these donors to contribute stock — and to require beneficiaries to hold the shares for five years — was intended to help kids and parents feel like they have a personal stake in a company’ s fortunes, the Treasury Department said. The department acknowledged stock gifts could be more volatile than other types of contributions, presenting additional risks to beneficiaries, but that it believed philanthropists would donate more if given the stock option.",
-   "zh": "",
-   "notes": []
+   "en_html": "The administration’s decision to allow these donors to contribute stock — and to require <mark class=\"voc\">beneficiaries</mark> to hold the shares for five years — was intended to help kids and parents feel like they <mark class=\"voc\">have a</mark> personal stake in a company’s fortunes, the Treasury Department said. The department acknowledged stock gifts could be more <mark class=\"voc\">volatile</mark> than other types of contributions, presenting additional risks to beneficiaries, but that it believed philanthropists would donate more if given the stock option.",
+   "zh": "美国财政部表示，政府决定允许这些捐赠者捐赠股票，并要求受益人持有这些股票五年，目的是让孩子和家长感受到自己与一家公司的兴衰有着切身的利益关系。财政部承认，股票捐赠的价值可能比其他类型的捐赠波动更大，从而给受益人带来额外风险，但财政部也表示，他们认为，如果允许慈善家选择捐赠股票，他们将会捐得更多。",
+   "notes": [
+    {
+     "w": "beneficiary",
+     "ipa": "/ˌbenəˈfɪʃieri/",
+     "pos": "n.",
+     "en": "",
+     "zh": "受益人；受惠者；受益方",
+     "ctx": "通过特朗普账户计划获得富豪捐赠的股票或其他资产的儿童。例句1：Children from low-income families will be the main beneficiaries of the new policy. 低收入家庭的儿童将是这项新政策的主要受益者。例句2：She named her daughter as the sole beneficiary of her life insurance policy. 她指定自己的女儿为人寿保险的唯一受益人。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "have a stake in",
+     "ipa": "/hæv ə steɪk ɪn/",
+     "pos": "phr.",
+     "en": "",
+     "zh": "与……有利害关系；在……中拥有利益；持有……的股份",
+     "ctx": "孩子和家长通过持有一家公司的股票，与该公司的经营状况和未来发展产生切身的利益关系。例句1：Every citizen has a stake in the economic stability of the country. 国家的经济稳定与每一位公民的切身利益息息相关。例句2：Employees who own company shares have a personal stake in the success of the business. 持有公司股票的员工与企业的成功有着切身的利益关系。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "volatile",
+     "ipa": "/ˈvɑːlətəl/",
+     "pos": "adj.",
+     "en": "",
+     "zh": "剧烈波动的；变化无常的；不稳定的；易挥发的",
+     "ctx": "捐赠股票的价值可能随着股票市场及企业经营状况的变化而出现较大幅度的涨跌。例句1：Global financial markets have become increasingly volatile in recent months. 近几个月来，全球金融市场的波动愈发剧烈。例句2：Investors are becoming more cautious amid volatile oil prices. 在石油价格剧烈波动的背景下，投资者正变得更加谨慎。",
+     "ex1": "",
+     "ex2": ""
+    }
+   ]
   },
   {
-   "en_html": "But donors burnishing their reputations is hardly the only reason why people contribute to Trump Accounts, said Ray Boshara, an expert on the program at the Aspen Institute who works with wealthy people contemplating giving. Giving stock in lieu of cash allows donors to avoid the capital gains tax they ’ d otherwise owe if they sold their holdings and then contributed the proceeds. Some also want kids to see firsthand the benefits of investing. “They got rich from the stock market, and they want kids to have an opportunity to get rich from the stock market as well,” Boshara said.",
-   "zh": "",
-   "notes": []
+   "en_html": "But donors <mark class=\"voc\">burnishing</mark> their reputations is hardly the only reason why people contribute to Trump Accounts, said Ray Boshara, an expert on the program at the Aspen Institute who works with wealthy people <mark class=\"voc\">contemplating</mark> giving. Giving stock <mark class=\"voc\">in lieu of</mark> cash allows donors to avoid the <mark class=\"voc\">capital gains tax</mark> they’d <mark class=\"voc\">otherwise</mark> owe if they sold their <mark class=\"voc\">holdings</mark> and then contributed the <mark class=\"voc\">proceeds</mark>. Some also want kids to see firsthand the benefits of investing. “They got rich from the stock market, and they want kids to have an opportunity to get rich from the stock market as well,” Boshara said.",
+   "zh": "不过，阿斯彭研究所研究这一计划的专家雷·博沙拉表示，捐赠者希望改善自己的声誉，远非人们向特朗普账户捐款的唯一原因。他的工作涉及与正在考虑进行慈善捐赠的富人打交道。用股票代替现金进行捐赠，可以让捐赠者避免缴纳一笔资本利得税。如果他们先出售手中持有的资产，再将所得款项捐出，原本就需要缴纳这笔税。一些人还希望孩子们能够亲身感受到投资的好处。博沙拉说：“他们通过股票市场致富，也希望孩子们同样有机会通过股票市场致富。”",
+   "notes": [
+    {
+     "w": "burnish one's reputation",
+     "ipa": "/ˈbɝːnɪʃ wʌnz ˌrepjəˈteɪʃən/",
+     "pos": "phr.",
+     "en": "",
+     "zh": "提升个人声誉；改善名声；美化个人形象",
+     "ctx": "富豪通过向特朗普账户捐赠资金或股票来改善自己的社会声誉。原文中的donors burnishing their reputations为带有逻辑主语的动名词短语，整体作句子的主语。例句1：The businessman donated millions of dollars to burnish his reputation after the scandal. 丑闻发生后，这位商人捐赠了数百万美元，以改善自己的声誉。例句2：The company sought to burnish its reputation by investing in renewable energy. 这家公司试图通过投资可再生能源来提升自身声誉。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "contemplate",
+     "ipa": "/ˈkɑːntəmpleɪt/",
+     "pos": "v.",
+     "en": "",
+     "zh": "仔细考虑；认真思考；沉思；打算",
+     "ctx": "富人正在认真考虑是否进行慈善捐赠。原文中的contemplating giving为现在分词短语，作后置定语修饰wealthy people，contemplate后接动名词。例句1：She is contemplating leaving her well-paid job to start her own business. 她正在认真考虑辞去高薪工作，自己创业。例句2：Many wealthy individuals are contemplating donating a portion of their assets to charity. 许多富裕人士正在考虑将部分资产捐给慈善机构。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "in lieu of",
+     "ipa": "/ɪn ˈluː əv/",
+     "pos": "phr.",
+     "en": "",
+     "zh": "代替；替代；作为……的替代物",
+     "ctx": "富豪选择以股票代替现金进行捐赠。in lieu of是较为正式的书面表达，相当于instead of。例句1：The company offered employees additional vacation days in lieu of a pay raise. 公司向员工提供额外的休假天数，以代替加薪。例句2：The family requested donations to a children's charity in lieu of flowers. 家属希望人们向一家儿童慈善机构捐款，以代替赠送鲜花。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "capital gains tax",
+     "ipa": "/ˌkæpɪtəl ˈɡeɪnz tæks/",
+     "pos": "n.",
+     "en": "",
+     "zh": "资本利得税；资本增值税",
+     "ctx": "富豪出售已经升值的股票时，可能需要针对其增值收益缴纳的税款。根据文中的介绍，直接捐赠股票可以避免先出售股票而产生的这笔税款。例句1：The investor had to pay capital gains tax after selling his shares at a profit. 这位投资者出售股票获利后，不得不缴纳资本利得税。例句2：The proposed increase in capital gains tax has sparked a heated debate among investors. 拟议中的资本利得税上调引发了投资者之间的激烈争论。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "otherwise",
+     "ipa": "/ˈʌðərwaɪz/",
+     "pos": "adv.",
+     "en": "",
+     "zh": "否则；不然；在其他情况下；原本",
+     "ctx": "指如果富豪没有直接捐赠股票，而是先将股票出售，他们原本就需要缴纳资本利得税。此处otherwise隐含了另一种假设情形。例句1：The scholarship allowed her to attend a university she could not otherwise have afforded. 这笔奖学金使她得以进入一所原本无力负担学费的大学。例句2：The new technology saves companies millions of dollars they would otherwise spend on labor. 这项新技术为企业节省了原本需要花费在人工方面的数百万美元。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "holdings",
+     "ipa": "/ˈhoʊldɪŋz/",
+     "pos": "n.",
+     "en": "",
+     "zh": "持有的资产；所持股份；投资资产；财产",
+     "ctx": "富豪手中持有的股票等投资资产，此处主要指他们可以出售或直接用于捐赠的股票。例句1：The billionaire sold a portion of his holdings in the technology company. 这位亿万富豪出售了自己在这家科技公司持有的部分股份。例句2：The investment firm has diversified its holdings across several industries. 这家投资公司将其持有的资产分散配置在多个行业。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "proceeds",
+     "ipa": "/ˈproʊsiːdz/",
+     "pos": "n.",
+     "en": "",
+     "zh": "出售所得；收入；所得款项；筹得的款项",
+     "ctx": "富豪出售手中持有的股票后获得的款项。proceeds通常使用复数形式，强调所得款项，不一定指扣除成本后的利润。例句1：All proceeds from the auction will go to a children's hospital. 此次拍卖所得的全部款项都将捐给一家儿童医院。例句2：She used the proceeds from the sale of her house to start a small business. 她用出售房屋所得的款项创办了一家小企业。",
+     "ex1": "",
+     "ex2": ""
+    }
+   ]
   },
   {
-   "en_html": "Many donors are also skeptical of nonprofits, preferring instead the idea of giving directly to the public. Whether it will be an effective form of public relations is another question. The administration decided to automatically create some 70 million accounts for kids, and so far, most are going unclaimed. Gerstner, who has worked closely with the White House on the program, and who has donated more than $30 million to the program, said last month on X that only eight million accounts had been claimed by parents. That’s probably because many people either don’t know about the program or are suspicious, said Soskis. And one sign of whether wealthy people are giving primarily for public relations reasons, he said, is how much effort they make towards ensuring people who haven’t claimed the money actually get it. “That would be a very good way to tell who is serious about this on its merits, and who is more interested in it as a publicity stunt,” he said.",
-   "zh": "",
-   "notes": []
+   "en_html": "Many donors are also skeptical of nonprofits, preferring instead the idea of giving directly to the public. Whether it will <mark class=\"voc\">be</mark> an effective form of public relations is another question. The administration decided to automatically create some 70 million accounts for kids, and so far, most are <mark class=\"voc\">going unclaimed</mark>. Gerstner, who has worked closely with the White House on the program, and who has donated more than $30 million to the program, said last month on X that only eight million accounts had been claimed by parents. That’s probably because many people either don’t know about the program or are suspicious, said Soskis. And one sign of whether wealthy people are giving primarily for public relations reasons, he said, is how much effort they make towards ensuring people who haven’t claimed the money actually get it. “That would be a very good way to tell who is serious about this <mark class=\"voc\">on its merits</mark>, and who is more interested in it as a <mark class=\"voc\">publicity stunt</mark>,” he said.",
+   "zh": "许多捐赠者也对非营利组织持怀疑态度，他们更倾向于直接向公众捐赠。至于这是否会成为一种有效的公关方式，则是另一个问题。政府决定自动为儿童开设约7000万个账户，而到目前为止，其中大多数仍无人认领。格斯特纳一直与白宫密切合作推进这项计划，并已向该计划捐赠了超过3000万美元。他上个月在社交平台X上表示，只有800万个账户被家长认领。索斯基斯表示，这可能是因为许多人要么不知道这项计划，要么对此心存疑虑。他还表示，要判断富人捐款是否主要出于公关目的，其中一个标志就是看他们愿意付出多大的努力，来确保那些尚未认领这笔钱的人真正拿到它。他说：“这将是一种很好的判断方式，可以看出谁是真正看重这件事本身的价值，谁又更热衷于把它当作一场宣传噱头。”",
+   "notes": [
+    {
+     "w": "be skeptical of",
+     "ipa": "/bi ˈskeptɪkəl əv/",
+     "pos": "phr.",
+     "en": "",
+     "zh": "对……持怀疑态度；对……心存疑虑；不轻易相信",
+     "ctx": "许多富豪对非营利组织的运作方式或实际作用心存疑虑，因此更倾向于直接向公众捐赠。例句1：Many consumers are skeptical of the claims made by beauty brands. 许多消费者对美容品牌所作的宣传持怀疑态度。例句2：Some economists remain skeptical of the government's ability to reduce income inequality. 一些经济学家仍然对政府缩小收入差距的能力持怀疑态度。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "go unclaimed",
+     "ipa": "/ɡoʊ ˌʌnˈkleɪmd/",
+     "pos": "phr.",
+     "en": "",
+     "zh": "无人认领；无人领取；一直未被申领",
+     "ctx": "政府为儿童自动开设的约7000万个账户中，大多数至今仍未被家长认领。此处go为系动词，后接形容词表示处于某种状态。例句1：Millions of dollars in government benefits go unclaimed every year. 每年都有数百万美元的政府福利无人申领。例句2：The winning lottery ticket went unclaimed for several months. 那张中奖的彩票有好几个月无人认领。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "on its merits",
+     "ipa": "/ɑːn ɪts ˈmerɪts/",
+     "pos": "phr.",
+     "en": "",
+     "zh": "根据事物本身的价值；就事论事地；依据其自身的优劣",
+     "ctx": "富豪真正看重的是特朗普账户计划本身所具有的价值，即帮助儿童和家庭积累财富，而非捐赠所带来的额外宣传利益。例句1：Each proposal should be judged on its merits, regardless of who submitted it. 每项提案都应该根据其本身的优劣来评判，无论是谁提交的。例句2：We should evaluate the policy on its merits rather than on the popularity of the politician behind it. 我们应该根据政策本身的价值来评价它，而不是依据提出这项政策的政治人物的受欢迎程度。",
+     "ex1": "",
+     "ex2": ""
+    },
+    {
+     "w": "publicity stunt",
+     "ipa": "/pʌbˈlɪsəti stʌnt/",
+     "pos": "n.",
+     "en": "",
+     "zh": "宣传噱头；公关作秀；为吸引公众注意而刻意策划的行为",
+     "ctx": "一些富豪可能更看重慈善捐赠所带来的媒体曝光和形象提升，将其视为一场吸引公众注意力的公关活动。例句1：Critics dismissed the billionaire's donation as nothing more than a publicity stunt. 批评者认为，这位亿万富豪的捐赠只不过是一场公关作秀。例句2：Many people questioned whether the celebrity's visit to the disaster area was a genuine act of kindness or a publicity stunt. 许多人质疑，这位名人前往灾区究竟是真诚的善举，还是一场宣传作秀。",
+     "ex1": "",
+     "ex2": ""
+    }
+   ]
   }
  ],
- "proper": [],
+ "proper": [
+  {
+   "name": "Trump Accounts: A Government-Backed Investment Program for Children / 特",
+   "def": "朗普账户：由政府支持的儿童投资计划特朗普账户是美国政府于2025年推出的一项儿童储蓄与投资计划，属于一种特殊的个人退休账户（IRA）。根据该计划，2025年1月1日至2028年12月31日期间出生、符合相关条件的美国公民可以获得联邦政府一次性提供的1000美元启动资金。家长、企业和慈善机构也可以通过相应渠道追加资金，希望借助长期投资和复利效应，帮助儿童成年后拥有一定的经济基础。"
+  },
+  {
+   "name": "Billionaire-Bashing: Growing Resentment Towards the Ultra-Rich / 富豪抨击潮：",
+   "def": "社会对超级富豪日益增长的不满 Billionaire-bashing指社会舆论对亿万富豪的强烈批评。这种现象背后涉及财富分配、税收公平、商业垄断以及资本对政治的影响等问题。当普通人的财富主要来自劳动收入，而超级富豪可以通过持有企业股份实现财富大幅增长时，两类人群对现有经济制度的感受可能截然不同。本文正是在这样的社会背景下讨论富豪慈善行为所具有的公关价值。"
+  },
+  {
+   "name": "Wealth Tax vs. Income Tax / 财富税与所得税的区别",
+   "def": "所得税主要针对个人在一定时期内获得的收入征税，而财富税主要针对个人拥有的净资产征税，即资产总额减去负债。例如，一位富豪拥有价值100亿美元的企业股份，即使他当年的工资收入很低，按照某些财富税方案，他仍可能需要缴纳巨额税款。财富税的争议主要集中在资产估值、税收公平、资金流动性以及资本外流等方面。文章中提到的是可能推出的财富税方案。"
+  },
+  {
+   "name": "Michael Dell’s $6.25 Billion Donation / 迈克尔·戴尔的62.5亿美元捐赠",
+   "def": "迈克尔·戴尔是美国戴尔科技公司的创始人。他与妻子苏珊·戴尔承诺捐赠62.5亿美元，为约2500万名符合条件的儿童每人提供250美元的特朗普账户资金，主要覆盖2016年至 2024年出生的儿童。这笔捐赠的一个重要意义在于，它能够惠及部分因出生时间较早而无法获得联邦政府1000美元启动资金的儿童。"
+  },
+  {
+   "name": "Elon Musk and SpaceX’s Stock Donation / 埃隆·马斯克与SpaceX的股票捐赠",
+   "def": "与直接捐赠现金的方式不同，马斯克及其商业航天公司SpaceX选择通过捐赠公司股票的方式参与特朗普账户计划，承诺为计划中的美国儿童每人提供两股股票。这意味着儿童可以通过持有股份与企业未来的发展建立经济联系。如果企业价值上升，所持股票的价值也可能随之增长，但如果企业价值下降，受赠资产同样可能缩水。"
+  },
+  {
+   "name": "Section 530A: The Legal Foundation of Trump Accounts / 第530A条：特朗普账",
+   "def": "户的法律基础特朗普账户还有一个更加正式的名称，即Section 530A Accounts。这一名称来源于美国《国内税收法典》（Internal Revenue Code）中的第530A条。美国许多储蓄和投资账户都会以其对应的税法条款命名，例如美国著名的401(k)退休储蓄计划以及529教育储蓄计划。因此，Trump Accounts是这一计划面向公众使用的名称，而530A则体现了它在美国税收制度中的法律依据。"
+  },
+  {
+   "name": "Charitable Tax Deductions in the United States / 美国的慈善捐赠税前扣除制度",
+   "def": "美国税收制度允许符合条件的纳税人将部分合规慈善捐赠从应税收入中扣除，从而减轻税收负担。不过，捐赠100万美元并不意味着可以直接少缴100万美元的税款。实际减税金额取决于适用税率、捐赠对象、资产类型以及相关扣除限制。这也解释了为什么美国两党议员在调整税法时，往往需要考虑政策变化是否会影响富人的慈善捐赠意愿。"
+  },
+  {
+   "name": "Income Inequality vs. Wealth Inequality / 收入不平等与财富不平等",
+   "def": "收入（income）是一个人在一定时期内获得的工资、奖金、利息等经济收入，而财富（wealth）是一个人长期积累下来的资产减去负债后的净值。两个年轻人即使拥有完全相同的工资收入，也可能因为家庭房产、父母资助、继承财产和投资账户的差异而拥有截然不同的经济起点。特朗普账户所涉及的一个重要问题，就是如何帮助儿童在成年之前积累资产，缩小家庭经济背景所造成的起点差距。"
+  },
+  {
+   "name": "Baby Bonds: Giving Every Child a Financial Head Start / 婴儿债券：让每个孩子",
+   "def": "拥有经济起点婴儿债券是一种由政府提供资金、为儿童建立信托或资产账户的政策构想，通常重点向低收入或低财富家庭的儿童倾斜。孩子成年后，可以将这些资金用于购买住房、创业等有助于积累财富的活动。其背后的理念是，一个人未来的发展机会不应过度取决于出生家庭所拥有的财富。这也是为什么民主党人长期以来支持类似的儿童资产积累计划。"
+  },
+  {
+   "name": "Top-Down Redistribution and Bottom-Up Wealth Building / 自上而下的财富再",
+   "def": "分配与自下而上的财富积累文章通过split-screen effect呈现了两种应对经济不平等的思路。民主党人主张通过向高收入者和富裕人群加税，为政府进行财富再分配提供更多资源。特朗普账户的捐赠者则强调通过帮助普通家庭持有资产、参与投资，让财富从社会经济体系的底层逐渐积累。两种方式分别关注财富如何重新分配，以及普通人如何获得积累财富的机会，在实际政策中也可以同时存在。"
+  },
+  {
+   "name": "John D. Rockefeller: From Oil Tycoon to Philanthropist / 约翰·洛克菲勒：从石",
+   "def": "油大亨到慈善家约翰·D·洛克菲勒（1839—1937）是美国标准石油公司的创始人，也是美国工业化时代最具代表性的商业巨头之一。他通过石油产业积累了巨额财富，但其商业扩张方式及企业垄断问题也使他长期饱受争议。与此同时，他将大量财富投入教育、医学研究和公共卫生事业，逐渐成为现代美国慈善事业的代表人物。他的一生体现了美国社会对资本家既崇拜又警惕的复杂态度。"
+  },
+  {
+   "name": "The Ludlow Massacre of 1914 / 1914年勒德洛大屠杀",
+   "def": "1914年4月20日，美国科罗拉多州勒德洛发生了一场震惊全国的劳资冲突。当地煤矿工人因劳动条件等问题举行罢工，并与家人居住在临时搭建的帐篷营地中。科罗拉多州国民警卫队向营地开火，随后营地发生大火，其中11名儿童和2名妇女在火灾中丧生。由于涉事煤矿企业与洛克菲勒家族存在密切的资本关系，这场悲剧使洛克菲勒家族面临严重的舆论危机，也成为美国劳工运动史上的重要事件。"
+  },
+  {
+   "name": "The Rockefeller Foundation and Modern Philanthropy / 洛克菲勒基金会与现代",
+   "def": "慈善事业洛克菲勒基金会于1913年5月14日正式成立，致力于促进全人类的福祉，并长期支持医学研究、疾病防治、教育发展和公共卫生事业。值得注意的是，基金会成立于1914年勒德洛大屠杀之前。这一时间顺序非常重要，它说明洛克菲勒的慈善活动早已展开，尽管后来的慈善捐赠确实帮助他改善了公众形象，但不能简单地将其全部慈善行为归结为大屠杀之后的危机公关。"
+  },
+  {
+   "name": "Reputation Laundering Through Philanthropy / 通过慈善事业洗白声誉",
+   "def": "Reputation laundering意为“声誉洗白”，通常指个人或企业通过慈善捐赠、文化赞助、教育投资等方式，改善公众对其过往争议行为的印象。例如，一位因商业行为受到批评的富豪可能通过资助学校、医院或艺术机构，使自己的名字逐渐与社会公益联系在一起。这一概念经常出现在有关富豪慈善伦理的讨论中。不过，慈善活动产生了改善声誉的效果，并不能直接证明捐赠者的唯一目的就是洗白声誉。"
+  },
+  {
+   "name": "The Microsoft Antitrust Case / 微软反垄断案",
+   "def": "1998年，美国司法部联合多个州对微软提起反垄断诉讼，指控微软利用其在个人电脑操作系统市场中的主导地位限制竞争，其中一个重要争议是微软将Internet Explorer浏览器与Windows操作系统捆绑的商业行为。2001年，美国联邦上诉法院维持了有关微软非法维持个人电脑操作系统市场垄断地位的核心认定。作为微软的代表人物，比尔·盖茨在这一时期承受了巨大的舆论压力。"
+  },
+  {
+   "name": "Bill Gates and Global Health Philanthropy / 比尔·盖茨与全球公共卫生慈善事业",
+   "def": "比尔·盖茨及其基金会长期关注全球公共卫生、疫苗普及、传染病防治和贫困问题。基金会曾提供7.5亿美元，用于支持74个国家的儿童免疫接种工作。随着这些慈善项目的持续开展，比尔·盖茨的公众身份也逐渐变得更加多元，从微软创始人、科技企业家扩展到全球公共卫生倡导者和慈善家。这也是文章将他与洛克菲勒放在一起讨论的重要原因。"
+  },
+  {
+   "name": "The Five-Year Holding Period / 股票的五年持有期限",
+   "def": "根据美国财政部和国税局公布的相关规定，以符合条件的股票捐赠形式进入特朗普账户的股票，通常需要持有五年，部分特殊情况可以例外处理。文章指出，这项规定的设计意图之一，是让儿童和家长在较长时间内关注一家公司的经营状况，感受到个人利益与企业兴衰之间的联系。不过，持有期限的限制也意味着，当股票价格下跌时，受益人未必能够立即出售股票。"
+  },
+  {
+   "name": "Stock Volatility and Investment Diversification / 股票波动性与分散投资",
+   "def": "股票价格会受到企业盈利能力、行业竞争、经济环境和市场情绪等多种因素的影响。假设一名儿童获得了价值1000美元的某公司股票，如果股价上涨100%，其资产将增至 2000美元；如果股价下跌80%，资产则只剩200美元。分散投资（diversification）是通过持有不同企业或不同类型的资产，降低单一投资表现不佳所带来的影响，但仍无法完全消除市场风险。这也是文章中财政部承认股票捐赠可能带来额外风险的原因。"
+  },
+  {
+   "name": "Capital Gains Tax and the Benefits of Donating Appreciated Stock / 资本利得税与",
+   "def": "捐赠升值股票的好处资本利得税是针对出售股票、房地产等资产所产生的增值收益征收的税款。假设一位富豪以 100万美元购买股票，如今股票价值1000万美元，那么增值部分就是900万美元。如果他先出售股票，假设适用税率为20%，忽略其他税费，他可能需要缴纳180万美元的资本利得税。而按照文章所介绍的捐赠机制，如果直接捐赠符合条件的股票，就可以避免因先行出售而产生的这笔税款。这也解释了为什么许多富豪更愿意捐赠股票。实际税务处理取决于具体捐赠安排及适用规定。"
+  },
+  {
+   "name": "The Gap Between Account Creation and Actual Participation / 账户开设与实际参",
+   "def": "与之间的差距自动开设账户（automatic enrollment）和家长主动认领账户（account claiming）是两个不同的环节。根据美国国税局的说明，即使政府已经自动为符合条件的儿童开设账户，相关授权人仍需要完成认领程序才能管理账户。根据文章引用的格斯特纳此前公布的数据，在约 7000万个账户中，仅有800万个被认领，粗略计算认领率约为11.4%，其余约88.6%尚未被认领。信息不足、对政策缺乏信任等因素都可能影响参与率。这也引出了全文最后的思考：衡量慈善事业的实际价值时，除了关注富豪宣布捐赠了多少钱，还应该关注究竟有多少家庭真正获得了帮助。早安英文 MORNING ENGLISH 20261127 20261225 马斯克开始给美国儿童送SpaceX股票，7000万个儿童投资账户背后，美国富豪在谋划什么？"
+  }
+ ],
  "sources_note": "依据《美国《政治报》》2026-12-25 报道。",
- "practice": {},
+ "practice": {
+  "intro": "",
+  "items": [],
+  "critical_en": "",
+  "critical_zh": "",
+  "answer": "",
+  "exercise_verbatim": "么？请根据今天学习的文章，用 80–100个英文单词复述文章内容。<br><br>1. 随着美国社会对超级富豪的反感情绪日益高涨，以及民主党人计划大幅加税，越来越多的富豪开始向特朗普账户捐款。（参考词汇：antipathy, the ultra-rich, tax hikes, donate to）<br><br>2. 特朗普账户旨在帮助儿童积累财富，同时也为富豪提供了改善公众形象的机会。（参考词汇：be designed to, nest egg, build wealth, burnish one's public image）<br><br>3. 从洛克菲勒到比尔·盖茨，慈善事业长期以来一直是富豪改善社会声誉的重要途径。（参考词汇：philanthropy, reputation, philanthropist）<br><br>4. 除了改善公众形象之外，税收优惠以及帮助儿童了解投资的好处也是富豪捐赠的重要动机。（参考词汇：tax advantages, capital gains tax, firsthand, investing）<br><br>5. 然而，在政府自动开设的约7000万个账户中，仅有800万个被认领，这也引发了人们对捐赠实际效果及富豪真实动机的思考。（参考词汇：automatically, go unclaimed, public relations, publicity stunt）<br><br>么？<br><br>思考题<br><br>Do you think charitable giving is still meaningful if wealthy people donate partly to improve their public image or gain tax advantages? Why or why not?<br><br>如果富人进行慈善捐赠的部分目的是改善公众形象或获得税收优惠，你认为这样的慈善行为仍然有意义吗？为什么？<br><br>（参考词汇：altruism, generosity, self-interest, motivation, beneficiary, public relations,publicity stunt, make a difference）",
+  "answer_verbatim": "谋划什么？参考答案：<br><br>As public antipathy towards the ultra-rich grows and Democrats promise tax hikes, many billionaires are donating to Trump Accounts. Designed to help children build wealth, the program also allows donors to burnish their public images. Historically, philanthropy has helped figures like Rockefeller and Bill Gates improve their reputations. Other motivations include tax advantages and a desire to teach children about investing. However, only eight million of approximately 70 million accounts have been claimed, raising questions about the program’s effectiveness and whether some donations are primarily publicity stunts.<br><br>随着公众对超级富豪的反感情绪日益高涨，以及民主党人承诺加税，许多亿万富豪开始向特朗普账户捐款。该计划旨在帮助儿童积累财富，同时也使捐赠者能够改善自己的公众形象。从历史上看，慈善事业曾帮助洛克菲勒和比尔·盖茨等人改善社会声誉。其他捐赠动机还包括税收优惠以及希望让儿童了解投资。然而，在大约7000万个账户中，仅有800万个被认领，这引发了人们对该计划实际成效的质疑，也让人思考某些捐赠是否主要是一场公关作秀。<br><br>谋划什么？<br><br>参考答案：(思考题）<br><br>I believe charitable giving can still be meaningful even when it involves self- interest. A donation motivated by tax advantages can still help a child receive an education or escape poverty. However, donors should take responsibility for ensuring that their gifts reach those in need. In my opinion, the true value of generosity lies in the difference it makes to people’s lives.<br><br>我认为，即使慈善捐赠涉及个人利益，它仍然可以具有意义。一笔出于税收优惠而进行的捐赠，依然可能帮助一个孩子接受教育或摆脱贫困。然而，捐赠者应该承担相应的责任，确保他们的捐赠真正惠及有需要的人。在我看来，慷慨的真正价值在于它给人们的生活带来了怎样的改变。"
+ },
  "mindmap": {
   "aria": "",
   "alt": "",
   "svg": "",
   "img": ""
- }
+ },
+ "audio": true,
+ "print_compact": true,
+ "print_compact_dense": true
 }
