@@ -1,6 +1,13 @@
 // ===== 文章数据库（独立静态资源；正文全文见 search-index.js） =====
     const ARTICLES = [
       {
+        title: "US launches 'precision strike' against Cuba, Trump says",
+        publishDate: "2026-12-29",
+        fileKey: "2026-12-29_001",
+        readingPath: "/outward-reading/articles/2026/12/2026-12-29_001.reading.html",
+        source: "The Guardian"
+      },
+      {
         title: "Destroying Books to Build a Mind",
         publishDate: "2026-12-28",
         fileKey: "2026-12-28_001",
