@@ -1,0 +1,936 @@
+{
+  "date": "2026-12-28",
+  "title_tag": "Destroying Books to Build a Mind —— 美国《纽约客》外刊讲解第1272天",
+  "h1": "Destroying Books to Build a Mind",
+  "source_label": "纽约客",
+  "category": "美国《纽约客》外刊讲解 第1272天",
+  "read_minutes": 12,
+  "nav_hint": "数百万本纸质书被买下、切割、销毁！美国AI公司究竟想干什么？",
+  "headline": {
+    "en_html": "<span><mark class=\"voc\">Destroying</mark> Books to Build a <mark class=\"voc\">Mind</mark></span><span class=\"headline-sub\">Anthropic is trying to “<mark class=\"voc\">destructively scan</mark> all the books in the world.” How <mark class=\"voc\">worried</mark> should we be?</span>",
+    "zh": "数百万本纸质书被买下、切割、销毁！美国AI公司究竟想干什么？Anthropic 正试图'以破坏性的方式扫尽世上所有的书'。我们究竟该担心到什么程度？数百万本纸质书被买下、切割、销毁！美国AI公司究竟想干什么？美国纽约客外刊讲解第1272天",
+    "notes": [
+      {
+        "w": "destroy",
+        "ipa": "/dɪˈstrɔɪ/",
+        "pos": "v.",
+        "en": "destroy (v.) means to damage something so badly that it no longer exists",
+        "zh": "\"推倒、拆光\"（de- 向下、彻底+ 拉丁语struere 建造→ 把建好的东西整个推倒），破坏语境核心义为摧毁、彻底消灭",
+        "ctx": "作者不用damage（损伤，可修）或ruin（糟蹋），偏用最重的 destroy——因为后文写的是\"剪开、扔掉\"，不是\"伤\"是\"灭\"。标题第一词就定了全文的狠劲",
+        "ex1": "The evidence was destroyed before the trial could begin.证据在开庭前就被销毁了。",
+        "ex2": "A fire destroyed most of the factory overnight.一场大火一夜之间烧毁了工厂的大部分。"
+      },
+      {
+        "w": "mind",
+        "ipa": "/maɪnd/",
+        "pos": "n.",
+        "en": "mind (n.) means the part of a person that thinks, understands, and feels",
+        "zh": "\"心、头脑\"（与memory 同源，原指\"记忆、思考\"），心智语境核心义为心智、头脑",
+        "ctx": "作者用mind 不用brain——brain 是肉做的器官，mind 是抽象的\"会思考的心智\"。毁掉成千上万本书只为\"造一个心智\"，单数里藏着冷",
+        "ex1": "It took me a while to make up my mind.我花了好一会儿才下定决心。",
+        "ex2": "He has one of the sharpest minds in the field.他是这个领域头脑最敏锐的人之一。"
+      },
+      {
+        "w": "destructively scan",
+        "ipa": "/dɪˈstrʌktɪvli skæn/",
+        "pos": "phrase",
+        "en": "to destructively scan means to scan a document in a way that destroys the original",
+        "zh": "\"以破坏的方式扫描\"（destructive 破坏性的+ scan 扫描），扫描语境核心义为破坏性扫描",
+        "ctx": "这五个字是全文题眼——scan 本是温和动作，原件本可保留，硬加 destructively 就把\"扫描\"和\"毁掉\"焊死。而且它是Anthropic 自己在法庭文件里的原话，作者打引号端出来，杀伤力全在引号里",
+        "ex1": "The firm admitted it had destructively scanned thousands of books. 这家公司承认它破坏性地扫描了数千本书。",
+        "ex2": "Destructive scanning turns every print copy into a discarded pile. 破坏性扫描把每一本纸质书都变成一堆废纸。"
+      },
+      {
+        "w": "worried",
+        "ipa": "/ˈwʌrid/",
+        "pos": "adj.",
+        "en": "worried (adj.) means feeling anxious because you keep thinking about a problem",
+        "zh": "\"发愁的、担心的\"（worry 原义是\"撕咬、缠住\"——担心就像被一个念头咬住不放），情绪语境核心义为担心的、发愁的",
+        "ctx": "副标题\"How worried should we be?\"用worried 不用scared（害怕）或concerned（关切）——worried 最日常，是普通人的\"愁得慌\"，作者把自己和读者拉到一条板凳上，不是吓你，是跟你一起琢磨",
+        "ex1": "Parents are worried about the rising cost of living.家长们担心生活成本上涨。",
+        "ex2": "She was worried sick when he didn't come home.他没回家，她担心得要命。"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "en_html": "In early 2026, the owner of James Payne, Books and Prints, based in Brooklyn, began receiving order requests that he later described as “<mark class=\"voc\">brazen</mark> and <mark class=\"voc\">bizarre</mark>.” The books themselves were strange—a so-called legal <mark class=\"voc\">survival guide</mark> from 1998 titled “How to Win in Small Claims Court in New York”; an academic text from 2006 called “Cultures of Glass Architecture”—and so was the order method. Booksellers like Payne typically post their <mark class=\"voc\">holdings</mark> on multiple websites, such as AbeBooks, Alibris, Amazon, and Biblio, with Alibris widely considered to be the <mark class=\"voc\">sleepiest</mark> <mark class=\"voc\">revenue stream</mark> of the bunch. Suddenly, Payne went from selling fewer than ten books annually on Alibris to <mark class=\"voc\">fulfilling orders</mark> of ten books, averaging as much as seventy-five to eighty dollars each, <mark class=\"voc\">at a time</mark> on the site. Other booksellers around the country reported similar <mark class=\"voc\">happenings</mark>.",
+      "zh": "2026年初，布鲁克林旧书店'詹姆斯·佩恩书与版画店'的老板，开始接到一批他后来形容为'又不要脸又离谱'的订单。这些书本身就透着古怪——一本号称'法律生存指南'、1998年出版的《如何在纽约小额法庭打赢官司》，一本2006年的学术专著《玻璃建筑的文化》——下单的方式也同样蹊跷。像佩恩这样的书商，通常把自家的书挂到多个网站上售卖，比如AbeBooks、Alibris、亚马逊和Biblio，其中Alibris被公认是这几个平台里最不赚钱的一条渠道。突然之间，佩恩在Alibris上的生意，从一年卖不到十本，变成了一次就发货十本，每本均价高达七十五到八十美元。全国各地的其他书商，也都报告了同样的事情。",
+      "notes": [
+        {
+          "w": "brazen",
+          "ipa": "/ˈbreɪzən/",
+          "pos": "adj.",
+          "en": "brazen (adj.) means doing something wrong without feeling embarrassed or ashamed",
+          "zh": "\"黄铜做的\"（来自brass 黄铜——一张黄铜做的脸，怎么打都不红），态度语境核心义为厚颜无耻的、肆无忌惮的",
+          "ctx": "作者用\"brazen and bizarre\"（两个b 开头，头韵）给怪订单定性。 brazen 比bold 多羞愧感，比blatant 多\"不要脸\"——做了错事还无所谓",
+          "ex1": "It was a brazen attempt to hide the truth. 这是企图掩盖真相的厚颜无耻之举。",
+          "ex2": "The thief brazenly walked out with the goods in broad daylight. 那个贼大白天就明目张胆地拿着赃物走了出去。"
+        },
+        {
+          "w": "bizarre",
+          "ipa": "/bɪˈzɑːr/",
+          "pos": "adj.",
+          "en": "bizarre (adj.) means very strange and unusual",
+          "zh": "\"古怪的、离奇的\"（源自法语，原指\"留胡子的西班牙士兵\"这类怪形象），态度语境核心义为离奇到不可思议的",
+          "ctx": "与brazen 组成头韵\"brazen and bizarre\"——又不要脸又离谱。bizarre 比strange 更怪、比weird 更离奇，作者用它说这事怪得超出常理",
+          "ex1": "The whole thing was a bizarre coincidence. 整件事是一个离奇的巧合。",
+          "ex2": "His behaviour became increasingly bizarre. 他的行为变得越来越古怪。"
+        },
+        {
+          "w": "survival guide",
+          "ipa": "/səˈvaɪvl ɡaɪd/",
+          "pos": "n. phrase",
+          "en": "a survival guide is a book or manual giving practical advice on how to cope with a difficult situation",
+          "zh": "\"生存指南\"（survive 存活+ guide 指南），实用语境核心义为生存指南、实用手册",
+          "ctx": "那本怪书叫\"How to Win in Small Claims Court in New York\"——1998 年出版、只讲纽约一个城市、只教打小额官司。作者特意写出这本\"地方性极强的过期指南\"，是要制造\"谁会专门去买它\"的疑问",
+          "ex1": "He wrote a survival guide for new teachers. 他为新教师写了一本生存指南。",
+          "ex2": "This book is less a novel than a survival guide to office life. 这本书与其说是小说，不如说是一本职场生存指南。"
+        },
+        {
+          "w": "holdings",
+          "ipa": "/ˈhəʊldɪŋz/",
+          "pos": "n.",
+          "en": "holdings (n.) means the things, especially books or investments, that someone owns or keeps",
+          "zh": "\"所持有之物\"（hold 持有+ -ing 复数），商业语境核心义为藏书、存货、持有资产",
+          "ctx": "书商挂在网上的那些书，就叫holdings。作者用它，是给\"书\"换了个商业词——在这里，书首先是\"存货\"",
+          "ex1": "The library's holdings include rare first editions. 这座图书馆的藏书包括珍稀的首版书。",
+          "ex2": "He sold most of his holdings before the market crashed. 他在市场崩盘前卖掉了大部分持仓。"
+        },
+        {
+          "w": "sleepiest",
+          "ipa": "/ˈsliːpiɪst/",
+          "pos": "adj.",
+          "en": "sleepiest is the superlative of sleepy, meaning most quiet, inactive, or lacking in activity",
+          "zh": "\"最困的、最沉睡的\"（sleepy 困倦的最高级），引申语境核心义为最不活跃的、最没生意的",
+          "ctx": "the sleepiest revenue stream 是这一段的笑点——作者不说Alibris\"最不赚钱\"，偏说它\"睡得最沉\"，把平台拟人化，英式冷幽默",
+          "ex1": "January is usually the sleepiest month for retail. 一月通常是零售业最清淡的月份。",
+          "ex2": "It turned out to be the sleepiest day of the whole season. 那竟是整个季度最清淡的一天。"
+        },
+        {
+          "w": "revenue stream",
+          "ipa": "/ˈrevənjuː striːm/",
+          "pos": "n. phrase",
+          "en": "a revenue stream is a steady source of income for a business",
+          "zh": "\"收入流\"（revenue 收入+ stream 溪流——钱像溪水一样源源不断流进来），商业语境核心义为收入流、来钱的路子",
+          "ctx": "作者说Alibris 是\"the sleepiest revenue stream\"——把\"收入流\"写成会睡觉，是拟人。别的平台在赚钱，就Alibris 在\"睡觉\"，冷幽默",
+          "ex1": "Advertising is the site's main revenue stream. 广告是这个网站的主要收入来源。",
+          "ex2": "The company is looking for new revenue streams. 这家公司正在寻找新的收入来源。"
+        },
+        {
+          "w": "fulfil orders",
+          "ipa": "/fʊlˈfɪl ˈɔːdəz/",
+          "pos": "v. phrase",
+          "en": "to fulfil orders means to complete a customer's order by delivering the goods",
+          "zh": "\"履行订单\"（fulfil 完成、履行+ order 订单），电商语境核心义为发货、履约",
+          "ctx": "fulfilling orders of ten books——书商从\"一年卖不到十本\"变成\"一次发十本\"的货。fulfil 在这里是\"备货发出\"",
+          "ex1": "The warehouse can fulfil thousands of orders a day. 这个仓库一天能处理数千笔订单。",
+          "ex2": "We regret that we are unable to fulfil your order. 很抱歉，我们无法完成您的订单。"
+        },
+        {
+          "w": "at a time",
+          "ipa": "/ət ə taɪm/",
+          "pos": "phrase",
+          "en": "at a time means in each single occasion or group, one batch at once",
+          "zh": "\"一次、每次\"（at 在+ a time 一个时间点），数量语境核心义为一次、单笔、每次",
+          "ctx": "文中\"orders of ten books...at a time\"——一次下单十本。作者用这个短语，和前面\"annually（一年不到十本）\"形成刺眼反差：一年vs 一次",
+          "ex1": "Please speak one at a time. 请一个一个说。",
+          "ex2": "She read the letters a few at a time. 她每次读几封信。"
+        },
+        {
+          "w": "happenings",
+          "ipa": "/ˈhæpənɪŋz/",
+          "pos": "n.",
+          "en": "happenings (n.) means events or things that occur, especially unusual ones",
+          "zh": "\"发生的事情\"（happen 发生+ -ing 复数），叙事语境核心义为事件、怪事",
+          "ctx": "作者不说什么\"怪象\"\"乱象\"，只淡淡一句similar happenings（同样的事情）。轻描淡写，反而让人觉得这事儿已经蔓延开了",
+          "ex1": "Residents reported strange happenings near the old factory. 居民报告旧工厂附近发生了怪事。",
+          "ex2": "Other shops reported similar happenings that week. 其他店铺也报告了那周的类似事件。"
+        }
+      ]
+    },
+    {
+      "en_html": "Anthropic, the artificial-intelligence company behind the family of large language models known as Claude, is trying to acquire as many printed books as possible. We know this because of Anthropic’s own <mark class=\"voc\">legal filings</mark>, <mark class=\"voc\">unsealed</mark> in a <mark class=\"voc\">copyright suit</mark> that was brought against the company back in 2024. Having identified books as the “highest quality source of <mark class=\"voc\">training data</mark>” for Anthropic’s L.L.M.s, it <mark class=\"voc\">initiated</mark> a <mark class=\"voc\">covert</mark> program called Project Panama, defined <mark class=\"voc\">succinctly</mark> in court documents as “our effort to destructively scan all the books in the world.” “Destructively scan” means precisely that: Anthropic or its <mark class=\"voc\">affiliates</mark> “<mark class=\"voc\">stripped the bindings</mark> from the print books, cut the pages to <mark class=\"voc\">workable dimensions</mark>, and scanned those pages—<mark class=\"voc\">discarding</mark> each print copy while creating a digital one in its place,” according to the court filings.",
+      "zh": "",
+      "notes": [
+        {
+          "w": "legal filings",
+          "ipa": "/ˈliːɡl ˈfaɪlɪŋz/",
+          "pos": "n. phrase",
+          "en": "legal filings are official documents submitted to a court as part of a case",
+          "zh": "\"法庭文件\"（legal 法律的+ filing 提交的文件），司法语境核心义为法庭文件、诉讼材料",
+          "ctx": "全文最硬的一句——\"We know this because of Anthropic's own legal filings\"，我们靠它自己的法庭文件才知道真相。真相不是被揭穿的，是它打官司时亲手交上去的",
+          "ex1": "The court filings reveal the full scale of the operation. 法庭文件揭示了整个行动的规模。",
+          "ex2": "Lawyers filed the papers on Monday. 律师们周一提交了文件。"
+        },
+        {
+          "w": "unsealed",
+          "ipa": "/ˌʌnˈsiːld/",
+          "pos": "adj.",
+          "en": "unsealed (adj.) means (of documents) made public after being officially kept secret",
+          "zh": "\"揭了封条的\"（un- 否定+ seal 封印→ 撕掉封条），司法语境核心义为解封的、公开的",
+          "ctx": "unsealed in a copyright suit——这些文件在版权诉讼里被\"解封\"。 un- 否定前缀+ seal（封印、封条），seal 一词可记一串：sealed、unsealed、seal of approval",
+          "ex1": "Newly unsealed documents exposed the secret project. 新解封的文件曝光了这个秘密项目。",
+          "ex2": "The court unsealed the records after the hearing. 听证会后，法院解封了这些记录。"
+        },
+        {
+          "w": "copyright suit",
+          "ipa": "/ˈkɒpiraɪt suːt/",
+          "pos": "n. phrase",
+          "en": "a copyright suit is a lawsuit about the illegal use of someone's copyrighted work",
+          "zh": "\"版权诉讼\"（copyright 版权+ suit 诉讼），司法语境核心义为版权官司",
+          "ctx": "suit 在这里不是\"西装\"，是lawsuit 的简称。brought against the company——针对该公司提起。2024 年这场版权官司，是全文一切真相的起点",
+          "ex1": "The band filed a copyright suit against the streaming service. 乐队对流媒体平台提起了版权诉讼。",
+          "ex2": "She won a copyright suit over her best-selling novel. 她打赢了一场关于自己畅销小说的版权官司。"
+        },
+        {
+          "w": "training data",
+          "ipa": "/ˈtreɪnɪŋ ˈdeɪtə/",
+          "pos": "n. phrase",
+          "en": "training data is the collection of text or information used to teach an AI model how to respond",
+          "zh": "\"训练数据\"（train 训练+ data 数据），AI 语境核心义为训练数据",
+          "ctx": "全文底层概念——大语言模型不是\"聪明\"，是啃过海量文本。Anthropic 认定书是\"最高质量的训练数据来源\"，这一句是全文所有争议的种子",
+          "ex1": "The model was trained on millions of books as training data. 这个模型用数百万本书作为训练数据。",
+          "ex2": "High-quality training data is expensive to collect. 高质量的训练数据采集起来很昂贵。"
+        },
+        {
+          "w": "initiate",
+          "ipa": "/ɪˈnɪʃieɪt/",
+          "pos": "v.",
+          "en": "initiate (v.) means to start or set something in motion, especially something formal or official",
+          "zh": "\"启动、开创\"（in- 进入+ ire 走→ 走进去、开个头），正式语境核心义为启动、发起",
+          "ctx": "it initiated a covert program——启动一个秘密项目。initiate 比start 正式，常配计划、程序、调查这类正式名词",
+          "ex1": "The company initiated a review of its security policies. 公司启动了对安全政策的审查。",
+          "ex2": "He initiated the conversation with a simple question. 他以一个简单的问题开启了对话。"
+        },
+        {
+          "w": "covert",
+          "ipa": "/ˈkʌvɜːt/",
+          "pos": "adj.",
+          "en": "covert (adj.) means done secretly, without people knowing",
+          "zh": "\"隐蔽的、秘密的\"（co- 完全+ vert 转向→ 转过去不让人看见），行动语境核心义为秘密的、暗中的",
+          "ctx": "covert program——一个要\"尽可能多买书\"的项目得偷偷干，这本身就很说明问题。它比secret 多\"有组织、有计划\"，反义词是overt（公开的）",
+          "ex1": "The agency ran a covert operation for months. 该机构秘密运作了一次行动，历时数月。",
+          "ex2": "The meeting was held in a covert location. 会议在一个隐蔽地点举行。"
+        },
+        {
+          "w": "succinctly",
+          "ipa": "/səkˈsɪŋktli/",
+          "pos": "adv.",
+          "en": "succinctly (adv.) means in a clear and brief way, using few words",
+          "zh": "\"简洁地、言简意赅地\"（suc- 在下+ cingere 束紧→ 束得紧紧的，不散），表达语境核心义为言简意赅地",
+          "ctx": "这是这句的冷幽默——一个焚书计划，被他们\"简洁地\"定义成\"我们破坏性扫描全世界所有书\"。作者用succinctly 暗讽：这么大的事，他们说得面不改色",
+          "ex1": "She summed up the problem succinctly. 她言简意赅地概括了这个问题。",
+          "ex2": "To put it succinctly, the plan failed. 简而言之，计划失败了。"
+        },
+        {
+          "w": "affiliate",
+          "ipa": "/əˈfɪlieɪt/",
+          "pos": "n.",
+          "en": "an affiliate is a company that is connected with or controlled by a larger company",
+          "zh": "\"关联方\"（ad- 向+ filius 儿子→ 像\"收养\"进来的），商业语境核心义为关联公司、子公司",
+          "ctx": "Anthropic or its affiliates——替它干活、跟它沾亲带故的那些公司。作者用这个词，是把\"拆书\"这事的范围扩大到整个集团",
+          "ex1": "The company operates through dozens of overseas affiliates. 这家公司通过几十家海外关联公司运营。",
+          "ex2": "Its affiliates handled the actual scanning work. 实际的扫描工作由它的关联公司完成。"
+        },
+        {
+          "w": "strip the bindings",
+          "ipa": "/strɪp ðə ˈbaɪndɪŋz/",
+          "pos": "v. phrase",
+          "en": "to strip the bindings means to remove the cover and binding from a book",
+          "zh": "\"拆掉装订\"（strip 剥、拆+ binding 装订），操作语境核心义为拆装订",
+          "ctx": "三个动作的第一个——先给书\"开膛\"。strip 是\"剥去、撕下\"，一个带暴力的动词，作者用它放慢镜头",
+          "ex1": "Workers stripped the bindings from thousands of books. 工人拆掉了数千本书的装订。",
+          "ex2": "The book's binding was falling apart. 这本书的装订已经散架了。"
+        },
+        {
+          "w": "workable dimensions",
+          "ipa": "/ˈwɜːkəbl daɪˈmenʃnz/",
+          "pos": "n. phrase",
+          "en": "workable dimensions are sizes that make something easy to use or operate",
+          "zh": "\"可操作的尺寸\"（workable 可用的+ dimension 尺寸），技术语境核心义为可供机器使用的尺寸",
+          "ctx": "cut the pages to workable dimensions——把书页裁到扫描仪\"好喂进去\"的宽度。workable 这个词冷在：一本好好的书，被按\"机器好不好用\"来裁",
+          "ex1": "The pages were cut to workable dimensions for the scanner. 书页被裁成适合扫描仪使用的尺寸。",
+          "ex2": "We finally found a workable solution. 我们终于找到了一个可行的方案。"
+        },
+        {
+          "w": "discard",
+          "ipa": "/dɪsˈkɑːd/",
+          "pos": "v.",
+          "en": "discard (v.) means to get rid of something that is no longer useful or wanted",
+          "zh": "\"丢弃\"（dis- 离开+ card 纸牌→ 像出牌一样甩掉），动作语境核心义为丢弃、扔掉",
+          "ctx": "discarding each print copy while creating a digital one in its place——丢一本纸的，换一份电子的。这是\"破坏性扫描\"最扎人的一句，一进一出",
+          "ex1": "Please discard any food past its sell-by date. 请丢弃任何过了保质期的食物。",
+          "ex2": "He discarded the receipt without a second thought. 他想都没想就把收据扔了。"
+        }
+      ]
+    },
+    {
+      "en_html": "The process involves the use of a <mark class=\"voc\">hydraulic-powered</mark> cutting machine, also known as a “book <mark class=\"voc\">guillotine</mark>.” It’s a <mark class=\"voc\">sinister</mark>-sounding practice that is, actually, relatively <mark class=\"voc\">commonplace</mark>, with university-preservation departments routinely <mark class=\"voc\">disbinding</mark> books in order to make them easier to scan.",
+      "zh": "整个过程要用到一台液压驱动的切割机，俗称'书籍断头台'。这种做法听起来阴森，但实际上相当稀松平常——大学的文献保存部门就经常拆掉书的装订，好让它们更容易被扫描。",
+      "notes": [
+        {
+          "w": "hydraulic-powered",
+          "ipa": "/haɪˈdrɔːlɪk ˈpaʊəd/",
+          "pos": "adj.",
+          "en": "hydraulic-powered (adj.) means operated by the pressure of liquid, usually oil or water",
+          "zh": "\"液压驱动的\"（hydraulic 液压的+ powered 驱动的），技术语境核心义为液压驱动的",
+          "ctx": "hydraulic 来自希腊词根hydor（水）——hydrate 补水、 dehydrate 脱水都同源。这台切割机靠油液压力切厚厚一摞书，劲儿很大",
+          "ex1": "The factory uses hydraulic-powered presses to cut metal. 这家工厂用液压驱动的压力机切割金属。",
+          "ex2": "Hydraulic power lifts the heavy platform smoothly. 液压动力平稳地抬起了沉重的平台。"
+        },
+        {
+          "w": "guillotine",
+          "ipa": "/ˈɡɪlətiːn/",
+          "pos": "n.",
+          "en": "a guillotine is a machine with a heavy blade used in the past to cut off people's heads",
+          "zh": "\"断头台\"（源自法国医生吉约丹Guillotin 的姓氏——他提议用机器人道地执行死刑），历史语境核心义为断头台、铡刀",
+          "ctx": "book guillotine\"书籍断头台\"不是比喻，是图书行业真有的液压切纸机。作者借它\"砍头\"的血腥联想让你后背发凉。冷知识：想让人死得少点痛苦的医生，名字从此和杀人工具绑在一起",
+          "ex1": "The hydraulic guillotine cut through the thick stack of books. 液压断头机切开了厚厚的一摞书。",
+          "ex2": "He guillotined the debate with a single decisive comment. 他用一句决定性的话强行终止了辩论。"
+        },
+        {
+          "w": "sinister",
+          "ipa": "/ˈsɪnɪstə(r)/",
+          "pos": "adj.",
+          "en": "sinister (adj.) means seeming evil or threatening",
+          "zh": "\"左边的\"（拉丁语sinister 左——古罗马占卜，鸟从左边飞过是不祥之兆），引申语境核心义为阴森的、不祥的、邪恶的",
+          "ctx": "sinister-sounding practice——听起来阴森的做法。它比scary 多\"邪恶、阴谋\"的暗示。反义词dexterous（灵巧）来自拉丁语dexter（右），左右藏着古人对左右手的偏见",
+          "ex1": "He gave me a sinister smile. 他对我露出一个阴险的笑。",
+          "ex2": "There was something sinister about the whole arrangement. 整个安排里透着一股不祥。"
+        },
+        {
+          "w": "commonplace",
+          "ipa": "/ˈkɒmənpleɪs/",
+          "pos": "adj.",
+          "en": "commonplace (adj.) means happening often and not unusual",
+          "zh": "\"稀松平常的\"（common 普通的+ place 地方→ 到处都是），频率语境核心义为寻常的、见怪不怪的",
+          "ctx": "that is, actually, relatively commonplace——作者先给你\"阴森\"二字，再一个actually 当场拆掉。commonplace 比common 多\"见怪不怪\"，比ordinary 多\"不值得大惊小怪\"",
+          "ex1": "Smartphones have become commonplace in every classroom. 智能手机在每间教室里都已稀松平常。",
+          "ex2": "It is commonplace for students to work part-time. 学生兼职是再寻常不过的事。"
+        },
+        {
+          "w": "disbind",
+          "ipa": "/dɪsˈbaɪnd/",
+          "pos": "v.",
+          "en": "disbind (v.) means to remove the binding from a book, separating its pages",
+          "zh": "\"拆装订\"（dis- 否定+ bind 装订、捆绑→ 把捆好的解开），图书语境核心义为拆装订",
+          "ctx": "dis- 否定前缀+ bind（装订、捆绑）。这个词几乎就是为\"拆书扫描\"这个场景造的，本身很冷门",
+          "ex1": "Libraries routinely disbind books to make scanning easier. 图书馆经常拆开书的装订，以便扫描。",
+          "ex2": "The old volume was disbound and stored as loose pages. 那本旧书被拆开，散页存放。"
+        }
+      ]
+    },
+    {
+      "en_html": "There are many <mark class=\"voc\">legitimate</mark> ethical concerns associated with the rise of A.I. companies like Anthropic, but the destruction of valuable books <mark class=\"voc\">isn’t necessarily</mark> one of them. “None of our data acquisition programs buy and destroy <mark class=\"voc\">rare</mark> or <mark class=\"voc\">antiquarian</mark> books,” an Anthropic spokesperson wrote. The Antiquarian Booksellers’ Association of America said it has not been <mark class=\"voc\">notified</mark> by any of its members that such books have been <mark class=\"voc\">dealt</mark> to A.I. companies.",
+      "zh": "随着Anthropic这类AI公司的崛起，确实出现了许多合理的伦理担忧，但毁掉有价值的书，未必是其中之一。'我们的数据获取项目，没有一个会购买并销毁珍本或古籍，'Anthropic的一位发言人写道。美国古籍书商协会表示，它没有收到任何会员的通知，说有这类书被卖给了AI公司。",
+      "notes": [
+        {
+          "w": "legitimate",
+          "ipa": "/lɪˈdʒɪtɪmət/",
+          "pos": "adj.",
+          "en": "legitimate (adj.) means reasonable, valid, or acceptable according to law or morality",
+          "zh": "\"正当的、合理的\"（leg- 法律、合法词根+ -imate），判断语境核心义为正当的、站得住脚的",
+          "ctx": "作者先说\"many legitimate ethical concerns\"——先给你台阶，承认AI 公司确实一堆伦理问题。legitimate 是\"正当\"（情理层面），legal 是\"合法\"（法律层面），别混",
+          "ex1": "Workers have a legitimate concern about safety. 工人对安全的担忧是合理的。",
+          "ex2": "He runs a perfectly legitimate business. 他经营着一家完全合法的生意。"
+        },
+        {
+          "w": "isn't necessarily",
+          "ipa": "/ˈɪznt ˌnesəˈserəli/",
+          "pos": "phrase",
+          "en": "isn't necessarily means not always, or not by definition; it leaves room for doubt",
+          "zh": "\"未必、不一定是\"（necessarily 必然地），逻辑语境核心义为未必是、不一定是",
+          "ctx": "作者不说\"毁书不是问题\"，偏说\"未必是问题\"——isn't necessarily 这个\"未必\"留了后手，也为全文\"真正的问题在别处\"埋了伏笔",
+          "ex1": "Expensive doesn't necessarily mean better. 贵不一定意味着更好。",
+          "ex2": "That isn't necessarily the best approach. 那未必是最好的办法。"
+        },
+        {
+          "w": "rare",
+          "ipa": "/reə(r)/",
+          "pos": "adj.",
+          "en": "rare (adj.) means not common, and therefore valuable or hard to find",
+          "zh": "\"稀少的、稀有的\"（源自古英语，本义\"薄的、稀疏的\"），价值语境核心义为稀少的、珍稀的",
+          "ctx": "rare or antiquarian books——珍本或古籍。rare 是\"稀少\"但不一定老；antiquarian 是\"又老又稀有\"。发言人声称\"我们不买也不毁这些书\"",
+          "ex1": "The library holds a collection of rare books. 这座图书馆收藏了一批珍本。",
+          "ex2": "It's rare to see him lose his temper. 很少见到他发脾气。"
+        },
+        {
+          "w": "antiquarian",
+          "ipa": "/ˌæntɪˈkweəriən/",
+          "pos": "adj.",
+          "en": "antiquarian (adj.) means relating to old and rare books",
+          "zh": "\"古籍的、珍本的\"（拉丁语antiquus 古老+ -arian 人→ 与古旧物打交道的），收藏语境核心义为古籍的、珍本的",
+          "ctx": "与antique（古董）、antiquity（古代）同源。antiquarian 专指\"又老又稀有、有收藏价值\"的古书。发言人特意把它和 rare 并列，是要撇清\"我们没碰值钱的古书\"",
+          "ex1": "He collects antiquarian books as a hobby. 他把收藏古籍当作爱好。",
+          "ex2": "The antiquarian bookshop sells first editions. 这家古籍书店出售初版书。"
+        },
+        {
+          "w": "notify",
+          "ipa": "/ˈnəʊtɪfaɪ/",
+          "pos": "v.",
+          "en": "notify (v.) means to officially tell someone about something",
+          "zh": "\"通知、告知\"（notus 已知+ -fy 使→ 使知道），正式语境核心义为通知、通报",
+          "ctx": "协会说\"it has not been notified by any of its members\"——没收到会员通知。注意\"没收到通知\"不等于\"没发生过\"，这句说法的后门就在这个被动上",
+          "ex1": "We will notify you of the results by email. 我们会通过邮件通知你结果。",
+          "ex2": "Customers were notified of the change in advance. 客户已提前收到变更通知。"
+        },
+        {
+          "w": "deal sth to sb",
+          "ipa": "/diːl/",
+          "pos": "v. phrase",
+          "en": "to deal something to someone means to sell or pass something on to them",
+          "zh": "\"把某物出手给某人\"（deal 交易、分派），交易语境核心义为卖给、出手给",
+          "ctx": "such books have been dealt to A.I. companies——这类书被卖给了 AI 公司。deal 作动词有\"交易、分派\"义，deal sth to sb 即\"把某物出手给某人\"",
+          "ex1": "He deals in rare coins and medals. 他做稀有硬币和奖章的生意。",
+          "ex2": "The shop had dealt several first editions to a collector. 这家店把几本初版书卖给了收藏家。"
+        }
+      ]
+    },
+    {
+      "en_html": "Anthropic’s attempts to <mark class=\"voc\">get its hands on</mark> “all the books in the world” has <mark class=\"voc\">attracted</mark> <mark class=\"voc\">legal challenges</mark>. In 2025, the company agreed to pay $1.5 billion to <mark class=\"voc\">settle</mark> a <mark class=\"voc\">class-action lawsuit</mark> brought by a group of authors who <mark class=\"voc\">accused</mark> the company of <mark class=\"voc\">violating</mark> their <mark class=\"voc\">copyrights</mark>, <mark class=\"voc\">namely</mark> by using their books for A.I. training without their permission.",
+      "zh": "Anthropic想把'世界上所有的书'搞到手的企图，已经招来了法律上的挑战。2025年，这家公司同意支付15亿美元，和解一场由一群作家提起的集体诉讼——这些作家指控它侵犯了自己的版权，也就是说，未经许可，用他们的书去训练AI。",
+      "notes": [
+        {
+          "w": "get its hands on",
+          "ipa": "/ɡet ɪts hændz ɒn/",
+          "pos": "phrase",
+          "en": "to get your hands on something means to obtain or get hold of it, often eagerly",
+          "zh": "\"把手放上去\"（get 得到+ hands 手→ 伸手去够），获取语境核心义为搞到手、急不可耐地占有",
+          "ctx": "Anthropic 想get its hands on \"全世界的书\"——这个\"伸手去够\"的动词，把公司野心写活了，像一只贪婪的手朝全世界的书伸过去。比get 多\"特别想占有\"的劲儿",
+          "ex1": "I can't wait to get my hands on the new book. 我真是等不及想拿到那本新书。",
+          "ex2": "Where did you get your hands on such a rare edition? 你是从哪儿搞到这么珍稀的版本的？"
+        },
+        {
+          "w": "attract",
+          "ipa": "/əˈtrækt/",
+          "pos": "v.",
+          "en": "attract (v.) means to cause something, such as attention or criticism, to come to you",
+          "zh": "\"吸引、招来\"（ad- 向+ trahere 拉→ 拉过来），结果语境核心义为招来、引来",
+          "ctx": "has attracted legal challenges——\"招来了\"法律挑战。作者不说\"引发了官司\"，说\"招来了\"，好像这些官司是被野心自动吸引过来的",
+          "ex1": "The plan attracted widespread criticism. 这个计划招来了广泛的批评。",
+          "ex2": "The city hopes to attract more foreign investment. 这座城市希望吸引更多外资。"
+        },
+        {
+          "w": "legal challenges",
+          "ipa": "/ˈliːɡl ˈtʃælɪndʒɪz/",
+          "pos": "n. phrase",
+          "en": "legal challenges are lawsuits or objections raised in court against something",
+          "zh": "\"法律挑战\"（legal 法律的+ challenge 挑战），司法语境核心义为法律挑战、诉讼",
+          "ctx": "说白了就是\"被告了\"。challenge 是\"挑战\"，用在这里比lawsuit 更委婉、更有\"对抗\"的意味",
+          "ex1": "The new law faces several legal challenges. 这项新法律面临多起法律挑战。",
+          "ex2": "They mounted a legal challenge to the decision. 他们对这一决定提起了法律挑战。"
+        },
+        {
+          "w": "settle",
+          "ipa": "/ˈsetl/",
+          "pos": "v.",
+          "en": "settle (v.) means to end a legal argument by reaching an agreement, usually by paying money",
+          "zh": "\"坐下、安顿\"（set 放置+ -le → 落座、定下来），法律语境核心义为和解、了结",
+          "ctx": "settle a lawsuit——和解一场官司。关键是：win 是赢、lose 是输， settle 是\"和解\"——不承认谁对谁错，花钱了事。和解≠ 认罪",
+          "ex1": "The company settled the case out of court. 这家公司庭外和解了此案。",
+          "ex2": "They agreed to settle the dispute for a large sum. 他们同意以一大笔钱了结纠纷。"
+        },
+        {
+          "w": "class-action lawsuit",
+          "ipa": "/ˌklɑːs ˈækʃn ˈlɔːsuːt/",
+          "pos": "n. phrase",
+          "en": "a class-action lawsuit is a legal case in which a large group of people sue together",
+          "zh": "\"集体诉讼\"（class 一类人+ action 诉讼+ lawsuit 官司），司法语境核心义为集体诉讼",
+          "ctx": "一大群有共同诉求的作家，联合起来告同一个对象。class 是\"一类人\"，不是\"班级\"",
+          "ex1": "Thousands of workers joined the class-action lawsuit. 数千名工人加入了这场集体诉讼。",
+          "ex2": "The class-action suit could cost the company billions. 这场集体诉讼可能让公司损失数十亿。"
+        },
+        {
+          "w": "accuse sb of",
+          "ipa": "/əˈkjuːz/",
+          "pos": "v. phrase",
+          "en": "to accuse someone of something means to say they have done something wrong or illegal",
+          "zh": "\"指控\"（ad- 向+ causa 理由、诉讼→ 给出理由指控），司法语境核心义为指控、控告",
+          "ctx": "who accused the company of violating their copyrights——指控它侵犯版权。固定搭配accuse sb of (doing) sth，of 不能漏",
+          "ex1": "He was accused of stealing company secrets. 他被指控窃取公司机密。",
+          "ex2": "She accused the firm of breaking its promise. 她指控这家公司违背承诺。"
+        },
+        {
+          "w": "violate",
+          "ipa": "/ˈvaɪəleɪt/",
+          "pos": "v.",
+          "en": "violate (v.) means to break a law, rule, or agreement",
+          "zh": "\"侵犯、违反\"（拉丁语violare 用暴力对待→ 破坏），法律语境核心义为违反、侵犯",
+          "ctx": "violating their copyrights——侵犯版权。violate 配law、rule、right 、copyright 是固定搭配，比break 正式",
+          "ex1": "The company was found to have violated copyright law. 这家公司被认定违反了版权法。",
+          "ex2": "Using the photos without permission violates their rights. 未经许可使用这些照片侵犯了他们的权利。"
+        },
+        {
+          "w": "copyright",
+          "ipa": "/ˈkɒpiraɪt/",
+          "pos": "n.",
+          "en": "copyright (n.) is the legal right to control how a written or artistic work is used and copied",
+          "zh": "\"版权\"（copy 复制+ right 权利→ 复制的权利），法律语境核心义为版权、著作权",
+          "ctx": "全文法律线的核心词。版权保护的是\"表达\"（具体句子、措辞、结构），不保护\"信息、事实、思想\"——这个区分是理解后面fair use 争论的钥匙",
+          "ex1": "The author holds the copyright to her work. 作者拥有自己作品的版权。",
+          "ex2": "Downloading the book is a copyright infringement. 下载这本书是侵犯版权的行为。"
+        },
+        {
+          "w": "namely",
+          "ipa": "/ˈneɪmli/",
+          "pos": "adv.",
+          "en": "namely (adv.) means that is to say; it introduces a more specific explanation",
+          "zh": "\"即、也就是说\"（name 命名+ -ly → 指名道姓地说），解释语境核心义为即、也就是说",
+          "ctx": "namely by using their books for A.I. training without their permission——作者用namely 冷冷点破\"具体是怎么回事\"：没经许可拿书去喂模型",
+          "ex1": "The company broke one rule, namely its promise to be transparent. 这家公司违反了一条规则，即它关于透明的承诺。",
+          "ex2": "There is one problem, namely the lack of funding. 有一个问题，就是资金不足。"
+        }
+      ]
+    },
+    {
+      "en_html": "Brandon Butler, a copyright lawyer described A.I. training as “the <mark class=\"voc\">fairest use</mark> in the history of copyright law.” Copyright could be <mark class=\"voc\">infringed upon</mark> if L.L.M.s <mark class=\"voc\">regurgitated</mark> memorized material <mark class=\"voc\">verbatim</mark> or conveyed protected expression, but they generally convey unprotected information in a way that <mark class=\"voc\">varies from</mark> the original source’s wording. In this way, there is no <mark class=\"voc\">marketplace competition</mark> between A.I. companies and authors, Butler said, because someone who encounters a <mark class=\"voc\">paraphrased excerpt</mark> of a book is still <mark class=\"voc\">incentivized</mark> to buy the book.",
+      "zh": "版权律师布兰登·巴特勒把AI训练形容为'版权法历史上最公平的一次使用'。版权只有在这样的情况下才会被侵犯：大语言模型把记住的内容一字不差地吐出来，或者传达了受保护的表达；但它们通常传达的是不受保护的信息，而且方式与原文的措辞并不相同。这样一来，AI公司与作者之间就不存在市场竞争，巴特勒说，因为一个读到某本书改写摘录的人，反而更有动力去买原书。",
+      "notes": [
+        {
+          "w": "fairest use",
+          "ipa": "/ˈfeərɪst juːs/",
+          "pos": "n. phrase",
+          "en": "the fairest use is a play on the legal term \"fair use,\" meaning the most just or reasonable use",
+          "zh": "\"最公平的使用\"（fair 公平的最高级fairest + use 使用），法律双关语境核心义为最公平的使用（双关\"合理使用\"）",
+          "ctx": "全文最漂亮的双关——fair use（合理使用）本是法律术语，律师硬把 fair 变最高级fairest，说AI 训练是\"版权法史上最公平的使用\"。一句玩笑，把\"我们没偷\"说得理直气壮",
+          "ex1": "Using a short quote for review is protected by fair use. 评论中引用一小段受合理使用保护。",
+          "ex2": "He called AI training \"the fairest use in history.\"他把AI 训练称为\"历史上最公平的使用\"。"
+        },
+        {
+          "w": "infringe upon",
+          "ipa": "/ɪnˈfrɪndʒ əˈpɒn/",
+          "pos": "v. phrase",
+          "en": "to infringe upon something means to break or limit someone's rights",
+          "zh": "\"侵犯、侵害\"（in- 进入+ frangere 打破→ 闯入、破坏），法律语境核心义为侵犯、侵害",
+          "ctx": "Copyright could be infringed upon——版权会被侵犯。infringe 常配 rights、copyright、patent，比violate 更书面",
+          "ex1": "The new rule infringes upon workers' rights. 这项新规定侵犯了工人的权利。",
+          "ex2": "The company was accused of infringing several patents. 这家公司被指控侵犯多项专利。"
+        },
+        {
+          "w": "regurgitate",
+          "ipa": "/rɪˈɡɜːdʒɪteɪt/",
+          "pos": "v.",
+          "en": "regurgitate (v.) means to bring food back up from the stomach to the mouth; figuratively, to repeat something without understanding it",
+          "zh": "\"反刍\"（re- 再+ gurges 咽喉→ 从胃里翻回嘴里），引申语境核心义为原样吐出、机械复述",
+          "ctx": "作者用这个词形容模型——不是\"学会\"了，是把吃进去的原样吐出来。它比repeat 多\"没消化、机械照搬\"的贬义，损得很准",
+          "ex1": "Students who just regurgitate facts rarely understand the ideas. 只会死背知识点的学生很少真正理解其中的思想。",
+          "ex2": "The essay simply regurgitates what the textbook says. 这篇作文不过是把课本内容原样复述了一遍。"
+        },
+        {
+          "w": "verbatim",
+          "ipa": "/vɜːˈbeɪtɪm/",
+          "pos": "adv.",
+          "en": "verbatim (adv.) means using exactly the same words as the original",
+          "zh": "\"逐字地\"（拉丁语verbum 词+ -atim 方式→ 照字面来），精确语境核心义为逐字地、一字不差地",
+          "ctx": "regurgitated memorized material verbatim——一字不差地吐出记住的内容。verb、verbal 都同源。它比word for word 正式，法律学术场景专用",
+          "ex1": "He quoted the passage verbatim. 他一字不差地引用了那段话。",
+          "ex2": "The instructions must be followed verbatim. 这些指示必须逐字遵守。"
+        },
+        {
+          "w": "vary from",
+          "ipa": "/ˈveəri frɒm/",
+          "pos": "v. phrase",
+          "en": "to vary from something means to be different from it",
+          "zh": "\"与……不同\"（vary 变化+ from 从→ 偏离），比较语境核心义为与……不同、有别于",
+          "ctx": "in a way that varies from the original source's wording——方式与原文措辞不同。模型用自己的话重讲，这就是\"转化\"的关键",
+          "ex1": "Prices vary from region to region. 价格因地区而异。",
+          "ex2": "The retelling varies from the original wording. 这个复述与原文措辞不同。"
+        },
+        {
+          "w": "marketplace competition",
+          "ipa": "/ˈmɑːkɪtpleɪs ˌkɒmpəˈtɪʃn/",
+          "pos": "n. phrase",
+          "en": "marketplace competition is rivalry between sellers for the same customers",
+          "zh": "\"市场竞争\"（marketplace 市场+ competition 竞争），商业语境核心义为市场竞争",
+          "ctx": "律师的最后一张牌——合理使用很现实的一条判断标准：你用了别人的东西，会不会抢了别人生意？模型输出\"改写版\"不是\"替代品\"，所以没抢作者生意",
+          "ex1": "There is little marketplace competition between the two products. 这两种产品之间几乎没有市场竞争。",
+          "ex2": "The app faces intense competition from rivals. 这款应用面临来自对手的激烈竞争。"
+        },
+        {
+          "w": "paraphrased excerpt",
+          "ipa": "/ˈpærəfreɪzd ˈeksɜːpt/",
+          "pos": "n. phrase",
+          "en": "a paraphrased excerpt is a short passage rewritten in different words",
+          "zh": "\"改写的摘录\"（paraphrase 改写+ excerpt 摘录），文本语境核心义为改写摘录",
+          "ctx": "someone who encounters a paraphrased excerpt of a book——读到改写摘录的人。paraphrase 本质就是\"用自己的话重说\"，模型干的就是这个",
+          "ex1": "The article included a paraphrased excerpt from the book. 文章里有一段该书的改写摘录。",
+          "ex2": "She read an excerpt from her new novel. 她朗读了自己新小说的一个片段。"
+        },
+        {
+          "w": "incentivize",
+          "ipa": "/ɪnˈsentɪvaɪz/",
+          "pos": "v.",
+          "en": "incentivize (v.) means to give someone a reason or motivation to do something",
+          "zh": "\"激励、给予动力\"（incentive 激励+ -ize 动词化），动机语境核心义为激励、促使",
+          "ctx": "is still incentivized to buy the book——反而更有动力去买原书。改写版不是替代品，是广告",
+          "ex1": "The scheme incentivizes people to save energy. 这个方案激励人们节约能源。",
+          "ex2": "Lower taxes would incentivize more investment. 降低税收会激励更多投资。"
+        }
+      ]
+    },
+    {
+      "en_html": "According to Judge Alsup, Anthropic was also <mark class=\"voc\">within its rights</mark> to destroy the print books that it had obtained legally. “Anthropic purchased millions of print copies ‘to build a research library,’ ” he wrote. “It destroyed each print copy while <mark class=\"voc\">replacing</mark> it with a digital copy for use in its library.” Since the <mark class=\"voc\">format change</mark> was <mark class=\"voc\">for convenience</mark>—easier storage and search functionality—and did not result in more copies of the original books, it was fair use.",
+      "zh": "\"根据阿尔苏普法官的裁决，Anthropic同样有权销毁它合法购得的纸质书。'Anthropic购买了数百万份纸质副本，'为了建一座研究图书馆'——他写道。'它销毁了每一份纸质副本，同时用一份供图书馆使用的数字副本取而代之。'由于这次格式转换只是为了方便——更便于存储和搜索——而且没有让原书产生更多副本，因此属于合理使用。\"",
+      "notes": [
+        {
+          "w": "within its rights",
+          "ipa": "/wɪˈðɪn ɪts raɪts/",
+          "pos": "phrase",
+          "en": "to be within your rights means to be legally allowed to do something",
+          "zh": "\"在权利范围之内\"（within 在……之内+ rights 权利），法律语境核心义为有权、在权限内",
+          "ctx": "Anthropic was within its rights to destroy the print books——法官一上来就定调：别拿\"毁书\"骂它，法律上它站得住。这短语多出\"你没资格指责我\"的硬气",
+          "ex1": "You are within your rights to ask for a refund. 你有权要求退款。",
+          "ex2": "She was perfectly within her rights to refuse. 她完全有权拒绝。"
+        },
+        {
+          "w": "replace A with B",
+          "ipa": "/rɪˈpleɪs/",
+          "pos": "v. phrase",
+          "en": "to replace A with B means to put B in the place of A",
+          "zh": "\"用B 替代A\"（re- 再+ place 放置→ 重新放一个），替换语境核心义为以……取代……",
+          "ctx": "replacing it with a digital copy——用数字副本取代纸书。一份换一份，总数没涨，这是\"毁书合法\"的核心逻辑",
+          "ex1": "The company replaced paper records with digital files. 这家公司用数字文件取代了纸质记录。",
+          "ex2": "The old system was replaced by a new one. 旧系统被新系统取代了。"
+        },
+        {
+          "w": "format change",
+          "ipa": "/ˈfɔːmæt tʃeɪndʒ/",
+          "pos": "n. phrase",
+          "en": "a format change is a change in the form in which something is stored or presented",
+          "zh": "\"格式转换\"（format 格式+ change 改变），技术语境核心义为格式转换",
+          "ctx": "法官把\"拆书、切书、烧书\"说成轻飘飘的\"格式转换\"——像说你换了个手机壳。这个词有多冷，作者的讽刺就有多深",
+          "ex1": "Converting the book to digital is just a format change. 把书转成电子版只是格式转换。",
+          "ex2": "The music industry went through a huge format change. 音乐行业经历了一次巨大的格式转换。"
+        },
+        {
+          "w": "for convenience",
+          "ipa": "/fə kənˈviːniəns/",
+          "pos": "phrase",
+          "en": "for convenience means in order to make things easier or more practical",
+          "zh": "\"为了方便\"（convenience 便利），目的语境核心义为为了方便、图省事",
+          "ctx": "the format change was for convenience——格式转换只是为了方便（好存、好搜）。\"为了方便\"四个字，把一件血淋淋的事说得轻描淡写",
+          "ex1": "The two companies merged for convenience. 这两家公司为了便利而合并。",
+          "ex2": "Please reply at your earliest convenience. 请在方便时尽早回复。"
+        }
+      ]
+    },
+    {
+      "en_html": "<mark class=\"voc\">Legality aside</mark>, though, we <mark class=\"voc\">are met with</mark> difficulties, even just on a <mark class=\"voc\">linguistic</mark> level, if Anthropic’s understanding of the term “research library” is so different from ours that it feels like a <mark class=\"voc\">misnomer</mark>. They’re “not building a library because somebody might, one day, want to read all these books,” Butler explained. “They’re not interested in helping anyone else read the books. What they want, really, is data.”",
+      "zh": "不过，姑且不论合法性，哪怕只是在语言层面，我们都会撞上麻烦——如果Anthropic对'研究图书馆'一词的理解，和我们的理解相差如此之大，以至于这个词本身就名不副实。'他们不是在建一座图书馆，因为也许某一天，会有人想读这些书，'巴特勒解释说。'他们对帮别人读这些书不感兴趣。他们真正想要的，是数据。'",
+      "notes": [
+        {
+          "w": "legality aside",
+          "ipa": "/liːˈɡæləti əˈsaɪd/",
+          "pos": "phrase",
+          "en": "legality aside means without considering whether something is legal",
+          "zh": "\"姑且不论合法性\"（legality 合法性+ aside 搁一边），让步语境核心义为姑且不论合法与否",
+          "ctx": "作者说\"先别管合不合法了\"，相当于中文\"退一万步说\"。一个让步开头，把战场从法律拉到语言",
+          "ex1": "Legality aside, is it the right thing to do? 撇开合法性不谈，这么做对吗？",
+          "ex2": "Joking aside, we need to act fast. 说正经的，我们得快点行动。"
+        },
+        {
+          "w": "be met with",
+          "ipa": "/biː met wɪð/",
+          "pos": "v. phrase",
+          "en": "to be met with something means to encounter or receive it, often something difficult",
+          "zh": "\"遇到、撞上\"（被动态，字面\"被……撞上\"），遭遇语境核心义为遭到、遇到",
+          "ctx": "we are met with difficulties——我们撞上麻烦。作者故意用这种文绉绉的被动，跟前头法律文本的严肃劲儿配套",
+          "ex1": "The proposal was met with strong resistance. 这项提议遭到了强烈的抵制。",
+          "ex2": "Her speech was met with applause. 她的演讲赢得了掌声。"
+        },
+        {
+          "w": "linguistic",
+          "ipa": "/lɪŋˈɡwɪstɪk/",
+          "pos": "adj.",
+          "en": "linguistic (adj.) means relating to language",
+          "zh": "\"语言的、语言学的\"（拉丁语lingua 舌头、语言+ -istic），语言语境核心义为语言的、语言层面的",
+          "ctx": "even just on a linguistic level——光在\"用词\"这一层。作者说我不跟你谈法律道德，就抠一个词。linguistic 常考，同根词linguist（语言学家）、bilingual （双语的）",
+          "ex1": "The two words differ on a purely linguistic level. 这两个词在纯粹的语言层面有区别。",
+          "ex2": "Children have remarkable linguistic abilities. 儿童有非凡的语言能力。"
+        },
+        {
+          "w": "misnomer",
+          "ipa": "/ˌmɪsˈnəʊmə(r)/",
+          "pos": "n.",
+          "en": "a misnomer is a name that is wrong or not suitable for the thing it refers to",
+          "zh": "\"错名\"（mis- 错+ 拉丁语nomen 名字→ 叫错了名），语言语境核心义为名不副实、用词不当",
+          "ctx": "全文转折点的词法化身——说Anthropic 的\"研究图书馆\"是misnomer。它特别客气：不是骂你撒谎，是淡淡一句\"这词用得不太合适\"。客气里的杀气",
+          "ex1": "\"Vegetable oil\" is something of a misnomer here. 这里用\"植物油\"有点名不副实。",
+          "ex2": "Calling it a \"library\" is a misnomer. 把它叫作\"图书馆\"是用词不当。"
+        }
+      ]
+    },
+    {
+      "en_html": "There is a <mark class=\"voc\">parallel</mark> here with the rise of the novel in the eighteenth century. After Daniel Defoe’s “Robinson Crusoe” and Samuel Richardson’s “Pamela” were published, in 1719 and 1740, <mark class=\"voc\">respectively</mark>, multiple <mark class=\"voc\">print runs</mark> were <mark class=\"voc\">exhausted</mark> throughout the remainder of the century. Competitors, noticing the copies being printed to <mark class=\"voc\">keep up with demand</mark>, <mark class=\"voc\">devised</mark> a way to <mark class=\"voc\">make a quick buck</mark>: they published a variety of <mark class=\"voc\">pirated editions</mark>. These pirated books were incredibly popular, too, even as people continued to <mark class=\"voc\">seek out</mark> the original texts.",
+      "zh": "这里，与18世纪小说的兴起有一个对照。在丹尼尔·笛福的《鲁滨逊漂流记》（1719年）和塞缪尔·理查森的《帕梅拉》（1740年）出版之后，整个世纪剩下的时间里，一波又一波的印次都被抢购一空。竞争对手看到印出来的书供不应求，便想出一条赚快钱的路子：他们出版了各种各样的盗版。这些盗版书也火得不可思议，尽管人们依然在追寻原版。",
+      "notes": [
+        {
+          "w": "parallel",
+          "ipa": "/ˈpærəlel/",
+          "pos": "n.",
+          "en": "a parallel is a situation that is very similar to another one, allowing comparison",
+          "zh": "\"平行线、对照\"（par- 旁+ allel- 彼此→ 并排不交），比较语境核心义为对照、相似的情况",
+          "ctx": "There is a parallel here with the rise of the novel——作者把AI 拆书和18 世纪小说热潮对照，意思是：太阳底下没有新鲜事",
+          "ex1": "The author draws a parallel between the two eras. 作者在两个时代之间作了一个对照。",
+          "ex2": "There is a close parallel between the two cases. 这两个案例之间有非常相似之处。"
+        },
+        {
+          "w": "respectively",
+          "ipa": "/rɪˈspektɪvli/",
+          "pos": "adv.",
+          "en": "respectively (adv.) means in the order already mentioned, each matching each",
+          "zh": "\"分别地\"（respect 方面+ -ive + -ly → 各自对应），对应语境核心义为分别地、各自地",
+          "ctx": "in 1719 and 1740, respectively——鲁滨逊对应1719，帕梅拉对应 1740。它专门防止\"两个A 配两个B\"时搞混，考试超高频",
+          "ex1": "Tom and Kate are 12 and 10, respectively. 汤姆和凯特分别是12 岁和10 岁。",
+          "ex2": "The books appeared in 1719 and 1740, respectively. 这两本书分别出版于1719 年和1740 年。"
+        },
+        {
+          "w": "print run",
+          "ipa": "/ˈprɪnt rʌn/",
+          "pos": "n. phrase",
+          "en": "a print run is the number of copies of a book printed at one time",
+          "zh": "\"印次、单次印刷量\"（print 印刷+ run 一次运转），出版语境核心义为印次、印刷批次",
+          "ctx": "multiple print runs were exhausted——一波又一波的印次被卖空。 run 这里不是\"跑\"，是\"一次印刷\"。这个词不补，学生会把句子读断",
+          "ex1": "The first print run sold out in a week. 首批印刷一周内售罄。",
+          "ex2": "The publisher ordered a larger print run. 出版商订购了更大的印量。"
+        },
+        {
+          "w": "exhausted",
+          "ipa": "/ɪɡˈzɔːstɪd/",
+          "pos": "adj.",
+          "en": "exhausted (adj.) here means completely used up or sold out, not \"very tired\"",
+          "zh": "\"耗尽的、卖光的\"（ex- 出+ haurire 抽干→ 抽空了），数量语境核心义为售罄的、耗尽的",
+          "ctx": "print runs were exhausted——印次被\"卖光\"，不是\"精疲力尽\"。中国学生十有八九会读错，主语是\"印次\"（东西），所以是\"售罄\"",
+          "ex1": "Tickets were exhausted within minutes. 门票几分钟内就售罄了。",
+          "ex2": "The store's stock was quickly exhausted. 这家店的存货很快就卖光了。"
+        },
+        {
+          "w": "keep up with demand",
+          "ipa": "/kiːp ʌp wɪð dɪˈmɑːnd/",
+          "pos": "phrase",
+          "en": "to keep up with demand means to produce or supply enough to meet how much people want",
+          "zh": "\"跟上需求\"（keep up 跟上+ demand 需求），供需语境核心义为赶上需求、供不应求",
+          "ctx": "the copies being printed to keep up with demand——印书速度赶不上抢购速度。这是经济学最基础的\"供需\"概念，作者用大白话说了",
+          "ex1": "The factory can't keep up with demand for its phones. 这家工厂赶不上其手机的需求。",
+          "ex2": "Demand for the product far exceeds supply. 该产品的需求远超供应。"
+        },
+        {
+          "w": "devise",
+          "ipa": "/dɪˈvaɪz/",
+          "pos": "v.",
+          "en": "devise (v.) means to invent or plan something cleverly, often a method or scheme",
+          "zh": "\"想出、策划\"（de- 分离+ viser 分→ 在脑中分出方案），创意语境核心义为想出、设计",
+          "ctx": "devised a way to make a quick buck——想出一条捞快钱的路子。 devise 比invent 多\"策划、动脑筋\"，常配方案、方法、计划",
+          "ex1": "They devised a clever way to cut costs. 他们想出了一个省钱的巧办法。",
+          "ex2": "The team devised a new strategy for the campaign. 团队为这场活动制定了新策略。"
+        },
+        {
+          "w": "make a quick buck",
+          "ipa": "/meɪk ə kwɪk bʌk/",
+          "pos": "phrase",
+          "en": "to make a quick buck means to earn money quickly, often in a slightly dishonest way",
+          "zh": "\"赚快钱\"（buck 美元俚语+ quick 快），口语语境核心义为赚快钱、捞一把",
+          "ctx": "buck 是美元的俚语（一块钱）。make a quick buck 自带贬义——不是踏实赚钱，是投机取巧捞一把就跑，和老实赚的\"慢钱\"相对",
+          "ex1": "Some sellers just want to make a quick buck. 有些卖家只想赚快钱。",
+          "ex2": "He's only in it to make a quick buck. 他干这个只是为了捞快钱。"
+        },
+        {
+          "w": "pirated editions",
+          "ipa": "/ˈpaɪrətɪd ɪˈdɪʃnz/",
+          "pos": "n. phrase",
+          "en": "pirated editions are copies of a book made and sold without the author's permission",
+          "zh": "\"盗版\"（pirate 海盗+ edition 版本→ 像海盗抢货一样盗印），出版语境核心义为盗版、盗印本",
+          "ctx": "把别人的书偷偷印出来卖，就像海盗抢货——所以\"盗版\"字面上就是\"海盗行为\"。前提是1710 年有了第一部版权法，才有\"盗版\"这概念",
+          "ex1": "Pirated editions of the novel flooded the market. 这本小说的盗版充斥了市场。",
+          "ex2": "Selling pirated copies is illegal. 出售盗版是违法的。"
+        },
+        {
+          "w": "seek out",
+          "ipa": "/siːk aʊt/",
+          "pos": "v. phrase",
+          "en": "to seek out something means to search for it and find it, often with effort",
+          "zh": "\"主动寻出\"（seek 寻找+ out 向外→ 费劲找出来），动作语境核心义为主动寻找、专程去寻",
+          "ctx": "people continued to seek out the original texts——人们仍在专程找原版。seek out 比seek 多\"费劲、专程去找\"的劲儿，所以\"盗版卖爆，原版也照样有人追\"",
+          "ex1": "Readers still sought out the original texts. 读者们仍然在寻找原著。",
+          "ex2": "She actively seeks out new challenges. 她主动寻找新的挑战。"
+        }
+      ]
+    },
+    {
+      "en_html": "We can <mark class=\"voc\">divide</mark> these eighteenth-century consumers into two <mark class=\"voc\">camps</mark>: those who bought and read the novels written by Defoe and/or Richardson, and those who <mark class=\"voc\">were partial to</mark> <mark class=\"voc\">altered</mark> or <mark class=\"voc\">imitative</mark> copies. There have always been—and there will perhaps always be—people who prefer <mark class=\"voc\">slop</mark> over the <mark class=\"voc\">primary source</mark>.",
+      "zh": "我们可以把18世纪的这些消费者分成两拨：一拨买来并阅读笛福和理查森写的原著，另一拨则偏爱那些改动过、仿写过的版本。一直都有——而且大概将来也一直会有——这样一些人，比起原始出处，更偏爱slop。",
+      "notes": [
+        {
+          "w": "divide...into...",
+          "ipa": "/dɪˈvaɪd ˈɪntuː/",
+          "pos": "v. phrase",
+          "en": "to divide something into means to split it into smaller parts or groups",
+          "zh": "\"把……分成……\"（di- 分开+ videre 分→ 分开），分类语境核心义为分成、划分为",
+          "ctx": "divide these consumers into two camps——把消费者分成两拨。写作高频，配into 或among",
+          "ex1": "The class was divided into four groups. 全班被分成四组。",
+          "ex2": "The book is divided into three parts. 这本书分为三个部分。"
+        },
+        {
+          "w": "camp",
+          "ipa": "/kæmp/",
+          "pos": "n.",
+          "en": "a camp is a group of people who share the same opinion or position",
+          "zh": "\"营地、阵营\"（原指军队扎营之地），引申语境核心义为阵营、派别",
+          "ctx": "two camps——两拨人各扎各的营。作者用这个词，自带\"立场对立\"的意味，说的是两条不一样的路",
+          "ex1": "Voters are divided into two camps. 选民分成了两个阵营。",
+          "ex2": "She is firmly in the reformist camp. 她坚定地站在改革派阵营。"
+        },
+        {
+          "w": "be partial to",
+          "ipa": "/biː ˈpɑːʃl tuː/",
+          "pos": "phrase",
+          "en": "to be partial to something means to like it more than other things, often without a strong reason",
+          "zh": "\"偏爱、偏袒\"（partial 部分的、偏心的+ to），态度语境核心义为偏爱、偏心于",
+          "ctx": "those who were partial to altered copies——偏爱删改本的人。它比 like、prefer 多\"偏心\"那层意味。partial 同时有\"片面的\"意思，作者轻轻损这些读者",
+          "ex1": "He is partial to strong coffee. 他偏爱浓咖啡。",
+          "ex2": "I'm partial to the original version. 我偏爱原版。"
+        },
+        {
+          "w": "altered",
+          "ipa": "/ˈɔːltəd/",
+          "pos": "adj.",
+          "en": "altered (adj.) means changed, especially in a way that differs from the original",
+          "zh": "\"被改动过的\"（alter 改变+ -ed），文本语境核心义为改动过的、被修改的",
+          "ctx": "altered or imitative copies——改动过或仿写的版本。altered 强调\"在原作基础上改\"，和imitative（仿写）并列，指那批\"删改本、山寨本\"",
+          "ex1": "He preferred altered, abridged versions of the novels. 他偏爱那些改动过、删节过的小说版本。",
+          "ex2": "The ending was altered for the film. 电影改编时改动了结尾。"
+        },
+        {
+          "w": "imitative",
+          "ipa": "/ˈɪmɪtətɪv/",
+          "pos": "adj.",
+          "en": "imitative (adj.) means copying or following the style of something else",
+          "zh": "\"仿写的、模仿的\"（imitate 模仿+ -ive），文本语境核心义为模仿的、仿写的",
+          "ctx": "imitative copies——仿写本。和altered 一起，说的就是18 世纪那些蹭原著热度的山寨书，也是今天AI 洗稿的前身",
+          "ex1": "The market was full of imitative copies of the bestseller. 市场上满是这本畅销书的仿写本。",
+          "ex2": "His style is highly imitative of Hemingway. 他的文风极重地模仿海明威。"
+        },
+        {
+          "w": "slop",
+          "ipa": "/slɒp/",
+          "pos": "n.",
+          "en": "slop (n.) means liquid food waste fed to animals; figuratively, low- quality mass-produced content",
+          "zh": "\"泔水\"（18 世纪指软泥，19 世纪演变为喂猪的泔水），引申语境核心义为泔水；低质批量内容",
+          "ctx": "收尾钥匙。2024 年程序员Simon Willison 写博客把它比作\"AI 版 spam\"推广开来；2025 年韦氏词典年度词是slop，麦考瑞词典年度词是\"AI slop\"。它比junk 多\"糊成一坨、喂什么都吃\"的恶心感",
+          "ex1": "The internet is drowning in AI slop. 互联网正淹没在AI 生成的垃圾内容里。",
+          "ex2": "Farmers feed the slops to the pigs. 农民把泔水喂给猪。"
+        },
+        {
+          "w": "primary source",
+          "ipa": "/ˈpraɪməri sɔːs/",
+          "pos": "n. phrase",
+          "en": "a primary source is the original text or work, as opposed to a copy or summary",
+          "zh": "\"原始出处\"（primary 首要的+ source 来源），学术语境核心义为原始出处、第一手资料",
+          "ctx": "prefer slop over the primary source——比起原始出处更偏爱slop。 primary source 是\"第一手材料\"，这里指原著本身",
+          "ex1": "Historians prefer to work from primary sources. 历史学家更喜欢依据第一手资料。",
+          "ex2": "Always check the primary source before quoting. 引用前一定要核对原始出处。"
+        }
+      ]
+    }
+  ],
+  "proper": [
+    {
+      "name": "Anthropic",
+      "def": "简要介绍：一家美国人工智能公司，2021 年由达里奥·阿莫迪（Dario Amodei）等人创立，主打\"安全、可解释\"的AI。旗下大模型家族统称Claude，是ChatGPT 最主要的竞争对手之一。公司名来自希腊词根anthropo-（人），寓意\"造懂人的AI\"。<br>本文中的意思：全文主角——那个要\"破坏性扫描全世界所有书\"的公司。文章揭示的Project Panama，正是它买书、拆书、扫书、毁书的秘密项目。"
+    },
+    {
+      "name": "Claude",
+      "def": "简要介绍：Anthropic 开发的大语言模型系列，与OpenAI 的ChatGPT、Google 的Gemini 并列为全球头部对话式AI。命名可能致敬信息论奠基人克劳德·香农（ClaudeShannon）。<br>本文中的意思：那些被剪掉的书，最终都变成了喂给Claude 的\"训练数据\"。"
+    },
+    {
+      "name": "large language model / L.L.M.",
+      "def": "简要介绍：ChatGPT、Claude 这类AI 的本质——一个被海量文字\"喂大\"的模型。它不是\"聪明\"，而是啃过天文数字的文本后，学会了预测下一个词。L.L.M. 是large languagemodel 的缩写，纽约客的排印习惯给缩写逐字加点（L.L.M.、A.I.）。<br>本文中的意思：理解全文的地基。要\"训练\"它，就得喂\"数据\"，而Anthropic 认定——书，是最高质量的那一档料。"
+    },
+    {
+      "name": "Project Panama",
+      "def": "简要介绍：Anthropic 内部一个代号\"巴拿马\"的秘密购书项目。法庭文件里对它的定义只有一句话：\"我们破坏性扫描全世界所有书籍的行动。\"用代号，正是为了掩盖项目真实内容、避免公开讨论。<br>本文中的意思：全文的题眼。文章最反讽之处在于——这个见不得光的计划，是Anthropic自己打官司时，写进法庭文件才被解封曝光的。"
+    },
+    {
+      "name": "James Payne, Books and Prints",
+      "def": "简要介绍：布鲁克林一家旧书店。店名里的逗号不是分隔符，而是老书店\"人名+ 卖什么\"的起名传统：James Payne 是老板名，Books and Prints 是\"书和版画\"。<br>本文中的意思：故事开场的第一现场。它的老板是最早一批发现\"怪订单\"的人——突然从一年卖不到十本，变成一次发货十本。"
+    },
+    {
+      "name": "Alibris",
+      "def": "简要介绍：美国二手书、绝版书线上交易平台，与AbeBooks、Biblio 并列为淘书人常逛的网站，普通人一般不去。中国的\"孔夫子旧书网\"与之类似。<br>本文中的意思：作者说它是四个平台里\"睡得最沉的收入流\"——最不赚钱、最没存在感。正因如此，它突然冒出\"一次十本\"的大单，才格外扎眼。"
+    },
+    {
+      "name": "small claims court",
+      "def": "简要介绍：美国处理小额金钱纠纷的地方法庭，各州限额不同，纽约州通常在数千美元以内。当事人一般不需请律师，流程简单快捷。<br>本文中的意思：那本怪书《如何在纽约小额法庭打赢官司》就是教这个的——1998 年出版、只讲纽约一个城市、只教打小额官司。一本\"地方性极强的过期指南\"，成了\"谁会专门去买它\"的悬念起点。"
+    },
+    {
+      "name": "Bartz v. Anthropic",
+      "def": "简要介绍：2024 年由美国悬疑小说作家安德里亚·巴茨（Andrea Bartz）等人代表众多作家提起的版权集体诉讼，指控Anthropic 未经许可用他们的书训练Claude。2025 年6月，加州北区联邦法院法官作出关键判决；双方随后达成15 亿美元和解，2026 年7 月获法院最终批准，覆盖482,460 部作品（约48.2 万部）。<br>本文中的意思：全文法律线的核心。必须分清的\"两条账\"——15 亿赔的是盗版电子书那一笔；\"买纸书、拆开扫描\"是另一笔，而且法官判了合法。"
+    },
+    {
+      "name": "Judge William Alsup",
+      "def": "简要介绍：美国加州北区联邦地区法院法官，1999 年由时任总统提名就任，以审理科技类大案著称——曾因审理甲骨文诉谷歌案而自学Java 编程语言。<br>本文中的意思：作出\"买书、拆书、扫描= 合理使用\"这一关键判决的法官。他的逻辑：书是合法买的，纸书变电子版是\"格式转换\"，一份换一份、副本没变多，所以不侵权。"
+    },
+    {
+      "name": "Brandon Butler",
+      "def": "简要介绍：美国版权律师，长期关注图书馆、教育与版权法交叉议题，是版权领域\"合理使用\"的积极阐释者。<br>本文中的意思：作者请他来拆穿最扎心的一点——Anthropic 建的不是\"图书馆\"，它不想帮任何人读书，\"他们要的，真正是数据\"。"
+    },
+    {
+      "name": "fair use",
+      "def": "简要介绍：美国版权法中的一项例外制度：在评论、新闻、教学、戏仿等特定情形下，未经许可使用他人作品可不构成侵权。判断时通常考虑使用目的、性质、使用比例、以及对原作市场的影响等因素。<br>本文中的意思：全文法律争议的支点。律师Butler 玩了个双关——把fair use（合理使用）的fair 变最高级，说AI 训练是\"版权法史上最公平的使用\"（the fairest use）。"
+    },
+    {
+      "name": "The Antiquarian Booksellers' Association of America",
+      "def": "简要介绍：美国古籍书商行业组织，代表经营珍本、古籍的旧书商。antiquarian 指\"又老又稀有、有收藏价值\"的古书，通常有上百年书龄。<br>本文中的意思：作者引用它来\"降温\"——协会说没收到会员报告\"有古籍卖给了AI 公司\"。但\"没收到通知\"不等于\"没发生过\"，这句说法的后门就在被动上。"
+    },
+    {
+      "name": "Books3 / LibGen",
+      "def": "简要介绍：LibGen（Library Genesis）是一个收录海量电子书的盗版网站；Books3 则是从LibGen 等来源抓取、约20 万册图书的文本数据集，被多家AI 公司用于训练。Anthropic 被指从这类盗版书库下载了数百万册电子书。<br>本文中的意思：15 亿美元和解的真正对象——赔的是\"从盗版网站下载电子书\"这一笔账，而不是\"买纸书拆开扫描\"那笔。"
+    },
+    {
+      "name": "Project Vellum",
+      "def": "简要介绍：Meta 的秘密购书扫描项目，vellum 意为\"羊皮纸\"——中世纪人抄写《圣经》用的动物皮纸。内部文件显示，Meta 曾计划几个月内扫2000 万本书，一度打算两周花8000 万美元买100 万本，员工甚至写下\"我们已经买断或预订了未来两个月所有新扫描仪\"。<br>本文中的意思：行业全景的注脚——这不是Anthropic 一家在干，Meta、Apple、亚马逊、xAI 全都在干。拿最古老的书皮命名最暴力的毁书，讽刺意味拉满。"
+    },
+    {
+      "name": "Project Borders",
+      "def": "简要介绍：苹果公司的购书扫描项目，与Anthropic 的Project Panama、Meta 的Project Vellum 同类，同样是在版权诉讼中被曝光。<br>本文中的意思：再次印证——\"买书拆书扫描\"已成为硅谷巨头的集体动作，而不是某一家公司的孤例。"
+    },
+    {
+      "name": "Daniel Defoe",
+      "def": "简要介绍：英国作家、记者，1660 年前后生于伦敦，被誉为\"英国小说之父\"之一。1719年发表《鲁滨逊漂流记》，被视为英语文学史上最早的长篇小说之一。<br>本文中的意思：18 世纪小说热潮的开端。他的《鲁滨逊漂流记》一火，盗版商就蜂拥而至——历史对照的第一块拼图。"
+    },
+    {
+      "name": "Robinson Crusoe",
+      "def": "简要介绍：笛福1719 年发表的小说，讲主人公鲁滨逊船难后流落荒岛、独自求生28 年的故事，是中国读者最熟悉的英国小说之一，长期被列为中学必读。<br>本文中的意思：1719 年出版后\"印多少、卖多少\"，成为18 世纪盗版热潮的源头之一。作者用它说明：新事物一火，盗版跟着来。"
+    },
+    {
+      "name": "Samuel Richardson & Pamela",
+      "def": "简要介绍：理查森是18 世纪英国小说家，1740 年出版书信体小说《帕梅拉》，讲女仆帕梅拉守住贞操、最终嫁给主人的故事，一度火爆到满城都在谈。第二年（1741 年）亨利·菲尔丁就写了《Shamela》戏仿它——sham 即\"假的、冒牌的\"，蹭热度的祖传手艺。<br>本文中的意思：《帕梅拉》是历史对照的另一块拼图。它火到被戏仿、被删改、被出未授权续集，正是\"人们偏爱slop\"最生动的早期例证。"
+    },
+    {
+      "name": "The Statute of Anne",
+      "def": "简要介绍：1710 年英国颁布的世界上第一部版权法，以在位女王安妮命名。它首次把\"专有复制权\"授予作者（而非出版商），规定未经许可翻印即为侵权，版权保护期为14 年（可续一次）。<br>本文中的意思：理解18 世纪\"盗版\"概念的前提——没有这部法，就没有\"正版/盗版\"之分，谁都印得了书。作者讲的盗版故事，是踩着版权法的诞生来的。"
+    },
+    {
+      "name": "The New Yorker",
+      "def": "简要介绍：1925 年创刊的美国老牌杂志，以深度报道、文学评论、漫画和文化随笔著称，是\"The Lede\"等栏目的出品方。文末的是它的标志性收尾符。数百万本纸质书被买下、切割、销毁！美国AI公司究竟想干什么？"
+    }
+  ],
+  "sources_note": "依据《纽约客》2026-12-28 报道。",
+  "practice": {
+    "intro": "",
+    "items": [],
+    "critical_en": "",
+    "critical_zh": "",
+    "answer": "",
+    "exercise_verbatim": "数百万本纸质书被买下、切割、销毁！美国AI公司究竟想干什么？请将以下中文句子翻译为英文（参考答案见后）1. 2026 年初，布鲁克林旧书店\"詹姆斯·佩恩书与版画店\"的老板开始接到一批订单，他后来形容这些订单\"又不要脸又离谱\"。2. 突然之间，佩恩在Alibris 上的生意，从一年卖不到十本，变成了一次就发货十本，每本均价高达七十五到八十美元。3. 在把书籍认定为其大语言模型\"最高质量的训练数据来源\"之后，Anthropic 启动了一个代号\"巴拿马计划\"的秘密项目。4. 只有当大语言模型把记住的内容一字不差地吐出来、或者传达了受保护的表达时，版权才会被侵犯。5. 笛福的《鲁滨逊漂流记》和理查森的《帕梅拉》分别在1719 年和1740 年出版后，整个世纪剩下的时间里，一波又一波的印次都被抢购一空。6. 一直都有——而且大概将来也一直会有——这样一些人，比起原始出处，更偏爱slop。",
+    "answer_verbatim": "参考答案<br><br>1. In early 2026, the owner of James Payne, Books and Prints, based in Brooklyn, began receiving order requests that he later described as \"brazen and bizarre.\" 2. Suddenly, Payne went from selling fewer than ten books annually on Alibris to fulfilling orders of ten books, averaging as much as seventy-five to eighty dollars each, at a time on the site. 3. Having identified books as the \"highest quality source of training data\" for Anthropic's L.L.M.s, it initiated a covert program called Project Panama. 4. Copyright could be infringed upon if L.L.M.s regurgitated memorized material verbatim or conveyed protected expression. 5. After Daniel Defoe's \"Robinson Crusoe\" and Samuel Richardson's \"Pamela\" were published, in 1719 and 1740, respectively, multiple print runs were exhausted throughout the remainder of the century. 6. There have always been—and there will perhaps always be—people who prefer slop over the primary source."
+  },
+  "mindmap": {
+    "aria": "",
+    "alt": "",
+    "svg": "",
+    "img": ""
+  },
+  "audio": true
+}
