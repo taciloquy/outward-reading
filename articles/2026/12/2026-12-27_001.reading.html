@@ -1,0 +1,1482 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>This year’s most embarrassing AI oopsies —— 美国《快公司》外刊讲解第1271天</title>
+<style>
+/* ========== 全局变量：改这里即可换配色 ========== */
+:root{
+  --bg: #f7f5f0;
+  --paper: #ffffff;
+  --paper-trans: #f0ede6;
+  --ink: #3d3a34;
+  --ink-light: #8a857c;
+  --accent: #6b8f71;
+  --accent-light: #e6efe7;
+  --line: #e2ddd3;
+  --hl: #f5e6a8;
+  --voc: #eef3d8;          /* 正文中「有注释的单词」底色 */
+  --voc-line: #c3d19b;
+  --radius: 10px;
+  --side-w: clamp(288px,30%,404px); /* 侧栏宽度 */
+  --header-h: 116px;       /* 顶部固定栏高度，JS 会实时校准 */
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  line-height:1.75;
+}
+.en, .mono{font-family:Menlo, Monaco, "Courier New", monospace}
+
+/* ========== 页面头部 ========== */
+/* 顶部标题栏：固定在页面顶端，滚动时不动 */
+header{
+  position:sticky; top:0; z-index:60;
+  max-width:1400px;margin:0 auto;
+  padding:0 clamp(36px,5vw,80px); /* header-gutter-v5：可见栏占满内容区整宽，左缘对正文、右缘对查询面板 */
+}
+.head-inner{
+  max-width:100%;
+  padding:14px 20px 12px; /* header-inner-gutter-v1：与 headline 卡片内边距对齐，页头两头不顶格 */
+  background:rgba(255,255,255,.95);
+  -webkit-backdrop-filter:saturate(180%) blur(10px);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.meta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:baseline}
+h1{font-size:22px;font-weight:700}
+.meta{color:var(--ink-light);font-size:13px}
+.meta span{margin-right:14px}
+.tool-row{display:flex;align-items:center;gap:10px;margin-top:10px}
+.anchors{display:flex;flex-wrap:wrap;gap:8px;flex:1;min-width:0}
+.anchors a{
+  text-decoration:none;font-size:13px;color:var(--accent);
+  background:var(--accent-light);padding:4px 12px;border-radius:999px;
+}
+.anchors a:hover{filter:brightness(.96)}
+
+/* ========== 左右分栏 ========== */
+.layout{
+  display:flex;gap:24px;align-items:flex-start;
+  max-width:1400px;margin:0 auto;padding:24px clamp(36px,5vw,80px);
+}
+.main{flex:7;min-width:0}
+/* 右侧面板：固定悬浮，高度不超一屏 */
+.side{
+  flex:0 0 var(--side-w);min-width:0;
+  position:sticky; top:calc(var(--header-h) + 12px);
+  height:calc(100vh - var(--header-h) - 24px);
+  display:flex;
+}
+
+/* ========== 左侧主阅读区 ========== */
+.mindmap{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 14px 16px;color:var(--ink-light);font-size:14px;margin-bottom:24px;
+}
+.mindmap img{max-width:100%;border-radius:8px}
+/* 导图双版本切换 */
+.mm-switch{display:flex;justify-content:flex-end;gap:8px;margin-bottom:10px}
+.mm-btn{
+  font-size:13.5px;padding:4px 14px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-light);
+}
+.mm-btn:hover{border-color:var(--accent)}
+.mm-btn.active{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:600}
+.mm-view img{width:100%;display:block;border-radius:8px}
+/* 矢量导图交互：分支可点击折叠 */
+.mm-branch rect,.mm-branch text,.mm-arrow{cursor:pointer}
+.mm-branch:hover rect{stroke-width:2.5}
+.mm-children.collapsed{display:none}
+.mm-arrow{font-size:12.5px;user-select:none}
+
+.headline-block{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;margin-bottom:22px;
+}
+.headline-en{font-size:19.5px;font-weight:700;line-height:1.6;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+.headline-sub{display:block;font-size:15px;font-weight:400;color:var(--ink-light);margin-top:6px}
+
+.paragraph{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;margin-bottom:22px;
+}
+.p-label{
+  font-size:12.5px;color:var(--ink-light);letter-spacing:.08em;
+  margin-bottom:8px;text-transform:uppercase;
+}
+.en-block{
+  background:var(--paper);border-radius:6px;padding:4px 0;
+  font-size:17px;line-height:1.9;white-space:pre-wrap;
+}
+.zh-block{
+  background:var(--paper-trans);border-radius:8px;padding:12px 16px;
+  margin-top:10px;font-size:15.5px;color:#55524b;white-space:pre-wrap;
+}
+mark.hl{background:var(--hl);border-radius:3px;padding:0 1px}
+/* 正文中「有注释的单词」：淡绿底 + 虚线下划线，点击跳到该词注释 */
+mark.voc{
+  background:var(--voc);border-bottom:1px dashed var(--voc-line);
+  border-radius:3px;padding:0 1px;cursor:pointer;color:inherit;
+}
+mark.voc:hover{background:#e0eabf;border-bottom-color:var(--accent)}
+.note-item.flash{background:#fdf6db;border-radius:6px;box-shadow:0 0 0 6px #fdf6db}
+
+/* —— 本段注释组（默认收起） —— */
+.notes-toggle{
+  margin-top:12px;font-size:13.5px;color:var(--accent);background:none;
+  border:1px solid var(--accent);border-radius:6px;padding:4px 12px;cursor:pointer;
+}
+.notes-group{display:none;margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}
+.notes-group.open{display:block}
+.note-item{font-size:15px;margin-bottom:14px;line-height:1.8}
+.note-item b{color:var(--accent)}
+
+/* 锚点跳转补偿：不被固定标题栏挡住 */
+.paragraph,.headline-block,#practice,#main-reading,.mindmap,#side-panel{
+  scroll-margin-top:calc(var(--header-h) + 16px);
+}
+
+/* ========== 右侧查询面板（固定悬浮 + 分页） ========== */
+.side-inner{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px;display:flex;flex-direction:column;width:100%;height:100%;overflow:hidden;
+}
+.side-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;flex:none}
+.side-head h2{font-size:15px}
+.side-collapse{font-size:12px;color:var(--accent);background:var(--accent-light);border:none;border-radius:6px;padding:4px 10px;cursor:pointer}
+.side-body{display:flex;flex-direction:column;flex:1;min-height:0}
+.side-body.hidden{display:none}
+
+.search-box{margin-bottom:10px;flex:none}
+.search-box input{
+  width:100%;border:1px solid var(--line);border-radius:8px;
+  padding:9px 12px;font-size:15.5px;background:var(--bg);color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--accent-light);border-color:var(--accent)}
+.search-result{font-size:13.5px;color:var(--ink-light);margin-top:6px;line-height:1.9}
+.search-result a{color:var(--accent);text-decoration:none;margin-right:10px}
+
+/* 分页内容区：只有这一块滚动，搜索框与分页按钮固定 */
+.tab-panes{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;padding-right:2px}
+.tab-pane{display:none}
+.tab-pane.active{display:block}
+.tab-list{display:flex;flex-direction:column}
+.row{padding:7px 8px;border-radius:7px;border-bottom:1px solid var(--bg)}
+.row.row-hit{background:var(--hl)}
+.row:hover{background:#faf8f3}
+.row-top{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.row-top .w{font-weight:700;font-size:15px;color:var(--ink)}
+.row-top .ph{font-size:12.5px;color:var(--ink-light)}
+.row-top .src{
+  margin-left:auto;font-size:11.5px;color:var(--accent);text-decoration:none;
+  background:var(--accent-light);padding:1px 7px;border-radius:5px;white-space:nowrap;
+}
+.row .def{font-size:13.5px;color:#55524b;line-height:1.76;margin-top:4px}
+.row .def.role{color:var(--ink-light);border-left:2px solid var(--accent-light);padding-left:8px;margin-top:6px}
+
+/* 段落导航（第 3 页） */
+.p-nav{display:flex;flex-direction:column;gap:2px}
+.p-nav a{
+  display:block;padding:7px 10px;border-radius:6px;text-decoration:none;
+  color:var(--ink);font-size:14px;border-left:2px solid transparent;
+}
+.p-nav a:hover{background:var(--accent-light);border-left-color:var(--accent)}
+.p-nav a.sub{font-size:13.5px;color:var(--ink-light);padding-left:22px}
+.p-nav a .hint{display:block;font-size:12px;color:var(--ink-light);margin-top:1px;font-family:Menlo,monospace}
+
+/* 底部分页按钮 1 / 2 / 3 */
+.tab-bar{
+  flex:none;display:flex;gap:6px;margin-top:10px;padding-top:10px;
+  border-top:1px solid var(--line);
+}
+.tab-btn{
+  flex:1;font-size:12.5px;padding:8px 4px;border-radius:7px;cursor:pointer;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-light);
+  font-family:inherit;white-space:nowrap;
+}
+.tab-btn:hover{border-color:var(--accent);color:var(--accent)}
+.tab-btn.active{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:600}
+
+/* ========== 底部：翻译练习 ========== */
+.practice{
+  max-width:1400px;margin:0 auto;padding:0 clamp(36px,5vw,80px) 40px;
+}
+.practice h2{font-size:18px;margin-bottom:12px}
+.fold{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:12px;overflow:hidden;
+}
+.fold-head{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:12px 18px;font-size:14.5px;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;
+}
+.fold-body{display:none;padding:0 18px 16px;font-size:14.5px;white-space:pre-wrap}
+.fold.open .fold-body{display:block}
+.fold.open .fold-head .arrow{transform:rotate(90deg)}
+.fold-head .arrow{color:var(--ink-light);font-size:12px;transition:transform .2s}
+
+/* ========== 移动端自适应 ========== */
+@media (max-width:767px){
+  header{padding:0 clamp(24px,5.5vw,40px)}
+  header .head-inner{max-width:none}
+  .layout{flex-direction:column}
+  .main{flex:none;width:100%}
+  /* 窄屏：面板下沉页面底部，不再固定高度 */
+  .side{flex:none;width:100%;position:static;order:2;height:auto;display:block}
+  .side-inner{height:auto}
+  .tab-panes{max-height:56vh}
+  .practice{order:3}
+  header{padding:12px clamp(24px,5.5vw,40px) 10px}
+  .layout,.practice{padding-left:clamp(24px,5.5vw,40px);padding-right:clamp(24px,5.5vw,40px)}
+}
+
+/* ========== 手机（≤700px）：头部不再固定，压缩高度，把屏幕留给正文 ========== */
+@media (max-width:700px){
+  header{position:static;padding:12px clamp(24px,5.5vw,40px) 10px}
+  h1{font-size:17px;line-height:1.45}
+  .meta-row{display:block}
+  .meta{font-size:12px;margin-top:5px}
+  .meta span{margin-right:10px}
+  .tool-row{margin-top:8px;gap:8px}
+  .anchors{flex-wrap:nowrap;overflow-x:auto;gap:6px;padding-bottom:2px;-webkit-overflow-scrolling:touch}
+  .anchors::-webkit-scrollbar{display:none}
+  .anchors a{flex:none;font-size:12.5px;padding:4px 10px}
+  .print-btn{font-size:15px;padding:5px 9px;border-radius:999px}
+  .paragraph,.headline-block,#practice,#main-reading,.mindmap,#side-panel{scroll-margin-top:10px}
+  .layout{padding-top:14px}
+  .mindmap{padding:10px;margin-bottom:16px}
+  .paragraph,.headline-block{padding:14px}
+  header .head-inner{padding:14px}
+}
+
+/* ========== 打印按钮（屏幕显示） ========== */
+.print-btn{
+  flex:none;
+  border:1px solid var(--line);background:var(--paper);color:var(--ink-light);
+  font-size:15px;line-height:1;border-radius:8px;padding:6px 10px;cursor:pointer;
+  font-family:inherit;white-space:nowrap;
+}
+.print-btn:hover{color:var(--accent);border-color:var(--accent)}
+
+/* ========== 打印提示条：手机 / 微信内兜底 ========== */
+.print-tip{
+  position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));
+  transform:translate(-50%,10px);
+  max-width:min(92vw,460px);width:max-content;
+  background:rgba(28,32,38,.94);color:#f5f2ec;
+  font-size:13px;line-height:1.6;letter-spacing:.01em;
+  padding:10px 14px;border-radius:12px;
+  box-shadow:0 8px 24px rgba(0,0,0,.22);
+  z-index:9999;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;
+  text-align:center;
+}
+.print-tip.show{opacity:1;transform:translate(-50%,0)}
+
+/* ========== 打印引导卡片：iPhone / 微信内 ========== */
+.pg-mask{
+  position:fixed;inset:0;z-index:10000;
+  background:rgba(28,24,20,.44);
+  display:flex;align-items:flex-end;justify-content:center;
+  opacity:0;transition:opacity .22s ease;
+}
+.pg-mask.show{opacity:1}
+.pg-card{
+  width:100%;max-width:480px;
+  background:var(--paper,#fbf8f2);color:var(--ink,#2b2622);
+  border-radius:18px 18px 0 0;
+  padding:20px 20px calc(20px + env(safe-area-inset-bottom));
+  box-shadow:0 -10px 34px rgba(0,0,0,.2);
+  transform:translateY(16px);transition:transform .26s ease;
+  font-family:-apple-system,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;
+}
+.pg-mask.show .pg-card{transform:translateY(0)}
+.pg-card h3{margin:0 0 6px;font-size:16px;font-weight:600;letter-spacing:.01em}
+.pg-card p{margin:0 0 12px;font-size:13px;line-height:1.7;color:var(--ink-light,#6b6259)}
+.pg-card ol{margin:0 0 16px;padding-left:20px;font-size:13.5px;line-height:1.85}
+.pg-card ol li{margin-bottom:2px}
+.pg-acts{display:flex;gap:10px}
+.pg-acts button{
+  flex:1;font-size:14px;padding:11px 0;border-radius:10px;cursor:pointer;
+  font-family:inherit;-webkit-tap-highlight-color:transparent;
+}
+.pg-primary{border:1px solid var(--accent,#8a6b4f);background:var(--accent,#8a6b4f);color:#fff}
+.pg-ghost{border:1px solid var(--line,#e2dad0);background:transparent;color:var(--ink-light,#6b6259)}
+@media print{.print-tip{display:none !important}.pg-mask{display:none !important}}
+
+/* ========== 打印样式：A4，仅标题 + 英文正文（v3 / Safari 兼容） ========== */
+@page{size:A4 portrait;margin:14mm 13mm}
+
+@media print{
+  html,body{
+    width:auto !important;max-width:none !important;
+    margin:0 !important;padding:0 !important;
+    background:#fff !important;color:#111 !important;
+    -webkit-text-size-adjust:100% !important;text-size-adjust:100% !important;
+  }
+  /* 一律不打印：导航 / 元信息 / 按钮 / 导图 / 侧栏 / 译文 / 注释 / 练习 / 提示层 */
+  .anchors,.meta,.tool-row,.print-btn,.mindmap,.side,.practice,
+  .zh-block,.notes-toggle,.notes-group,.mm-switch,
+  .print-tip,.pg-mask{display:none !important}
+  .meta-row{display:block !important;margin:0 !important}
+  header{
+    position:static !important;display:block !important;
+    background:#fff !important;border:none !important;box-shadow:none !important;
+    padding:0 0 6pt !important;margin:0 !important;
+  }
+  h1{font-size:17pt !important;line-height:1.35 !important;margin:0 0 5pt !important;color:#111 !important}
+  .layout{
+    display:block !important;max-width:none !important;
+    padding:0 !important;margin:0 !important;gap:0 !important;
+  }
+  .main,main{width:100% !important;max-width:none !important;flex:none !important;min-width:0 !important}
+  .paragraph,.headline-block{
+    background:#fff !important;border:none !important;border-radius:0 !important;
+    box-shadow:none !important;padding:0 !important;margin:0 0 8pt !important;
+  }
+  .p-label{font-size:8.5pt !important;color:#777 !important;letter-spacing:.06em !important;margin:0 0 3pt !important}
+  .en-block{
+    background:#fff !important;border:none !important;border-left:2px solid #ccc !important;
+    border-radius:0 !important;box-shadow:none !important;
+    padding:1pt 0 1pt 8pt !important;
+    font-size:10pt !important;line-height:1.55 !important;color:#111 !important;
+  }
+  mark.voc{
+    background:transparent !important;border-bottom:none !important;
+    padding:0 !important;color:inherit !important;font-weight:600 !important;
+  }
+  .headline-en{font-size:12pt !important;line-height:1.45 !important;color:#111 !important}
+  .headline-sub{font-size:9.5pt !important;color:#444 !important;font-style:italic !important;margin-top:3pt !important}
+  h2,h3{page-break-after:avoid}
+  a{color:#111 !important;text-decoration:none !important}
+}
+
+/* 紧凑打印：段落数较多（≥11）时启用，把打印从 3 页压回 2 页，只改间距不改内容 */
+@media print{
+  body.print-compact .paragraph,body.print-compact .headline-block{margin:0 0 4pt !important}
+  body.print-compact .p-label{margin:0 0 2pt !important}
+  body.print-compact .en-block{line-height:1.44 !important;padding:1pt 0 1pt 7pt !important}
+  body.print-compact h1{margin:0 0 4pt !important}
+}
+
+
+/* ========== 打印视图兜底：body.print-sheet（普通规则，任何 WebKit 都生效） ========== */
+body.print-sheet{background:#fff !important;margin:0 !important;padding:0 !important}
+body.print-sheet .layout{display:block !important}
+body.print-sheet .side,body.print-sheet .mindmap,body.print-sheet .practice,
+body.print-sheet .zh-block,body.print-sheet .notes-toggle,body.print-sheet .notes-group,
+body.print-sheet .mm-switch,body.print-sheet .anchors,body.print-sheet .tool-row,
+body.print-sheet .meta,body.print-sheet .print-tip,body.print-sheet .pg-mask{display:none !important}
+body.print-sheet .meta-row{display:block !important}
+body.print-sheet .main{width:100% !important;max-width:100% !important;margin:0 !important;padding:0 !important}
+body.print-sheet header,body.print-sheet .headline-block{background:none !important;border:none !important;box-shadow:none !important;padding:0 0 5pt !important;margin:0 0 8pt !important}
+body.print-sheet .paragraph{background:none !important;border:none !important;border-radius:0 !important;box-shadow:none !important;padding:0 0 8pt !important;color:#000 !important}
+body.print-sheet .paragraph .en-block{font-size:10pt !important;line-height:1.55 !important;color:#000 !important}
+body.print-sheet mark,body.print-sheet mark.voc{background:none !important;color:inherit !important}
+body.print-sheet .p-label{color:#555 !important}
+
+/* 打印分页控制：段落序号 / 标题不孤悬页底 */
+.p-label{break-after:avoid !important;page-break-after:avoid !important}
+h1,.headline-block{break-after:avoid !important;page-break-after:avoid !important}
+
+/* 返回日历入口：文章页独立打开时（首页点击直达），顶部提供回日历链接 */
+.back-cal{display:inline-block;font-size:13px;color:#4a6fa5;text-decoration:none;padding:0 0 8px}
+.back-cal:hover{color:#2c4a7c}
+.back-cal:active{opacity:.55}
+/* 上一篇 / 下一篇 跳转 */
+.seq-nav{display:flex;gap:14px;margin:2px 0 8px;font-size:13px;flex-wrap:wrap}
+.seq-nav a{display:inline-flex;flex-direction:column;max-width:48%;text-decoration:none;color:#4a6fa5;padding:5px 12px;border:1px solid #d8e0ec;border-radius:9px;background:#f7f9fc;transition:.15s}
+.seq-nav a:hover{color:#2c4a7c;border-color:#9fb6d6;background:#eef3fa}
+.seq-nav .seq-l{font-weight:600;font-size:12px;color:#6b7d97;letter-spacing:.5px}
+.seq-nav .seq-t{font-size:13px;color:#33475f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;margin-top:1px}
+.seq-nav .seq-next{text-align:right;align-items:flex-end;margin-left:auto}
+@media print{.back-cal,.seq-nav{display:none !important}}
+body.print-sheet .back-cal,body.print-sheet .seq-nav{display:none !important}
+
+/* ===== print-hardened-v1：WebKit / Safari 打印分页加固，勿删 ===== */
+@media print{
+  html,body{height:auto !important;min-height:0 !important;overflow:visible !important}
+  /* 非正文块彻底移出流：固定定位 / 视口高元素是 Safari 空白页的头号来源 */
+  .side,.mindmap,.mm-switch,.mm-legend,.practice,.anchors,.tool-row,.meta,
+  .zh-block,.notes-toggle,.notes-group,.print-tip,.pg-mask,.back-cal,.print-btn{
+    display:none !important;position:static !important;
+    height:0 !important;min-height:0 !important;max-height:0 !important;
+    margin:0 !important;padding:0 !important;border:0 !important;
+    overflow:hidden !important;
+  }
+  /* flex 容器分页在 WebKit 上不可靠，一律摊成块级文档流 */
+  .layout,.main,main,.paragraph,.headline-block,header,section,.en-block{
+    display:block !important;float:none !important;
+    width:auto !important;max-width:none !important;
+  }
+  header{
+    position:static !important;
+    -webkit-backdrop-filter:none !important;backdrop-filter:none !important;
+  }
+  header .head-inner{
+    position:static !important;max-width:none !important;margin:0 !important;padding:0 !important;
+    background:none !important;border:0 !important;
+    -webkit-backdrop-filter:none !important;backdrop-filter:none !important;
+  }
+  /* 分页控制：只留低风险的 avoid，高块不 avoid */
+  h1{break-after:avoid !important;page-break-after:avoid !important}
+  .headline-block{break-after:auto !important;page-break-after:auto !important;
+                   break-inside:auto !important;page-break-inside:auto !important}
+  .paragraph,.en-block{break-inside:auto !important;page-break-inside:auto !important}
+  .p-label{break-after:avoid !important;page-break-after:avoid !important}
+  p{orphans:2 !important;widows:2 !important}
+}
+body.print-sheet header{position:static !important;
+  -webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+body.print-sheet .head-inner{background:none!important;border:0!important;padding:0!important;max-width:none!important}
+body.print-sheet .layout,body.print-sheet .main{display:block !important}
+/* ========== 右侧查询面板：宽屏默认收成竖条，点击展开（side-rail-v1） ========== */
+/* 平板（768–1080）：展开态是右侧抽屉浮层，正文宽度不变、不重排，只盖住右侧一小条 */
+@media (min-width:768px) and (max-width:1080px){
+  body:not(.side-collapsed) .side{
+    position:fixed;z-index:70;right:12px;
+    top:calc(var(--header-h) + 12px);
+    width:min(360px,64vw);height:calc(100vh - var(--header-h) - 24px);
+    flex:none;min-width:0;
+  }
+  body:not(.side-collapsed) .side-inner{
+    box-shadow:0 16px 40px rgba(24,25,28,.22),0 2px 8px rgba(24,25,28,.10);
+  }
+  body:not(.side-collapsed) .side-collapse{font-size:12.5px;padding:4px 8px}
+  header .head-inner{max-width:none}
+}
+@media (min-width:768px){
+  body.side-collapsed .layout{gap:14px}
+  body.side-collapsed .side{flex:0 0 60px;width:60px;min-width:0;height:auto}
+  body.side-collapsed .side-inner{
+    background:transparent;border:0;padding:0;height:auto;display:block;overflow:visible;
+  }
+  body.side-collapsed .side-head{margin:0;padding:0;display:block}
+  body.side-collapsed .side-head h2{display:none}
+  body.side-collapsed .side-collapse{
+    writing-mode:vertical-rl;-webkit-writing-mode:vertical-rl;
+    display:block;margin:0 auto;width:38px;height:auto;padding:18px 0;
+    border-radius:999px;border:1px solid var(--line);
+    background:var(--accent-light);color:var(--accent);
+    font-size:13px;letter-spacing:.2em;line-height:1;
+  }
+  body.side-collapsed .side-collapse:hover{border-color:var(--accent);filter:brightness(.98)}
+  body.side-collapsed .side-body{display:none}
+}
+/* ===== 逐段朗读 para-audio-v3 ===== */
+.p-label{display:flex;align-items:center;gap:8px}
+.p-label .p-label-text{flex:none}
+.p-audio{appearance:none;border:none;background:transparent;cursor:pointer;
+  padding:3px;line-height:0;color:var(--ink-light);border-radius:6px;
+  transition:color .15s,background .15s}
+.p-audio:hover{color:#0F6E56;background:rgba(15,110,86,.08)}
+.p-audio:focus-visible{outline:2px solid #0F6E56;outline-offset:1px}
+.p-audio svg{width:16px;height:16px;display:block}
+.p-audio .pa-w1,.p-audio .pa-w2{opacity:.45;transition:opacity .15s}
+.p-audio:hover .pa-w1,.p-audio:hover .pa-w2{opacity:.75}
+.p-audio.playing{color:#0F6E56}
+.p-audio.playing .pa-w1{opacity:1;animation:paWave 1.2s ease-in-out infinite}
+.p-audio.playing .pa-w2{opacity:1;animation:paWave 1.2s ease-in-out infinite reverse}
+@keyframes paWave{0%,100%{opacity:.2}50%{opacity:1}}
+.p-audio.error{color:#b3543e}
+@media print{.p-audio{display:none !important}}
+/* ===== 连续播放 para-audio-title-v2 ===== */
+.pa-loop{appearance:none;border:1px solid rgba(24,25,28,.25);background:transparent;cursor:pointer;
+  font:inherit;font-size:12px;line-height:1;color:var(--ink-light);
+  padding:4px 9px;border-radius:999px;transition:color .15s,background .15s,border-color .15s;
+  white-space:nowrap;flex:none}
+.pa-loop:hover{color:#0F6E56;border-color:#0F6E56;background:rgba(15,110,86,.08)}
+.pa-loop.on{color:#fff;background:#0F6E56;border-color:#0F6E56}
+.pa-loop:focus-visible{outline:2px solid #0F6E56;outline-offset:1px}
+@media print{.pa-loop{display:none !important}}
+</style>
+<style id="print-compact">@media print{
+  .paragraph,.headline-block{margin:0 0 5pt !important}
+  .p-label{margin:0 0 2pt !important}
+  .en-block{line-height:1.48 !important}
+  h1{margin:0 0 4pt !important}
+}</style>
+<style id="pager-css">
+/* 上一篇 / 下一篇：与「返回日历」同行，右侧双箭头，悬停出字 */
+.head-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.pager{display:flex;align-items:center;gap:6px;flex:none;margin:0}
+.pg-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;
+  width:30px;height:30px;border-radius:50%;flex:none;
+  color:#4a6fa5;background:rgba(74,111,165,.10);text-decoration:none;
+  font:600 15px/1 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-tap-highlight-color:transparent;transition:background .15s,color .15s,transform .15s}
+.pg-btn:hover,.pg-btn:focus-visible{background:#4a6fa5;color:#fff;transform:translateY(-1px)}
+.pg-btn:active{transform:translateY(0)}
+.pg-btn.is-off{background:transparent;color:#cfc9bd;pointer-events:none;cursor:default}
+.pg-tip{position:absolute;top:calc(100% + 7px);left:50%;
+  transform:translateX(-50%) translateY(-4px);
+  padding:4px 9px;border-radius:6px;background:#3d3a34;color:#fff;
+  font:500 12px/1.3 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  white-space:nowrap;opacity:0;visibility:hidden;pointer-events:none;z-index:90;
+  transition:opacity .15s,visibility .15s,transform .15s}
+.pg-tip:before{content:"";position:absolute;bottom:100%;left:50%;transform:translateX(-50%);
+  border:5px solid transparent;border-bottom-color:#3d3a34}
+.pg-btn:hover .pg-tip,.pg-btn:focus-visible .pg-tip{opacity:1;visibility:visible;
+  transform:translateX(-50%) translateY(0)}
+@media print{.pager{display:none !important}}
+body.print-sheet .pager{display:none !important}
+</style>
+</head>
+<body class="print-compact">
+
+<!-- ==================== 页面头部 ==================== -->
+<header>
+  <div class="head-inner">
+  <div class="head-top"><a class="back-cal" href="../../../index.html?d=2026-12-27" onclick="try{var h=new URL(this.href,location.href),r=document.referrer?new URL(document.referrer):null,f=function(p){return p.replace(/index\.html$/,'').replace(/\/$/,'')};if(history.length-1&&r&&r.origin===location.origin&&f(r.pathname)===f(h.pathname)){event.preventDefault();setTimeout(function(){history.back()},0)}}catch(e){}">← 返回日历</a><nav class="pager" aria-label="文章翻页"><a class="pg-btn pg-prev" href="/outward-reading/articles/2026/12/2026-12-26_001.reading.html" aria-label="上一篇"><span class="pg-ico" aria-hidden="true">←</span><span class="pg-tip" role="tooltip">上一篇</span></a><span class="pg-btn pg-next is-off" aria-hidden="true"><span class="pg-ico">→</span></span></nav></div>
+  <div class="meta-row">
+    <h1>This year’s most embarrassing AI oopsies</h1>
+    <div class="meta">
+      <span>日期：2026-12-27</span>
+      <span>分类：美国《快公司》外刊讲解 第1271天</span>
+      <span>阅读时长：约 12 分钟</span>
+    </div>
+  </div>
+  <div class="tool-row">
+    <nav class="anchors">
+      <a href="#main-reading">正文</a>
+      <a href="#side-panel" onclick="showTab(1)">词汇</a>
+      <a href="#side-panel" onclick="showTab(2)">专有名词</a>
+      <a href="#practice">练习</a>
+    </nav>
+    <button class="print-btn" onclick="doPrint()" title="A4 打印：仅标题与英文正文" aria-label="打印">🖨</button>
+  </div>
+  </div>
+</header>
+
+<div class="layout">
+
+  <!-- ==================== 左侧主阅读区 ==================== -->
+  <main class="main" id="main-reading">
+
+    <!-- 思维导图 -->
+        <section class="paragraph headline-block" id="p-headline">
+      <div class="p-label">快公司 · 标题</div>
+      <div class="headline-en">This year’s most <mark class="voc" data-note="n-p-headline-1">embarrassing</mark> AI <mark class="voc" data-note="n-p-headline-2">oopsies</mark></div>
+      <div class="zh-block">2026年AI十大翻车现场：从法庭到毕业典礼，连谈恋爱都能被AI搞砸</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看标题注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p-headline-1"><b>embarrassing</b> /ɪmˈbærəsɪŋ/ adj.<br>英文释义：Making someone feel ashamed, uncomfortable or socially awkward.<br>中文释义：令人尴尬的；使人难堪的；令人窘迫的<br>文中意：形容人工智能在实际应用过程中造成的各种令人难堪、出丑的事件。例句1：It was one of the most embarrassing moments of my life. 那是我人生中最令人尴尬的时刻之一。例句2：The company was forced to admit that it had made an embarrassing mistake. 该公司被迫承认自己犯了一个令人难堪的错误。</div>
+        <div class="note-item" id="n-p-headline-2"><b>oopsie</b> /ˈuːpsi/ n.<br>英文释义：A small mistake or accident, especially one that is described in a humorous or playful way.<br>中文释义：小失误；小差错；小意外；乌龙事件（非正式用语）<br>文中意：作者以轻松、戏谑的口吻指代人工智能造成的各种翻车事件，其中一些实际上带来了相当严重的后果，具有一定的讽刺意味。例句1：I made a little oopsie and sent the private message to the entire group. 我犯了个小错误，把私人消息发到了整个群里。例句2：What seemed like a harmless oopsie soon turned into a major public relations crisis. 一个看似无伤大雅的小失误很快演变成了一场严重的公关危机。</div>
+      </div>
+    </section>
+
+    <!-- Paragraph 1 -->
+        <section class="paragraph" id="p1">
+      <div class="p-label">Paragraph 1</div>
+      <div class="en-block en">This year, people used AI in some productive and exciting—even revolutionary—ways. Researchers used large language models to produce <mark class="voc" data-note="n-p1-1">novel</mark> mathematical proofs and make breakthroughs in science and physics. There were patients who <mark class="voc" data-note="n-p1-2">turned to</mark> AI for help <mark class="voc" data-note="n-p1-3">making sense of</mark> <mark class="voc" data-note="n-p1-4">symptoms</mark> that their doctors had struggled to explain.</div>
+      <div class="zh-block">今年，人们以一些富有成效、令人振奋，甚至具有革命性的方式使用人工智能。研究人员利用大语言模型提出新的数学证明，并在科学和物理学领域取得突破。还有一些患者求助于人工智能，希望弄明白那些连他们的医生都难以解释的症状。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p1-1"><b>novel</b> /ˈnɑːvl/ adj.<br>英文释义：New and different from anything that has been seen, used or known before.<br>中文释义：新颖的；新奇的；与众不同的；前所未有的<br>文中意：指研究人员借助人工智能提出了此前未曾出现过的、新的数学证明。例句1：The researchers proposed a novel solution to a long-standing problem. 研究人员针对一个长期存在的问题提出了一种新颖的解决方案。例句2：The company has adopted a novel approach to attracting younger consumers. 该公司采用了一种新颖的方式来吸引年轻消费者。</div>
+        <div class="note-item" id="n-p1-2"><b>turn to sb./sth. for help</b> /tɜːrn tuː fər help/ phr.<br>英文释义：To go to someone or use something in order to receive help, advice or support.<br>中文释义：向某人求助；借助某物寻求帮助；求助于<br>文中意：指一些患者在医生难以解释自身症状的情况下，转而向人工智能寻求帮助。例句1：When she was going through a difficult time, she turned to her closest friend for help. 当她经历一段艰难时期时，她向自己最亲密的朋友寻求帮助。例句2：A growing number of young people are turning to the internet for help with personal problems. 越来越多的年轻人正在借助互联网寻求解决个人问题的帮助。</div>
+        <div class="note-item" id="n-p1-3"><b>make sense of</b> /meɪk sens əv/ phr.<br>英文释义：To understand something that is complicated, confusing or difficult to explain.<br>中文释义：理解；弄懂；弄清楚；理清头绪<br>文中意：指患者试图借助人工智能理解自身出现的、难以解释的身体症状。例句1：I spent hours trying to make sense of the complicated financial report. 我花了好几个小时试图弄懂这份复杂的财务报告。例句2：It took her a long time to make sense of what had happened that night. 她花了很长时间才弄明白那天晚上究竟发生了什么。</div>
+        <div class="note-item" id="n-p1-4"><b>symptom</b> /ˈsɪmptəm/ n.<br>英文释义：A physical or mental change that indicates the presence of an illness or a medical condition.<br>中文释义：症状；征兆；迹象<br>文中意：指患者身体出现的、连医生都难以解释的异常表现。例句1：He described his symptoms in detail to the doctor. 他向医生详细描述了自己的症状。例句2：The growing distrust of the government is a symptom of deeper social problems. 人们对政府日益增长的不信任是更深层次社会问题的一种表现。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p2">
+      <div class="p-label">Paragraph 2</div>
+      <div class="en-block en">And then there were the people who found applications for the technology that were far less <mark class="voc" data-note="n-p2-1">fruitful</mark> and far more <mark class="voc" data-note="n-p2-2">cringe</mark>. Many hoped to use AI as a <mark class="voc" data-note="n-p2-3">shortcut</mark>, <mark class="voc" data-note="n-p2-4">only to</mark> find themselves embarrassed by the technology—or, in some cases, dealing with far more serious consequences. We looked back on 2026 and <mark class="voc" data-note="n-p2-5">rounded up</mark> some of the year’s most <mark class="voc" data-note="n-p2-6">cringeworthy</mark> AI oopsies.</div>
+      <div class="zh-block">然后，还有一些人，他们为这项技术找到了另外一些用途，成效却差得多，也令人尴尬得多。许多人原本希望利用人工智能走捷径，结果却发现自己因这项技术而出丑，甚至在某些情况下，不得不面对严重得多的后果。我们回顾了2026年，盘点了这一年中一些最令人尴尬的人工智能翻车事件。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p2-1"><b>fruitful</b> /ˈfruːtfl/ adj.<br>英文释义：Producing good, useful or successful results.<br>中文释义：富有成效的；成果丰硕的；卓有成效的；多产的<br>文中意：指人工智能的应用能够产生有价值的实际成果，文中far less fruitful表示某些应用方式的实际成效要差得多。例句1：The two countries held fruitful discussions on international cooperation. 两国就国际合作问题进行了富有成效的讨论。例句2：Their partnership proved to be particularly fruitful over the following decade. 事实证明，在随后的十年中，他们的合作取得了尤为丰硕的成果。</div>
+        <div class="note-item" id="n-p2-2"><b>cringe</b> /krɪndʒ/ adj.<br>英文释义：Extremely embarrassing or awkward, especially in a way that makes other people feel uncomfortable.<br>中文释义：令人尴尬的；令人难堪的；让人尴尬得受不了的（非正式用语）<br>文中意：指某些人使用人工智能的方式及其造成的结果令人感到十分尴尬，甚至让旁观者都替他们难为情。例句1：I watched some of my old videos and realized how cringe they were. 我看了自己以前的一些视频，才意识到它们有多令人尴尬。例句2：Many young people found the company's attempt to use internet slang extremely cringe. 许多年轻人觉得这家公司试图使用网络流行语的做法极其尴尬。</div>
+        <div class="note-item" id="n-p2-3"><b>shortcut</b> /ˈʃɔːrtkʌt/ n.<br>英文释义：A quicker or easier way of doing something or achieving a particular result.<br>中文释义：捷径；近路；简便方法；快捷方式<br>文中意：指人们希望借助人工智能减少时间和精力的投入，以更加轻松快捷的方式完成任务。例句1：There is no shortcut to mastering a foreign language. 掌握一门外语没有捷径可走。例句2：In their desire to make money quickly, many people are tempted to take shortcuts. 出于快速赚钱的渴望，许多人禁不住诱惑，想要走捷径。</div>
+        <div class="note-item" id="n-p2-4"><b>only to do sth.</b> /ˈoʊnli tə duː/ phr.<br>英文释义：Used to introduce an unexpected, disappointing or ironic result of an action.<br>中文释义：结果却……；不料竟然……；到头来却……（表示出乎意料的结果，常带有失望或讽刺意味）<br>文中意：指许多人原本希望通过人工智能走捷径，结果却事与愿违，反而让自己陷入尴尬甚至更加严重的困境。例句1：He rushed to the airport, only to discover that his flight had been canceled. 他匆忙赶到机场，结果却发现自己的航班被取消了。例句2：She spent years chasing wealth and success, only to realize that she had sacrificed her happiness along the way. 她花了多年时间追求财富和成功，到头来却发现自己在这一过程中牺牲了幸福。</div>
+        <div class="note-item" id="n-p2-5"><b>round up</b> /raʊnd ʌp/ phr.<br>英文释义：To collect or bring together a number of people, things or pieces of information for a particular purpose.<br>中文释义：汇集；收集；汇总；盘点；聚拢<br>文中意：指作者将2026年发生的一些具有代表性的人工智能翻车事件收集并整理起来，进行年度盘点。例句1：The magazine rounded up the most influential people in the technology industry. 这本杂志盘点了科技行业中最具影响力的人物。例句2：We have rounded up some of the most remarkable scientific discoveries of the past decade. 我们汇总了过去十年中一些最引人瞩目的科学发现。人尴尬的瞬间，这些片段很快在社交媒体上疯传。</div>
+        <div class="note-item" id="n-p2-6"><b>cringeworthy</b> /ˈkrɪndʒwɜːrði/ adj.<br>英文释义：So embarrassing, awkward or unpleasant that it makes someone feel uncomfortable or embarrassed on behalf of others.<br>中文释义：令人极其尴尬的；让人难堪的；令人尴尬得不忍直视的<br>文中意：形容2026年发生的一些人工智能翻车事件荒唐且令人难堪，甚至让旁观者都感到尴尬。例句1：The politician's attempt to appeal to younger voters resulted in a cringeworthy performance. 这位政客试图讨好年轻选民，结果却上演了一场令人尴尬不已的表演。例句2：The interview was filled with cringeworthy moments that quickly went viral on social media. 这场采访充满了令</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p3">
+      <div class="p-label">Paragraph 3</div>
+      <div class="en-block en">During a hearing in an <mark class="voc" data-note="n-p3-1">employment case</mark> in Illinois in November, an attorney repeatedly turned to an AI app on his phone to answer questions from U.S. District Judge Nancy Rosenstengel. The judge <mark class="voc" data-note="n-p3-2">reprimanded</mark> the lawyer and subsequently prohibited attorneys from using AI to present arguments in her courtroom. “ChatGPT, Claude, Harvey, Gemini, and other AI agents are not <mark class="voc" data-note="n-p3-3">licensed</mark> attorneys in this <mark class="voc" data-note="n-p3-4">judicial district</mark> or in any other,” the judge said, as Reuters reported. In October, a federal judge had a case reassigned after issuing a ruling last year that contained AI-generated errors. <mark class="voc" data-note="n-p3-5">Litigants</mark> have also attempted to <mark class="voc" data-note="n-p3-6">sway</mark> court decisions by <mark class="voc" data-note="n-p3-7">concealing</mark> <mark class="voc" data-note="n-p3-8">prompt injections</mark> in their legal filings.</div>
+      <div class="zh-block">11月，在美国伊利诺伊州一起劳资纠纷案件的听证会上，一名律师反复求助于手机上的人工智能应用，以回答美国联邦地区法官南希·罗森斯滕格尔提出的问题。法官训斥了这名律师，随后禁止律师在她的法庭上使用人工智能陈述论点。据路透社报道，这名法官表示：“ChatGPT、Claude、Harvey、Gemini以及其他人工智能智能体，无论是在本司法辖区还是其他任何司法辖区，都不是持有执业资格的律师。”10月，一名联邦法官经手的一起案件被重新分配给了其他法官，原因是他去年作出的一项裁定中包含人工智能生成的错误。一些诉讼当事人还试图通过在提交给法院的法律文件中隐藏提示词注入指令，来左右法院的裁决。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p3-1"><b>employment case</b> /ɪmˈplɔɪmənt keɪs/ n.<br>英文释义：A legal case involving disputes or issues related to the relationship between employers and employees.<br>中文释义：劳动纠纷案件；劳资纠纷案件；雇佣关系相关案件<br>文中意：指发生在美国伊利诺伊州的一起涉及雇佣关系的法律案件。例句1：The lawyer specializes in employment cases involving workplace discrimination. 这名律师专门处理涉及职场歧视的劳资纠纷案件。例句2：The employment case was settled before it went to trial. 这起劳资纠纷案件在开庭审判之前就达成了和解。</div>
+        <div class="note-item" id="n-p3-2"><b>reprimand</b> /ˈreprɪmænd/ v.<br>英文释义：To express strong official disapproval of someone because of something they have done wrong.<br>中文释义：正式斥责；严厉训斥；训诫；谴责<br>文中意：指法官对律师在庭审过程中反复借助人工智能回答问题的行为进行了严厉训斥。例句1：The employee was reprimanded for repeatedly arriving late for work. 这名员工因上班屡次迟到而受到训斥。例句2：The judge reprimanded the attorney for his inappropriate behavior in court. 法官因这名律师在法庭上的不当行为而对其进行了训斥。</div>
+        <div class="note-item" id="n-p3-3"><b>licensed</b> /ˈlaɪsnst/ adj.<br>英文释义：Having official permission or legal authorization to perform a particular activity or practice a profession.<br>中文释义：获得许可的；持有执照的；具有合法执业资格的<br>文中意：指依法获得律师执业资格、有权提供相应法律服务的，法官强调这些人工智能工具并不具有律师执业资格。例句1：The hospital employs only licensed medical professionals. 这家医院只聘用具有合法执业资格的医疗专业人员。例句2：She became a licensed attorney after completing her legal education and passing the bar exam. 在完成法律教育并通过律师资格考试后，她成为了一名执业律师。</div>
+        <div class="note-item" id="n-p3-4"><b>judicial district</b> /dʒuˈdɪʃl ˈdɪstrɪkt/ n.<br>英文释义：A geographical area within which a particular court or group of courts has legal authority.<br>中文释义：司法辖区；司法管辖区；法院管辖区域<br>文中意：指美国联邦地区法院依法行使司法管辖权的特定地理区域，法官强调人工智能在任何司法辖区都不具有律师执业资格。例句1：The state is divided into several judicial districts. 该州被划分为多个司法辖区。例句2：The case was transferred to another judicial district for further proceedings. 这起案件被移交至另一个司法辖区，以进行后续司法程序。</div>
+        <div class="note-item" id="n-p3-5"><b>litigant</b> /ˈlɪtɪɡənt/ n.<br>英文释义：A person or organization involved in a legal dispute or lawsuit as one of the opposing parties.<br>中文释义：诉讼当事人；诉讼一方；涉讼者<br>文中意：指参与法律诉讼、试图通过在法律文件中隐藏指令来影响法院裁决的当事人。例句1：Both litigants agreed to settle the dispute outside court. 诉讼双方同意在庭外解决争端。例句2：The high cost of legal representation places a heavy financial burden on many litigants. 高昂的法律代理费用给许多诉讼当事人带来了沉重的经济负担。</div>
+        <div class="note-item" id="n-p3-6"><b>sway</b> /sweɪ/ v.<br>英文释义：To influence someone's opinions, decisions or actions, especially by persuading them to change their position.<br>中文释义：影响；左右；说服；使动摇；摇摆<br>文中意：指一些诉讼当事人试图借助隐藏的人工智能指令干预或左右法院的裁决。例句1：The politician hoped that his speech would sway undecided voters. 这名政治家希望自己的演讲能够影响尚未作出决定的选民。例句2：A good judge should not allow personal feelings to sway important decisions. 一名优秀的法官不应让个人感情左右重要的决定。</div>
+        <div class="note-item" id="n-p3-7"><b>conceal</b> /kən siːl/ v.<br>英文释义：To deliberately hide something or prevent it from being seen, discovered or known.<br>中文释义：隐藏；隐瞒；掩盖；遮掩<br>文中意：指诉讼当事人故意将影响人工智能判断的指令隐藏在法律文件中，避免被人察觉。例句1：The company was accused of concealing important information from investors. 该公司被指控向投资者隐瞒重要信息。例句2：She made an effort to conceal her disappointment behind a polite smile. 她努力用礼貌的微笑掩饰自己的失望。</div>
+        <div class="note-item" id="n-p3-8"><b>prompt injection</b> /prɑːmpt ɪnˈdʒekʃn/ n.<br>英文释义：A technique that attempts to manipulate an AI system by introducing instructions that interfere with its intended behavior.<br>中文释义：提示词注入；提示指令注入；通过额外指令干扰人工智能正常行为的技术<br>文中意：指一些诉讼当事人在法律文件中隐藏干扰性指令，试图影响人工智能对文件的处理和判断，进而左右司法裁决。例句1：Prompt injection has become a growing security concern for companies that use artificial intelligence. 对于使用人工智能的企业而言，提示词注入已经成为一个日益突出的安全隐患。例句2：Researchers are developing new methods to protect AI systems against prompt injection. 研究人员正在开发新的方法，以保护人工智能系统免受提示词注入的影响。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p4">
+      <div class="p-label">Paragraph 4</div>
+      <div class="en-block en">Back in May, author Steven Rosenbaum was found to have included seemingly AI-generated quotes in his book, The Future of Truth. The errors included <mark class="voc" data-note="n-p4-1">fabricated</mark> quotes <mark class="voc" data-note="n-p4-2">attributed to</mark> the likes of Kara Swisher and a citation of a nonexistent book <mark class="voc" data-note="n-p4-3">purportedly</mark> written by professor Meredith Broussard. Concerningly, the subject of the book was <mark class="voc" data-note="n-p4-4">quite literally</mark> the impact of large language models and chatbots on our ability to <mark class="voc" data-note="n-p4-5">discern fact from fiction</mark>. The problem, Rosenbaum later explained, was that he himself had used AI during the writing process—<mark class="voc" data-note="n-p4-6">opening</mark> himself up to the very real risk that a chatbot <mark class="voc" data-note="n-p4-7">hallucinated</mark> a quote and <mark class="voc" data-note="n-p4-8">inserted</mark> it into his draft. There’s a simple way to avoid this, as my colleague Harry McCracken explained soon afterward: Don’t copy-paste content from AI systems directly into your drafts. Ever.</div>
+      <div class="zh-block">早在5月，作家史蒂文·罗森鲍姆就被发现，在自己的著作《真相的未来》中收录了一些看似由人工智能生成的引语。这些错误包括被安在卡拉·斯威舍等人名下的虚假引语，以及对一本根本不存在、据称由梅雷迪思·布鲁萨德教授撰写的书籍的引用。令人担忧的是，这本书所探讨的主题，恰恰就是大语言模型和聊天机器人对我们辨别真伪能力的影响。罗森鲍姆后来解释说，问题在于他本人在写作过程中使用了人工智能，从而使自己面临一个实实在在的风险，即聊天机器人可能凭空编造了一段引语，并将其插入他的书稿中。正如我的同事哈里·⻨克拉肯随后不久所解释的那样，避免这种情况有一个简单的方法：不要将人工智能系统生成的内容直接复制粘贴到你的草稿中。永远不要。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p4-1"><b>fabricated</b> /ˈfæbrɪkeɪtɪd/ adj.<br>英文释义：Invented or made up rather than based on real facts or events.<br>中文释义：捏造的；伪造的；虚构的；编造的<br>文中意：指书中某些所谓的名人引语实际上是凭空编造出来的，并非相关人士真正说过或写过的话。例句1：The newspaper was criticized for publishing a story based on fabricated evidence. 这家报纸因发表了一篇基于伪造证据的报道而受到批评。例句2：The investigation revealed that much of the research was based on fabricated data. 调查显示，这项研究的很大一部分建立在捏造的数据之上。</div>
+        <div class="note-item" id="n-p4-2"><b>attribute A to B</b> /əˈtrɪbjuːt tuː/ phr.<br>英文释义：To regard something as being caused by a particular person or thing, or to believe that something was said, written or created by someone.<br>中文释义：将A归因于B；认为A出自B；将某言论或作品归于某人名下<br>文中意：文中使用过去分词attributed作后置定语，修饰fabricated quotes，指这些捏造的引语被错误地归在了卡拉·斯威舍等人的名下。例句1：She attributed her success to years of hard work and determination. 她将自己的成功归功于多年来的努力和决心。例句2：The famous quote is often mistakenly attributed to Albert Einstein. 这句名言经常被错误地认为出自阿尔伯特·爱因斯坦之口。</div>
+        <div class="note-item" id="n-p4-3"><b>purportedly</b> /pərˈpɔːrtɪdli/ adv.<br>英文释义：According to what is claimed or believed to be true, although the claim may not be reliable or accurate.<br>中文释义：据称；据说；号称；相传（常暗示真实性存疑）<br>文中意：指那本根本不存在的书据称是由梅雷迪思·布鲁萨德教授撰写的，强调这一说法并不可信。例句1：The document was purportedly signed by the former president. 据称，这份文件是由前总统签署的。例句2：The company advertised a product that could purportedly reverse the aging process. 这家公司为一款据称能够逆转衰老过程的产品做广告。</div>
+        <div class="note-item" id="n-p4-4"><b>quite literally</b> /kwaɪt ˈlɪtərəli/ phr.<br>英文释义：Used to emphasize that something is exactly true in the ordinary meaning of the words, without exaggeration.<br>中文释义：确确实实地；毫不夸张地说；从字面意义上来说；恰恰就是<br>文中意：强调这本书所讨论的主题确确实实就是人工智能如何影响人类辨别真伪的能力，从而凸显书中出现虚假信息的讽刺性。例句1：The invention of the smartphone has quite literally changed the way we communicate. 智能手机的发明确确实实改变了我们的交流方式。例句2：The entire village was quite literally buried under the snow. 整个村庄确确实实被埋在了积雪之下。</div>
+        <div class="note-item" id="n-p4-5"><b>discern fact from fiction</b> /dɪˈsɜːrn fækt frəm ˈfɪkʃn/ phr.<br>英文释义：To recognize and distinguish what is true or real from what is invented, false or imaginary.<br>中文释义：辨别真伪；区分事实与虚构；分辨真实信息与虚假信息<br>文中意：指人类在面对大语言模型和聊天机器人生成的信息时，识别哪些内容真实可靠、哪些内容属于虚构或捏造的能力。例句1：In the age of social media, it is becoming increasingly difficult to discern fact from fiction. 在社交媒体时代，辨别真伪正变得越来越困难。例句2：Children need to develop critical thinking skills to discern fact from fiction online. 儿童需要培养批判性思维能力，以辨别网络信息的真伪。</div>
+        <div class="note-item" id="n-p4-6"><b>open oneself up to sth.</b> /ˈoʊpən wʌnˈself ʌp tə/ phr.<br>英文释义：To put oneself in a position where one may be affected by something, especially criticism, danger or an unpleasant experience.<br>中文释义：使自己面临某种风险；使自己容易受到某种影响；使自己暴露于……之下<br>文中意：指罗森鲍姆在写作过程中使用人工智能，从而使自己面临聊天机器人编造引语并将其写入书稿的风险。例句1：By sharing too much personal information online, you may open yourself up to unnecessary risks. 在网上分享过多个人信息，可能会使自己面临不必要的风险。例句2：The politician opened himself up to criticism by making such a controversial statement. 这名政客因发表如此具有争议性的言论而招致批评。</div>
+        <div class="note-item" id="n-p4-7"><b>hallucinate</b> /həˈluːsɪneɪt/ v.<br>英文释义：To see or hear things that do not exist, or, in the context of artificial intelligence, to generate false or invented information that appears convincing.<br>中文释义：产生幻觉；出现幻视或幻听；（人工智能）产生幻觉，生成看似可信却并不真实的信息<br>文中意：指聊天机器人凭空编造了一段看似真实、实际上却并未出自相关人士之口的引语。例句1：After several days without sleep, he began to hallucinate. 连续几天没有睡觉之后，他开始产生幻觉。例句2：AI systems sometimes hallucinate academic references that sound convincing but do not actually exist. 人工智能系统有时会编造一些听起来可信、实际上却根本不存在的学术参考文献。</div>
+        <div class="note-item" id="n-p4-8"><b>insert</b> /ɪnˈsɜːrt/ v.<br>英文释义：To put something into something else or add information, words or pictures to a document.<br>中文释义：插入；加入；添加；嵌入<br>文中意：指聊天机器人将凭空编造的引语添加到罗森鲍姆正在撰写的书稿之中。例句1：The editor suggested inserting a short introduction at the beginning of the article. 编辑建议在文章开头加入一段简短的引言。例句2：Several new paragraphs were inserted into the final version of the report. 报告的最终版本中加入了几个新的段落。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p5">
+      <div class="p-label">Paragraph 5</div>
+      <div class="en-block en">AI was a major topic of discussion at this year’s college graduation speeches, often to students’ <mark class="voc" data-note="n-p5-1">jeers</mark> and <mark class="voc" data-note="n-p5-2">boos</mark>. But at Glendale Community College in Arizona, AI was the subject of <mark class="voc" data-note="n-p5-3">ridicule</mark> for a different reason. <mark class="voc" data-note="n-p5-4">In a failed bid to</mark> make a graduation ceremony more efficient, school officials turned to an AI-powered tool to <mark class="voc" data-note="n-p5-5">read off</mark> graduates’ names. <mark class="voc" data-note="n-p5-6">Surprise, surprise</mark>: The robot <mark class="voc" data-note="n-p5-7">ended up</mark> mispronouncing many students’ names and <mark class="voc" data-note="n-p5-8">skipping</mark> other students entirely. In <mark class="voc" data-note="n-p5-9">outsourcing</mark> a seemingly simple task to AI, the school had <mark class="voc" data-note="n-p5-10">managed to</mark> <mark class="voc" data-note="n-p5-11">botch</mark> one of the most meaningful moments of a graduation ceremony. Glendale ended up apologizing. Unfortunately, administrators haven’t totally <mark class="voc" data-note="n-p5-12">learned</mark> their lesson: A similar incident recently occurred at a graduation in Malaysia.</div>
+      <div class="zh-block">人工智能是今年大学毕业演讲中的一个重要话题，却常常引来学生们的嘲笑声和嘘声。然而，在亚利桑那州的格伦代尔社区学院，人工智能却因为另一个原因成为了嘲笑的对象。为了提高毕业典礼的效率，校方尝试使用一款由人工智能驱动的工具念出毕业生的名字，但这一尝试以失败告终。果然不出所料，机器人最终念错了许多学生的名字，甚至直接跳过了另外一些学生。学校将一项看似简单的任务外包给人工智能，结果竟然搞砸了毕业典礼上最有意义的时刻之一。格伦代尔社区学院最终为此道歉。遗憾的是，学校管理人员似乎还没有完全吸取教训，最近马来西亚的一场毕业典礼上也发生了类似事件。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p5-1"><b>jeer</b> /dʒɪr/ n.<br>英文释义：A rude or mocking remark or shout intended to show disrespect or make fun of someone.<br>中文释义：嘲笑声；讥讽声；起哄声；奚落<br>文中意：指学生们在毕业演讲中听到有关人工智能的话题时发出的带有嘲讽或不满情绪的声音。例句1：The politician's speech was interrupted by jeers from the audience. 这名政客的演讲被观众的嘲笑声打断了。例句2：The players walked off the field amid the jeers of disappointed fans. 球员们在失望的球迷们的嘲讽声中离开了球场。</div>
+        <div class="note-item" id="n-p5-2"><b>boo</b> /buː/ n.<br>英文释义：A loud sound made by an audience or crowd to express disapproval, dislike or disappointment.<br>中文释义：嘘声；喝倒彩声；表示不满的声音<br>文中意：指毕业典礼上的学生们通过发出嘘声来表达对演讲中有关人工智能内容的不满或反感。例句1：The announcement was greeted with loud boos from the crowd. 这项消息公布后，人群中响起了响亮的嘘声。例句2：The referee's controversial decision drew boos from both sides of the stadium. 裁判这一颇具争议的判罚引来了体育场两边观众的嘘声。</div>
+        <div class="note-item" id="n-p5-3"><b>ridicule</b> /ˈrɪdɪkjuːl/ n.<br>英文释义：Unkind laughter or comments that make someone or something appear foolish or ridiculous.<br>中文释义：嘲笑；讥讽；奚落；愚弄<br>文中意：文中the subject of ridicule表示嘲笑的对象，指人工智能因在毕业典礼上念错或漏念学生姓名而遭到嘲笑。例句1：His unconventional ideas initially made him the subject of ridicule. 他那些不同寻常的想法起初使他成为了众人嘲笑的对象。例句2：Many people are afraid to express their true opinions for fear of ridicule. 许多人因为害怕受到嘲笑而不敢表达自己的真实想法。</div>
+        <div class="note-item" id="n-p5-4"><b>in a failed bid to do sth.</b> /ɪn ə feɪld bɪd tə duː/ phr.<br>英文释义：In an unsuccessful attempt to achieve a particular aim or accomplish something.<br>中文释义：试图做某事却以失败告终；为了实现某个目标而进行了一次失败的尝试<br>文中意：指校方原本希望通过使用人工智能提高毕业典礼的效率，但这一尝试最终以失败告终。例句1：The company lowered its prices in a failed bid to attract more customers. 该公司试图通过降价吸引更多顾客，却未能如愿。例句2：The government introduced a series of measures in a failed bid to control rising housing prices. 政府出台了一系列措施，试图遏制不断上涨的房价，却未能取得成功。</div>
+        <div class="note-item" id="n-p5-5"><b>read off</b> /riːd ɔːf/ phr.<br>英文释义：To read something aloud directly from a written or printed list, document or screen.<br>中文释义：照着念；逐一读出；按照名单或屏幕上的内容宣读<br>文中意：指人工智能工具按照毕业生名单逐一念出学生的姓名。例句1：The teacher read off the names of the students who had passed the examination. 老师按照名单逐一念出了通过考试的学生的名字。例句2：Instead of making eye contact with the audience, he simply read the figures off the screen. 他没有与观众进行眼神交流，只是照着屏幕念出了那些数字。</div>
+        <div class="note-item" id="n-p5-6"><b>surprise, surprise idiom</b> /sərˈpraɪz sərˈpraɪz/<br>英文释义：An expression used ironically to show that something is not surprising at all, especially when an expected or disappointing event occurs.<br>中文释义：果然不出所料；一点也不意外；我就知道会这样（通常带有讽刺或挖苦意味）<br>文中意：作者以反讽的口吻表示，人工智能最终念错甚至漏掉学生姓名的结果在他看来毫不令人意外。例句1：He promised to arrive on time and, surprise, surprise, he was late again. 他承诺会准时到达，结果果然不出所料，他又迟到了。例句2：The company promised to improve its customer service, but surprise, surprise, nothing has changed. 这家公司承诺改善客户服务，但毫不意外，什么都没有改变。</div>
+        <div class="note-item" id="n-p5-7"><b>end up doing sth.</b> /end ʌp ˈduːɪŋ/ phr.<br>英文释义：To finally do something or reach a particular situation, especially one that was not originally planned or expected.<br>中文释义：最终做了某事；结果却……；到头来……；最终落得某种结果<br>文中意：文中两次使用这一表达，分别指人工智能最终念错或漏掉学生姓名，以及学校最终不得不为此道歉。例句1：We planned to have a quiet dinner at home but ended up going to a restaurant. 我们原本计划在家安静地吃顿晚饭，结果却去了餐厅。例句2：He tried to save money by buying a cheaper computer but ended up spending more on repairs. 他试图通过购买一台更便宜的电脑来省钱，结果却在维修上花了更多的钱。</div>
+        <div class="note-item" id="n-p5-8"><b>skip</b> /skɪp/ v.<br>英文释义：To leave something or someone out, either deliberately or accidentally, instead of including them in a sequence or activity.<br>中文释义：跳过；略过；遗漏；跳读；不参加<br>文中意：指人工智能在宣读毕业生名单时完全漏掉了部分学生，根本没有念出他们的名字。例句1：The speaker accidentally skipped an important section of his presentation. 演讲者不小心跳过了演示文稿中的一个重要部分。例句2：She was so busy preparing for the meeting that she skipped breakfast. 她忙于准备会议，以至于没有吃早餐。</div>
+        <div class="note-item" id="n-p5-9"><b>outsource</b> /ˈaʊtsɔːrs/ v.<br>英文释义：To arrange for someone or something outside an organization to perform work or provide services that would otherwise be done internally.<br>中文释义：外包；将工作交由外部人员或机构完成；将任务交给其他工具或系统处理<br>文中意：指学校将原本由人负责的宣读毕业生姓名的任务交给人工智能工具完成。例句1：Many companies outsource their customer service operations to reduce costs. 许多公司将客户服务业务外包，以降低成本。例句2：As artificial intelligence becomes more advanced, people are increasingly outsourcing everyday tasks to machines. 随着人工智能变得越来越先进，人们越来越多地将日常任务交给机器完成。</div>
+        <div class="note-item" id="n-p5-10"><b>manage to do sth.</b> /ˈmænɪdʒ tə duː/ phr.<br>英文释义：To succeed in doing something, especially something difficult, or, ironically, to do something unfortunate or undesirable.<br>中文释义：设法做成某事；成功做到某事；竟然做出了某事（有时带有讽刺意味）<br>文中意：原本表示设法成功做成某事，此处作者带有明显的讽刺意味，表示学校竟然“成功地”搞砸了毕业典礼上最有意义的时刻之一。例句1：Despite the heavy traffic, we managed to arrive at the airport on time. 尽管交通拥堵，我们还是设法准时到达了机场。例句2：He somehow managed to ruin the surprise party that we had spent weeks planning. 他竟然把我们花了好几个星期精心筹备的惊喜派对给搞砸了。</div>
+        <div class="note-item" id="n-p5-11"><b>botch</b> /bɑːtʃ/ v.<br>英文释义：To do something badly or carelessly, usually because of a lack of skill or attention, and thereby spoil it.<br>中文释义：搞砸；弄糟；笨拙地做坏；把事情办砸（非正式用语）<br>文中意：指学校由于将宣读毕业生姓名的任务交给人工智能，结果破坏了毕业典礼上对学生而言极其重要且具有纪念意义的时刻。例句1：The company botched the launch of its highly anticipated new product. 这家公司搞砸了备受期待的新产品发布活动。例句2：A nervous mistake caused him to botch the most important interview of his career. 一次因紧张而犯下的错误使他搞砸了职业生涯中最重要的一场面试。</div>
+        <div class="note-item" id="n-p5-12"><b>learn one's lesson idiom</b> /lɜːrn wʌnz ˈlesn/<br>英文释义：To understand from an unpleasant experience that one should behave differently in the future or avoid making the same mistake again.<br>中文释义：吸取教训；吃一堑，长一智；从错误或失败中获得经验<br>文中意：指学校管理人员尚未完全从此前人工智能搞砸毕业典礼的事件中吸取教训，以至于类似事件再次发生。例句1：After losing a large amount of money, he finally learned his lesson. 在损失了一大笔钱之后，他终于吸取了教训。例句2：The fact that the same mistake keeps happening suggests that the company has not learned its lesson. 同样的错误一再发生，说明这家公司还没有吸取教训。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p6">
+      <div class="p-label">Paragraph 6</div>
+      <div class="en-block en">A growing number of hikers and outdoor explorers are turning to tools like ChatGPT and Gemini for advice on navigating <mark class="voc" data-note="n-p6-1">trails</mark>. This strategy, unfortunately, doesn’t <mark class="voc" data-note="n-p6-2">play to</mark> the technology’s strong suits and has left people in some pretty <mark class="voc" data-note="n-p6-3">dicey</mark> safety situations. Consider the incident in October in which a 16-year-old hiker in British Columbia, who’d planned his route with the help of Claude, ended up trapped on a dangerous <mark class="voc" data-note="n-p6-4">ledge</mark> and had to be rescued. In Northern California, a group of hikers attempting to climb Mount Shasta also needed to be rescued after relying on AI to plan their trip and packing insufficient supplies. Another (less serious) hiking-related AI oopsie occurred in the Pyrenees, where two hikers set off with a map generated by ChatGPT. The technology <mark class="voc" data-note="n-p6-5">led</mark> them astray, and they eventually required the help of a <mark class="voc" data-note="n-p6-6">park ranger</mark>.</div>
+      <div class="zh-block">越来越多的徒步旅行者和户外探险者正在求助于ChatGPT和Gemini等工具，寻求有关如何在山间小径上辨别路线的建议。遗憾的是，这种做法并没有发挥这项技术的长处，反而让人们陷入了一些相当危险的处境。以10月份发生的一起事件为例，加拿大不列颠哥伦比亚省的一名16岁徒步旅行者在Claude的帮助下规划了自己的路线，最终却被困在一处危险的岩壁突出平台上，不得不接受救援。在北加利福尼亚州，一群试图攀登沙斯塔山的徒步旅行者，在依靠人工智能规划行程且携带的补给物资不足的情况下，最终也需要接受救援。另一起（没那么严重的）与徒步旅行有关的人工智能翻车事件发生在比利牛斯山脉，两名徒步旅行者带着一张由ChatGPT生成的地图出发了。这项技术把他们带错了路，最终他们不得不寻求公园巡护员的帮助。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p6-1"><b>trail</b> /treɪl/ n.<br>英文释义：A path through the countryside, forests or mountains, especially one used for walking or hiking.<br>中文释义：小径；山间小道；徒步路线；踪迹；痕迹<br>文中意：指徒步旅行者在山区、森林等自然环境中行走和探索的路线或小径。例句1：The narrow trail led us through a forest and across a small river. 这条狭窄的小径引领我们穿过一片森林，越过一条小河。例句2：The mountain offers several hiking trails with spectacular views. 这座山拥有多条可以欣赏壮丽景色的徒步路线。</div>
+        <div class="note-item" id="n-p6-2"><b>play to one's strong suits</b> /pleɪ tə wʌnz strɔːŋ suːts/ phr.<br>英文释义：To make good use of the abilities, skills or qualities that someone or something is particularly good at.<br>中文释义：发挥某人的长处；充分利用自身优势；发挥某事物的强项<br>文中意：原文使用否定形式，表示让人工智能为徒步旅行者规划实际的户外路线，并没有发挥这项技术真正擅长的能力。其中strong suit原指纸牌游戏中具有优势的花色，后引申为强项、长处。例句1：A good manager knows how to play to each employee's strong suits. 一名优秀的管理者知道如何发挥每一名员工的长处。例句2：The new role allows her to play to her strong suits, particularly her communication skills. 这个新职位使她能够发挥自己的优势，尤其是她的沟通能力。</div>
+        <div class="note-item" id="n-p6-3"><b>dicey</b> /ˈdaɪsi/ adj.<br>英文释义：Involving danger, risk or uncertainty, especially when the outcome is difficult to predict.<br>中文释义：危险的；冒险的；存在风险的；不确定的（非正式用语）<br>文中意：指一些徒步旅行者由于依赖人工智能提供的路线建议而陷入了安全受到威胁、结果难以预料的处境。文中pretty dicey表示相当危险的。例句1：Things started to get a little dicey when the weather suddenly changed. 当天气突然变化时，情况开始变得有些危险。例句2：Investing all your savings in a single company can be a dicey decision. 将全部积蓄投资于一家公司可能是一个相当冒险的决定。</div>
+        <div class="note-item" id="n-p6-4"><b>ledge</b> /ledʒ/ n.<br>英文释义：A narrow, flat surface that sticks out from a vertical surface, especially on the side of a cliff or mountain.<br>中文释义：岩壁上突出的狭窄平台；岩架；壁架；窗台<br>文中意：指悬崖或陡峭山壁上向外突出的一小块狭窄平地，这名徒步旅行者正是被困在了这样一处危险的位置。例句1：The climber found himself standing on a narrow ledge high above the valley. 这名登山者发现自己站在山谷上方一处狭窄的岩壁平台上。例句2：A small bird landed on the window ledge outside her bedroom. 一只小⻦落在了她卧室外面的窗台上。</div>
+        <div class="note-item" id="n-p6-5"><b>lead sb. astray idiom</b> /liːd əˈstreɪ/<br>英文释义：To cause someone to go in the wrong direction, make a wrong decision or behave in a dishonest or harmful way.<br>中文释义：把某人带错路；误导某人；将某人引入歧途；使某人误入歧途<br>文中意：指ChatGPT生成的地图提供了错误的路线指引，导致两名徒步旅行者偏离正确路线。该表达既可以表示实际方向上的迷路，也可以引申为思想或行为上的误导。例句1：The outdated map led us astray, and we ended up several miles from our destination. 这张过时的地图把我们带错了路，结果我们距离目的地还有好几英里。例句2：Young people can easily be led astray by misleading information on social media. 年轻人很容易受到社交媒体上误导性信息的影响而误入歧途。</div>
+        <div class="note-item" id="n-p6-6"><b>park ranger</b> /pɑːrk ˈreɪndʒər/ n.<br>英文释义：A person employed to protect and manage a national park or natural area and assist people who visit it.<br>中文释义：公园巡护员；国家公园管理员；自然保护区巡护员<br>文中意：指最终为两名因使用ChatGPT生成的地图而迷路的徒步旅行者提供帮助的公园工作人员。例句1：The park ranger guided the lost tourists back to the main trail. 公园巡护员带领迷路的游客回到了主要的徒步路线。例句2：Park rangers are responsible for protecting wildlife and assisting visitors in emergencies. 公园巡护员负责保护野生动物，并在紧急情况下为游客提供帮助。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p7">
+      <div class="p-label">Paragraph 7</div>
+      <div class="en-block en"><mark class="voc" data-note="n-p7-1">For all</mark> the <mark class="voc" data-note="n-p7-2">scolding</mark> of college students for turning to ChatGPT, academics <mark class="voc" data-note="n-p7-3">are</mark> also using the technology in some <mark class="voc" data-note="n-p7-4">decidedly</mark> unprofessional ways. This year saw researchers, often desperate for research citations, inserting prompt injections into <mark class="voc" data-note="n-p7-5">journal submissions</mark> in hopes of somehow <mark class="voc" data-note="n-p7-6">convincing</mark> a chatbot to give them a <mark class="voc" data-note="n-p7-7">favorable</mark> review during the evaluation process. The problem extends to university administrators, too. In October, Dartmouth <mark class="voc" data-note="n-p7-8">provost</mark> Santiago Schnell resigned after a university investigation found that he’d used AI in his academic papers and public writing without properly disclosing it, in violation of publishers’ policies.</div>
+      <div class="zh-block">尽管大学生因为求助于ChatGPT而受到种种批评，学术界人士自己也在以一些明显不专业的方式使用这项技术。今年，一些研究人员由于迫切希望自己的研究成果获得引用，便在提交给学术期刊的论文中插入提示词注入指令，希望能以某种方式说服聊天机器人在评审过程中给予他们有利的评价。这一问题也波及了大学管理人员。10月，达特茅斯学院教务长圣地亚哥·施内尔辞职。此前，校方的一项调查发现，他在学术论文和公开发表的文章中使用了人工智能，却没有按规定披露这一情况，违反了出版机构的政策。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p7-1"><b>for all</b> /fər ɔːl/ phr.<br>英文释义：Despite something or in spite of a particular fact, situation or quality.<br>中文释义：尽管；虽然；即使；纵然<br>文中意：相当于despite或in spite of，引导让步状语，表示尽管大学生因为使用ChatGPT而受到种种批评，学术界人士自己也存在不当使用人工智能的行为。例句1：For all his wealth and success, he still felt deeply unhappy. 尽管拥有财富和成功，他内心仍然感到非常不快乐。例句2：For all the progress we have made, there is still a long way to go. 尽管我们已经取得了种种进步，但仍然有很长的路要走。</div>
+        <div class="note-item" id="n-p7-2"><b>scolding</b> /ˈskoʊldɪŋ/ n.<br>英文释义：An act of speaking angrily to someone because they have done something wrong.<br>中文释义：训斥；责骂；斥责；数落<br>文中意：指大学生因为使用ChatGPT而受到的种种批评和责备。例句1：The boy received a severe scolding from his parents for lying about his grades. 这个男孩因为谎报自己的成绩而受到了父母的严厉训斥。例句2：Constant scolding can damage a child's confidence and self-esteem. 不断的责骂可能会损害孩子的自信心和自尊心。</div>
+        <div class="note-item" id="n-p7-3"><b>be desperate for sth.</b> /bi ˈdespərət fər/ phr.<br>英文释义：To want or need something extremely badly, especially because of a difficult or urgent situation.<br>中文释义：极度渴望某物；迫切需要某物；急于得到某物<br>文中意：指一些研究人员迫切希望自己的学术研究成果能够获得更多引用。文中often desperate for research citations为形容词短语作补充说明，解释这些研究人员的行为动机。例句1：Many young people are desperate for recognition and approval from others. 许多年轻人极度渴望得到他人的认可与肯定。例句2：The company is desperate for additional funding to avoid bankruptcy. 这家公司迫切需要额外的资金来避免破产。</div>
+        <div class="note-item" id="n-p7-4"><b>decidedly</b> /dɪˈsaɪdɪdli/ adv.<br>英文释义：In a way that is very clear, definite or obvious, leaving little room for doubt.<br>中文释义：明显地；确实地；毫无疑问地；显然<br>文中意：用于修饰unprofessional，强调这些学术界人士使用人工智能的某些方式明显缺乏专业性，带有作者鲜明的批评态度。例句1：The public's reaction to the government's proposal was decidedly negative. 公众对政府这项提议的反应明显是负面的。例句2：Her attitude toward the project became decidedly more positive after the meeting. 会议结束后，她对这个项目的态度明显变得更加积极。</div>
+        <div class="note-item" id="n-p7-5"><b>journal submission</b> /ˈdʒɜːrnl səbˈmɪʃn/ n.<br>英文释义：A research paper, article or other academic work sent to a scholarly journal for review and possible publication.<br>中文释义：期刊投稿；提交给学术期刊的论文或稿件<br>文中意：指研究人员提交给学术期刊、等待审核和发表的论文，其中一些稿件被插入了试图干扰人工智能评审的隐藏指令。例句1：The editor receives hundreds of journal submissions from researchers around the world every month. 这名编辑每月都会收到来自世界各地研究人员的数百篇期刊投稿。例句2：All journal submissions must meet the publisher's academic and ethical standards. 所有期刊投稿都必须符合出版机构的学术和道德标准。</div>
+        <div class="note-item" id="n-p7-6"><b>convince sb. to do sth.</b> /kənˈvɪns tə duː/ phr.<br>英文释义：To persuade someone to do something by giving them reasons or influencing their opinion.<br>中文释义：说服某人做某事；使某人相信并采取某种行动<br>文中意：指一些研究人员试图通过隐藏指令影响聊天机器人，使其在学术评审过程中给予自己的论文正面评价。例句1：She eventually convinced her parents to support her decision to study abroad. 她最终说服了父母支持她出国留学的决定。例句2：The entrepreneur struggled to convince investors to support his ambitious project. 这名企业家费尽心思试图说服投资者支持他雄心勃勃的项目。</div>
+        <div class="note-item" id="n-p7-7"><b>favorable</b> /ˈfeɪvərəbl/ adj.<br>英文释义：Expressing approval or support, or creating conditions that are helpful or advantageous to someone.<br>中文释义：赞同的；肯定的；正面的；有利的；有利于成功的<br>文中意：文中a favorable review指研究人员希望获得的积极、肯定且有利于论文发表的评审意见。例句1：The film received favorable reviews from both critics and audiences. 这部电影获得了影评人和观众的一致好评。例句2：The government is trying to create a more favorable environment for small businesses. 政府正试图为小型企业创造更加有利的发展环境。</div>
+        <div class="note-item" id="n-p7-8"><b>provost</b> /ˈproʊvoʊst/ n.<br>英文释义：A senior official at a college or university who is usually responsible for academic affairs and educational policies.<br>中文释义：大学教务长；学术事务负责人；主管教学与学术事务的高级行政官员<br>文中意：指圣地亚哥·施内尔在达特茅斯学院担任的高级管理职务，主要负责学校的学术事务和教学管理。例句1：The university appointed a new provost to oversee its academic programs. 这所大学任命了一位新教务长，负责监督学校的教学项目。例句2：The provost announced a series of reforms aimed at improving academic standards. 教务长宣布了一系列旨在提高学术标准的改革措施。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p8">
+      <div class="p-label">Paragraph 8</div>
+      <div class="en-block en">This year was the year of agents, which means it was also the year of agent <mark class="voc" data-note="n-p8-1">whoopsies</mark>. There was the <mark class="voc" data-note="n-p8-2">weird</mark> incident in Toronto, reported by The Guardian, that involved Facebook’s Muse initiating a Marketplace transaction without ever notifying the seller and <mark class="voc" data-note="n-p8-3">leaving</mark> a <mark class="voc" data-note="n-p8-4">prospective</mark> buyer in the lurch. There have been other embarrassing AI <mark class="voc" data-note="n-p8-5">fails</mark>: Using an agent to write an email, <mark class="voc" data-note="n-p8-6">only for</mark> the person to suspect AI and say no. There was the Meta AI engineer who let an agent run her email <mark class="voc" data-note="n-p8-7">inbox</mark>, only for her to lose control of the agent, which then <mark class="voc" data-note="n-p8-8">proceeded to</mark> delete her emails.</div>
+      <div class="zh-block">今年是人工智能智能体之年，这也意味着今年同样是智能体频频翻车的一年。据《卫报》报道，多伦多发生了一起离奇事件，Facebook旗下的Muse在完全没有通知卖家的情况下，就在Marketplace交易平台上发起了一笔交易，让一名潜在买家陷入了无人理会的窘境。除此之外，还有其他令人尴尬的人工智能翻车事件：有人使用智能体撰写电子邮件，结果收件人怀疑邮件是由人工智能生成的，于是直接拒绝了对方。还有一名Meta的人工智能工程师，她让一个智能体管理自己的电子邮箱，结果却失去了对这个智能体的控制，随后它竟然开始删除她的电子邮件。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p8-1"><b>whoopsie</b> /ˈwʊpsi/ n.<br>英文释义：A small mistake, accident or embarrassing incident, especially one described in a humorous or playful way.<br>中文释义：小失误；小意外；乌龙事件；令人尴尬的差错（非正式用语）<br>文中意：与文章标题中的oopsie含义相近，作者用轻松、戏谑的口吻描述人工智能智能体在自主执行任务过程中出现的各种失误和荒唐事件。例句1：I made a little whoopsie and accidentally deleted the entire folder. 我犯了个小错误，不小心删除了整个文件夹。例句2：What the company described as a minor whoopsie resulted in millions of dollars in losses. 这家公司口中所谓的一个小失误，却造成了数百万美元的损失。</div>
+        <div class="note-item" id="n-p8-2"><b>weird</b> /wɪrd/ adj.<br>英文释义：Very strange, unusual or unexpected, especially in a way that is difficult to understand or explain.<br>中文释义：奇怪的；古怪的；离奇的；不可思议的<br>文中意：指发生在多伦多的一起令人费解的事件，人工智能智能体在完全没有通知卖家的情况下自行发起了一笔交易。例句1：There was something weird about the way he behaved during the interview. 他在采访过程中的表现有些奇怪。例句2：It feels weird to hear an AI system speaking in my own voice. 听到人工智能系统用我自己的声音说话，感觉很奇怪。</div>
+        <div class="note-item" id="n-p8-3"><b>leave sb. in the lurch idiom</b> /liːv ɪn ðə lɜːrtʃ/<br>英文释义：To leave someone in a difficult or unpleasant situation without the help or support they need or expect.<br>中文释义：在某人需要帮助时将其抛下；使某人陷入无人援助的困境；把某人晾在一边；在关键时刻掉链子<br>文中意：指人工智能智能体擅自发起交易却没有通知卖家，导致潜在买家得不到预期的回应和配合，陷入了无人理会的尴尬境地。例句1：He promised to help me move, but he left me in the lurch at the last minute. 他答应帮我搬家，却在最后一刻把我一个人丢下了。例句2：The sudden closure of the travel agency left hundreds of tourists in the lurch. 这家旅行社突然倒闭，使数百名游客陷入了孤立无援的困境。</div>
+        <div class="note-item" id="n-p8-4"><b>prospective</b> /prəˈspektɪv/ adj.<br>英文释义：Expected or likely to become a particular thing or to do a particular thing in the future.<br>中文释义：潜在的；未来可能成为……的；有望成为……的；预期的<br>文中意：文中a prospective buyer指有意购买商品、可能与卖家达成交易的潜在买家。例句1：The real estate agent showed several prospective buyers around the apartment. 房地产经纪人带领几名潜在买家参观了这套公寓。例句2：The university organizes campus tours for prospective students and their families. 这所大学为有意申请入学的学生及其家人组织校园参观活动。</div>
+        <div class="note-item" id="n-p8-5"><b>fail</b> /feɪl/ n.<br>英文释义：An unsuccessful or embarrassing attempt to do something, especially one that is noticeable or amusing to others.<br>中文释义：失败；失误；出丑的行为；翻车事件（非正式用语）<br>文中意：此处fail作可数名词使用，指人工智能在执行任务时出现的令人尴尬或啼笑皆非的失败案例。例句1：His attempt to impress his colleagues turned into an embarrassing fail. 他原本想给同事们留下深刻印象，结果却尴尬地出丑了。例句2：The company's latest advertising campaign was widely described as an epic fail. 这家公司最新的广告活动被广泛形容为一次彻头彻尾的失败。</div>
+        <div class="note-item" id="n-p8-6"><b>only for sb. to do sth.</b> /ˈoʊnli fər tə duː/ phr.<br>英文释义：Used to introduce an unexpected, disappointing or ironic result involving a different person or thing.<br>中文释义：结果某人却……；不料某人竟然……；到头来某人却……（表示出乎意料的结果）<br>文中意：文中两次使用这一结构，分别表示有人使用人工智能撰写邮件，结果收件人却怀疑邮件由人工智能生成并拒绝了对方，以及一名工程师让智能体管理邮箱，结果自己却失去了对它的控制。其中for引出不定式的逻辑主语。例句1：I spent hours preparing dinner, only for him to cancel our plans at the last minute. 我花了几个小时准备晚餐，结果他却在最后一刻取消了我们的约定。例句2：The parents worked hard to send their son abroad, only for him to return home a month later. 父母辛勤工作供儿子出国，结果他却在一个月后回了家。</div>
+        <div class="note-item" id="n-p8-7"><b>inbox</b> /ˈɪnbɑːks/ n.<br>英文释义：The place in an email or messaging system where incoming messages are received and stored.<br>中文释义：电子邮箱的收件箱；消息收件箱<br>文中意：指这名Meta人工智能工程师交由人工智能智能体管理的电子邮箱收件箱。例句1：When I returned from vacation, there were more than five hundred unread emails in my inbox. 当我度假回来时，我的收件箱里有五百多封未读邮件。例句2：She spends the first thirty minutes of every morning organizing her inbox. 她每天早上都会先花三十分钟整理自己的收件箱。</div>
+        <div class="note-item" id="n-p8-8"><b>proceed to do sth.</b> /prəˈsiːd tə duː/ phr.<br>英文释义：To do something after completing another action, or to continue to do something, sometimes in a surprising or unexpected way.<br>中文释义：接着做某事；继而做某事；随后开始做某事（有时带有惊讶或讽刺意味）<br>文中意：指人工智能智能体在脱离工程师的控制之后，紧接着竟然开始删除她的电子邮件，进一步凸显了事情发展的荒诞性。例句1：After introducing herself, she proceeded to explain the purpose of the meeting. 在介绍完自己之后，她接着解释了这次会议的目的。例句2：He ignored everyone's advice and proceeded to make exactly the same mistake again. 他无视所有人的建议，接着竟然又犯了一模一样的错误。</div>
+      </div>
+    </section>
+
+    <section class="paragraph" id="p9">
+      <div class="p-label">Paragraph 9</div>
+      <div class="en-block en">Many have been dating-related: There was one incident where a software engineer, using OpenClaw for AI assistance, ended up—<mark class="voc" data-note="n-p9-1">without</mark> his knowledge—posting a <mark class="voc" data-note="n-p9-2">dating profile</mark> of him that described him as “looking for love.” Another example occurred when a GQ writer, experimenting with running agents on a Mac Mini, discovered one of his agents had started texting a woman he’d been dating, again without his knowledge, and complaining about <mark class="voc" data-note="n-p9-3">API credits</mark>. A third such <mark class="voc" data-note="n-p9-4">mishap</mark>, <mark class="voc" data-note="n-p9-5">recounted</mark> on social media, when a man also used Muse to send flowers to his girlfriend, only for the AI to sign the <mark class="voc" data-note="n-p9-6">affixed</mark> card with its own <mark class="voc" data-note="n-p9-7">pet name</mark> for the chatbot.</div>
+      <div class="zh-block">许多翻车事件都与约会有关。有这样一起事件，一名软件工程师使用OpenClaw为自己提供人工智能辅助，结果在他本人毫不知情的情况下，一份描述他正在“寻找爱情”的交友资料竟然被发布了出来。另一起事件发生在一名《GQ》杂志撰稿人身上，他在一台MacMini电脑上尝试运行多个智能体，却发现其中一个智能体竟然开始给一名一直在与他约会的女性发短信，同样是在他毫不知情的情况下，甚至还向对方抱怨起了自己的API额度。社交媒体上还流传着第三起类似的乌龙事件，一名男子也使用Muse给自己的女朋友送花，结果人工智能却在随花附送的卡片上签下了聊天机器人自己的昵称。</div>
+      <button class="notes-toggle" onclick="toggleNotes(this)">查看本段注释</button>
+      <div class="notes-group">
+        <div class="note-item" id="n-p9-1"><b>without one's knowledge</b> /wɪˈðaʊt wʌnz ˈnɑːlɪdʒ/ phr.<br>英文释义：Without someone being aware that something is happening or has happened.<br>中文释义：在某人不知情的情况下；瞒着某人；在某人毫不知晓的情况下<br>文中意：文章两次使用这一表达，强调人工智能智能体在主人毫不知情的情况下，擅自发布交友资料或给主人的约会对象发送短信。例句1：His personal information was shared with several companies without his knowledge. 在他毫不知情的情况下，他的个人信息被分享给了多家公司。例句2：She discovered that her photographs had been posted online without her knowledge. 她发现自己的照片在她不知情的情况下被发布到了网上。</div>
+        <div class="note-item" id="n-p9-2"><b>dating profile</b> /ˈdeɪtɪŋ ˈproʊfaɪl/ n.<br>英文释义：A description of a person on a dating website or application that usually includes personal information, photographs, interests and relationship preferences.<br>中文释义：交友资料；约会平台上的个人简介；婚恋网站上的个人档案<br>文中意：指在这名软件工程师毫不知情的情况下被发布的个人交友资料，其中将他描述为一个正在寻找爱情的人。例句1：She spent an entire evening choosing the perfect photograph for her dating profile. 她花了整整一个晚上为自己的交友资料挑选最合适的照片。例句2：His dating profile described him as an adventurous person who loved traveling and photography. 他的交友资料将他描述为一个热爱旅行和摄影、富有冒险精神的人。</div>
+        <div class="note-item" id="n-p9-3"><b>API credits</b> /ˌeɪ piː ˈaɪ ˈkredɪts/ n.<br>英文释义：Units of prepaid value or allocated usage that can be spent on requests made through an application programming interface.<br>中文释义：API调用额度；接口使用额度；用于支付软件接口调用费用的预付余额或可用额度<br>文中意：指人工智能智能体在调用相关人工智能服务时可以消耗的额度。文中最具喜剧效果的地方在于，智能体竟然向主人的约会对象抱怨起了自己的使用额度。例句1：The developer purchased additional API credits to keep the application running. 开发人员购买了额外的API调用额度，以维持应用程序的运行。例句2：The company used up its monthly API credits much faster than expected. 该公司耗尽每月API调用额度的速度远比预期快。</div>
+        <div class="note-item" id="n-p9-4"><b>mishap</b> /ˈmɪshæp/ n.<br>英文释义：An unlucky accident or unfortunate event, especially one that is not particularly serious.<br>中文释义：小意外；不幸的事故；小差错；倒霉事；乌龙事件<br>文中意：指人工智能智能体在处理主人恋爱相关事务时闹出的乌龙，与文章标题中的oopsie 及第八段中的whoopsie形成呼应。例句1：Despite a few minor mishaps, the wedding ceremony went smoothly. 尽管出现了几次小意外，婚礼还是顺利举行了。例句2：A series of unfortunate mishaps turned their romantic vacation into a nightmare. 一连串倒霉的意外让他们原本浪漫的假期变成了一场噩梦。</div>
+        <div class="note-item" id="n-p9-5"><b>recount</b> /rɪˈkaʊnt/ v.<br>英文释义：To tell someone about something that happened, especially by describing the events in detail.<br>中文释义：讲述；叙述；详细描述；回忆并讲述<br>文中意：文中recounted on social media为过去分词短语作后置定语，修饰mishap，指这起人工智能送花闹出的乌龙事件由他人在社交媒体上讲述和分享。例句1：The survivor recounted the terrifying moments before the accident. 这名幸存者讲述了事故发生前令人恐惧的时刻。例句2：In her autobiography, she recounted her childhood experiences in remarkable detail. 在自传中，她极其详细地讲述了自己的童年经历。</div>
+        <div class="note-item" id="n-p9-6"><b>affixed</b> /əˈfɪkst/ adj.<br>英文释义：Attached, fastened or stuck to something else.<br>中文释义：附上的；粘贴在……上的；固定在……上的<br>文中意：文中the affixed card指附在鲜花上的留言卡片，affixed为动词affix的过去分词，在此作定语修饰card。例句1：The package arrived with a small handwritten note affixed to the outside. 包裹送到时，外面附着一张手写的小纸条。例句2：The label affixed to the bottle contained important safety information. 贴在瓶子上的标签包含重要的安全信息。</div>
+        <div class="note-item" id="n-p9-7"><b>pet name</b> /ˈpet neɪm/ n.<br>英文释义：A special or affectionate name given to someone, especially a person one loves or feels close to.<br>中文释义：昵称；爱称；亲昵称呼；小名<br>文中意：指人工智能在送给女朋友的鲜花卡片上使用了聊天机器人自己的昵称。这里的pet具有亲昵、宠爱的含义，并非指宠物。例句1：Her grandmother had a special pet name for her that no one else used. 她的祖母给她取了一个只有祖母才会使用的亲昵称呼。例句2：Many couples use pet names to express affection and emotional intimacy. 许多情侣使用爱称来表达爱意和情感上的亲密。</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 右侧查询面板 ==================== -->
+  <aside class="side" id="side-panel">
+    <div class="side-inner">
+      <div class="side-head">
+        <h2>查询面板</h2>
+        <button class="side-collapse" onclick="toggleSide()">收起面板</button>
+      </div>
+
+      <div class="side-body" id="side-body">
+
+        <div class="search-box">
+          <input type="text" id="search-input" placeholder="输入单词 / 短语，实时检索全文…"
+                 oninput="doSearch(this.value)">
+          <div class="search-result" id="search-result"></div>
+        </div>
+
+        <div class="tab-panes">
+          <div class="tab-pane active" id="tab-1">
+            <div class="tab-list" id="vocab-list">
+<div class="row" id="v-1"><div class="row-top"><span class="w en">embarrassing</span><span class="ph en">/ɪmˈbærəsɪŋ/</span><a class="src" href="#p-headline">标题</a></div><div class="def">英文释义：Making someone feel ashamed, uncomfortable or socially awkward.</div></div>
+<div class="row" id="v-2"><div class="row-top"><span class="w en">oopsie</span><span class="ph en">/ˈuːpsi/</span><a class="src" href="#p-headline">标题</a></div><div class="def">英文释义：A small mistake or accident, especially one that is described in a humorous or playful way.</div></div>
+<div class="row" id="v-3"><div class="row-top"><span class="w en">novel</span><span class="ph en">/ˈnɑːvl/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：New and different from anything that has been seen, used or known before.</div></div>
+<div class="row" id="v-4"><div class="row-top"><span class="w en">turn to sb./sth. for help</span><span class="ph en">/tɜːrn tuː fər help/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：To go to someone or use something in order to receive help, advice or support.</div></div>
+<div class="row" id="v-5"><div class="row-top"><span class="w en">make sense of</span><span class="ph en">/meɪk sens əv/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：To understand something that is complicated, confusing or difficult to explain.</div></div>
+<div class="row" id="v-6"><div class="row-top"><span class="w en">symptom</span><span class="ph en">/ˈsɪmptəm/</span><a class="src" href="#p1">¶1</a></div><div class="def">英文释义：A physical or mental change that indicates the presence of an illness or a medical condition.</div></div>
+<div class="row" id="v-7"><div class="row-top"><span class="w en">fruitful</span><span class="ph en">/ˈfruːtfl/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：Producing good, useful or successful results.</div></div>
+<div class="row" id="v-8"><div class="row-top"><span class="w en">cringe</span><span class="ph en">/krɪndʒ/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：Extremely embarrassing or awkward, especially in a way that makes other people feel uncomfortable.</div></div>
+<div class="row" id="v-9"><div class="row-top"><span class="w en">shortcut</span><span class="ph en">/ˈʃɔːrtkʌt/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：A quicker or easier way of doing something or achieving a particular result.</div></div>
+<div class="row" id="v-10"><div class="row-top"><span class="w en">only to do sth.</span><span class="ph en">/ˈoʊnli tə duː/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：Used to introduce an unexpected, disappointing or ironic result of an action.</div></div>
+<div class="row" id="v-11"><div class="row-top"><span class="w en">round up</span><span class="ph en">/raʊnd ʌp/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：To collect or bring together a number of people, things or pieces of information for a particular purpose.</div></div>
+<div class="row" id="v-12"><div class="row-top"><span class="w en">cringeworthy</span><span class="ph en">/ˈkrɪndʒwɜːrði/</span><a class="src" href="#p2">¶2</a></div><div class="def">英文释义：So embarrassing, awkward or unpleasant that it makes someone feel uncomfortable or embarrassed on behalf of others.</div></div>
+<div class="row" id="v-13"><div class="row-top"><span class="w en">employment case</span><span class="ph en">/ɪmˈplɔɪmənt keɪs/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：A legal case involving disputes or issues related to the relationship between employers and employees.</div></div>
+<div class="row" id="v-14"><div class="row-top"><span class="w en">reprimand</span><span class="ph en">/ˈreprɪmænd/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：To express strong official disapproval of someone because of something they have done wrong.</div></div>
+<div class="row" id="v-15"><div class="row-top"><span class="w en">licensed</span><span class="ph en">/ˈlaɪsnst/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：Having official permission or legal authorization to perform a particular activity or practice a profession.</div></div>
+<div class="row" id="v-16"><div class="row-top"><span class="w en">judicial district</span><span class="ph en">/dʒuˈdɪʃl ˈdɪstrɪkt/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：A geographical area within which a particular court or group of courts has legal authority.</div></div>
+<div class="row" id="v-17"><div class="row-top"><span class="w en">litigant</span><span class="ph en">/ˈlɪtɪɡənt/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：A person or organization involved in a legal dispute or lawsuit as one of the opposing parties.</div></div>
+<div class="row" id="v-18"><div class="row-top"><span class="w en">sway</span><span class="ph en">/sweɪ/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：To influence someone's opinions, decisions or actions, especially by persuading them to change their position.</div></div>
+<div class="row" id="v-19"><div class="row-top"><span class="w en">conceal</span><span class="ph en">/kən siːl/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：To deliberately hide something or prevent it from being seen, discovered or known.</div></div>
+<div class="row" id="v-20"><div class="row-top"><span class="w en">prompt injection</span><span class="ph en">/prɑːmpt ɪnˈdʒekʃn/</span><a class="src" href="#p3">¶3</a></div><div class="def">英文释义：A technique that attempts to manipulate an AI system by introducing instructions that interfere with its intended behavior.</div></div>
+<div class="row" id="v-21"><div class="row-top"><span class="w en">fabricated</span><span class="ph en">/ˈfæbrɪkeɪtɪd/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：Invented or made up rather than based on real facts or events.</div></div>
+<div class="row" id="v-22"><div class="row-top"><span class="w en">attribute A to B</span><span class="ph en">/əˈtrɪbjuːt tuː/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：To regard something as being caused by a particular person or thing, or to believe that something was said, written or created by someone.</div></div>
+<div class="row" id="v-23"><div class="row-top"><span class="w en">purportedly</span><span class="ph en">/pərˈpɔːrtɪdli/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：According to what is claimed or believed to be true, although the claim may not be reliable or accurate.</div></div>
+<div class="row" id="v-24"><div class="row-top"><span class="w en">quite literally</span><span class="ph en">/kwaɪt ˈlɪtərəli/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：Used to emphasize that something is exactly true in the ordinary meaning of the words, without exaggeration.</div></div>
+<div class="row" id="v-25"><div class="row-top"><span class="w en">discern fact from fiction</span><span class="ph en">/dɪˈsɜːrn fækt frəm ˈfɪkʃn/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：To recognize and distinguish what is true or real from what is invented, false or imaginary.</div></div>
+<div class="row" id="v-26"><div class="row-top"><span class="w en">open oneself up to sth.</span><span class="ph en">/ˈoʊpən wʌnˈself ʌp tə/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：To put oneself in a position where one may be affected by something, especially criticism, danger or an unpleasant experience.</div></div>
+<div class="row" id="v-27"><div class="row-top"><span class="w en">hallucinate</span><span class="ph en">/həˈluːsɪneɪt/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：To see or hear things that do not exist, or, in the context of artificial intelligence, to generate false or invented information that appears convincing.</div></div>
+<div class="row" id="v-28"><div class="row-top"><span class="w en">insert</span><span class="ph en">/ɪnˈsɜːrt/</span><a class="src" href="#p4">¶4</a></div><div class="def">英文释义：To put something into something else or add information, words or pictures to a document.</div></div>
+<div class="row" id="v-29"><div class="row-top"><span class="w en">jeer</span><span class="ph en">/dʒɪr/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：A rude or mocking remark or shout intended to show disrespect or make fun of someone.</div></div>
+<div class="row" id="v-30"><div class="row-top"><span class="w en">boo</span><span class="ph en">/buː/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：A loud sound made by an audience or crowd to express disapproval, dislike or disappointment.</div></div>
+<div class="row" id="v-31"><div class="row-top"><span class="w en">ridicule</span><span class="ph en">/ˈrɪdɪkjuːl/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：Unkind laughter or comments that make someone or something appear foolish or ridiculous.</div></div>
+<div class="row" id="v-32"><div class="row-top"><span class="w en">in a failed bid to do sth.</span><span class="ph en">/ɪn ə feɪld bɪd tə duː/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：In an unsuccessful attempt to achieve a particular aim or accomplish something.</div></div>
+<div class="row" id="v-33"><div class="row-top"><span class="w en">read off</span><span class="ph en">/riːd ɔːf/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：To read something aloud directly from a written or printed list, document or screen.</div></div>
+<div class="row" id="v-34"><div class="row-top"><span class="w en">surprise, surprise idiom</span><span class="ph en">/sərˈpraɪz sərˈpraɪz/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：An expression used ironically to show that something is not surprising at all, especially when an expected or disappointing event occurs.</div></div>
+<div class="row" id="v-35"><div class="row-top"><span class="w en">end up doing sth.</span><span class="ph en">/end ʌp ˈduːɪŋ/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：To finally do something or reach a particular situation, especially one that was not originally planned or expected.</div></div>
+<div class="row" id="v-36"><div class="row-top"><span class="w en">skip</span><span class="ph en">/skɪp/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：To leave something or someone out, either deliberately or accidentally, instead of including them in a sequence or activity.</div></div>
+<div class="row" id="v-37"><div class="row-top"><span class="w en">outsource</span><span class="ph en">/ˈaʊtsɔːrs/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：To arrange for someone or something outside an organization to perform work or provide services that would otherwise be done internally.</div></div>
+<div class="row" id="v-38"><div class="row-top"><span class="w en">manage to do sth.</span><span class="ph en">/ˈmænɪdʒ tə duː/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：To succeed in doing something, especially something difficult, or, ironically, to do something unfortunate or undesirable.</div></div>
+<div class="row" id="v-39"><div class="row-top"><span class="w en">botch</span><span class="ph en">/bɑːtʃ/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：To do something badly or carelessly, usually because of a lack of skill or attention, and thereby spoil it.</div></div>
+<div class="row" id="v-40"><div class="row-top"><span class="w en">learn one's lesson idiom</span><span class="ph en">/lɜːrn wʌnz ˈlesn/</span><a class="src" href="#p5">¶5</a></div><div class="def">英文释义：To understand from an unpleasant experience that one should behave differently in the future or avoid making the same mistake again.</div></div>
+<div class="row" id="v-41"><div class="row-top"><span class="w en">trail</span><span class="ph en">/treɪl/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：A path through the countryside, forests or mountains, especially one used for walking or hiking.</div></div>
+<div class="row" id="v-42"><div class="row-top"><span class="w en">play to one's strong suits</span><span class="ph en">/pleɪ tə wʌnz strɔːŋ suːts/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：To make good use of the abilities, skills or qualities that someone or something is particularly good at.</div></div>
+<div class="row" id="v-43"><div class="row-top"><span class="w en">dicey</span><span class="ph en">/ˈdaɪsi/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：Involving danger, risk or uncertainty, especially when the outcome is difficult to predict.</div></div>
+<div class="row" id="v-44"><div class="row-top"><span class="w en">ledge</span><span class="ph en">/ledʒ/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：A narrow, flat surface that sticks out from a vertical surface, especially on the side of a cliff or mountain.</div></div>
+<div class="row" id="v-45"><div class="row-top"><span class="w en">lead sb. astray idiom</span><span class="ph en">/liːd əˈstreɪ/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：To cause someone to go in the wrong direction, make a wrong decision or behave in a dishonest or harmful way.</div></div>
+<div class="row" id="v-46"><div class="row-top"><span class="w en">park ranger</span><span class="ph en">/pɑːrk ˈreɪndʒər/</span><a class="src" href="#p6">¶6</a></div><div class="def">英文释义：A person employed to protect and manage a national park or natural area and assist people who visit it.</div></div>
+<div class="row" id="v-47"><div class="row-top"><span class="w en">for all</span><span class="ph en">/fər ɔːl/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：Despite something or in spite of a particular fact, situation or quality.</div></div>
+<div class="row" id="v-48"><div class="row-top"><span class="w en">scolding</span><span class="ph en">/ˈskoʊldɪŋ/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：An act of speaking angrily to someone because they have done something wrong.</div></div>
+<div class="row" id="v-49"><div class="row-top"><span class="w en">be desperate for sth.</span><span class="ph en">/bi ˈdespərət fər/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：To want or need something extremely badly, especially because of a difficult or urgent situation.</div></div>
+<div class="row" id="v-50"><div class="row-top"><span class="w en">decidedly</span><span class="ph en">/dɪˈsaɪdɪdli/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：In a way that is very clear, definite or obvious, leaving little room for doubt.</div></div>
+<div class="row" id="v-51"><div class="row-top"><span class="w en">journal submission</span><span class="ph en">/ˈdʒɜːrnl səbˈmɪʃn/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：A research paper, article or other academic work sent to a scholarly journal for review and possible publication.</div></div>
+<div class="row" id="v-52"><div class="row-top"><span class="w en">convince sb. to do sth.</span><span class="ph en">/kənˈvɪns tə duː/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：To persuade someone to do something by giving them reasons or influencing their opinion.</div></div>
+<div class="row" id="v-53"><div class="row-top"><span class="w en">favorable</span><span class="ph en">/ˈfeɪvərəbl/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：Expressing approval or support, or creating conditions that are helpful or advantageous to someone.</div></div>
+<div class="row" id="v-54"><div class="row-top"><span class="w en">provost</span><span class="ph en">/ˈproʊvoʊst/</span><a class="src" href="#p7">¶7</a></div><div class="def">英文释义：A senior official at a college or university who is usually responsible for academic affairs and educational policies.</div></div>
+<div class="row" id="v-55"><div class="row-top"><span class="w en">whoopsie</span><span class="ph en">/ˈwʊpsi/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：A small mistake, accident or embarrassing incident, especially one described in a humorous or playful way.</div></div>
+<div class="row" id="v-56"><div class="row-top"><span class="w en">weird</span><span class="ph en">/wɪrd/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：Very strange, unusual or unexpected, especially in a way that is difficult to understand or explain.</div></div>
+<div class="row" id="v-57"><div class="row-top"><span class="w en">leave sb. in the lurch idiom</span><span class="ph en">/liːv ɪn ðə lɜːrtʃ/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：To leave someone in a difficult or unpleasant situation without the help or support they need or expect.</div></div>
+<div class="row" id="v-58"><div class="row-top"><span class="w en">prospective</span><span class="ph en">/prəˈspektɪv/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：Expected or likely to become a particular thing or to do a particular thing in the future.</div></div>
+<div class="row" id="v-59"><div class="row-top"><span class="w en">fail</span><span class="ph en">/feɪl/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：An unsuccessful or embarrassing attempt to do something, especially one that is noticeable or amusing to others.</div></div>
+<div class="row" id="v-60"><div class="row-top"><span class="w en">only for sb. to do sth.</span><span class="ph en">/ˈoʊnli fər tə duː/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：Used to introduce an unexpected, disappointing or ironic result involving a different person or thing.</div></div>
+<div class="row" id="v-61"><div class="row-top"><span class="w en">inbox</span><span class="ph en">/ˈɪnbɑːks/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：The place in an email or messaging system where incoming messages are received and stored.</div></div>
+<div class="row" id="v-62"><div class="row-top"><span class="w en">proceed to do sth.</span><span class="ph en">/prəˈsiːd tə duː/</span><a class="src" href="#p8">¶8</a></div><div class="def">英文释义：To do something after completing another action, or to continue to do something, sometimes in a surprising or unexpected way.</div></div>
+<div class="row" id="v-63"><div class="row-top"><span class="w en">without one's knowledge</span><span class="ph en">/wɪˈðaʊt wʌnz ˈnɑːlɪdʒ/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：Without someone being aware that something is happening or has happened.</div></div>
+<div class="row" id="v-64"><div class="row-top"><span class="w en">dating profile</span><span class="ph en">/ˈdeɪtɪŋ ˈproʊfaɪl/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：A description of a person on a dating website or application that usually includes personal information, photographs, interests and relationship preferences.</div></div>
+<div class="row" id="v-65"><div class="row-top"><span class="w en">API credits</span><span class="ph en">/ˌeɪ piː ˈaɪ ˈkredɪts/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：Units of prepaid value or allocated usage that can be spent on requests made through an application programming interface.</div></div>
+<div class="row" id="v-66"><div class="row-top"><span class="w en">mishap</span><span class="ph en">/ˈmɪshæp/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：An unlucky accident or unfortunate event, especially one that is not particularly serious.</div></div>
+<div class="row" id="v-67"><div class="row-top"><span class="w en">recount</span><span class="ph en">/rɪˈkaʊnt/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：To tell someone about something that happened, especially by describing the events in detail.</div></div>
+<div class="row" id="v-68"><div class="row-top"><span class="w en">affixed</span><span class="ph en">/əˈfɪkst/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：Attached, fastened or stuck to something else.</div></div>
+<div class="row" id="v-69"><div class="row-top"><span class="w en">pet name</span><span class="ph en">/ˈpet neɪm/</span><a class="src" href="#p9">¶9</a></div><div class="def">英文释义：A special or affectionate name given to someone, especially a person one loves or feels close to.</div></div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="tab-2">
+            <div class="tab-list" id="proper-list">
+<div class="row" id="pn-1"><div class="row-top"><span class="w">International Mathematical Olympiad / 人工智能与国际数学奥林匹克竞赛</span></div><div class="def">国际数学奥林匹克竞赛，简称IMO，创办于1959年，是全球最具影响力的青少年数学竞赛之一，长期以来也被视为衡量人类高级数学推理能力的重要赛事。2025年，谷歌旗下人工智能研究机构Google DeepMind开发的Gemini Deep Think高级版本成功解答了六道竞赛题中的五道，以42分满分中的35分达到了金牌水平。更值得关注的是，该模型能够直接理解自然语言描述的数学问题，并给出相应的推理过程。这一突破标志着人工智能在复杂逻辑推理、数学证明和科学研究领域取得了重要进展。</div></div>
+<div class="row" id="pn-2"><div class="row-top"><span class="w">AI-Assisted Healthcare / 人工智能辅助医疗</span></div><div class="def">随着大语言模型的发展，越来越多的患者开始尝试使用人工智能整理病史、理解医学术语、分析检查报告以及寻找可能解释自身症状的线索。尤其对于一些长期无法获得明确诊断的患者而言，人工智能提供了一种获取和整理医学信息的新途径。2024年，世界卫生组织（WHO）发布了关于医疗领域大型多模态模型的伦理与治理指南，提出40多项建议，关注人工智能在医疗健康领域的应用及其潜在风险。由于人工智能仍可能生成错误信息、遗漏重要病史或产生偏见，其提供的信息需要经过专业医疗人员的判断和核实。</div></div>
+<div class="row" id="pn-3"><div class="row-top"><span class="w">Automation Bias / 自动化偏误</span></div><div class="def">自动化偏误是心理学和人机交互研究中的一个重要概念，指人们在使用自动化系统时，容易过度相信机器提供的建议，从而降低主动搜集信息、核实事实和独立判断的意愿。这一现象早在生成式人工智能出现之前就已经受到研究者关注。例如，当导航软件提供错误路线时，一些驾驶者即使发现现实道路与导航信息存在明显矛盾，也可能继续按照系统指示行驶。研究发现，自动化系统虽然能够减少某些人为错误，却也可能引入新的错误。本文中依赖人工智能回答法官问题、规划登山路线等事件，都可以从自动化偏误的角度进行理解。</div></div>
+<div class="row" id="pn-4"><div class="row-top"><span class="w">AI Hallucination / 人工智能幻觉</span></div><div class="def">人工智能幻觉是指生成式人工智能以流畅、自信且看似合理的方式生成实际上错误或缺乏事实依据的信息，例如捏造学术论文、法律案例、历史事件、名人名言以及参考书目。大语言模型的基础训练目标之一是根据已有文本预测接下来可能出现的内容，因此语言表达的合理性与事实真实性并不总是一致。OpenAI在2025年发表的研究中指出，传统的训练与评估机制有时会鼓励模型在不确定答案时进行猜测，因为猜测可能获得分数，而承认不知道往往无法得分。这也解释了为什么人工智能有时能够一本正经地说出根本不存在的事情。</div></div>
+<div class="row" id="pn-5"><div class="row-top"><span class="w">Name Reading / 美国大学毕业典礼中的姓名宣读仪式</span></div><div class="def">美国高校毕业典礼通常被称为commencement ceremony，其中commencement本身具有“开始”的含义，象征着毕业生即将开启人生的新阶段。在许多学校或学院举行的毕业仪式上，毕业生会依次走上舞台，由主持人宣读姓名，并与校方代表握手、合影。对于许多家庭而言，听到孩子的名字被正式宣读，意味着多年的学习、经济投入和家庭付出终于获得公开认可。因此，即使宣读姓名只需要短短几秒钟，这一环节也承载着强烈的个人身份认同、家庭荣誉感和仪式感。这也解释了为什么AI念错名字会引发如此强烈的不满。<div class="def role">依据《快公司》2026-12-27 报道。</div></div></div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="tab-3">
+            <div class="p-nav">
+<a href="#p-headline">标题 · 快公司<span class="hint">2026年AI十大翻车现场：从法庭到毕业典礼，连谈恋爱都能被AI搞砸</span></a>
+<a href="#p1">Paragraph 1<span class="hint">This year, people used AI in some …</span></a>
+<a href="#p2">Paragraph 2<span class="hint">And then there were the people who…</span></a>
+<a href="#p3">Paragraph 3<span class="hint">During a hearing in an employment …</span></a>
+<a href="#p4">Paragraph 4<span class="hint">Back in May, author Steven Rosenba…</span></a>
+<a href="#p5">Paragraph 5<span class="hint">AI was a major topic of discussion…</span></a>
+<a href="#p6">Paragraph 6<span class="hint">A growing number of hikers and out…</span></a>
+<a href="#p7">Paragraph 7<span class="hint">For all the scolding of college st…</span></a>
+<a href="#p8">Paragraph 8<span class="hint">This year was the year of agents, …</span></a>
+<a href="#p9">Paragraph 9<span class="hint">Many have been dating-related: The…</span></a>
+              </div>
+          </div>
+        </div>
+
+        <div class="tab-bar">
+          <button class="tab-btn active" onclick="showTab(1,this)">1 词汇</button>
+          <button class="tab-btn" onclick="showTab(2,this)">2 专有名词</button>
+          <button class="tab-btn" onclick="showTab(3,this)">3 段落导航</button>
+        </div>
+
+      </div><!-- /side-body -->
+    </div>
+  </aside>
+
+</div><!-- /layout -->
+
+<!-- ==================== 底部翻译练习 ==================== -->
+<section class="practice" id="practice">
+  <h2>练习</h2>
+
+  <div class="fold" id="fold-exercise">
+    <button class="fold-head" onclick="toggleFold('fold-exercise')">
+      <span>练习题</span><span class="arrow">▶</span>
+    </button>
+    <div class="fold-body">请根据今天学习的文章，用 80–100个英文单词复述文章内容。<br><br>1. 2026年，人工智能帮助研究人员在科学领域取得突破。然而，许多人试图利用人工智能走捷径，结果却面临意想不到的后果。（参考词汇：make breakthroughs, shortcut, only to do, consequence）<br><br>2. 一名律师在法庭上求助于人工智能，而一本探讨如何辨别真伪的书中竟然出现了捏造的引语。（参考词汇：attorney, turn to, discern fact from fiction, fabricated quotes）<br><br>3. 一所大学试图借助人工智能提高毕业典礼的效率，结果却念错或漏掉了学生的名字。一些依赖人工智能规划路线的徒步旅行者甚至需要接受救援。（参考词汇：in a bid to, mispronounce, skip, rely on, rescue）<br><br>4. 一些研究人员试图干预学术评审，一名大学教务长也因未按规定披露人工智能的使用情况而辞职。（参考词汇：academic, favorable review, provost, disclose, resign）<br><br>请根据今天学习的文章，用 80–100个英文单词复述文章内容。<br><br>5. 人工智能智能体甚至出现了失控的情况，包括擅自删除电子邮件以及在主人不知情的情况下联系其约会对象。（参考词汇：AI agent, lose control of, delete, without one's knowledge, text）<br><br>思考题<br><br>If you were organizing a graduation ceremony, would you let AI read out the graduates’ names to improve efficiency? Why or why not?<br><br>如果由你负责组织一场毕业典礼，你会为了提高效率而让人工智能宣读毕业生的姓名吗？为什么？<br><br>（参考词汇：efficiency, meaningful, outsource, graduation ceremony, mispronounce,personal experience, human connection, responsibility, once-in-a-lifetime, technology）</div>
+  </div>
+
+  <div class="fold" id="fold-answer">
+    <button class="fold-head" onclick="toggleFold('fold-answer')">
+      <span>参考答案</span><span class="arrow">▶</span>
+    </button>
+    <div class="fold-body">参考答案：<br><br>In 2026, AI helped researchers make breakthroughs, but many people used it as a shortcut, only to face unexpected consequences. A lawyer turned to AI in court, and a book about discerning fact from fiction included fabricated quotes. At one graduation ceremony, AI mispronounced some names and skipped others. Hikers who relied on AI needed rescue. Some researchers tried to influence academic reviews, while a university official resigned after failing to disclose his use of AI properly. One agent deleted emails. Another texted a woman without its user’s knowledge.<br><br>2026年，人工智能帮助研究人员取得了突破，但许多人却将其当作走捷径的工具，结果面临意想不到的后果。一名律师在法庭上求助于人工智能，而一本关于辨别真伪的书中却包含了捏造的引语。在一场毕业典礼上，人工智能念错了一些人的名字，还漏掉了另外一些人。依赖人工智能的徒步旅行者需要接受救援。一些研究人员试图影响学术评审，而一名大学管理人员因未按规定披露自己使用人工智能的情况而辞职。一个智能体删除了电子邮件，另一个则在使用者不知情的情况下给一名女性发送了短信。<br><br>参考答案：(思考题）<br><br>I would let AI help me practice reading names, but I would ask a person to read them at the ceremony. For the school, reading hundreds of names is a routine task. For my parents, hearing my name might be the most meaningful moment of the day. If the reader made a mistake, I would want someone to stop, apologize and say my name again.<br><br>我会让人工智能帮助我练习姓名的发音，但我会请一个人在毕业典礼上亲自宣读这些名字。对于学校而言，宣读数百个名字是一项例行工作。然而，对于我的父母而言，听到我的名字可能是那一天最有意义的时刻。如果宣读者念错了名字，我希望有人能够停下来，道歉，然后重新念一遍我的名字。</div>
+  </div>
+</section>
+
+<script>
+/* ========== 极简原生 JS：折叠 / 搜索高亮 / 面板显隐 ========== */
+
+/* ========== 打印：桌面 / iPad / Android 直调；iPhone 走分享菜单；微信先回浏览器 ========== */
+function printTip(msg, ms){
+  var old = document.getElementById('print-tip');
+  if(old && old.parentNode) old.parentNode.removeChild(old);
+  var t = document.createElement('div');
+  t.id = 'print-tip';
+  t.className = 'print-tip';
+  t.textContent = msg;
+  document.body.appendChild(t);
+  void t.offsetHeight;            /* 强制 reflow：不依赖 rAF，任何环境都能上过渡 */
+  t.classList.add('show');
+  setTimeout(function(){
+    t.classList.remove('show');
+    setTimeout(function(){ if(t.parentNode) t.parentNode.removeChild(t); }, 300);
+  }, ms || 4600);
+}
+
+function legacyCopy(text, cb){
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.setAttribute('readonly','');
+  ta.style.position = 'fixed';
+  ta.style.left = '-9999px';
+  document.body.appendChild(ta);
+  ta.select();
+  try{ document.execCommand('copy'); }catch(e){}
+  document.body.removeChild(ta);
+  if(cb) cb();
+}
+
+function copyPageLink(){
+  var url = location.href;
+  var done = function(){ printTip('链接已复制，粘到 Safari 里打开就能打印。', 3200); };
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(done, function(){ legacyCopy(url, done); });
+  }else{
+    legacyCopy(url, done);
+  }
+}
+
+function closePrintGuide(){
+  var m = document.getElementById('pg-mask');
+  if(!m) return;
+  m.classList.remove('show');
+  setTimeout(function(){ if(m.parentNode) m.parentNode.removeChild(m); }, 240);
+}
+
+/* opts: {title, desc, steps:[...], primaryLabel, primaryAction} */
+function openPrintGuide(opts){
+  closePrintGuide();
+  var m = document.createElement('div');
+  m.id = 'pg-mask';
+  m.className = 'pg-mask';
+
+  var card = document.createElement('div');
+  card.className = 'pg-card';
+
+  var h = document.createElement('h3');
+  h.textContent = opts.title;
+  card.appendChild(h);
+
+  var p = document.createElement('p');
+  p.textContent = opts.desc;
+  card.appendChild(p);
+
+  var ol = document.createElement('ol');
+  (opts.steps || []).forEach(function(s){
+    var li = document.createElement('li');
+    li.textContent = s;
+    ol.appendChild(li);
+  });
+  card.appendChild(ol);
+
+  var acts = document.createElement('div');
+  acts.className = 'pg-acts';
+  if(opts.primaryLabel && opts.primaryAction){
+    var b1 = document.createElement('button');
+    b1.className = 'pg-primary';
+    b1.textContent = opts.primaryLabel;
+    b1.onclick = function(){ closePrintGuide(); opts.primaryAction(); };
+    acts.appendChild(b1);
+  }
+  var b2 = document.createElement('button');
+  b2.className = 'pg-ghost';
+  b2.textContent = opts.primaryLabel ? '取消' : '知道了';
+  b2.onclick = closePrintGuide;
+  acts.appendChild(b2);
+  card.appendChild(acts);
+
+  m.appendChild(card);
+  document.body.appendChild(m);
+  void m.offsetHeight;            /* 强制 reflow：不依赖 rAF */
+  m.classList.add('show');
+  m.addEventListener('click', function(e){ if(e.target === m) closePrintGuide(); });
+}
+
+/* ========== 打印视图兜底：任何入口打印前切到 print-sheet 视图，打完恢复 ========== */
+window.addEventListener('beforeprint', function(){ document.body.classList.add('print-sheet'); });
+window.addEventListener('afterprint', function(){ document.body.classList.remove('print-sheet'); });
+/* print-sheet-safety：万一浏览器不触发 afterprint，用户再碰页面就自动恢复 */
+document.addEventListener('pointerdown', function(){ document.body.classList.remove('print-sheet'); }, true);
+
+function doPrint(){
+  var ua = navigator.userAgent || '';
+  var inWX = /MicroMessenger|WeChat/i.test(ua);
+  var isIPhone = /iPhone|iPod/i.test(ua);
+  var isIPad = /iPad/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/i.test(ua);
+  var isHarmony = /HarmonyOS/i.test(ua);
+  /* 0) 首页弹窗（iframe）里：打印的是外层首页（日历+弹窗叠加），必须先去独立页面 */
+  var inFrame = false;
+  try{ inFrame = (window.self !== window.top); }catch(e){ inFrame = true; }
+  if(inFrame && (inWX || isIPhone || isIPad || isAndroid || isHarmony)){
+    openPrintGuide({
+      title: '先去独立页面再打印',
+      desc: '你现在是在首页的弹窗里看这篇精读页，在这里打印会把首页的日历一起印出来。',
+      steps: [
+        '点下面的「前往独立页面」',
+        '页面会跳到精读页本体（不在弹窗里）',
+        '再点一次「🖨 打印」，按提示操作'
+      ],
+      primaryLabel: '前往独立页面',
+      primaryAction: function(){
+        try{ window.top.location.href = location.href; }
+        catch(e){ copyPageLink(); }        /* 跨域被拦时退回复制链接 */
+      }
+    });
+    return;
+  }
+
+  /* 1) 微信内置浏览器：打印接口被屏蔽，先请用户回到系统浏览器 */
+  if(inWX){
+    openPrintGuide({
+      title: '微信里打不了印',
+      desc: '微信内置浏览器屏蔽了打印功能，换到 Safari 或系统浏览器里打开就能用。',
+      steps: [
+        '点右上角 ···',
+        '选「在默认浏览器打开」（找不到就先把链接复制出来）',
+        '在浏览器里再点一次「🖨 打印」'
+      ],
+      primaryLabel: '复制链接',
+      primaryAction: copyPageLink
+    });
+    return;
+  }
+
+  /* 2) iPhone Safari：window.print() 静默失败，只能走系统分享菜单 */
+  if(isIPhone && !isIPad){
+    if(navigator.share){
+      openPrintGuide({
+        title: '在 iPhone 上打印',
+        desc: 'iPhone 的 Safari 不响应网页里的直接打印，从系统的「分享」两步就到。',
+        steps: [
+          '点下面的「打开分享菜单」',
+          '在弹出面板里向下滑，找到并点「打印」',
+          '只要 PDF：在打印预览里双指放大，即可「存储到文件」'
+        ],
+        primaryLabel: '打开分享菜单',
+        primaryAction: function(){
+          document.body.classList.add('print-sheet');   /* beforeprint 之外的冗余保险 */
+          var sheetDone = false;
+          var cleanup = function(){ if(sheetDone) return; sheetDone = true; document.body.classList.remove('print-sheet'); };
+          try{ window.addEventListener('afterprint', cleanup, {once:true}); }catch(e){}
+          try{
+            var pr = navigator.share({ title: document.title, url: location.href });
+            /* share-cleanup-safe-v1：分享面板一关就撤样式，Safari 会在排版打印预览时回流，
+               分页错位、多出一张空白页。改成 afterprint 或 120s 后再恢复。 */
+            var later = function(){ setTimeout(cleanup, 120000); };
+            if(pr && pr.then){ pr.then(later, later); }
+            else{ setTimeout(cleanup, 120000); }
+          }catch(e){ cleanup(); }
+        }
+      });
+    }else{
+      openPrintGuide({
+        title: '在 iPhone 上打印',
+        desc: '这个浏览器没有开放网页打印，用 Safari 打开后按下面两步操作。',
+        steps: [
+          '点 Safari 工具栏中间的「分享」图标 ⤴',
+          '向下滑找到「打印」；只要 PDF 就在预览里双指放大后「存储到文件」'
+        ],
+        primaryLabel: '复制链接',
+        primaryAction: copyPageLink
+      });
+    }
+    return;
+  }
+
+  /* 3) iPad / Android / 鸿蒙 / 桌面：直接调起 */
+  if(isIPad || isAndroid || isHarmony){
+    printTip('正在调起打印…若没反应，请用浏览器菜单里的「打印 / 存为 PDF」。', 4200);
+    try{ window.print(); }catch(e){}
+    return;
+  }
+  try{
+    window.print();
+  }catch(e){
+    printTip('当前浏览器没有响应打印，请用浏览器菜单里的「打印 / 存为 PDF」。');
+  }
+}
+
+function toggleNotes(btn){
+  btn.nextElementSibling.classList.toggle('open');
+  btn.textContent = btn.nextElementSibling.classList.contains('open')
+    ? '收起本段注释' : '查看本段注释';
+}
+
+/* 右侧面板分页：1 词汇总表 / 2 专有名词表 / 3 段落导航 */
+function showTab(n, btn){
+  [1,2,3].forEach(function(i){
+    var pane = document.getElementById('tab-'+i);
+    if(pane) pane.classList.toggle('active', i === n);
+  });
+  var bar = document.querySelector('.tab-bar');
+  if(bar){
+    var btns = bar.querySelectorAll('.tab-btn');
+    for(var k=0;k<btns.length;k++){
+      btns[k].classList.toggle('active', k === n-1);
+    }
+  }
+  /* 若面板处于收起状态，切换分页时自动展开 */
+  var body = document.getElementById('side-body');
+  if(body && body.classList.contains('hidden')) setSide(true, false);
+  var panes = document.querySelector('.tab-panes');
+  if(panes && !btn) panes.scrollTop = 0;
+}
+
+function toggleFold(id){
+  document.getElementById(id).classList.toggle('open');
+}
+
+/* 导图双版本切换：矢量版 / 手绘版 */
+function showMindmap(mode, btn){
+  MM_VIEWS.forEach(function(m){
+    var el = document.getElementById('mm-' + m);
+    if(el) el.style.display = (m === mode) ? '' : 'none';
+  });
+  document.querySelectorAll('.mm-btn').forEach(function(b){ b.classList.remove('active'); });
+  if(btn) btn.classList.add('active');
+}
+
+/* 导图视图清单（共读页会多出 extra=课件原图） */
+var MM_VIEWS = ['vector', 'image', 'extra'];
+
+
+/* 矢量导图：点击分支标题折叠 / 展开子节点 */
+var MM_BRANCHES = ['bc1','bc2','bc3','bc4'];
+function toggleBranch(id){
+  var kids = document.getElementById(id);
+  var collapsed = kids.classList.toggle('collapsed');
+  var arrow = document.querySelector('.mm-arrow[data-for="'+id+'"]');
+  if(arrow) arrow.textContent = collapsed ? '▸' : '▾';
+  syncAllBtn();
+}
+/* shouldExpand = true 全部展开；false 全部收起 */
+function setAllBranches(shouldExpand){
+  MM_BRANCHES.forEach(function(id){
+    var isCollapsed = document.getElementById(id).classList.contains('collapsed');
+    if(shouldExpand && isCollapsed) toggleBranch(id);
+    if(!shouldExpand && !isCollapsed) toggleBranch(id);
+  });
+}
+function syncAllBtn(){
+  var anyCollapsed = MM_BRANCHES.some(function(id){
+    return document.getElementById(id).classList.contains('collapsed');
+  });
+  document.getElementById('mm-all-btn').textContent = anyCollapsed ? '全部展开' : '全部收起';
+}
+function toggleAllMindmap(){
+  /* 若当前显示手绘版，先切回矢量版再操作 */
+  if(document.getElementById('mm-vector').style.display === 'none'){
+    showMindmap('vector', document.getElementById('mm-vector-btn'));
+  }
+  var anyCollapsed = MM_BRANCHES.some(function(id){
+    return document.getElementById(id).classList.contains('collapsed');
+  });
+  /* 有收起的 → 全部展开；全展开 → 全部收起 */
+  setAllBranches(anyCollapsed);
+  syncAllBtn();
+}
+document.querySelectorAll('.mm-branch').forEach(function(g){
+  g.addEventListener('click', function(){ toggleBranch(g.getAttribute('data-target')); });
+});
+
+/* ========== 右侧面板开合：宽屏默认收成竖条，点击展开；偏好记入 localStorage ========== */
+var SIDE_PREF = 'outward-side-open-v1';
+function sideWide(){ return window.matchMedia('(min-width:768px)').matches; }
+function sideHidden(){
+  var b = document.getElementById('side-body');
+  return !!b && b.classList.contains('hidden');
+}
+function syncSideBtn(){
+  var btn = document.querySelector('.side-collapse');
+  if(!btn) return;
+  if(sideWide() && sideHidden()){
+    btn.textContent = '展开查询面板';
+    btn.title = '点击展开查询面板，与正文并排显示';
+  }else{
+    btn.textContent = sideHidden() ? '展开面板' : '收起面板';
+    btn.title = '';
+  }
+}
+function setSide(open, remember){
+  var body = document.getElementById('side-body');
+  if(!body) return;
+  body.classList.toggle('hidden', !open);
+  document.body.classList.toggle('side-collapsed', !open);
+  if(remember){ try{ localStorage.setItem(SIDE_PREF, open ? '1' : '0'); }catch(e){} }
+  syncSideBtn();
+  if(typeof syncHeaderHeight === 'function') syncHeaderHeight();
+}
+function toggleSide(){
+  setSide(sideHidden(), true);   /* 收起状态点一下就展开 */
+}
+(function initSide(){
+  var saved = null;
+  try{ saved = localStorage.getItem(SIDE_PREF); }catch(e){}
+  /* 手机保持展开（面板在页面底部）；电脑 / iPad 首次访问默认收起，之后按用户上次的选择 */
+  var open = sideWide() ? (saved === '1') : true;
+  setSide(open, false);
+  window.addEventListener('resize', syncSideBtn);
+})();
+
+/* 实时搜索：高亮全文英文块 + 标记表格命中行 + 列出跳转链接 */
+var lastMarks = [];
+function clearMarks(){
+  lastMarks.forEach(function(m){
+    var parent = m.parentNode;
+    parent.replaceChild(document.createTextNode(m.textContent), m);
+    parent.normalize();
+  });
+  lastMarks = [];
+  document.querySelectorAll('tr.row-hit').forEach(function(r){ r.classList.remove('row-hit'); });
+}
+
+function doSearch(q){
+  clearMarks();
+  var result = document.getElementById('search-result');
+  q = q.trim();
+  if(!q){ result.textContent = ''; return; }
+
+  /* 1) 高亮左侧正文英文块 */
+  var hitParas = [];
+  document.querySelectorAll('.en-block').forEach(function(block){
+    var marksBefore = lastMarks.length;   /* 本段新增的高亮数，用于按段统计 */
+    var walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT, null, false);
+    var nodes = [];
+    while(walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function(node){
+      var text = node.nodeValue, lower = text.toLowerCase(), needle = q.toLowerCase();
+      var idx = lower.indexOf(needle);
+      if(idx === -1) return;
+      var frag = document.createDocumentFragment(), pos = 0;
+      while(idx !== -1){
+        frag.appendChild(document.createTextNode(text.slice(pos, idx)));
+        var mark = document.createElement('mark');
+        mark.className = 'hl';
+        mark.textContent = text.slice(idx, idx + q.length);
+        frag.appendChild(mark);
+        lastMarks.push(mark);
+        pos = idx + q.length;
+        idx = lower.indexOf(needle, pos);
+      }
+      frag.appendChild(document.createTextNode(text.slice(pos)));
+      node.parentNode.replaceChild(frag, node);
+    });
+    if(lastMarks.length > marksBefore){
+      var para = block.closest('.paragraph');
+      if(para) hitParas.push(para.id);
+    }
+  });
+
+  /* 2) 词汇总表 / 专有名词表：命中行加底色 */
+  var vocabHit = false, properHit = false;
+  ['vocab-list','proper-list'].forEach(function(tid){
+    document.querySelectorAll('#'+tid+' .row').forEach(function(row){
+      if(row.textContent.toLowerCase().indexOf(q.toLowerCase()) !== -1){
+        row.classList.add('row-hit');
+        if(tid === 'vocab-list') vocabHit = true; else properHit = true;
+      }
+    });
+  });
+
+  /* 3) 结果区：跳转链接 */
+  var links = hitParas.map(function(pid){
+    var label = pid === 'p-headline' ? '标题' : ('¶ ' + pid.replace('p',''));
+    return '<a href="#'+pid+'">'+label+'</a>';
+  }).join('');
+  result.innerHTML = (links || vocabHit || properHit)
+    ? ('命中 ' + hitParas.length + ' 段：' + links +
+       (vocabHit ? '<a href="javascript:void(0)" onclick="showTab(1)">→ 词汇表</a>' : '') +
+       (properHit ? '<a href="javascript:void(0)" onclick="showTab(2)">→ 专名表</a>' : ''))
+    : '未找到匹配内容';
+
+  /* 4) 自动翻到有命中的分页：保证「查到了就看得见」 */
+  if(vocabHit) showTab(1);
+  else if(properHit) showTab(2);
+}
+
+/* ========== 顶部固定栏高度校准（供侧栏 sticky 与锚点补偿使用） ========== */
+function syncHeaderHeight(){
+  var hd = document.querySelector('header');
+  if(hd) document.documentElement.style.setProperty('--header-h', hd.offsetHeight + 'px');
+}
+syncHeaderHeight();
+window.addEventListener('load', syncHeaderHeight);
+window.addEventListener('resize', syncHeaderHeight);
+
+/* ========== 点击正文中高亮的单词：展开本段注释并定位到该词条 ========== */
+document.addEventListener('click', function(e){
+  var m = e.target.closest ? e.target.closest('mark.voc') : null;
+  if(!m) return;
+  var id = m.getAttribute('data-note');
+  var item = id ? document.getElementById(id) : null;
+  if(!item) return;
+  var group = item.closest('.notes-group');
+  if(group && !group.classList.contains('open')){
+    group.classList.add('open');
+    var btn = group.previousElementSibling;
+    if(btn && btn.classList.contains('notes-toggle')) btn.textContent = '收起本段注释';
+  }
+  item.classList.add('flash');
+  item.scrollIntoView({behavior:'smooth', block:'center'});
+  setTimeout(function(){ item.classList.remove('flash'); }, 1800);
+});
+/* ===== 逐段朗读 para-audio-v3 ===== */
+var PARA_AUDIO_BASE = 'audio/2026-12-27';
+var PARA_AUDIO_ENABLED = true;   // 预习原文阶段为 false：不注入朗读按钮，避免点开 404
+var paraAudioEl = null, paraPlayingBtn = null;
+function stopParaAudio(){
+  if(paraAudioEl){ paraAudioEl.pause(); try{paraAudioEl.currentTime = 0;}catch(e){} }
+  if(paraPlayingBtn){ paraPlayingBtn.classList.remove('playing'); paraPlayingBtn = null; }
+}
+function toggleParaAudio(btn, n){
+  if(paraPlayingBtn === btn){ stopParaAudio(); return; }
+  stopParaAudio();
+  if(!paraAudioEl) paraAudioEl = new Audio();
+  paraAudioEl.src = PARA_AUDIO_BASE + '/uk-p' + n + '.m4a';
+  paraAudioEl.onended = stopParaAudio;
+  paraAudioEl.onerror = function(){
+    stopParaAudio(); btn.classList.add('error'); btn.title = '本段音频未生成';
+  };
+  paraAudioEl.play().catch(function(){});
+  paraPlayingBtn = btn; btn.classList.add('playing');
+}
+(function initParaAudio(){
+  if(!PARA_AUDIO_ENABLED) return;
+  var SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    + 'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    + '<path d="M11 5 L6.5 9 H3.5 V15 H6.5 L11 19 Z"/>'
+    + '<path class="pa-w1" d="M14.8 9.4 A4 4 0 0 1 14.8 14.6"/>'
+    + '<path class="pa-w2" d="M17.4 7 A7.6 7.6 0 0 1 17.4 17"/></svg>';
+  document.querySelectorAll('section.paragraph').forEach(function(sec){
+    var m = (sec.id || '').match(/^p(\d+)$/);
+    if(!m) return;
+    var label = sec.querySelector('.p-label');
+    if(!label || label.querySelector('.p-audio')) return;
+    label.innerHTML = '<span class="p-label-text">' + label.innerHTML + '</span>';
+    var btn = document.createElement('button');
+    btn.className = 'p-audio'; btn.type = 'button';
+    btn.setAttribute('aria-label', '朗读本段'); btn.title = '朗读本段（英音）';
+    btn.innerHTML = SVG;
+    btn.addEventListener('click', function(){ toggleParaAudio(btn, m[1]); });
+    label.appendChild(btn);
+  });
+})();
+/* ===== 标题朗读 + 连续播放 para-audio-title-v2 ===== */
+var paChain = false;
+try{ paChain = localStorage.getItem('pa-chain') === '1'; }catch(e){}
+var paOrder = [], paCur = -1, paPre = null;
+
+function paSrcOf(btn){
+  var sec = btn.closest('section');
+  var m = sec && (sec.id || '').match(/^p(\d+)$/);
+  return PARA_AUDIO_BASE + (m ? '/uk-p' + m[1] : '/uk-title') + '.m4a';
+}
+function paPreload(i){
+  var nxt = paOrder[i + 1];
+  if(!nxt) return;
+  if(!paPre) paPre = new Audio();
+  paPre.preload = 'auto';
+  paPre.src = paSrcOf(nxt);
+}
+function paAttachWatch(){
+  if(paraAudioEl && !paraAudioEl.__paWatch){
+    paraAudioEl.__paWatch = 1;
+    paraAudioEl.addEventListener('ended', function(){
+      if(!paChain || paCur < 0) return;
+      var nxt = paOrder[paCur + 1];
+      if(nxt) nxt.click();          // 复用按钮点击：状态/动画/滚动全部走同一入口
+    });
+  }
+}
+function toggleTitleAudio(btn){
+  if(paraPlayingBtn === btn){ stopParaAudio(); return; }
+  stopParaAudio();
+  if(!paraAudioEl) paraAudioEl = new Audio();
+  paraAudioEl.src = PARA_AUDIO_BASE + '/uk-title.m4a';
+  paraAudioEl.onended = stopParaAudio;
+  paraAudioEl.onerror = function(){
+    stopParaAudio(); btn.classList.add('error'); btn.title = '标题音频未生成';
+  };
+  paraAudioEl.play().catch(function(){});
+  paraPlayingBtn = btn; btn.classList.add('playing');
+}
+(function initTitleAudioV2(){
+  if(!PARA_AUDIO_ENABLED) return;
+  var sec = document.getElementById('p-headline');
+  if(!sec) return;
+  var label = sec.querySelector('.p-label');
+  if(!label) return;
+  var SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
+    + 'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+    + '<path d="M11 5 L6.5 9 H3.5 V15 H6.5 L11 19 Z"/>'
+    + '<path class="pa-w1" d="M14.8 9.4 A4 4 0 0 1 14.8 14.6"/>'
+    + '<path class="pa-w2" d="M17.4 7 A7.6 7.6 0 0 1 17.4 17"/></svg>';
+  var titleBtn;
+  if(label.querySelector('.p-audio')){          // v1 已注入过喇叭，直接复用
+    titleBtn = label.querySelector('.p-audio');
+  }else{
+    label.innerHTML = '<span class="p-label-text">' + label.innerHTML + '</span>';
+    titleBtn = document.createElement('button');
+    titleBtn.className = 'p-audio'; titleBtn.type = 'button';
+    titleBtn.setAttribute('aria-label', '朗读标题'); titleBtn.title = '朗读标题（英音）';
+    titleBtn.innerHTML = SVG;
+    titleBtn.addEventListener('click', function(){ toggleTitleAudio(titleBtn); });
+    label.appendChild(titleBtn);
+  }
+  // 「听全文」开关（放在标题喇叭右侧）
+  var loop = document.createElement('button');
+  loop.className = 'pa-loop' + (paChain ? ' on' : '');
+  loop.type = 'button'; loop.textContent = '听全文';
+  loop.title = '听全文：从当前位置按顺序播完整篇';
+  loop.setAttribute('aria-pressed', String(paChain));
+  loop.addEventListener('click', function(){
+    paChain = !paChain;
+    loop.classList.toggle('on', paChain);
+    loop.setAttribute('aria-pressed', String(paChain));
+    try{ localStorage.setItem('pa-chain', paChain ? '1' : '0'); }catch(e){}
+  });
+  label.appendChild(loop);
+
+  // 播放序列：标题 → 各段（DOM 顺序；排除标题区自身——它的 class 也含 paragraph）
+  paOrder = [titleBtn];
+  document.querySelectorAll('section.paragraph').forEach(function(s2){
+    if(!/^p\d+$/.test(s2.id || '')) return;
+    var b = s2.querySelector('.p-audio');
+    if(b) paOrder.push(b);
+  });
+
+  // 捕获阶段监听任意喇叭点击：记录听全文起点 / 滚动跟随 / 预载下一段
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('.p-audio') : null;
+    if(!b) return;
+    paCur = paOrder.indexOf(b);
+    setTimeout(paAttachWatch, 0);               // paraAudioEl 可能刚由 v3 创建
+    if(paChain){
+      var s2 = b.closest('section');
+      if(s2 && s2.scrollIntoView) s2.scrollIntoView({behavior:'smooth', block:'center'});
+      paPreload(paCur);
+    }
+  }, true);
+})();
+</script>
+<script id="search-jump">
+/* 搜全文跳转：?q=关键词 → 定位到该句并橙色高亮（#ffc078，与列表页黄色区分） */
+(function(){
+  try{
+    var q=(new URLSearchParams(location.search)).get('q');
+    if(!q||!q.trim())return;
+    var parts=q.trim().split(/\s+/).map(function(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')});
+    var re=new RegExp(parts.join('\\s+'),'i');
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,
+      {acceptNode:function(n){return n.nodeValue.trim()?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
+    var nodes=[],nd;while((nd=walker.nextNode()))nodes.push(nd);
+    var full='',spans=[];
+    nodes.forEach(function(x){spans.push([full.length,full.length+x.nodeValue.length,x]);full+=x.nodeValue});
+    var m=full.match(re);
+    function toView(el){try{el.scrollIntoView({behavior:'smooth',block:'center'})}catch(e){el.scrollIntoView()}}
+    if(m){
+      var s=m.index,e=s+m[0].length,done=null;
+      spans.forEach(function(sp){
+        var a=sp[0],b=sp[1],x=sp[2];
+        if(b<=s||a>=e)return;
+        try{
+          var rng=document.createRange();
+          rng.setStart(x,Math.max(s,a)-a);rng.setEnd(x,Math.min(e,b)-a);
+          var mk=document.createElement('mark');
+          mk.style.background='#ffc078';mk.style.color='inherit';
+          rng.surroundContents(mk);
+          if(!done)done=mk;
+        }catch(err){}
+      });
+      if(done)toView(done);
+    }else{
+      /* 关键词跨标签拼接无法整体匹配时：退而定位到包含它的最小块级元素，橙框提示 */
+      var els=document.querySelectorAll('div,p,h1,h2,h3,li');
+      for(var i=0;i<els.length;i++){var el=els[i];
+        if(el.querySelector('div,p,li'))continue;
+        if(re.test(el.textContent)){
+          el.style.outline='3px solid #ffc078';el.style.outlineOffset='2px';
+          toView(el);break;
+        }
+      }
+    }
+  }catch(e){}
+})();
+</script></body>
+</html>
