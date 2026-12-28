@@ -55,7 +55,7 @@ SOURCE_EN = {
     "世界报": "Le Monde", "南华早报": "South China Morning Post",
     "边缘": "The Verge", "美国《商业内幕》": "Business Insider",
     "洛杉矶日报": "Los Angeles Times", "洛杉矶时报": "Los Angeles Times",
-    "美国《政治报》": "Politico",
+    "美国《政治报》": "Politico", "快公司": "Fast Company", "纽约客": "The New Yorker",
 }
 # 文件名里的媒体别名 → PDF 页眉里的正式媒体名（20261224 文件名误写「洛杉矶日报」）
 SOURCE_ALIAS = {"洛杉矶日报": "洛杉矶时报", "政治报": "美国《政治报》"}
@@ -69,7 +69,7 @@ COUNTRY = {
     "大西洋月刊": "美国", "斯坦福日报": "美国", "美联社": "美国", "AP美联社": "美国", "边缘": "美国",
     "路透社": "英国", "BBC": "英国", "世界报": "法国", "南华早报": "中国香港",
     "美国《商业内幕》": "美国", "洛杉矶日报": "美国", "洛杉矶时报": "美国",
-    "美国《政治报》": "美国",
+    "美国《政治报》": "美国", "快公司": "美国", "纽约客": "美国",
 }
 
 # 不规则动词/名词变形；用于把词卡自动定位到正文里的实际写法。
@@ -138,6 +138,9 @@ MARK_SURFACE_OVERRIDE = {
     "not particularly": "particularly",
     # one's growing grip on sth.：正文作 AI's growing grip on the world，取特质短语 growing grip on。20261224 案例。
     "one's growing grip on sth.": "growing grip on",
+    # divide...into...：正文作 divide these eighteenth-century consumers into two camps，
+    # 省略号占位，取首词 divide 避免吞掉后续卡片。20261228 案例。
+    "divide...into...": "divide",
 }
 
 
