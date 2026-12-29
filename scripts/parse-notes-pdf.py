@@ -556,6 +556,13 @@ def run_new_edition(clean, practice_mark):
         answers.append(f'{en}<br>参考译文：{zh}' if zh else en)
     if lede_head:
         pool['headline'], pool['p0'] = split_lead_cards(pool.get('headline', []), lede_head)
+    # 源 PDF 文本层偶有词卡首字母缺失（20261229「mpose v. /ɪmˈpəʊz/」实为 impose），
+    # 按音标与释义归正，避免词卡显示错字、正文无法定位。
+    card_typo_fix = {'mpose': 'impose'}
+    for cards in list(pool.values()):
+        for c in cards:
+            if c.get('w') in card_typo_fix:
+                c['w'] = card_typo_fix[c['w']]
     return {'paragraphs': paras,
             'headline_cards': pool.get('headline', []),
             'para_cards': {p['n']: pool.get('p%d' % p['n'], []) for p in paras},
