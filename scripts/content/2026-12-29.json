@@ -5,68 +5,567 @@
  "source_label": "卫报",
  "category": "英国《卫报》外刊讲解 第1273天",
  "read_minutes": 12,
- "nav_hint": "古巴赌错了：特朗普还是动手了",
- "audio": false,
+ "nav_hint": "2来真的了！川宣布美军打击古巴！美古迎来60多年来最直接的军事对抗",
  "headline": {
-  "en_html": "",
-  "zh": "",
-  "notes": []
+  "en_html": "<span>US launches '<mark class=\"voc\">precision</mark> strike' against Cuba, Trump says</span><span class=\"headline-sub\">1.Donald Trump has said the US military launched a precision strike on Cuba to “eliminate” the country’s drone and missile programme. The president declared the attack a success but warned the Cuban government that any retaliation would be met with a far greater show of force. Democrats and some Republicans in Congress have questioned the justification for military action, arguing that Cuba poses no imminent threat to the US homeland.</span>",
+  "zh": "2来真的了！川宣布美军打击古巴！美古迎来60多年来最直接的军事对抗英文释义：to completely remove or get rid of something or someone中文释义：消除；清除；排除；淘汰；消灭文中意：消除，指彻底摧毁古巴的无人机和导弹项目例句一：The government is determined to eliminate extreme poverty. 政府决心消除极端贫困。例句二：The police have eliminated him from their list of suspects. 警方已经将他从嫌疑人名单中排除。英文释义：the act of doing something harmful to someone because they have harmed中文释义：报复；反击；回击文中意：报复行动，指古巴可能针对美国此次军事打击采取的反击行动例句一：The country launched a series of attacks in retaliation for the bombing. 该国发动了一系列袭击，以报复此前的轰炸。例句二：Many employees are afraid to report misconduct for fear of retaliation. 许多员工因担心遭到报复而不敢举报不当行为。",
+  "notes": [
+   {
+    "w": "precision",
+    "ipa": "/prɪˈsɪʒən/",
+    "pos": "n.",
+    "en": "the quality of being exact, accurate and careful",
+    "zh": "精确；准确；精密",
+    "ctx": "精准，作名词定语修饰strike，强调军事打击的精确性",
+    "ex1": "The operation was carried out with remarkable precision. 此次行动以惊人的精确度完成。",
+    "ex2": "The surgeon performed the delicate procedure with great precision. 外科医生极其精准地完成了这项精细的手术。"
+   }
+  ]
  },
  "paragraphs": [
   {
-   "en_html": "Donald Trump has said the US military launched a precision strike on Cuba to “eliminate” the country’s drone and missile programme. The president declared the attack a success but warned the Cuban government that any retaliation would be met with a far greater show of force. Democrats and some Republicans in Congress have questioned the justification for military action, arguing that Cuba poses no imminent threat to the US homeland.",
-   "zh": "",
-   "notes": []
+   "en_html": "Don<mark class=\"voc\">a</mark>ld Trump has said the US military launched a precision strike on Cuba to “<mark class=\"voc\">eliminate</mark>” the country’s drone and missile programme. The president declared the attack a success but warned the Cuban government that any <mark class=\"voc\">retaliation</mark> would <mark class=\"voc\">be met with</mark> a far greater show of force. Democrats and some Republicans in Congress have questioned the justification for military action, arguing that Cuba poses no <mark class=\"voc\">imminent</mark> threat to the US homeland.",
+   "zh": "唐纳德·特朗普表示，美国军方对古巴发动了一次精准打击，旨在“消除”该国的无人机和导弹项目。特朗普总统宣布此次袭击取得成功，但警告古巴政府，任何报复行动都将招致规模大得多的武力回应。美国国会中的民主党人和部分共和党人对此次军事行动的正当性提出质疑，认为古巴并未对美国本土构成迫在眉睫的威胁。",
+   "notes": [
+    {
+     "w": "a show of force",
+     "ipa": "/ə ʃəʊ əv fɔːs/",
+     "pos": "n. phr.",
+     "en": "a public demonstration of military strength intended to warn or intimidate others",
+     "zh": "武力展示；军事示威；武力威慑",
+     "ctx": "展示武力，指美国将以更大规模的军事力量回应古巴可能采取的报复行动",
+     "ex1": "The country sent warships to the region in a show of force. 该国向这一地区派遣军舰，以展示武力。",
+     "ex2": "The military parade was widely seen as a show of force. 这场阅兵式被普遍视为一种武力展示。"
+    },
+    {
+     "w": "eliminate",
+     "ipa": "/ɪˈlɪmɪneɪt/",
+     "pos": "v.",
+     "en": "to completely remove or get rid of something or someone",
+     "zh": "消除；清除；排除；淘汰；消灭",
+     "ctx": "消除，指彻底摧毁古巴的无人机和导弹项目",
+     "ex1": "The government is determined to eliminate extreme poverty. 政府决心消除极端贫困。",
+     "ex2": "The police have eliminated him from their list of suspects. 警方已经将他从嫌疑人名单中排除。"
+    },
+    {
+     "w": "retaliation",
+     "ipa": "/rɪˌtæliˈeɪʃən/",
+     "pos": "n.",
+     "en": "the act of doing something harmful to someone because they have harmed you first",
+     "zh": "报复；反击；回击",
+     "ctx": "报复行动，指古巴可能针对美国此次军事打击采取的反击行动",
+     "ex1": "The country launched a series of attacks in retaliation for the bombing. 该国发动了一系列袭击，以报复此前的轰炸。",
+     "ex2": "Many employees are afraid to report misconduct for fear of retaliation. 许多员工因担心遭到报复而不敢举报不当行为。"
+    },
+    {
+     "w": "be met with",
+     "ipa": "/bi met wɪð/",
+     "pos": "phr.",
+     "en": "to receive a particular reaction or response from someone",
+     "zh": "遭到；受到；得到某种回应",
+     "ctx": "招致，指古巴的任何报复行动都将招致美国更大规模的武力回应",
+     "ex1": "The government's proposal was met with fierce opposition. 政府的提议遭到了强烈反对。",
+     "ex2": "Her announcement was met with a long silence. 她宣布这一消息后，迎来的是一阵长久的沉默。"
+    },
+    {
+     "w": "imminent",
+     "ipa": "/ˈɪmɪnənt/",
+     "pos": "adj.",
+     "en": "likely to happen very soon, especially something unpleasant or dangerous",
+     "zh": "即将发生的；迫在眉睫的；临近的",
+     "ctx": "迫在眉睫的，强调某种威胁在时间上的紧迫性",
+     "ex1": "Residents were warned of an imminent volcanic eruption. 居民们接到警告，火山即将喷发。",
+     "ex2": "The company was in imminent danger of bankruptcy. 这家公司面临着迫在眉睫的破产危险。"
+    }
+   ]
   },
   {
-   "en_html": "“Our strike on Cuba was completely successful, and all offensive weapons, of which there were many, have been eliminated and destroyed,” Trump said in a Truth Social post, adding that a military facility and a naval shipyard were hit. “At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program,” Trump said in his post. “If Cuba makes any offensive moves against the US, a much more powerful and severe attack will be thrust upon them, ” he said, calling Cuba ’ s government a “brutal dictatorship”.",
-   "zh": "",
-   "notes": []
+   "en_html": "“Our strike on Cuba was completely successful, and all <mark class=\"voc\">offensive</mark> weapons, of which there were many, have been eliminated and destroyed,” Trump said in a Truth Social post, adding that a military facility and a naval <mark class=\"voc\">shipyard</mark> were hit. “At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program,” Trump said in his post. “If Cuba makes any offensive moves against the US, a much more powerful and severe attack will be <mark class=\"voc\">thrust upon</mark> them,” he said, calling Cuba’s government a “<mark class=\"voc\">brutal</mark> <mark class=\"voc\">dictatorship</mark>”.",
+   "zh": "“我们对古巴的打击取得了彻底成功，所有进攻性武器——而且数量众多——都已被清除和摧毁，”特朗普在其社交媒体平台“真实社交”上发帖称，并补充说，一处军事设施和一座海军造船厂遭到了打击。“在我的指示下，美国军方和美国南方司令部已对古巴发动精准打击，以消除其进攻性无人机和导弹项目，”特朗普在帖子中表示。“如果古巴对美国采取任何进攻性行动，他们将遭受到威力更大、程度更加猛烈的打击，”他说，并将古巴政府称为“残暴的独裁政权”。",
+   "notes": [
+    {
+     "w": "offensive",
+     "ipa": "/əˈfensɪv/",
+     "pos": "adj.",
+     "en": "used for attacking an enemy rather than for defending against an attack",
+     "zh": "进攻性的；攻击性的；冒犯的；令人不快的",
+     "ctx": "进攻性的，指用于主动攻击敌方目标的武器",
+     "ex1": "The country has developed a range of offensive weapons. 该国研发了一系列进攻性武器。",
+     "ex2": "Many viewers found his remarks deeply offensive. 许多观众认为他的言论极具冒犯性。"
+    },
+    {
+     "w": "shipyard",
+     "ipa": "/ˈʃɪpjɑːd/",
+     "pos": "n.",
+     "en": "a place where ships are built or repaired",
+     "zh": "造船厂；修船厂；船坞",
+     "ctx": "造船厂，a naval shipyard指负责建造或维修海军舰艇的造船厂",
+     "ex1": "The warship was sent to a shipyard for repairs. 这艘军舰被送往造船厂进行维修。",
+     "ex2": "The closure of the shipyard left thousands of workers unemployed. 造船厂的关闭导致数千名工人失业。"
+    },
+    {
+     "w": "thrust upon sb. phr.",
+     "ipa": "/θrʌst əˈpɒn ˈsʌmbədi/",
+     "pos": "v.",
+     "en": "to force someone to accept or deal with something that they do not want or expect",
+     "zh": "将……强加于某人；迫使某人接受；使某人被迫承受",
+     "ctx": "强加于；使遭受，be thrust upon them为被动语态，指古巴将被迫承受更加强烈的军事打击，thrust的过去式和过去分词均为thrust",
+     "ex1": "Great responsibility was thrust upon her at a very young age. 她在很小的时候就被迫承担起了重大责任。",
+     "ex2": "He was suddenly thrust into the spotlight by circumstances beyond his control. 由于无法控制的外部环境，他突然被推到了公众的聚光灯下。"
+    },
+    {
+     "w": "brutal",
+     "ipa": "/ˈbruːtəl/",
+     "pos": "adj.",
+     "en": "extremely cruel, violent or harsh",
+     "zh": "残暴的；野蛮的；冷酷的；严酷的",
+     "ctx": "残暴的，特朗普用来形容古巴政府，带有强烈的主观贬义色彩",
+     "ex1": "The regime was accused of carrying out a brutal crackdown on protesters. 该政权被指控对抗议者实施了残暴的镇压。",
+     "ex2": "The company is facing brutal competition in the global market. 这家公司正面临全球市场上残酷的竞争。"
+    },
+    {
+     "w": "dictatorship",
+     "ipa": "/dɪkˈteɪtəʃɪp/",
+     "pos": "n.",
+     "en": "a system of government in which one person or a small group holds complete political power",
+     "zh": "独裁统治；独裁政权；专政；独裁国家",
+     "ctx": "独裁政权，a brutal dictatorship是特朗普对古巴政府的评价",
+     "ex1": "The country experienced decades of military dictatorship. 该国经历了数十年的军事独裁统治。",
+     "ex2": "The transition from dictatorship to democracy was a long and difficult process. 从独裁统治向民主制度的过渡是一个漫长而艰难的过程。"
+    }
+   ]
   },
   {
-   "en_html": "The operation, directed by Trump from his Mar-a-Lago residence in Florida, comes at a time when US-Cuba relations have been at their lowest point in decades, as Trump and his allies have ratcheted up efforts to force political change in Havana and oust Cuba’s communist president, Miguel Díaz-Canel. The defense secretary, Pete Hegseth, said F-35 fighter jets had destroyed air and sea attack drones that Cuba had been covertly procuring and testing. He warned that any retaliation by Cuba would be met with “overwhelming force”.",
-   "zh": "",
-   "notes": []
+   "en_html": "The operation, directed by Trump from his Mar-a-Lago residence in Florida, <mark class=\"voc\">comes at a time when</mark> US-Cuba relations have been at their lowest point in decades, as Trump and his allies have <mark class=\"voc\">ratcheted up</mark> efforts to force political change in Havana and <mark class=\"voc\">oust</mark> Cuba’s communist president, Miguel Díaz-Canel. The defense secretary, Pete Hegseth, said F-35 fighter jets had destroyed air and sea attack drones that Cuba had been <mark class=\"voc\">covertly</mark> <mark class=\"voc\">procuring</mark> and testing. He warned that any retaliation by Cuba would be met with “<mark class=\"voc\">overwhelming</mark> force”.",
+   "zh": "此次军事行动由特朗普在其位于佛罗里达州的海湖庄园住所指挥，正值美古关系跌至数十年来的最低点之际。特朗普及其盟友不断加大力度，试图迫使古巴政府发生政治变革，并推翻古巴共产党籍总统米格尔·迪亚斯-卡内尔。美国国防部长皮特·赫格塞思表示，F-35战斗机已经摧毁了古巴此前一直在秘密采购和测试的空中及海上攻击型无人装备。他警告称，古巴的任何报复行动都将遭到“压倒性的武力”回应。",
+   "notes": [
+    {
+     "w": "come at a time when 句型",
+     "ipa": "/kʌm ət ə taɪm wen/",
+     "pos": "",
+     "en": "to happen during a particular period when something else is taking place",
+     "zh": "正值……之际；恰逢……的时候；发生在……之时",
+     "ctx": "此次军事行动恰逢美古关系跌至数十年来最低点之际，when引导定语从句，修饰先行词a time",
+     "ex1": "The decision comes at a time when the economy is already under considerable pressure. 这一决定恰逢经济已经承受巨大压力之际。",
+     "ex2": "The announcement came at a time when public confidence in the government was declining. 这一声明发表之际，公众对政府的信心正在下降。"
+    },
+    {
+     "w": "ratchet up phr.",
+     "ipa": "/ˈrætʃɪt ʌp/",
+     "pos": "v.",
+     "en": "to gradually increase something, especially pressure, tension or the intensity of an activity",
+     "zh": "逐步增加；不断加大；逐渐升级；层层加码",
+     "ctx": "不断加大，ratchet up efforts表示不断加大努力的力度，指特朗普及其盟友持续加强对古巴的政治施压",
+     "ex1": "The government has ratcheted up pressure on companies to reduce carbon emissions. 政府不断向企业施加更大的压力，要求其减少碳排放。",
+     "ex2": "Both sides have ratcheted up their rhetoric in recent weeks. 近几周来，双方的言辞不断升级。"
+    },
+    {
+     "w": "oust",
+     "ipa": "/aʊst/",
+     "pos": "v.",
+     "en": "to force someone to leave a position of power or authority",
+     "zh": "罢黜；赶下台；驱逐；迫使离职；推翻",
+     "ctx": "将……赶下台，指特朗普及其盟友试图迫使古巴总统迪亚斯-卡内尔下台",
+     "ex1": "The president was ousted from power in a military coup. 总统在一场军事政变中被赶下台。",
+     "ex2": "Shareholders are seeking to oust the company's chief executive. 股东们正试图罢免公司的首席执行官。"
+    },
+    {
+     "w": "covertly",
+     "ipa": "/ˈkəʊvətli/",
+     "pos": "adv.",
+     "en": "in a secret or hidden way, especially when something is deliberately kept from public knowledge",
+     "zh": "秘密地；暗中地；隐蔽地",
+     "ctx": "秘密地，指据美国国防部长所称，古巴此前一直在暗中采购和测试攻击型无人装备",
+     "ex1": "The organization was accused of covertly funding political campaigns. 该组织被指控秘密资助政治竞选活动。",
+     "ex2": "The two companies had been covertly negotiating a merger for months. 这两家公司几个月来一直在秘密协商合并事宜。"
+    },
+    {
+     "w": "procure",
+     "ipa": "/prəˈkjʊə(r)/",
+     "pos": "v.",
+     "en": "to obtain something, especially something that is difficult to get or requires considerable effort",
+     "zh": "采购；设法获得；取得；弄到",
+     "ctx": "采购，指古巴此前一直在设法获取攻击型无人装备，常用于政府、军事或商业采购等正式语境",
+     "ex1": "The government struggled to procure enough medical supplies during the crisis. 危机期间，政府竭力采购足够的医疗物资。",
+     "ex2": "The company procures raw materials from several different countries. 这家公司从多个不同的国家采购原材料。"
+    },
+    {
+     "w": "overwhelming",
+     "ipa": "/ˌəʊvəˈwelmɪŋ/",
+     "pos": "adj.",
+     "en": "extremely great or powerful in amount, strength or effect",
+     "zh": "压倒性的；势不可挡的；巨大的；令人难以承受的",
+     "ctx": "压倒性的，overwhelming force指在力量上占据绝对优势、足以压制对方的强大武力",
+     "ex1": "The proposal received overwhelming support from the public. 这项提议得到了公众压倒性的支持。",
+     "ex2": "The opposition party won an overwhelming victory in the election. 反对党在选举中取得了压倒性的胜利。"
+    }
+   ]
   },
   {
-   "en_html": "Marco Rubio, the secretary of state, who is the son of Cuban immigrants, added on social media: “ Tonight the President ordered a targeted and successful strike on the dangerous drone program developed by the regime in Cuba which was a threat to the national security of the United States. “The Cuban people deserve freedom, prosperity and peace not the failed system that has brought them oppression and poverty for 68 years.”",
-   "zh": "",
-   "notes": []
+   "en_html": "Marco Rubio, the secretary of state, who is the son of Cuban immigrants, added on social media: “Tonight the President ordered a targeted and successful strike on the dangerous drone program developed by the <mark class=\"voc\">regime</mark> in Cuba which was a threat to the national security of the United States. “The Cuban people deserve freedom, <mark class=\"voc\">prosperity</mark> and peace not the failed system that has brought them <mark class=\"voc\">oppression</mark> and poverty for 68 years.”",
+   "zh": "美国国务卿马尔科·鲁比奥是古巴移民的儿子，他在社交媒体上补充道：“今晚，总统下令对古巴政权研发的危险无人机项目实施了一次有针对性且成功的打击，该项目对美国的国家安全构成了威胁。古巴人民理应享有自由、繁荣与和平，而不是在过去68年里给他们带来压迫和贫困的失败制度。”",
+   "notes": [
+    {
+     "w": "regime",
+     "ipa": "/reɪˈʒiːm/",
+     "pos": "n.",
+     "en": "a government or system of government, especially one that is considered authoritarian or is viewed with disapproval",
+     "zh": "政权；政治制度；统治体制；管理制度",
+     "ctx": "政权，the regime in Cuba指古巴政权，鲁比奥在此使用regime，带有明显的负面评价和政治立场",
+     "ex1": "The military regime remained in power for more than two decades. 该军事政权执政了二十多年。",
+     "ex2": "The collapse of the regime led to years of political instability. 该政权的垮台导致了长达数年的政治动荡。"
+    },
+    {
+     "w": "prosperity",
+     "ipa": "/prɒˈsperəti/",
+     "pos": "n.",
+     "en": "the state of being successful, especially in terms of wealth and economic well-being",
+     "zh": "繁荣；兴旺；富裕；昌盛",
+     "ctx": "繁荣，指经济发展、社会兴旺以及人民生活富足的状态，与后文的poverty形成对比",
+     "ex1": "The country enjoyed a long period of economic prosperity. 该国经历了一段长期的经济繁荣时期。",
+     "ex2": "Education is widely regarded as a key to national prosperity. 教育被普遍视为实现国家繁荣的关键。"
+    },
+    {
+     "w": "oppression",
+     "ipa": "/əˈpreʃən/",
+     "pos": "n.",
+     "en": "cruel and unfair treatment of people, especially by those who have power or authority over them",
+     "zh": "压迫；压制；欺压；压抑感",
+     "ctx": "压迫，指鲁比奥所称古巴人民在现行制度下长期遭受的不公正对待，与前文的freedom 形成对比",
+     "ex1": "Thousands of people fled the country to escape political oppression. 数千人为逃避政治压迫而逃离了这个国家。",
+     "ex2": "The novel tells the story of a woman's struggle against oppression. 这部小说讲述了一名女性反抗压迫的故事。"
+    }
+   ]
   },
   {
-   "en_html": "Speculation had mounted in recent days about a possible US military intervention in Cuba, which is 90 miles from the Florida coast, as the Trump administration reportedly urged Cuban leaders to either accept exile in Turkey or face a military intervention similar to the operation that ousted President Nicolás Maduro in Venezuela. Cuban leaders declined, according to the New York Times, because they believed Trump’s will for a new conflict would be sapped by the Iran war and stymied by the Democratic sweep of Congress in the midterm elections.",
-   "zh": "",
-   "notes": []
+   "en_html": "<mark class=\"voc\">Speculation</mark> had <mark class=\"voc\">mounted</mark> in recent days about a possible US military <mark class=\"voc\">intervention</mark> in Cuba, which is 90 miles from the Florida coast, as the Trump administration reportedly urged Cuban leaders to either accept <mark class=\"voc\">exile</mark> in Turkey or face a military intervention similar to the operation that ousted President Nicolás Maduro in Venezuela. Cuban leaders declined, according to the New York Times, because they believed Trump’s will for a new conflict would be <mark class=\"voc\">sapped</mark> by the Iran war and <mark class=\"voc\">stymied</mark> by the Democratic sweep of Congress in the midterm elections.",
+   "zh": "近几天来，有关美国可能对古巴实施军事干预的猜测愈演愈烈。古巴距离佛罗里达州海岸仅90英里。据报道，特朗普政府敦促古巴领导人要么接受流亡土耳其的安排，要么面临一场类似于此前推翻委内瑞拉总统尼古拉斯·马杜罗的军事干预。据《纽约时报》报道，古巴领导人拒绝了这一要求，因为他们认为，伊朗战争将会削弱特朗普发动新一轮冲突的意愿，而民主党在中期选举中大获全胜、拿下国会两院，也将使他的这一意图受阻。",
+   "notes": [
+    {
+     "w": "speculation",
+     "ipa": "/ˌspekjuˈleɪʃən/",
+     "pos": "n.",
+     "en": "the act of forming opinions about something without having enough information to be certain",
+     "zh": "猜测；推测；猜想；投机活动",
+     "ctx": "猜测，指外界对于美国是否可能对古巴实施军事干预的种种推测",
+     "ex1": "There is growing speculation that the prime minister may resign. 有关首相可能辞职的猜测越来越多。",
+     "ex2": "His sudden departure fueled speculation about the future of the company. 他的突然离职加剧了人们对公司未来的猜测。"
+    },
+    {
+     "w": "mount",
+     "ipa": "/maʊnt/",
+     "pos": "v.",
+     "en": "to gradually increase in size, amount, strength or intensity",
+     "zh": "逐渐增加；不断加剧；上升；组织开展；登上",
+     "ctx": "不断加剧，speculation had mounted表示此前外界的猜测已经愈演愈烈，常与 pressure、tension、concern、criticism等抽象名词搭配",
+     "ex1": "Pressure is mounting on the government to explain its decision. 要求政府解释其决定的压力越来越大。",
+     "ex2": "As the hours passed, concerns about the missing children began to mount. 随着时间一小时一小时地过去，人们对失踪儿童的担忧开始不断加剧。"
+    },
+    {
+     "w": "intervention",
+     "ipa": "/ˌɪntəˈvenʃən/",
+     "pos": "n.",
+     "en": "the act of becoming involved in a situation in order to influence or change what happens",
+     "zh": "干预；干涉；介入；干预措施",
+     "ctx": "干预，military intervention指一个国家通过动用军事力量介入另一个国家的事务",
+     "ex1": "The crisis has led to calls for international intervention. 这场危机引发了要求国际社会介入的呼声。",
+     "ex2": "Early intervention can prevent minor problems from becoming serious. 早期干预可以防止小问题演变成严重问题。"
+    },
+    {
+     "w": "exile",
+     "ipa": "/ˈeksaɪl/",
+     "pos": "n.",
+     "en": "the state of being forced or choosing to live away from one's own country, especially for political reasons",
+     "zh": "流亡；放逐；流放；流亡者",
+     "ctx": "流亡，accept exile in Turkey表示接受离开自己的国家、前往土耳其流亡的安排",
+     "ex1": "The former president spent twenty years in exile before returning to his homeland. 这位前总统在流亡二十年后才返回祖国。",
+     "ex2": "Thousands of people were forced into exile after the military coup. 军事政变后，数千人被迫流亡海外。"
+    },
+    {
+     "w": "sap",
+     "ipa": "/sæp/",
+     "pos": "v.",
+     "en": "to gradually weaken someone's strength, energy, determination or confidence",
+     "zh": "逐渐削弱；消耗；耗尽；侵蚀",
+     "ctx": "逐渐削弱，be sapped by the Iran war表示古巴领导人认为伊朗战争将逐渐消耗特朗普发动新冲突的意愿和决心",
+     "ex1": "Years of economic hardship have sapped public confidence in the government. 多年的经济困境逐渐削弱了公众对政府的信心。",
+     "ex2": "Constant criticism can sap a person's motivation and self-confidence. 持续不断的批评会逐渐消磨一个人的积极性和自信心。"
+    },
+    {
+     "w": "stymie",
+     "ipa": "/ˈstaɪmi/",
+     "pos": "v.",
+     "en": "to prevent someone from achieving a goal or to stop something from making progress",
+     "zh": "阻碍；妨碍；阻挠；使受挫；使无法取得进展",
+     "ctx": "阻碍，be stymied by表示受到……的阻碍，文中指古巴领导人认为民主党在国会选举中的大胜将阻碍特朗普发动新冲突的意图",
+     "ex1": "The government's reform plans were stymied by strong opposition in parliament. 政府的改革计划因议会的强烈反对而受阻。",
+     "ex2": "A lack of funding has stymied efforts to develop new treatments. 资金短缺阻碍了研发新治疗方法的努力。"
+    }
+   ]
   },
   {
-   "en_html": "The day after Christmas, it was reported that a US navy warship was spotted earlier in the week just more than 7 miles (12km) off the coast of Cuba’s Playa Covarrubias, north-west of Guantánamo Bay and about a 10-hour drive across the island to the capital, Havana. Video footage showed the US vessel Hershel “Woody” Williams, an expeditionary mobile base, seen by passengers on a cruise ship and confirmed by the Reuters news agency. A US Southern Command official told ABC News at the time that US forces were conducting maritime and amphibious exercises across the Caribbean and near Guantánamo Bay while awaiting any orders from Donald Trump to mount military action in Cuba. And more than a dozen US Air Force aerial-refueling tankers flew to Florida over Christmas, as military preparations appeared to ramp up, the Miami Herald reported.",
-   "zh": "",
-   "notes": []
+   "en_html": "The day after Christmas, it was reported that a US navy warship was <mark class=\"voc\">spotted</mark> earlier in the week just more than 7 miles (12km) off the coast of Cuba’s Playa Covarrubias, north-west of Guantánamo Bay and about a 10-hour drive across the island to the capital, Havana. Video footage showed the US <mark class=\"voc\">vessel</mark> Hershel “Woody” Williams, an <mark class=\"voc\">expeditionary</mark> mobile base, seen by passengers on a cruise ship and confirmed by the Reuters news agency. A US Southern Command official told ABC News at the time that US forces were conducting <mark class=\"voc\">maritime</mark> and <mark class=\"voc\">amphibious</mark> exercises across the Caribbean and near Guantánamo Bay while awaiting any orders from Donald Trump to mount military action in Cuba. And more than a dozen US Air Force <mark class=\"voc\">aerial</mark>-refueling tankers flew to Florida over Christmas, as military preparations appeared to <mark class=\"voc\">ramp up</mark>, the Miami Herald reported.",
+   "zh": "圣诞节后的第二天，有报道称，当周早些时候，一艘美国海军军舰被发现出现在距离古巴科瓦鲁比亚斯海滩海岸仅7英里多（约12公里）的海域。该海滩位于关塔那摩湾西北方向，从那里驾车横穿古巴岛前往首都哈瓦那大约需要10个小时。视频画面显示，这艘美国舰船是“赫歇尔·‘伍迪’·威廉姆斯”号远征移动基地舰，由一艘游轮上的乘客目击，其身份随后得到了路透社的证实。美国南方司令部的一名官员当时告诉美国广播公司新闻部，美军正在加勒比海各地以及关塔那摩湾附近开展海上及两栖军事演习，同时等待唐纳德·特朗普可能下达的在古巴发起军事行动的命令。据《迈阿密先驱报》报道，圣诞节期间，还有十多架美国空军空中加油机飞往佛罗里达州，军事准备工作似乎正在加紧进行。",
+   "notes": [
+    {
+     "w": "spot",
+     "ipa": "/spɒt/",
+     "pos": "v.",
+     "en": "to see or notice someone or something, especially when they are difficult to see or are not expected",
+     "zh": "发现；认出；注意到；看见",
+     "ctx": "发现，was spotted为被动语态，指美国军舰被人发现在古巴附近海域",
+     "ex1": "A rescue helicopter spotted the missing hikers on a mountainside. 一架救援直升机在山坡上发现了失踪的徒步旅行者。",
+     "ex2": "She immediately spotted a mistake in the financial report. 她立刻发现了财务报告中的一处错误。"
+    },
+    {
+     "w": "vessel",
+     "ipa": "/ˈvesəl/",
+     "pos": "n.",
+     "en": "a ship or large boat used for travelling on water",
+     "zh": "船舶；舰船；容器；血管",
+     "ctx": "舰船，指前文提到的美国海军军舰，是新闻报道中比ship更为正式的表达",
+     "ex1": "The vessel was carrying hundreds of passengers when it caught fire. 这艘船起火时载有数百名乘客。",
+     "ex2": "The coastguard received a distress signal from a nearby vessel. 海岸警卫队收到了一艘附近船只发出的求救信号。"
+    },
+    {
+     "w": "expeditionary",
+     "ipa": "/ˌekspəˈdɪʃənəri/",
+     "pos": "adj.",
+     "en": "relating to a military force sent to carry out operations in a distant or foreign region",
+     "zh": "远征的；远征军的；派往海外执行军事任务的",
+     "ctx": "远征的，指能够为远离本国基地的军事行动提供支持的，源自动词和名词词族中的 expedition一词，意为远征或探险",
+     "ex1": "The government sent an expeditionary force to the region. 政府向该地区派遣了一支远征部队。",
+     "ex2": "The navy expanded its ability to support expeditionary operations. 海军增强了为远征行动提供支持的能力。"
+    },
+    {
+     "w": "maritime",
+     "ipa": "/ˈmærɪtaɪm/",
+     "pos": "adj.",
+     "en": "connected with the sea, ships or activities that take place at sea",
+     "zh": "海上的；海事的；海运的；与海洋有关的",
+     "ctx": "海上的，maritime exercises指在海上开展的军事演习，maritime强调与海洋及海上活动有关",
+     "ex1": "The two countries signed an agreement on maritime security. 两国签署了一项有关海上安全的协议。",
+     "ex2": "The island has played an important role in international maritime trade. 该岛在国际海上贸易中发挥了重要作用。"
+    },
+    {
+     "w": "amphibious",
+     "ipa": "/æmˈfɪbiəs/",
+     "pos": "adj.",
+     "en": "involving or designed for operations both on land and in water",
+     "zh": "水陆两栖的；两栖作战的；既能在陆地又能在水中活动的",
+     "ctx": "两栖的，amphibious exercises指涉及海上和陆地行动的两栖军事演习",
+     "ex1": "The military conducted a large-scale amphibious exercise. 军方举行了一场大规模两栖军事演习。",
+     "ex2": "Amphibious vehicles can travel both on land and in water. 两栖车辆既可以在陆地上行驶，也可以在水中行驶。"
+    },
+    {
+     "w": "aerial",
+     "ipa": "/ˈeəriəl/",
+     "pos": "adj.",
+     "en": "happening in, carried out from or involving the air",
+     "zh": "空中的；航空的；从空中进行的",
+     "ctx": "空中的，aerial refueling表示空中加油，即飞机在飞行过程中接受燃料补给",
+     "ex1": "Aerial photographs revealed the full extent of the destruction. 航拍照片揭示了破坏的全部程度。",
+     "ex2": "The rescue team conducted an aerial search of the mountainous region. 救援队对这片山区展开了空中搜寻。"
+    },
+    {
+     "w": "ramp up phr.",
+     "ipa": "/ræmp ʌp/",
+     "pos": "v.",
+     "en": "to increase or cause something to increase in amount, level, speed or intensity",
+     "zh": "加大；加快；加强；增加；升级",
+     "ctx": "加紧进行，指军事准备工作的规模或强度似乎正在增加，此处为不及物用法，与第三段的ratchet up含义相近",
+     "ex1": "The company plans to ramp up production to meet growing demand. 该公司计划扩大生产，以满足日益增长的需求。",
+     "ex2": "Security measures ramped up as the international summit approached. 随着国际峰会临近，安保措施不断加强。"
+    }
+   ]
   },
   {
-   "en_html": "In January 2026, the US imposed an oil blockade and sanctions against Cuba, devastating health systems and public services across the Caribbean island of nearly 10 million people. The sanctions have had a devastating impact on Cuba, deepening the island ’ s economic crisis. Trump and members of his cabinet have also threatened military action against the Caribbean nation. Over the past week, the US Southern Command has said its military was conducting maritime and amphibious training exercises in the Caribbean Sea near Cuba, while US defence officials confirmed that hundreds of American troops including marines are being sent to Guantánamo Bay for training exercises.",
-   "zh": "",
-   "notes": []
+   "en_html": "In January 2026, the US <mark class=\"voc\">imposed</mark> an oil blockade and <mark class=\"voc\">sanctions</mark> against Cuba, <mark class=\"voc\">devastating</mark> health systems and public services across the Caribbean island of nearly 10 million people. The sanctions have had a devastating impact on Cuba, deepening the island’s economic crisis. Trump and members of his <mark class=\"voc\">cabinet</mark> have also threatened military action against the Caribbean nation. Over the past week, the US Southern Command has said its military was conducting maritime and amphibious training exercises in the Caribbean Sea near Cuba, while US defence officials confirmed that hundreds of American troops including marines are being sent to Guantánamo Bay for training exercises.",
+   "zh": "2026年1月，美国对古巴实施了石油封锁和制裁，严重破坏了这个拥有近1000万人口的加勒比海岛国各地的医疗卫生系统和公共服务。这些制裁对古巴造成了毁灭性的影响，进一步加剧了该国的经济危机。特朗普及其内阁成员也曾威胁要对这个加勒比海国家采取军事行动。过去一周，美国南方司令部表示，美军正在古巴附近的加勒比海海域开展海上及两栖训练演习。与此同时，美国国防官员证实，包括海军陆战队员在内的数百名美军官兵正被派往关塔那摩湾参加训练演习。",
+   "notes": [
+    {
+     "w": "impose",
+     "ipa": "/ɪmˈpəʊz/",
+     "pos": "v.",
+     "en": "to officially force a rule, law, tax or punishment to be accepted or obeyed",
+     "zh": "强制推行；施加；实行；征收；强加",
+     "ctx": "实施，指美国对古巴实施石油封锁和制裁，常用搭配为impose sth. on sb.，表示对某人或某个国家施加某种措施",
+     "ex1": "The government imposed strict restrictions on international travel. 政府对国际旅行实施了严格的限制。",
+     "ex2": "Several countries have imposed economic sanctions on the regime. 多个国家对该政权实施了经济制裁。"
+    },
+    {
+     "w": "sanction",
+     "ipa": "/ˈsæŋkʃən/",
+     "pos": "n.",
+     "en": "an official measure taken against a country, organization or individual to force a change in behavior",
+     "zh": "制裁；处罚；批准；许可",
+     "ctx": "制裁，指美国为迫使古巴改变其行为而采取的限制性措施，表示国际政治中的制裁措施时通常使用复数形式sanctions",
+     "ex1": "The United Nations imposed sanctions on the country. 联合国对该国实施了制裁。",
+     "ex2": "The government has called for the immediate lifting of economic sanctions. 该国政府呼吁立即解除经济制裁。"
+    },
+    {
+     "w": "devastate",
+     "ipa": "/ˈdevəsteɪt/",
+     "pos": "v.",
+     "en": "to cause great damage or destruction to something or to make someone extremely upset",
+     "zh": "摧毁；严重破坏；重创；使悲痛欲绝",
+     "ctx": "严重破坏，devastating health systems and public services为现在分词短语作结果状语，说明美国实施石油封锁和制裁所造成的后果",
+     "ex1": "The hurricane devastated entire communities along the coast. 飓风摧毁了沿海地区一个又一个社区。",
+     "ex2": "The sudden death of her husband devastated her. 丈夫的突然离世令她悲痛欲绝。"
+    },
+    {
+     "w": "cabinet",
+     "ipa": "/ˈkæbɪnət/",
+     "pos": "n.",
+     "en": "a group of senior government officials who advise the head of government and help make important decisions",
+     "zh": "内阁；内阁成员；储物柜；陈列柜",
+     "ctx": "内阁，members of his cabinet指特朗普政府中的高级行政官员，包括国务卿、国防部长等部门负责人",
+     "ex1": "The president held an emergency cabinet meeting to discuss the crisis. 总统召开紧急内阁会议，讨论此次危机。",
+     "ex2": "Several cabinet members expressed concerns about the proposed reforms. 数名内阁成员对拟议中的改革表示担忧。"
+    }
+   ]
   },
   {
-   "en_html": "At a press conference earlier in December, Trump said he believed that “something’s going to happen with Cuba over the next two years” that will be “very positive for the people of Cuba”. “Cuba is a failed nation right now. Very, very failed nation. It’s doing very poorly,” he told reporters. Díaz-Canel, who succeeded Raúl Castro as Cuba ’ s president in 2018, has remained defiant despite mounting pressure on his government. “ This country will never be governed, dominated or controlled by any foreign power,” he said in a speech in December. “ To prevent this, we are prepared to pay the ultimate price.”",
-   "zh": "",
-   "notes": []
+   "en_html": "At a <mark class=\"voc\">press conference</mark> earlier in December, Trump said he believed that “something’s going to happen with Cuba over the next two years” that will be “very positive for the people of Cuba”. “Cuba is a failed nation right now. Very, very failed nation. It’s <mark class=\"voc\">doing</mark> very poorly,” he told reporters. Díaz-Canel, who succeeded Raúl Castro as Cuba’s president in 2018, has remained <mark class=\"voc\">defiant</mark> despite mounting pressure on his government. “This country will never be governed, dominated or controlled by any foreign power,” he said in a speech in December. “To prevent this, we are prepared to pay the ultimate price.”",
+   "zh": "在12月早些时候举行的一场新闻发布会上，特朗普表示，他相信“未来两年内，古巴会发生一些事情”，而这些事情将“对古巴人民非常有利”。“古巴现在是一个失败的国家。一个非常、非常失败的国家。它现在的状况非常糟糕，”他告诉记者。迪亚斯-卡内尔于2018年接替劳尔·卡斯特罗出任古巴总统，尽管其政府面临的压力与日俱增，他却始终保持着不屈服的姿态。“这个国家永远不会受到任何外国势力的统治、支配或控制，”他在12月的一次演讲中说道。“为了阻止这种情况发生，我们已经做好了付出最高代价的准备。”",
+   "notes": [
+    {
+     "w": "press conference",
+     "ipa": "/ˈpres ˌkɒnfərəns/",
+     "pos": "n.",
+     "en": "a meeting at which a person or organization makes a public statement and answers questions from journalists",
+     "zh": "新闻发布会；记者招待会",
+     "ctx": "新闻发布会，指特朗普在12月早些时候向记者发表有关古巴问题言论的场合，press在此表示新闻界或新闻媒体",
+     "ex1": "The president held a press conference to explain the new policy. 总统举行了一场新闻发布会，解释这项新政策。",
+     "ex2": "At a press conference on Monday, the minister denied the allegations. 在周一举行的新闻发布会上，这位部长否认了相关指控。"
+    },
+    {
+     "w": "do poorly",
+     "ipa": "/duː ˈpɔːli/",
+     "pos": "phr.",
+     "en": "to perform badly or be in an unsatisfactory condition",
+     "zh": "表现不佳；状况糟糕；进展不顺；经营不善",
+     "ctx": "状况糟糕，It’s doing very poorly中的It指代古巴，do在这里表示发展或运转的情况",
+     "ex1": "The country's economy has been doing poorly for several years. 该国经济已经连续数年表现不佳。",
+     "ex2": "He did poorly in the exam despite spending weeks preparing for it. 尽管花了几个星期备考，他在考试中的表现依然不佳。"
+    },
+    {
+     "w": "defiant",
+     "ipa": "/dɪˈfaɪənt/",
+     "pos": "adj.",
+     "en": "openly refusing to obey someone or something, especially a person in authority",
+     "zh": "不服从的；公然反抗的；不屈服的；态度强硬的",
+     "ctx": "不屈服的，remain defiant表示依然态度强硬、拒绝屈服，强调迪亚斯-卡内尔面对外部压力时所表现出的反抗态度，其动词形式为defy，名词形式为defiance",
+     "ex1": "The president remained defiant despite growing international pressure. 尽管国际压力不断加大，这位总统依然态度强硬。",
+     "ex2": "She gave him a defiant look and refused to apologize. 她挑衅地看了他一眼，拒绝道歉。"
+    }
+   ]
   },
   {
-   "en_html": "The strike comes less than a week before Democrats take control of both chambers of the US Congress, eager to curb Trump’s power and hold his administration to account. Raphael Warnock, a Democratic senator for Georgia, said in a post on X on Sunday: “Instead of listening to the voters, Donald Trump is poised to illegally attack yet another neighbor… Congress will act swiftly to put guardrails on this warmongering President.” The attack is the most direct confrontation between the US and Cuba since the failed Bay of Pigs invasion more than six decades ago, when some 1,400 CIA-trained Cuban exiles attempted to topple Fidel Castro, whose forces crushed the incursion within three days. The strike comes almost a year after US forces captured Venezuelan president Nicolás Maduro.",
-   "zh": "",
-   "notes": []
+   "en_html": "The strike comes less than a week before Democrats take control of both <mark class=\"voc\">chambers</mark> of the US Congress, eager to <mark class=\"voc\">curb</mark> Trump’s power and <mark class=\"voc\">hold</mark> his administration to account. Raphael Warnock, a Democratic senator for Georgia, said in a post on X on Sunday: “Instead of listening to the voters, Donald Trump <mark class=\"voc\">is poised to</mark> illegally attack yet another neighbor… Congress will act swiftly to <mark class=\"voc\">put guardrails on</mark> this <mark class=\"voc\">warmongering</mark> President.” The attack is the most direct confrontation between the US and Cuba since the failed Bay of Pigs invasion more than six decades ago, when some 1,400 CIA-trained Cuban exiles attempted to <mark class=\"voc\">topple</mark> Fidel Castro, whose forces crushed the <mark class=\"voc\">incursion</mark> within three days. The strike comes almost a year after US forces captured Venezuelan president Nicolás Maduro.",
+   "zh": "此次打击发生之际，距离民主党接管美国国会参众两院已不足一周。民主党人迫切希望限制特朗普的权力，并追究其政府的责任。佐治亚州民主党籍参议员拉斐尔·沃诺克周日在社交平台X上发帖称：“唐纳德·特朗普非但没有倾听选民的声音，反而准备非法袭击又一个邻国……国会将迅速采取行动，对这位好战的总统施加约束。”此次袭击是自六十多年前猪湾入侵失败以来，美国与古巴之间最直接的一次对抗。当时，约1400名接受过美国中央情报局训练的古巴流亡者试图推翻菲德尔·卡斯特罗的统治，但卡斯特罗领导的军队在三天之内便粉碎了此次入侵。此次打击距离美军抓获委内瑞拉总统尼古拉斯·马杜罗也已过去将近一年。",
+   "notes": [
+    {
+     "w": "chamber",
+     "ipa": "/ˈtʃeɪmbə(r)/",
+     "pos": "n.",
+     "en": "one of the separate groups of representatives that make up a parliament or legislature",
+     "zh": "议院；议会；会议厅；房间；腔室",
+     "ctx": "议院，both chambers of the US Congress指美国国会的两个议院，即参议院the Senate和众议院the House of Representatives",
+     "ex1": "The bill must be approved by both chambers of Congress. 这项法案必须获得国会参众两院的批准。",
+     "ex2": "The upper chamber rejected the proposed legislation. 议会上院否决了这项拟议中的立法。"
+    },
+    {
+     "w": "curb",
+     "ipa": "/kɜːb/",
+     "pos": "v.",
+     "en": "to control or limit something, especially something that is considered harmful or excessive",
+     "zh": "限制；遏制；抑制；控制",
+     "ctx": "限制，curb Trump’s power指限制特朗普的权力，强调防止某种权力或趋势进一步扩大",
+     "ex1": "The central bank raised interest rates to curb inflation. 央行提高利率以遏制通货膨胀。",
+     "ex2": "The government introduced new regulations to curb the power of technology giants. 政府出台了新的监管规定，以限制科技巨头的权力。"
+    },
+    {
+     "w": "hold sb. to account",
+     "ipa": "/həʊld ˌsʌmbədi tə əˈkaʊnt/",
+     "pos": "phr.",
+     "en": "to require someone to explain their actions and accept responsibility for the consequences",
+     "zh": "追究某人的责任；要求某人对自己的行为负责；问责",
+     "ctx": "追究责任，hold his administration to account指要求特朗普政府对其决策和行为作出解释并承担相应责任，与hold sb. accountable含义相近",
+     "ex1": "Journalists play an important role in holding those in power to account. 新闻记者在追究掌权者责任方面发挥着重要作用。",
+     "ex2": "The public demanded that the company be held to account for the environmental damage. 公众要求追究该公司造成环境破坏的责任。"
+    },
+    {
+     "w": "be poised to do sth.",
+     "ipa": "/bi pɔɪzd tə duː ˈsʌmθɪŋ/",
+     "pos": "phr.",
+     "en": "to be ready or likely to do something very soon",
+     "zh": "准备做某事；即将做某事；蓄势待发",
+     "ctx": "即将，is poised to illegally attack表示按照沃诺克发帖时的判断，特朗普即将发动其所称的非法袭击，强调某件事情已经接近发生",
+     "ex1": "The company is poised to become the world's largest electric vehicle manufacturer. 这家公司有望成为全球最大的电动汽车制造商。",
+     "ex2": "The two countries are poised to sign a historic peace agreement. 两国即将签署一项具有历史意义的和平协议。"
+    },
+    {
+     "w": "put guardrails on",
+     "ipa": "/pʊt ˈɡɑːdreɪlz ɒn/",
+     "pos": "phr.",
+     "en": "to introduce rules, limits or safeguards that prevent someone or something from causing harm or going too far",
+     "zh": "设置护栏；施加约束；设置限制；建立防范机制",
+     "ctx": "施加约束，guardrail本义为道路两侧的防护栏，此处为比喻用法，指国会通过制度或规则对总统的行为设置限制，防止其权力被滥用",
+     "ex1": "Lawmakers are trying to put guardrails on the use of artificial intelligence. 立法者正试图为人工智能的使用设置规范和限制。",
+     "ex2": "The new regulations are designed to put guardrails on executive power. 新规定旨在对行政权力施加约束。"
+    },
+    {
+     "w": "warmongering",
+     "ipa": "/ˈwɔːmʌŋɡərɪŋ/",
+     "pos": "adj.",
+     "en": "encouraging or supporting war, especially when it is considered unnecessary or unjustified",
+     "zh": "好战的；鼓吹战争的；煽动战争的；穷兵黩武的",
+     "ctx": "好战的，this warmongering President是沃诺克对特朗普的强烈贬义评价，war表示战争，monger指贩卖或散布某种事物的人，warmonger意为战争贩子",
+     "ex1": "The politician was widely criticized for his warmongering rhetoric. 这位政治人物因其鼓吹战争的言论而受到广泛批评。",
+     "ex2": "Many citizens were alarmed by the government's increasingly warmongering tone. 政府日益好战的语气令许多民众感到不安。"
+    },
+    {
+     "w": "topple",
+     "ipa": "/ˈtɒpəl/",
+     "pos": "v.",
+     "en": "to remove a government or leader from power, especially by force, or to cause something to fall over",
+     "zh": "推翻；颠覆；使倒台；使倒塌",
+     "ctx": "推翻，topple Fidel Castro指推翻菲德尔·卡斯特罗的统治，与第三段的oust含义相近，topple原本表示使某物失去平衡而倒下，引申为使政权倒台",
+     "ex1": "The uprising eventually toppled the military government. 这场起义最终推翻了军政府。",
+     "ex2": "Strong winds toppled several trees along the main road. 强风刮倒了主干道沿线的几棵树。"
+    },
+    {
+     "w": "incursion",
+     "ipa": "/ɪnˈkɜːʃən/",
+     "pos": "n.",
+     "en": "a sudden and usually brief entry into an area controlled by another country or group, especially by military forces",
+     "zh": "入侵；侵入；突袭；袭扰",
+     "ctx": "入侵，the incursion指前文提到的猪湾入侵，与invasion相比，incursion通常更强调突然、短暂或规模相对有限的入侵行动",
+     "ex1": "The government condemned the military incursion into its territory. 该国政府谴责了对其领土的军事入侵。",
+     "ex2": "Repeated border incursions have increased tensions between the two countries. 接连发生的边境入侵加剧了两国之间的紧张局势。"
+    }
+   ]
   }
  ],
  "proper": [],
  "sources_note": "依据《卫报》2026-12-29 报道。",
- "practice": {},
+ "practice": {
+  "intro": "",
+  "items": [],
+  "critical_en": "",
+  "critical_zh": "",
+  "answer": "",
+  "exercise_verbatim": "请根据今天学习的文章，用 80–100个英文单词复述文章内容。<br><br>1. 特朗普宣布美国对古巴发动精准打击，旨在摧毁其进攻性无人机和导弹项目，并警告古巴不要采取报复行动。（参考词汇：launch a precision strike, eliminate, offensive weapons, retaliation）<br><br>2. 美国与古巴的关系跌至数十年来的最低点，特朗普政府不断加大力度，试图推动古巴政治变革。（参考词汇：at one's lowest point in decades, ratchet up efforts, political change, oust）<br><br>3. 古巴领导人拒绝了流亡土耳其的提议，因为他们认为伊朗战争和民主党在中期选举中的大胜会阻碍特朗普发动新的冲突。（参考词汇：decline, exile, sap, stymie, midterm elections）<br><br>4. 美国此前实施的石油封锁和经济制裁加剧了古巴的经济危机，但古巴总统仍然拒绝屈服。（参考词汇：impose, oil blockade, sanctions, deepen, economic crisis, remain defiant）<br><br>请根据今天学习的文章，用 80–100个英文单词复述文章内容。<br><br>5. 美国部分国会议员质疑此次军事行动的正当性，此次袭击成为猪湾入侵以来美古之间最直接的一次对抗。（参考词汇：question the justification for, military action, direct confrontation, the Bay ofPigs invasion）<br><br>思考题<br><br>When a country claims that another nation poses a threat to its national security, does it have the right to launch a military strike before an attack actually occurs? Why or why not?<br><br>当一个国家声称另一个国家对其国家安全构成威胁时，它是否有权在袭击真正发生之前率先发动军事打击？为什么？",
+  "answer_verbatim": "参考答案：<br><br>Donald Trump announced a precision strike against Cuba to eliminate its offensive drone and missile programme and warned against retaliation. As US- Cuba relations reached their lowest point in decades, Washington intensified efforts to force political change. Cuban leaders reportedly declined exile, believing the Iran war and Democratic election victories would discourage Trump from launching another conflict. Despite an oil blockade and sanctions that deepened Cuba’s economic crisis, its president remained defiant. Some US lawmakers questioned the justification for the strike, the most direct confrontation between the two countries since the Bay of Pigs invasion.<br><br>唐纳德·特朗普宣布对古巴发动精准打击，以摧毁其进攻性无人机和导弹项目，并警告古巴不要采取报复行动。随着美古关系跌至数十年来的最低点，美国政府加大了推动古巴政治变革的力度。据报道，古巴领导人拒绝了流亡安排，他们认为伊朗战争和民主党的选举胜利会使特朗普打消发动另一场冲突的念头。尽管石油封锁和制裁加剧了古巴的经济危机，古巴总统依然拒绝屈服。部分美国国会议员质疑此次打击的正当性，这是自猪湾入侵以来两国之间最直接的一次对抗。<br><br>参考答案：(思考题）<br><br>I believe every country has the right to protect its citizens, but a potential threat alone cannot justify military action. Without sufficient evidence of an imminent attack, such strikes could lead to civilian casualties, retaliation and wider conflicts. If every country used national security as an excuse to attack others, the world would become less safe. Governments should prioritize diplomatic negotiations and respect national sovereignty.<br><br>我认为每个国家都有权保护自己的公民，但仅仅存在潜在威胁并不足以证明军事行动具有正当性。如果没有充分证据表明袭击迫在眉睫，此类军事打击就可能导致平民伤亡、报复行动以及更大规模的冲突。如果每个国家都以国家安全为借口攻击其他国家，那么世界将变得更加不安全。各国政府应当优先考虑外交谈判，并尊重国家主权。"
+ },
  "mindmap": {
   "aria": "",
   "alt": "",
   "svg": "",
   "img": ""
  },
- "print_compact": true
+ "audio": true,
+ "print_compact": true,
+ "print_compact_dense": true
 }
