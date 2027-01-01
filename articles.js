@@ -1,6 +1,13 @@
 // ===== 文章数据库（独立静态资源；正文全文见 search-index.js） =====
     const ARTICLES = [
       {
+        title: "UN enters 2027 in uncharted waters with a caretaker chief and deeply divided major powers",
+        publishDate: "2027-01-01",
+        fileKey: "2027-01-01_001",
+        readingPath: "/outward-reading/articles/2027/01/2027-01-01_001.reading.html",
+        source: "AP"
+      },
+      {
         title: "What the Science Says About Manifesting Your Hopes and Dreams",
         publishDate: "2026-12-31",
         fileKey: "2026-12-31_001",
